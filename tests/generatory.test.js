@@ -7,6 +7,8 @@ import { readFileSync } from 'node:fs';
 import { utworzLosowanie } from '../public/js/rdzen/losowanie.js';
 import { utworzPytanie, dobierzPytania } from '../public/js/rdzen/silnik.js';
 import { GENERATORY, generatoryZProgramu } from '../public/js/generatory/rejestr.js';
+import { SREDNIE_KLASY_V } from '../public/js/generatory/dane.js';
+import { przygotujQuiz } from '../public/js/aplikacja/logika.js';
 
 const program = JSON.parse(readFileSync(new URL('../public/data/program.json', import.meta.url), 'utf8'));
 const SEEDY = 600;
@@ -215,22 +217,8 @@ const SPRAWDZ = {
     return jest(n[0] * n[0] * n[1], 'cm²');
   },
   'figury.prostopadloscian': bryly,
-  'dane.tabela': (t) => {
-    const dane = Object.fromEntries([...t.matchAll(/(\S+) – (\d+)/g)].map((m) => [m[1], Number(m[2])]));
-    const pary = Object.entries(dane).sort((a, b) => a[1] - b[1]);
-    const dzien = /W którym dniu wypożyczono (najwięcej|najmniej)/.exec(t);
-    if (dzien) return napis((dzien[1] === 'najwięcej' ? pary.at(-1) : pary[0])[0]);
-    const r = /wypożyczono we? (\S+) niż we? (\S+)\?/.exec(t);
-    const mianownik = (x) => (x === 'środę' ? 'środa' : x);
-    if (r) return jest(dane[mianownik(r[1])] - dane[mianownik(r[2])]);
-    return jest(pary.reduce((s, [, x]) => s + x, 0));
-  },
-  'dane.cennik': (t) => {
-    const [z, d, l, a, b, c] = liczby(t);
-    if (t.includes('za zeszyt, długopis')) return jest(z + d + l, 'zł');
-    if (!t.includes('banknotem')) return jest(a * z + b * d, 'zł');
-    return jest(c - a * z - b * l, 'zł');
-  },
+  'dane.tabela': tabelaDanych,
+  'dane.cennik': cennikDanych,
 };
 
 function jednostki(t) {
@@ -386,6 +374,91 @@ function bryly(t) {
   return jest(sumaKrawedzi(n), 'cm');
 }
 
+// --- Weryfikatory działu Dane ---
+
+const DZIEN = { poniedziałek: 0, wtorek: 1, środa: 2, środę: 2, czwartek: 3, piątek: 4 };
+
+function daneTabeli(t) {
+  const m = /^.+?: ((?:[\p{L}\d]+\s–\u2060\s\d+(?:; )?)+)\. (.+)$/u.exec(t);
+  assert.ok(m, t);
+  const pary = m[1].split('; ').map((x) => x.split(/\s–\u2060\s/));
+  return { nazwy: pary.map((p) => p[0]), v: pary.map((p) => Number(p[1])), pytanie: m[2] };
+}
+
+// Pozycje wymienione w pytaniu (dni albo klasy), jako indeksy w kolejności z treści.
+const wskazane = (s) => [...s.matchAll(/poniedziałek|wtorek|środ[ęa]|czwartek|piątek|4[a-e]/g)]
+  .map((m) => DZIEN[m[0]] ?? m[0].charCodeAt(1) - 97);
+
+function tabelaDanych(t) {
+  const { nazwy, v, pytanie: p } = daneTabeli(t);
+  const s = (ids) => ids.reduce((a, i) => a + v[i], 0);
+  const wszystkie = [...v.keys()];
+  const max = Math.max(...v);
+  const min = Math.min(...v);
+  const n = liczby(p.replace(/4[a-e]/g, ''));
+  const ids = wskazane(p);
+  const gdzie = (x) => napis(nazwy[v.indexOf(x)]);
+  let m;
+  if (p.startsWith('O ile największa')) return jest(max - min);
+  if (/(najwięcej|najmniej)/.test(p)) return gdzie(p.includes('najwięcej') ? max : min);
+  if (p.includes('dokładnie')) return gdzie(n[0]);
+  if (p.startsWith('Celem')) return jest(n[0] - s(wszystkie));
+  if (p.includes('średnio')) return jest(q(s(ids), ids.length));
+  if ((m = /^(?:W ile dni|Ile klas) .*?(więcej|mniej) niż/.exec(p))) return jest(v.filter((x) => (m[1] === 'więcej' ? x > n[0] : x < n[0])).length);
+  if (/^(W którym dniu|Która klasa)/.test(p)) return gdzie(v[ids[0]] + n[0]);
+  if (p.startsWith('O ile więcej')) {
+    const [lewa, prawa] = p.split(' niż ');
+    return jest(s(wskazane(lewa)) - s(wskazane(prawa)));
+  }
+  assert.match(p, /łącznie/);
+  return jest(s(/od poniedziałku|wszystkie klasy/.test(p) ? wszystkie : ids));
+}
+
+// Własny słownik odmiany testu: dowolna forma → nazwa z cennika.
+const FORMY = Object.fromEntries([
+  'zeszyt zeszyty zeszytów', 'długopis długopisy długopisów', 'linijka linijkę linijki linijek',
+  'gumka gumkę gumki gumek', 'ołówek ołówki ołówków', 'blok bloki bloków', 'bułka bułkę bułki bułek',
+  'rogalik rogaliki rogalików', 'pączek pączki pączków', 'sok soki soków', 'jogurt jogurty jogurtów',
+  'drożdżówka drożdżówkę drożdżówki drożdżówek',
+].flatMap((w) => w.split(' ').map((f) => [f, w.split(' ')[0]])));
+
+function cennikDanych(t) {
+  const m = /^Cennik: (.+?zł)\. (.+)$/.exec(t);
+  assert.ok(m, t);
+  const ceny = Object.fromEntries(m[1].split(', ').map((x) => {
+    const [, nazwa, c] = /^(\S+)\s–\u2060\s(\d+)\szł$/.exec(x);
+    return [nazwa, Number(c)];
+  }));
+  assert.equal(new Set(Object.values(ceny)).size, 4, t);
+  const p = m[2];
+  // Towary z pytania w kolejności występowania, z liczbą sztuk (domyślnie 1).
+  const zakup = [...p.matchAll(/(?:(\d+)\s)?(\p{L}+)/gu)]
+    .filter((x) => Object.hasOwn(FORMY, x[2]))
+    .map((x) => {
+      assert.ok(FORMY[x[2]] in ceny, t);
+      return { n: Number(x[1] ?? 1), c: ceny[FORMY[x[2]]] };
+    });
+  const koszt = (z) => z.reduce((a, x) => a + x.n * x.c, 0);
+  const n = liczby(p);
+  if (p.startsWith('Który produkt')) {
+    const posortowane = Object.entries(ceny).sort((a, b) => a[1] - b[1]);
+    return napis(posortowane.at(p.includes('najdroższy') ? -1 : 0)[0]);
+  }
+  if (p.startsWith('O ile złotych')) return jest(koszt(zakup.slice(0, 1)) - koszt(zakup.slice(1)), 'zł');
+  if (p.includes('średnio')) return jest(q(koszt(zakup), zakup.reduce((a, x) => a + x.n, 0)), 'zł');
+  if (p.includes('banknotem')) {
+    const kwota = Number(/banknotem (\d+)/.exec(p)[1]);
+    assert.ok(kwota > koszt(zakup), t);
+    return jest(kwota - koszt(zakup), 'zł');
+  }
+  if (p.includes('Ile najwięcej')) return jest(Math.floor(n[0] / zakup[0].c));
+  if (p.includes('za pozostałe')) return jest(Math.floor((n[0] - zakup[0].c) / zakup[1].c));
+  if (p.includes('brakuje')) return jest(koszt(zakup) - n[0], 'zł');
+  if (p.startsWith('Zestaw')) return jest(n[1] * (koszt(zakup.slice(0, 2)) - n[0]), 'zł');
+  assert.match(p, /[Ii]le zapłacisz/);
+  return jest(koszt(zakup), 'zł');
+}
+
 test('każdy generator ma niezależny weryfikator', () => {
   assert.deepEqual(GENERATORY.map((g) => g.id).sort(), Object.keys(SPRAWDZ).map((k) => `kl4.${k}`).sort());
 });
@@ -415,7 +488,8 @@ for (const g of GENERATORY) {
         // Klucz kanoniczny: ten sam klucz to ta sama odpowiedź, ta sama treść to ten sam klucz.
         const dobra = odpowiedzi[indeksPoprawnej];
         // Wyjątek: w tych zadaniach o prostych odpowiedzią jest litera, a klucz celowo ją pomija.
-        if (!/^kl4\.proste:(ktora|zdania):/.test(klucz)) assert.equal(odpowiedziKlucza.get(klucz) ?? dobra, dobra, `${klucz}: ${kontekst}`);
+        // W Danych przy odpowiedzi-nazwie klucz też pomija przypisanie nazw do liczb.
+        if (!/^kl4\.(proste:(ktora|zdania)|tabela:(ekstremum|dokladnie|wiecejO)|cennik:skrajny):/.test(klucz)) assert.equal(odpowiedziKlucza.get(klucz) ?? dobra, dobra, `${klucz}: ${kontekst}`);
         assert.equal(kluczeTresci.get(tresc) ?? klucz, klucz, kontekst);
         odpowiedziKlucza.set(klucz, dobra);
         kluczeTresci.set(tresc, klucz);
@@ -746,5 +820,119 @@ test('figury: nowe formy zadań występują w quizach klasy IV bez pola powierzc
     const formy = new Set([...zadania(nazwa, poziom, 2000)].map((p) => p.klucz.split(':')[1].replace(/^\d+$/, 'miara')));
     assert.ok(formy.size >= ile, `${nazwa} p${poziom}: ${[...formy]}`);
     assert.ok(!formy.has('pole'), nazwa);
+  }
+});
+
+// --- Regresje działu Dane ---
+
+const typ = (p) => p.klucz.split(':')[1];
+
+test('Dane: liczba typów zadań na poziomach', () => {
+  for (const [nazwa, ile] of [['tabela', [6, 6, 5]], ['cennik', [5, 5, 5]]]) {
+    for (const poziom of [1, 2, 3]) {
+      assert.equal(new Set([...zadania(nazwa, poziom, 600)].map(typ)).size, ile[poziom - 1], `${nazwa} p${poziom}`);
+    }
+  }
+});
+
+test('Dane: typy zadań rozkładają się równo w quizie', () => {
+  for (const liczba of [20, 25, 30]) {
+    for (const poziom of [1, 2, 3]) {
+      for (let seed = 0; seed < 200; seed++) {
+        const wynik = dobierzPytania({ ...generatoryZProgramu(program, { klasa: 4, dzialy: ['dane'] }), liczba, poziom, los: utworzLosowanie(seed) });
+        assert.ok(wynik.kompletny);
+        for (const nazwa of ['tabela', 'cennik']) {
+          const licznik = {};
+          wynik.pytania.filter((p) => p.generator.endsWith(nazwa)).forEach((p) => { licznik[typ(p)] = (licznik[typ(p)] ?? 0) + 1; });
+          const n = Object.values(licznik);
+          assert.ok(n.length >= 5 && Math.max(...n) - Math.min(...n) <= 1, `${nazwa} ${seed}: ${JSON.stringify(licznik)}`);
+        }
+      }
+    }
+  }
+});
+
+test('Dane: ten sam seed daje ten sam quiz', () => {
+  const quiz = () => dobierzPytania({ ...generatoryZProgramu(program, { klasa: 4, dzialy: ['dane'] }), liczba: 30, poziom: 2, los: utworzLosowanie(7) }).pytania;
+  assert.deepEqual(quiz(), quiz());
+});
+
+test('Dane: klucz nie zależy od kolejności danych ani nazw', () => {
+  // Niezależny podpis pytania wybierającego pozycję: liczby bez względu na kolejność i nazwy.
+  const posortowane = (s) => liczby(s.replace(/4[a-e]/g, '')).sort((a, b) => a - b).join();
+  const przypadki = [
+    ['cennik', 1, (p) => typ(p) === 'skrajny' && `${posortowane(p.tresc)}|${p.tresc.includes('najdroższy')}`],
+    ['tabela', 1, (p) => typ(p) === 'ekstremum' && `${posortowane(p.tresc)}|${p.tresc.includes('najwięcej')}`],
+  ];
+  for (const [nazwa, poziom, podpis] of przypadki) {
+    const widziane = new Map();
+    let przestawione = 0;
+    for (const p of zadania(nazwa, poziom, 60000)) {
+      const id = podpis(p);
+      if (!id) continue;
+      const poprzednie = widziane.get(id);
+      if (poprzednie && poprzednie.tresc !== p.tresc) {
+        assert.equal(p.klucz, poprzednie.klucz, `${p.tresc} / ${poprzednie.tresc}`);
+        przestawione++;
+      }
+      widziane.set(id, p);
+    }
+    assert.ok(przestawione > 0, `${nazwa}: brak przestawionych danych w próbie`);
+  }
+});
+
+test('Dane: średnia nie występuje w klasie IV', () => {
+  for (const nazwa of ['tabela', 'cennik']) {
+    for (const poziom of [1, 2, 3]) {
+      for (const p of zadania(nazwa, poziom, 2000)) assert.doesNotMatch(`${p.klucz} ${p.tresc} ${p.omowienie}`, /[śs]redni/i);
+    }
+  }
+  assert.ok(GENERATORY.every((x) => x.id.startsWith('kl4.')));
+});
+
+test('klasa V: średnie z tabeli i cennika, poziomy, matematyka i klucze', () => {
+  assert.deepEqual(SREDNIE_KLASY_V.map((x) => [x.id, x.poziomy]), [['kl5.dane.srednia-tabela', [3]], ['kl5.dane.srednia-cennik', [2, 3]]]);
+  for (const gen of SREDNIE_KLASY_V) {
+    const sprawdz = gen.id.endsWith('tabela') ? tabelaDanych : cennikDanych;
+    for (const poziom of gen.poziomy) {
+      const odpowiedzi = new Map();
+      for (let seed = 0; seed < SEEDY; seed++) {
+        const wynik = utworzPytanie(gen, { los: utworzLosowanie(seed), poziom, limitProb: 1 });
+        assert.ok(wynik.ok, `${gen.id} p${poziom} seed ${seed}: ${wynik.powod}`);
+        const { tresc, klucz, omowienie, indeksPoprawnej } = wynik.pytanie;
+        assert.match(tresc, /średnio/);
+        assert.equal(new Set(wynik.pytanie.odpowiedzi).size, 4);
+        assert.deepEqual(wynik.pytanie.odpowiedzi.flatMap((o, i) => (sprawdz(tresc)(o) ? [i] : [])), [indeksPoprawnej], tresc);
+        assert.ok(omowienie.includes(dobra(wynik.pytanie)), omowienie);
+        assert.equal(odpowiedzi.get(klucz) ?? dobra(wynik.pytanie), dobra(wynik.pytanie), klucz);
+        odpowiedzi.set(klucz, dobra(wynik.pytanie));
+      }
+    }
+  }
+});
+
+test('Dane: stan generatora należy do jednego quizu', () => {
+  const quiz = (seed, poziom) => przygotujQuiz(program, { dzialy: ['dane'], liczba: 30, poziom }, utworzLosowanie(seed)).pytania;
+  for (const poziom of [1, 2, 3]) {
+    const pierwszy = quiz(11, poziom);
+    for (let seed = 0; seed < 50; seed++) quiz(seed, 1 + (seed % 3));
+    assert.deepEqual(quiz(11, poziom), pierwszy, `p${poziom}`);
+    assert.equal(new Set(pierwszy.map((p) => p.klucz)).size, 30);
+    assert.equal(new Set(pierwszy.map((p) => p.tresc)).size, 30);
+  }
+  // Bez podanego losowania każdy quiz dostaje nowe, a więc i czysty stan.
+  const a = przygotujQuiz(program, { dzialy: ['dane'], liczba: 20, poziom: 2 });
+  const b = przygotujQuiz(program, { dzialy: ['dane'], liczba: 20, poziom: 2 });
+  assert.notEqual(a.seed, b.seed);
+  // Odtworzenie z seeda po innych quizach daje to samo.
+  assert.deepEqual(przygotujQuiz(program, { dzialy: ['dane'], liczba: 20, poziom: 2 }, utworzLosowanie(a.seed)).pytania, a.pytania);
+});
+
+test('Dane: liczba nie odrywa się od nazwy', () => {
+  const NAZWY = /\d (?:zeszyt|długopis|linij|gum|ołów|blok|buł|rogal|pącz|sok|jogurt|drożdż|zestaw|książ|bilet|kilogram)/;
+  for (const nazwa of ['tabela', 'cennik']) {
+    for (const poziom of [1, 2, 3]) {
+      for (const p of zadania(nazwa, poziom, 1000)) assert.doesNotMatch(p.tresc, NAZWY);
+    }
   }
 });
