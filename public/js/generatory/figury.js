@@ -18,35 +18,14 @@ const MIARY = {
   ostry: [1, 89], prosty: [90, 90], rozwarty: [91, 179], półpełny: [180, 180], wklęsły: [181, 359], pełny: [360, 360],
 };
 
-const katy = g('katy', (los, poziom) => {
-  // Każdy rodzaj kąta jest na danym poziomie równie prawdopodobny.
-  const rodzaje = KATY.slice(0, [4, 6, 5][poziom - 1]);
-  const dobra = los.wybierz(rodzaje);
-  let [min, max] = MIARY[dobra];
-  // Poziom 1: miary dalekie od granic. Poziomy 2–3 obejmują także graniczne.
-  if (poziom === 1 && min !== max) [min, max] = dobra === 'ostry' ? [10, 70] : [110, 170];
-  const s = los.calkowita(min, max);
-  let tresc = `Kąt ma miarę ${s}°. Jaki to kąt?`;
-  let obliczenie = '';
-  let klucz = `${s}`;
-  if (poziom === 3) {
-    // Miarę trzeba najpierw obliczyć.
-    const dodawanie = los.liczba() < 0.5 && s > 1;
-    if (dodawanie) {
-      const a = los.calkowita(1, s - 1);
-      tresc = `Miara kąta jest równa sumie ${a}° i ${s - a}°. Jaki to kąt?`;
-      obliczenie = `${a}° + ${s - a}° = ${s}°. `;
-      klucz = `suma:${rosnaco([a, s - a])}`;
-    } else {
-      const b = los.calkowita(5, 90);
-      tresc = `Miara kąta jest o ${b}° mniejsza niż ${s + b}°. Jaki to kąt?`;
-      obliczenie = `${s + b}° − ${b}° = ${s}°. `;
-      klucz = `roznica:${s + b}:${b}`;
-    }
-  }
+const rodzajKata = (s) => KATY.find((k) => s >= MIARY[k][0] && s <= MIARY[k][1]);
+const stopnie = (x) => ({ tekst: `${x}°`, wartosc: x });
+
+// Pytania o rodzaj kąta: błędne odpowiedzi to rodzaje zbliżone do poprawnego.
+function oRodzaj(los, poziom, klucz, tresc, s, obliczenie = '') {
+  const dobra = rodzajKata(s);
   const i = KATY.indexOf(dobra);
-  // Błędne odpowiedzi to rodzaje zbliżone do poprawnego.
-  const bliskie = poziom === 1 ? rodzaje : KATY.filter((_, j) => Math.abs(i - j) <= 3);
+  const bliskie = poziom === 1 ? KATY.slice(0, 4) : KATY.filter((_, j) => Math.abs(i - j) <= 3);
   return {
     klucz: `kl4.katy:${klucz}`,
     tresc,
@@ -54,35 +33,337 @@ const katy = g('katy', (los, poziom) => {
     dystraktory: trzyZPuli(los, dobra, bliskie),
     omowienie: `${obliczenie}${REGULY[dobra]}. Dlatego kąt ${s}° to kąt ${dobra}.`,
   };
-});
+}
 
-const INNA = { r: 'równoległa', p: 'prostopadła' };
-const PARA = { r: 'równoległe', p: 'prostopadłe' };
+// Losuje rodzaj (każdy tak samo często), a potem miarę tego rodzaju.
+function losujMiare(los, poziom) {
+  const dobra = los.wybierz(KATY.slice(0, [4, 6, 5][poziom - 1]));
+  let [min, max] = MIARY[dobra];
+  // Poziom 1: miary dalekie od granic. Poziomy 2–3 obejmują także graniczne.
+  if (poziom === 1 && min !== max) [min, max] = dobra === 'ostry' ? [10, 70] : [110, 170];
+  return los.calkowita(min, max);
+}
 
-const proste = g('proste', (los, poziom) => {
-  // Najwyżej cztery proste; na poziomie 3 zdania są w przypadkowej kolejności.
-  const nazwy = 'abcd'.slice(0, poziom === 1 ? 3 : 4).split('');
-  const relacje = nazwy.slice(1).map(() => los.wybierz(['r', 'p']));
-  const zdania = relacje.map((r, i) => `Prosta ${nazwy[i + 1]} jest ${INNA[r]} do prostej ${nazwy[i]}.`);
-  const kolejnosc = poziom === 3 ? los.tasuj(zdania) : zdania;
-  const ostatnia = nazwy.at(-1);
-  // Krok po kroku: położenie kolejnej prostej względem prostej a.
-  let stan = relacje[0];
-  const kroki = [`Prosta b jest ${INNA[stan]} do prostej a.`];
-  for (let i = 1; i < relacje.length; i++) {
-    const nowy = (stan === 'p') !== (relacje[i] === 'p') ? 'p' : 'r';
-    kroki.push(`Prosta ${nazwy[i + 1]} jest ${INNA[relacje[i]]} do ${nazwy[i]}, a ${nazwy[i]} jest ${INNA[stan]} do a, więc ${nazwy[i + 1]} jest ${INNA[nowy]} do a.`);
-    stan = nowy;
+const FORMY_KATOW = {
+  miara(los, poziom) {
+    const s = losujMiare(los, poziom);
+    return oRodzaj(los, poziom, `${s}`, `Kąt ma miarę ${s}°. Jaki to kąt?`, s);
+  },
+  // Odwrotnie: dany jest rodzaj, trzeba wskazać miarę.
+  wybor(los, poziom) {
+    const rodzaje = KATY.slice(0, poziom === 1 ? 4 : 6);
+    const dobry = los.wybierz(rodzaje);
+    const miaraZ = (k) => los.calkowita(...MIARY[k]);
+    const s = miaraZ(dobry);
+    const inne = trzyZPuli(los, dobry, rodzaje).map(miaraZ);
+    const miary = los.tasuj([s, ...inne]);
+    return {
+      klucz: `kl4.katy:wybor:${dobry}:${rosnaco(miary)}`,
+      tresc: `Dane są miary: ${miary.map((x) => `${x}°`).join('; ')}. Która z nich jest miarą kąta o nazwie „kąt ${dobry}”?`,
+      poprawna: stopnie(s),
+      dystraktory: inne.map(stopnie),
+      omowienie: `${REGULY[dobry]}. Spośród podanych miar pasuje tylko ${s}°.`,
+    };
+  },
+  // Wskazówki o pełnej godzinie: między sąsiednimi liczbami na tarczy jest 30°.
+  zegar(los, poziom) {
+    const h = los.calkowita(1, 11);
+    const odstep = Math.min(h, 12 - h);
+    const wiekszy = poziom > 1 && odstep !== 6 && los.liczba() < 0.5;
+    const s = wiekszy ? 360 - 30 * odstep : 30 * odstep;
+    const ktory = odstep === 6 ? 'każdy z nich' : `${wiekszy ? 'większy' : 'mniejszy'} z nich`;
+    const rachunek = wiekszy ? `, więc większy kąt ma 360° − ${30 * odstep}° = ${s}°` : `, czyli ${s}°`;
+    return oRodzaj(
+      los,
+      poziom,
+      `zegar:${wiekszy ? 'wiekszy' : 'mniejszy'}:${odstep}`,
+      `O godzinie ${h}:00 wskazówki zegara tworzą dwa kąty. Jakim kątem jest ${ktory}?`,
+      s,
+      `Tarcza to kąt pełny podzielony na 12 równych części po 30°. Między wskazówkami jest takich części ${odstep}${rachunek}. `,
+    );
+  },
+  // Ile kątów z listy jest danego rodzaju.
+  lista(los, poziom) {
+    const szukany = los.wybierz(['ostry', 'rozwarty', 'wklęsły']);
+    const ile = los.calkowita(1, 4);
+    const razem = poziom === 3 ? 6 : 5;
+    const miary = new Set();
+    while (miary.size < ile) miary.add(los.calkowita(...MIARY[szukany]));
+    while (miary.size < razem) {
+      // Także 90° i 180°, które łatwo pomylić z sąsiednimi rodzajami.
+      const x = los.liczba() < 0.3 ? los.wybierz([90, 180]) : los.calkowita(1, 359);
+      if (rodzajKata(x) !== szukany) miary.add(x);
+    }
+    const lista = los.tasuj([...miary]);
+    const pasujace = lista.filter((x) => rodzajKata(x) === szukany).map((x) => `${x}°`);
+    return {
+      klucz: `kl4.katy:lista:${szukany}:${rosnaco(lista)}`,
+      tresc: `Dane są kąty o miarach: ${lista.map((x) => `${x}°`).join('; ')}. Ile z nich to kąty o nazwie „kąt ${szukany}”?`,
+      poprawna: ile,
+      dystraktory: trzyZPuli(los, ile, [1, 2, 3, 4]),
+      omowienie: `${REGULY[szukany]}. Pasują: ${pasujace.join(', ')}. Odpowiedź: ${ile}.`,
+    };
+  },
+  // Porównanie z kątem prostym, półpełnym albo pełnym.
+  brakuje(los) {
+    const [nazwa, cel] = los.wybierz([['prostego', 90], ['półpełnego', 180], ['pełnego', 360]]);
+    const s = los.calkowita(5, cel - 5);
+    const w = cel - s;
+    return {
+      klucz: `kl4.katy:brakuje:${cel}:${s}`,
+      tresc: `O ile stopni kąt o mierze ${s}° jest mniejszy od kąta ${nazwa}?`,
+      poprawna: stopnie(w),
+      dystraktory: trzy(los, w, [Math.abs(90 - s), Math.abs(180 - s), 360 - s, w + 10, w - 10, cel + s], stopnie),
+      omowienie: `Miara kąta ${nazwa} to ${cel}°, więc ${cel}° − ${s}° = ${w}°. Odpowiedź: ${w}°.`,
+    };
+  },
+  // Kąt podzielony na dwie części: rodzaj tej drugiej.
+  podzial(los, poziom) {
+    const [nazwa, cel] = los.wybierz([['półpełny', 180], ['pełny', 360]]);
+    const a = los.calkowita(10, cel - 10);
+    const s = cel - a;
+    return oRodzaj(los, poziom, `podzial:${cel}:${a}`, `Kąt ${nazwa} podzielono na dwa kąty. Jeden z nich ma ${a}°. Jakim kątem jest drugi?`, s, `${cel}° − ${a}° = ${s}°. `);
+  },
+  // Miarę trzeba najpierw obliczyć.
+  obliczenie(los, poziom) {
+    const s = losujMiare(los, poziom);
+    const dzielniki = [2, 3, 4, 5, 6].filter((k) => s % k === 0);
+    const sposob = los.wybierz(['suma', 'roznica', 'razy']);
+    if (sposob === 'razy' && dzielniki.length > 0) {
+      const k = los.wybierz(dzielniki);
+      return oRodzaj(los, poziom, `razy:${k}:${s / k}`, `Miara kąta jest ${k} razy większa niż ${s / k}°. Jaki to kąt?`, s, `${k} · ${s / k}° = ${s}°. `);
+    }
+    if (sposob === 'suma' && s > 1) {
+      const a = los.calkowita(1, s - 1);
+      return oRodzaj(los, poziom, `suma:${rosnaco([a, s - a])}`, `Miara kąta jest równa sumie ${a}° i ${s - a}°. Jaki to kąt?`, s, `${a}° + ${s - a}° = ${s}°. `);
+    }
+    const b = los.calkowita(5, 90);
+    return oRodzaj(los, poziom, `roznica:${s + b}:${b}`, `Miara kąta jest o ${b}° mniejsza niż ${s + b}°. Jaki to kąt?`, s, `${s + b}° − ${b}° = ${s}°. `);
+  },
+};
+
+// Powtórzona nazwa to większa częstość; formy o małej puli są rzadsze.
+const KATY_NA_POZIOMIE = [
+  ['miara', 'miara', 'wybor', 'wybor', 'wybor', 'zegar'],
+  ['miara', 'wybor', 'zegar', 'lista', 'lista', 'brakuje', 'brakuje'],
+  ['obliczenie', 'obliczenie', 'podzial', 'podzial', 'lista', 'brakuje', 'zegar'],
+];
+
+const katy = g('katy', (los, poziom) => FORMY_KATOW[los.wybierz(KATY_NA_POZIOMIE[poziom - 1])](los, poziom));
+
+// Położenie dwóch prostych: r – równoległe, p – prostopadłe,
+// u – przecinają się na ukos, n – nie wiadomo.
+const PARA = {
+  r: 'równoległe',
+  p: 'prostopadłe',
+  u: 'przecinają się, ale nie są prostopadłe',
+  n: 'nie można tego ustalić',
+};
+const zdanie = ({ x, y, rel }) => (rel === 'u'
+  ? `Prosta ${x} przecina prostą ${y}, ale nie jest do niej prostopadła.`
+  : `Prosta ${x} jest ${rel === 'r' ? 'równoległa' : 'prostopadła'} do prostej ${y}.`);
+const opisPary = (a, b, stan) => {
+  if (stan === 'n') return `położenia prostych ${a} i ${b} nie można ustalić`;
+  return `proste ${a} i ${b} ${stan === 'u' ? PARA.u : `są ${PARA[stan]}`}`;
+};
+
+// Złożenie położeń: x względem a, potem y względem x.
+function zloz(a, b) {
+  if (a === 'n' || b === 'n' || (a === 'u' && b === 'u')) return 'n';
+  if (a === 'u' || b === 'u') return 'u';
+  return a === b ? 'r' : 'p';
+}
+
+// Ciąg zdań prowadzący od prostej "start" do prostej "cel" (albo null).
+function sciezka(krawedzie, start, cel, skad = null) {
+  if (start === cel) return [];
+  for (const k of krawedzie) {
+    const dalej = k.x === start ? k.y : k.y === start ? k.x : null;
+    if (dalej === null || dalej === skad) continue;
+    const reszta = sciezka(krawedzie, dalej, cel, start);
+    if (reszta) return [{ x: dalej, y: start, rel: k.rel }, ...reszta];
   }
-  const dobra = PARA[stan];
-  return {
-    klucz: `kl4.proste:${relacje.join('')}`,
-    tresc: `Na kartce narysowano różne proste ${nazwy.slice(0, -1).join(', ')} i ${ostatnia}. ${kolejnosc.join(' ')} Jakie są względem siebie proste a i ${ostatnia}?`,
-    poprawna: dobra,
-    dystraktory: [PARA[stan === 'p' ? 'r' : 'p'], 'przecinają się, ale nie są prostopadłe', 'nie można tego ustalić'],
-    omowienie: `${kroki.join(' ')} Proste a i ${ostatnia} są ${dobra}.`,
+  return null;
+}
+
+const polozenie = (krawedzie, a, b) => {
+  const droga = sciezka(krawedzie, a, b);
+  return droga ? droga.reduce((s, k) => zloz(s, k.rel), 'r') : 'n';
+};
+
+// Zapis układu niezależny od liter i kolejności zdań; "cel" jest oznaczony gwiazdką.
+function ksztalt(krawedzie, wezel, cel, skad = null) {
+  const dzieci = krawedzie
+    .filter((k) => k.x === wezel || k.y === wezel)
+    .map((k) => [k.x === wezel ? k.y : k.x, k.rel])
+    .filter(([w]) => w !== skad)
+    .map(([w, rel]) => rel + ksztalt(krawedzie, w, cel, wezel))
+    .sort();
+  return `${wezel === cel ? '*' : ''}(${dzieci.join('')})`;
+}
+
+// Układ widziany z prostej "a", z wyróżnioną prostą "b", oraz proste z nimi niezwiązane.
+function widok(krawedzie, nazwy, a, b) {
+  const widziane = new Set();
+  const zabierz = (w) => {
+    const grupa = nazwy.filter((v) => sciezka(krawedzie, w, v));
+    grupa.forEach((v) => widziane.add(v));
+    return grupa;
   };
-});
+  zabierz(a);
+  const czesci = [ksztalt(krawedzie, a, b)];
+  if (!widziane.has(b)) {
+    zabierz(b);
+    czesci.push(ksztalt(krawedzie, b, null));
+  }
+  const pozostale = [];
+  for (const w of nazwy) {
+    if (!widziane.has(w)) pozostale.push(zabierz(w).map((v) => ksztalt(krawedzie, v, null)).sort()[0]);
+  }
+  return [...czesci, ...pozostale.sort()].join('|');
+}
+
+// Pytanie o parę jest symetryczne.
+const kluczUkladu = (krawedzie, nazwy, a, b) => [widok(krawedzie, nazwy, a, b), widok(krawedzie, nazwy, b, a)].sort()[0];
+
+// Każda kolejna prosta jest opisana względem jednej z wcześniejszych
+// (poziom 1: poprzedniej), więc dane nigdy nie są sprzeczne.
+function losujUklad(los, poziom) {
+  const nazwy = 'abcde'.slice(0, [3, 4, los.calkowita(4, 5)][poziom - 1]).split('');
+  const krawedzie = nazwy.slice(1).map((x, i) => ({
+    x,
+    y: poziom === 1 ? nazwy[i] : los.wybierz(nazwy.slice(0, i + 1)),
+    rel: los.wybierz(['r', 'p']),
+  }));
+  return { nazwy, krawedzie };
+}
+
+const wszystkiePary = (nazwy) => nazwy.flatMap((a, i) => nazwy.slice(i + 1).map((b) => [a, b]));
+
+function opisProstych(los, poziom, nazwy, krawedzie) {
+  const zdania = krawedzie.map(zdanie);
+  return `Na kartce narysowano różne proste ${nazwy.slice(0, -1).join(', ')} i ${nazwy.at(-1)}. ${(poziom === 3 ? los.tasuj(zdania) : zdania).join(' ')}`;
+}
+
+// Omówienie krok po kroku: położenie kolejnych prostych względem prostej "a".
+function objasnij(krawedzie, a, b) {
+  const droga = sciezka(krawedzie, a, b);
+  if (!droga) return `Żadne zdania nie łączą prostej ${a} z prostą ${b}, więc nie można tego ustalić.`;
+  let stan = 'r';
+  const kroki = droga.map((k) => {
+    stan = zloz(stan, k.rel);
+    if (k.y === a) return zdanie(k);
+    const powod = stan === 'n' ? 'to drugie przecięcie na ukos, więc' : 'więc';
+    return `${zdanie(k).slice(0, -1)}, ${powod} ${opisPary(a, k.x, stan)}.`;
+  });
+  return `${kroki.join(' ')} Odpowiedź: ${PARA[stan]}.`;
+}
+
+const pozostalePary = (dobra) => Object.keys(PARA).filter((k) => k !== dobra).map((k) => PARA[k]);
+
+const FORMY_PROSTYCH = {
+  // Położenie pary prostych; każda z czterech odpowiedzi bywa poprawna.
+  relacja(los, poziom) {
+    const cel = los.wybierz(['r', 'p', 'u', 'n']);
+    let nazwy;
+    let krawedzie;
+    let pary = [];
+    while (pary.length === 0) {
+      ({ nazwy, krawedzie } = losujUklad(los, poziom));
+      const [i, j] = los.tasuj(krawedzie.map((_, k) => k));
+      if (cel === 'u') krawedzie[i].rel = 'u';
+      if (cel === 'n') {
+        // Dwa przecięcia na ukos albo brak zdań łączących dwie części układu.
+        if (los.liczba() < 0.5) krawedzie[i].rel = krawedzie[j].rel = 'u';
+        else krawedzie = krawedzie.filter((_, k) => k !== i);
+      }
+      // Para opisana wprost jednym zdaniem byłaby zbyt łatwa.
+      pary = wszystkiePary(nazwy).filter(([a, b]) => sciezka(krawedzie, a, b)?.length !== 1 && polozenie(krawedzie, a, b) === cel);
+    }
+    const [a, b] = los.wybierz(pary);
+    return {
+      klucz: `kl4.proste:relacja:${kluczUkladu(krawedzie, nazwy, a, b)}`,
+      tresc: `${opisProstych(los, poziom, nazwy, krawedzie)} Jakie są względem siebie proste ${a} i ${b}?`,
+      poprawna: PARA[cel],
+      dystraktory: pozostalePary(cel),
+      omowienie: objasnij(krawedzie, a, b),
+    };
+  },
+  // Wskazanie prostej o zadanym położeniu.
+  ktora(los, poziom) {
+    const rel = los.wybierz(['r', 'p']);
+    const zadna = los.liczba() < 0.2;
+    let nazwy;
+    let krawedzie;
+    let a;
+    let pasujace = null;
+    while (!pasujace) {
+      ({ nazwy, krawedzie } = losujUklad(los, Math.max(poziom, 2)));
+      a = los.wybierz(nazwy);
+      const p = nazwy.filter((x) => x !== a && polozenie(krawedzie, a, x) === rel);
+      if (p.length === (zadna ? 0 : 1)) pasujace = p;
+    }
+    const reszta = nazwy.filter((x) => x !== a);
+    const bledne = los.tasuj(reszta.filter((x) => !pasujace.includes(x))).map((x) => `prosta ${x}`);
+    const dobra = zadna ? 'żadna z nich' : `prosta ${pasujace[0]}`;
+    const slowo = rel === 'r' ? 'równoległa' : 'prostopadła';
+    const wszystkie = reszta.map((x) => opisPary(a, x, polozenie(krawedzie, a, x))).join(', ');
+    return {
+      klucz: `kl4.proste:ktora:${rel}:${zadna ? 'zadna' : kluczUkladu(krawedzie, nazwy, a, pasujace[0])}:${widok(krawedzie, nazwy, a, a)}`,
+      tresc: `${opisProstych(los, poziom, nazwy, krawedzie)} Która z pozostałych prostych jest ${slowo} do prostej ${a}?`,
+      poprawna: dobra,
+      dystraktory: zadna ? bledne.slice(0, 3) : [...bledne.slice(0, 2), 'żadna z nich'],
+      omowienie: `Porównujemy każdą prostą z prostą ${a}, idąc po kolejnych zdaniach: ${wszystkie}. Poprawna odpowiedź: ${dobra}.`,
+    };
+  },
+  // Wybór jedynego prawdziwego zdania o układzie.
+  zdania(los, poziom) {
+    const { nazwy, krawedzie } = losujUklad(los, poziom);
+    const pary = los.tasuj(wszystkiePary(nazwy));
+    // Prawdziwe zdanie dotyczy pary, której nie opisano wprost.
+    const [a, b] = pary.find(([x, y]) => sciezka(krawedzie, x, y).length > 1);
+    const stan = polozenie(krawedzie, a, b);
+    const zapis = (x, y, r) => `Proste ${x} i ${y} są ${PARA[r]}`;
+    const falsz = (x, y) => zapis(x, y, polozenie(krawedzie, x, y) === 'r' ? 'p' : 'r');
+    const dobra = zapis(a, b, stan);
+    return {
+      // Pytanie dotyczy całego układu, więc klucz nie zależy od wybranej pary.
+      klucz: `kl4.proste:zdania:${nazwy.map((x) => widok(krawedzie, nazwy, x, x)).sort()[0]}`,
+      tresc: `${opisProstych(los, poziom, nazwy, krawedzie)} Które zdanie jest prawdziwe?`,
+      poprawna: dobra,
+      dystraktory: [falsz(a, b), ...pary.filter(([x, y]) => x !== a || y !== b).slice(0, 2).map(([x, y]) => falsz(x, y))],
+      omowienie: `${objasnij(krawedzie, a, b)} Prawdziwe zdanie: ${dobra}.`,
+    };
+  },
+  // Kąt przecięcia albo brak punktu wspólnego.
+  przeciecie(los) {
+    const stan = los.wybierz(['r', 'p', 'u']);
+    const [a, b] = los.tasuj(['a', 'b', 'c', 'd', 'k', 'l']).slice(0, 2).sort();
+    const miara = stan === 'p' ? 90 : los.calkowita(2, 17) * 5;
+    return {
+      // Każdy kąt ostry przecięcia to to samo zadanie.
+      klucz: `kl4.proste:przeciecie:${stan}`,
+      tresc: stan === 'r'
+        ? `Różne proste ${a} i ${b} leżą na kartce i nie przetną się, nawet gdy je dowolnie przedłużymy. Jakie są względem siebie te proste?`
+        : `Proste ${a} i ${b} przecinają się i jeden z utworzonych kątów ma ${miara}°. Jakie są względem siebie te proste?`,
+      poprawna: PARA[stan],
+      dystraktory: pozostalePary(stan),
+      omowienie: {
+        r: `Różne proste na kartce, które nigdy się nie przecinają, są ${PARA.r}.`,
+        p: `Proste przecinające się pod kątem 90° są ${PARA.p}.`,
+        u: `Kąt ${miara}° nie jest prosty. Proste ${PARA.u}.`,
+      }[stan],
+    };
+  },
+};
+
+const PROSTE_NA_POZIOMIE = [
+  ['relacja', 'relacja', 'relacja', 'relacja', 'ktora', 'ktora', 'zdania', 'przeciecie'],
+  ['relacja', 'relacja', 'relacja', 'ktora', 'zdania'],
+  ['relacja', 'relacja', 'relacja', 'ktora', 'zdania'],
+];
+
+const proste = g('proste', (los, poziom) => FORMY_PROSTYCH[los.wybierz(PROSTE_NA_POZIOMIE[poziom - 1])](los, poziom));
 
 const okrag = g('okrag', (los, poziom) => {
   const r = los.calkowita(2, [30, 100, 90][poziom - 1]);
@@ -118,64 +399,127 @@ const okrag = g('okrag', (los, poziom) => {
 const NAZWY = { 3: 'trójkąt', 4: 'czworokąt', 5: 'pięciokąt', 6: 'sześciokąt', 7: 'siedmiokąt', 8: 'ośmiokąt', 9: 'dziewięciokąt', 10: 'dziesięciokąt' };
 const przekatne = (k) => formy(k, 'przekątna', 'przekątne', 'przekątnych');
 
-const wielokaty = g('wielokaty', (los, poziom) => {
-  if (poziom === 1) {
+const sztuki = (k, n) => `${k} ${formy(k, NAZWY[n], `${NAZWY[n]}y`, `${NAZWY[n]}ów`)}`;
+const patyczkow = (k) => `${k} ${formy(k, 'patyczek', 'patyczki', 'patyczków')}`;
+const dwaRozne = (los) => rosnaco(los.tasuj([3, 4, 5, 6, 7, 8, 9, 10]).slice(0, 2));
+const nazwyObok = (los, n) => trzyZPuli(los, NAZWY[n], [-3, -2, -1, 1, 2, 3].map((d) => NAZWY[n + d]).filter(Boolean));
+const liczbowe = (klucz, tresc, los, w, bledne, opis) => ({
+  klucz: `kl4.wielokaty:${klucz}`,
+  tresc,
+  poprawna: w,
+  dystraktory: trzy(los, w, bledne),
+  omowienie: `${opis} Odpowiedź: ${w}.`,
+});
+const O_PRZEKATNYCH = 'Przekątnej nie poprowadzimy do tego samego wierzchołka ani do dwóch sąsiednich, więc jest ich o 3 mniej niż wierzchołków:';
+
+const FORMY_WIELOKATOW = {
+  // Pytania o boki, wierzchołki i kąty to to samo zadanie, stąd wspólny klucz.
+  elementy(los) {
     const n = los.calkowita(3, 10);
     const cecha = los.wybierz(['boków', 'wierzchołków', 'kątów wewnętrznych']);
+    return liczbowe(`elementy:${n}`, `Ile ${cecha} ma ${NAZWY[n]}?`, los, n, [n - 1, n + 1, n + 2, n - 2],
+      `Nazwa „${NAZWY[n]}” mówi, ile figura ma kątów: ${n}. Wielokąt ma tyle samo boków, wierzchołków i kątów wewnętrznych.`);
+  },
+  // Nazwa figury na podstawie porównania z inną.
+  porownanie(los) {
+    const k = los.calkowita(1, 4);
+    const wiecej = los.liczba() < 0.5;
+    const n = wiecej ? los.calkowita(3 + k, 10) : los.calkowita(3, 10 - k);
+    const m = wiecej ? n - k : n + k;
+    const cecha = los.wybierz([['bok', 'boki', 'boków'], ['wierzchołek', 'wierzchołki', 'wierzchołków']]);
     return {
-      klucz: `kl4.wielokaty:${cecha}:${n}`,
-      tresc: `Ile ${cecha} ma ${NAZWY[n]}?`,
-      poprawna: n,
-      dystraktory: trzy(los, n, [n - 1, n + 1, n + 2, n - 2]),
-      omowienie: `Nazwa „${NAZWY[n]}” mówi, ile figura ma kątów: ${n}. Wielokąt ma tyle samo boków, wierzchołków i kątów wewnętrznych. Odpowiedź: ${n}.`,
+      klucz: `kl4.wielokaty:porownanie:${m}:${n}`,
+      tresc: `Który wielokąt ma o ${k} ${formy(k, ...cecha)} ${wiecej ? 'więcej' : 'mniej'} niż ${NAZWY[m]}?`,
+      poprawna: NAZWY[n],
+      dystraktory: nazwyObok(los, n),
+      omowienie: `Wielokąt ma tyle samo boków i wierzchołków: ${NAZWY[m]} – ${m}. Zatem ${m} ${wiecej ? '+' : '−'} ${k} = ${n}. Szukany wielokąt to ${NAZWY[n]}.`,
     };
-  }
-  if (poziom === 2) {
-    const [m, n] = rosnaco(los.tasuj([3, 4, 5, 6, 7, 8, 9, 10]).slice(0, 2));
+  },
+  roznica(los) {
+    const [m, n] = dwaRozne(los);
+    const cecha = los.wybierz(['boków', 'wierzchołków']);
+    const w = n - m;
+    return liczbowe(`roznica:${m}:${n}`, `O ile więcej ${cecha} ma ${NAZWY[n]} niż ${NAZWY[m]}?`, los, w, [n + m, w + 1, w - 1, n, m],
+      `Liczymy osobno: ${NAZWY[n]} – ${n}, ${NAZWY[m]} – ${m}. Różnica: ${n} − ${m} = ${w}.`);
+  },
+  razem(los) {
+    const [m, n] = dwaRozne(los);
     const cecha = los.wybierz(['boków', 'wierzchołków']);
     const w = m + n;
-    return {
-      klucz: `kl4.wielokaty:razem:${cecha}:${m}:${n}`,
-      tresc: `Ile ${cecha} mają łącznie ${NAZWY[m]} i ${NAZWY[n]}?`,
-      poprawna: w,
-      dystraktory: trzy(los, w, [w - 1, w + 1, w - 2, n, 2 * n]),
-      omowienie: `Liczymy osobno: ${NAZWY[m]} – ${m}, ${NAZWY[n]} – ${n}. Razem: ${m} + ${n} = ${w}. Odpowiedź: ${w}.`,
-    };
-  }
-  const wariant = los.wybierz(['z-wierzcholka', 'nazwa', 'wszystkie']);
-  if (wariant === 'wszystkie') {
+    return liczbowe(`razem:${m}:${n}`, `Ile ${cecha} mają łącznie ${NAZWY[m]} i ${NAZWY[n]}?`, los, w, [w - 1, w + 1, w - 2, n, 2 * n],
+      `Liczymy osobno: ${NAZWY[m]} – ${m}, ${NAZWY[n]} – ${n}. Razem: ${m} + ${n} = ${w}.`);
+  },
+  patyczki(los, poziom) {
+    const n = los.calkowita(3, poziom === 1 ? 6 : 10);
+    const k = los.calkowita(2, poziom === 1 ? 5 : 9);
+    const w = k * n;
+    return liczbowe(`patyczki:${k}:${n}`, `Z patyczków ułożono ${sztuki(k, n)}. Każdy bok to jeden patyczek, a figury się nie stykają. Ile patyczków użyto?`,
+      los, w, [k + n, w + k, w - k, w + n, (k - 1) * n],
+      `Jedna figura ma tyle patyczków, ile boków: ${n}. Razem: ${k} · ${n} = ${w}.`);
+  },
+  figury(los) {
+    const n = los.calkowita(3, 8);
+    const k = los.calkowita(2, 9);
+    return liczbowe(`figury:${k}:${n}`, `Z ${k * n} patyczków ułożono same ${NAZWY[n]}y, które się nie stykają. Każdy bok to jeden patyczek. Ile figur powstało?`,
+      los, k, [k * n - n, k + 1, k - 1, n, k + 2],
+      `Na jedną figurę potrzeba ${patyczkow(n)}. Liczba figur: ${k * n} : ${n} = ${k}.`);
+  },
+  mieszane(los) {
+    const [m, n] = dwaRozne(los);
+    const [a, b] = [los.calkowita(2, 5), los.calkowita(2, 5)];
+    const w = a * m + b * n;
+    return liczbowe(`mieszane:${a}x${m}:${b}x${n}`, `Ile wierzchołków mają łącznie ${sztuki(a, m)} i ${sztuki(b, n)}? Figury się nie stykają.`,
+      los, w, [m + n, (a + b) * (m + n), a * n + b * m, w + m, w - n],
+      `Liczymy osobno: ${a} · ${m} = ${a * m} oraz ${b} · ${n} = ${b * n}. Razem: ${a * m} + ${b * n} = ${w}.`);
+  },
+  reszta(los) {
+    const [m, n] = los.tasuj([3, 4, 5, 6, 8]).slice(0, 2);
+    const [a, b] = [los.calkowita(2, 6), los.calkowita(2, 8)];
+    const razem = a * m + b * n;
+    return liczbowe(`reszta:${a}x${m}:${b}x${n}`, `Masz ${patyczkow(razem)}. Układasz z nich ${sztuki(a, m)}, a z pozostałych patyczków same ${NAZWY[n]}y. Figury się nie stykają. Ile powstanie figur o nazwie ${NAZWY[n]}?`,
+      los, b, [b + a, b + 1, b - 1, Math.floor(razem / n), b + 2],
+      `Na pierwsze figury: ${a} · ${m} = ${a * m}. Zostaje ${razem} − ${a * m} = ${b * n}. Potem dzielimy: ${b * n} : ${n} = ${b}.`);
+  },
+  trojkaty(los) {
+    const n = los.calkowita(4, 9);
+    const w = n - 2;
+    return liczbowe(`trojkaty:${n}`, `Z jednego wierzchołka figury o nazwie ${NAZWY[n]} poprowadzono wszystkie przekątne. Na ile trójkątów ją podzieliły?`,
+      los, w, [n - 3, n, n - 1, 2 * n],
+      `Przekątnych z jednego wierzchołka: ${n} − 3 = ${n - 3}. Trójkątów jest o jeden więcej: ${n - 3} + 1 = ${w}.`);
+  },
+  wszystkie(los) {
     // Tylko figury, w których przekątne da się policzyć na rysunku.
     const n = los.calkowita(4, 6);
     const w = (n * (n - 3)) / 2;
+    return liczbowe(`wszystkie:${n}`, `Ile wszystkich przekątnych ma ${NAZWY[n]}?`, los, w, [n * (n - 3), n - 3, n, w + 1, w - 1],
+      `Z jednego wierzchołka: ${n} − 3 = ${n - 3}. Wierzchołków jest ${n}, więc ${n} · ${n - 3} = ${n * (n - 3)}. Każdą przekątną policzyliśmy dwa razy (z obu końców): ${n * (n - 3)} : 2 = ${w}.`);
+  },
+  zWierzcholka(los) {
+    const n = los.calkowita(5, 10);
+    const k = n - 3;
+    return liczbowe(`z-wierzcholka:${n}`, `Ile przekątnych wychodzi z jednego wierzchołka figury o nazwie ${NAZWY[n]}?`, los, k, [n - 1, n, n - 2, k + 3 + k],
+      `${O_PRZEKATNYCH} ${n} − 3 = ${k}.`);
+  },
+  nazwa(los) {
+    const n = los.calkowita(5, 10);
+    const k = n - 3;
     return {
-      klucz: `kl4.wielokaty:wszystkie:${n}`,
-      tresc: `Ile wszystkich przekątnych ma ${NAZWY[n]}?`,
-      poprawna: w,
-      dystraktory: trzy(los, w, [n * (n - 3), n - 3, n, w + 1, w - 1]),
-      omowienie: `Z jednego wierzchołka: ${n} − 3 = ${n - 3}. Wierzchołków jest ${n}, więc ${n} · ${n - 3} = ${n * (n - 3)}. Każdą przekątną policzyliśmy dwa razy (z obu końców): ${n * (n - 3)} : 2 = ${w}. Odpowiedź: ${w}.`,
+      klucz: `kl4.wielokaty:nazwa:${n}`,
+      tresc: `Z jednego wierzchołka pewnego wielokąta ${k >= 2 && k <= 4 ? 'wychodzą' : 'wychodzi'} ${k} ${przekatne(k)}. Jaki to wielokąt?`,
+      poprawna: NAZWY[n],
+      dystraktory: nazwyObok(los, n),
+      omowienie: `Wierzchołków jest o 3 więcej niż przekątnych z jednego wierzchołka: ${k} + 3 = ${n}. To ${NAZWY[n]}.`,
     };
-  }
-  const n = los.calkowita(5, 10);
-  const k = n - 3;
-  const wyjasnienie = `Przekątnej nie poprowadzimy do tego samego wierzchołka ani do dwóch sąsiednich, więc jest ich o 3 mniej niż wierzchołków: ${n} − 3 = ${k}.`;
-  if (wariant === 'z-wierzcholka') {
-    return {
-      klucz: `kl4.wielokaty:z-wierzcholka:${n}`,
-      tresc: `Ile przekątnych wychodzi z jednego wierzchołka figury o nazwie ${NAZWY[n]}?`,
-      poprawna: k,
-      dystraktory: trzy(los, k, [n - 1, n, n - 2, k + 3 + k]),
-      omowienie: `${wyjasnienie} Odpowiedź: ${k}.`,
-    };
-  }
-  const sasiednie = los.tasuj(Object.keys(NAZWY).map(Number).filter((x) => x !== n && Math.abs(x - n) <= 3));
-  return {
-    klucz: `kl4.wielokaty:nazwa:${n}`,
-    tresc: `Z jednego wierzchołka pewnego wielokąta ${k >= 2 && k <= 4 ? 'wychodzą' : 'wychodzi'} ${k} ${przekatne(k)}. Jaki to wielokąt?`,
-    poprawna: NAZWY[n],
-    dystraktory: sasiednie.slice(0, 3).map((x) => NAZWY[x]),
-    omowienie: `Wierzchołków jest o 3 więcej niż przekątnych z jednego wierzchołka: ${k} + 3 = ${n}. To ${NAZWY[n]}.`,
-  };
-});
+  },
+};
+
+const WIELOKATY_NA_POZIOMIE = [
+  ['elementy', 'elementy', 'porownanie', 'porownanie', 'roznica', 'patyczki'],
+  ['razem', 'roznica', 'patyczki', 'patyczki', 'figury', 'figury', 'porownanie'],
+  ['mieszane', 'mieszane', 'reszta', 'reszta', 'trojkaty', 'wszystkie', 'zWierzcholka', 'nazwa'],
+];
+
+const wielokaty = g('wielokaty', (los, poziom) => FORMY_WIELOKATOW[los.wybierz(WIELOKATY_NA_POZIOMIE[poziom - 1])](los, poziom));
 
 const cm = (x) => zJednostka(x, 'cm');
 
@@ -260,42 +604,131 @@ const pole = g('pole-prostokata', (los, poziom) => {
   };
 });
 
-const prostopadloscian = g('prostopadloscian', (los, poziom) => {
-  const [a, b, c] = [0, 1, 2].map(() => los.calkowita(2, [30, 20, 10][poziom - 1]));
-  if (poziom === 1) {
-    const bryla = los.wybierz(['sześcian', 'prostopadłościan']);
-    if (bryla === 'prostopadłościan' || los.liczba() < 0.3) {
-      const [czesc, w] = los.wybierz([['wierzchołków', 8], ['krawędzi', 12], ['ścian', 6]]);
-      return {
-        klucz: `kl4.prostopadloscian:${bryla}:${czesc}`,
-        tresc: `Ile ${czesc} ma ${bryla}?`,
-        poprawna: w,
-        dystraktory: trzy(los, w, [4, 6, 8, 10, 12]),
-        omowienie: `Prostopadłościan (także sześcian) ma 8 wierzchołków, 12 krawędzi i 6 ścian. Odpowiedź: ${w}.`,
-      };
-    }
-    const w = 12 * a;
+const ELEMENTY = { wierzchołków: 8, krawędzi: 12, ścian: 6 };
+const O_BRYLE = 'Prostopadłościan (także sześcian) ma 8 wierzchołków, 12 krawędzi i 6 ścian.';
+
+// Fakty o elementach bryły: [klucz, pytanie, odpowiedź, wyjaśnienie]. Są takie same
+// dla sześcianu i prostopadłościanu, więc nazwa bryły nie wchodzi do klucza.
+const FAKTY = [
+  ...Object.entries(ELEMENTY).map(([czesc, w]) => [czesc, (bryla) => `Ile ${czesc} ma ${bryla}?`, w, O_BRYLE]),
+  ['krawedzie-z-wierzcholka', (bryla) => `Ile krawędzi wychodzi z jednego wierzchołka bryły o nazwie ${bryla}?`, 3, 'W każdym wierzchołku spotykają się trzy krawędzie: długość, szerokość i wysokość.'],
+  ['sciany-w-wierzcholku', (bryla) => `Ile ścian spotyka się w jednym wierzchołku bryły o nazwie ${bryla}?`, 3, 'W narożniku pudełka spotykają się trzy ściany.'],
+  ['krawedzie-sciany', (bryla) => `Ile krawędzi ma jedna ściana bryły o nazwie ${bryla}?`, 4, 'Każda ściana jest prostokątem (w sześcianie kwadratem), więc ma cztery krawędzie.'],
+  ['sciany-przy-krawedzi', (bryla) => `Ile ścian ma wspólną jedną krawędź bryły o nazwie ${bryla}?`, 2, 'Każda krawędź to miejsce, w którym stykają się dwie ściany.'],
+  ['krawedzie-minus-sciany', (bryla) => `O ile więcej krawędzi niż ścian ma ${bryla}?`, 6, 'Krawędzi jest 12, ścian 6, a 12 − 6 = 6.'],
+  ['krawedzie-minus-wierzcholki', (bryla) => `O ile więcej krawędzi niż wierzchołków ma ${bryla}?`, 4, 'Krawędzi jest 12, wierzchołków 8, a 12 − 8 = 4.'],
+  ['patyczki-i-kulki', (bryla) => `Model szkieletowy bryły o nazwie ${bryla} buduje się z patyczków (krawędzie) i kulek z plasteliny (wierzchołki). Ile to razem patyczków i kulek?`, 20, 'Krawędzi jest 12, wierzchołków 8, a 12 + 8 = 20.'],
+];
+
+// Klucz sumy krawędzi nie zależy od kolejności wymiarów; sześcian to a, a, a.
+const zadanieCm = (los, klucz, tresc, w, bledne, opis) => ({
+  klucz: `kl4.prostopadloscian:${klucz}`,
+  tresc,
+  poprawna: cm(w),
+  dystraktory: trzy(los, w, bledne, cm),
+  omowienie: `${opis} Odpowiedź: ${w} cm.`,
+});
+
+const FORMY_BRYL = {
+  fakt(los) {
+    const [klucz, pytanie, w, opis] = los.wybierz(FAKTY);
     return {
-      klucz: `kl4.prostopadloscian:suma-szescianu:${a}`,
-      tresc: `Krawędź sześcianu ma ${a} cm. Jaka jest suma długości wszystkich jego krawędzi?`,
-      poprawna: cm(w),
-      dystraktory: trzy(los, w, [4 * a, 6 * a, 8 * a, a * a], cm),
-      omowienie: `Sześcian ma 12 jednakowych krawędzi: 12 · ${a} = ${w}. Odpowiedź: ${w} cm.`,
+      klucz: `kl4.prostopadloscian:fakt:${klucz}`,
+      tresc: pytanie(los.wybierz(['sześcian', 'prostopadłościan'])),
+      poprawna: w,
+      dystraktory: trzy(los, w, w > 12 ? [12, 16, 18, 24] : [2, 3, 4, 6, 8, 10, 12]),
+      omowienie: `${opis} Odpowiedź: ${w}.`,
     };
-  }
-  const suma = poziom === 2;
+  },
+  // Ile krawędzi ma podaną długość: 4 albo 8.
+  rowne(los) {
+    const [a, b, c] = los.tasuj([2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 15, 20]).slice(0, 3);
+    const w = los.wybierz([4, 8]);
+    const wymiary = los.tasuj(w === 4 ? [a, b, c] : [a, a, b]);
+    return {
+      klucz: `kl4.prostopadloscian:rowne:${a}:${rosnaco(wymiary)}`,
+      tresc: `Prostopadłościan ma wymiary ${wymiary.join(' cm × ')} cm. Ile jego krawędzi ma długość ${a} cm?`,
+      poprawna: w,
+      dystraktory: trzy(los, w, [w === 4 ? 8 : 4, 2, 12, 6]),
+      omowienie: `Każdy z trzech wymiarów to długość 4 krawędzi. Wymiar ${a} cm występuje tu ${w === 4 ? 'raz' : '2 razy'}, więc takich krawędzi jest ${w}. Odpowiedź: ${w}.`,
+    };
+  },
+  szescian(los, poziom) {
+    const a = los.calkowita(2, poziom === 1 ? 30 : 90);
+    const w = 12 * a;
+    const tresc = los.wybierz([
+      `Krawędź sześcianu ma ${a} cm. Jaka jest suma długości wszystkich jego krawędzi?`,
+      `Ile centymetrów drutu potrzeba na szkielet sześcianu o krawędzi ${a} cm?`,
+    ]);
+    return zadanieCm(los, `suma:${[a, a, a]}`, tresc, w, [4 * a, 6 * a, 8 * a, a * a], `Sześcian ma 12 jednakowych krawędzi: 12 · ${a} = ${w}.`);
+  },
+  suma(los, poziom) {
+    const [a, b, c] = [0, 1, 2].map(() => los.calkowita(2, poziom === 1 ? 10 : 30));
+    const w = 4 * (a + b + c);
+    const tresc = los.wybierz([
+      `Prostopadłościan ma wymiary ${a} cm × ${b} cm × ${c} cm. Jaka jest suma długości wszystkich jego krawędzi?`,
+      `Ile centymetrów drutu potrzeba na szkielet prostopadłościanu o wymiarach ${a} cm × ${b} cm × ${c} cm?`,
+    ]);
+    return zadanieCm(los, `suma:${rosnaco([a, b, c])}`, tresc, w, [a + b + c, 2 * (a + b + c), 8 * (a + b + c), w - 4 * c],
+      `Każdy z trzech wymiarów występuje 4 razy. ${a} + ${b} + ${c} = ${a + b + c}, potem 4 · ${a + b + c} = ${w}.`);
+  },
+  naroznik(los) {
+    const [a, b, c] = [0, 1, 2].map(() => los.calkowita(2, 30));
+    const w = a + b + c;
+    return zadanieCm(los, `naroznik:${rosnaco([a, b, c])}`, `Prostopadłościan ma wymiary ${a} cm × ${b} cm × ${c} cm. Jaka jest łączna długość krawędzi wychodzących z jednego wierzchołka?`,
+      w, [4 * w, 3 * a, a + b, 2 * w], `Z jednego wierzchołka wychodzą trzy krawędzie, po jednej każdej długości: ${a} + ${b} + ${c} = ${w}.`);
+  },
+  krawedz(los, poziom) {
+    const a = los.calkowita(2, poziom === 1 ? 20 : 60);
+    const s = 12 * a;
+    return zadanieCm(los, `krawedz:${a}`, `Suma długości wszystkich krawędzi sześcianu jest równa ${s} cm. Jaką długość ma jedna krawędź?`,
+      a, [s / 4, s / 6, s / 8, s - 12, a + 2], `Sześcian ma 12 jednakowych krawędzi: ${s} : 12 = ${a}.`);
+  },
+  drut(los) {
+    const a = los.calkowita(2, 20);
+    const zapas = los.calkowita(2, 40);
+    const d = 12 * a + zapas;
+    return zadanieCm(los, `drut:${a}:${d}`, `Z drutu długości ${d} cm zrobiono szkielet sześcianu o krawędzi ${a} cm. Ile centymetrów drutu zostało?`,
+      zapas, [d - a, d - 4 * a, d - 6 * a, zapas + 12, d - 8 * a], `Na 12 krawędzi zużyto 12 · ${a} = ${12 * a}. Zostało ${d} − ${12 * a} = ${zapas}.`);
+  },
+  trzecia(los) {
+    const [a, b, c] = [0, 1, 2].map(() => los.calkowita(2, 20));
+    const s = 4 * (a + b + c);
+    return zadanieCm(los, `trzecia:${rosnaco([a, b])}:${c}`, `Suma długości wszystkich krawędzi prostopadłościanu to ${s} cm. Dwa jego wymiary to ${a} cm i ${b} cm. Jaki jest trzeci wymiar?`,
+      c, [s - a - b, s / 4, s - 4 * (a + b), a + b, c + 2],
+      `Trzy różne krawędzie mają razem ${s} : 4 = ${a + b + c}. Trzeci wymiar: ${a + b + c} − ${a} − ${b} = ${c}.`);
+  },
+  opisany(los) {
+    const a = los.calkowita(5, 20);
+    const k = los.calkowita(1, 4);
+    const m = los.calkowita(1, 9);
+    const [b, c] = [a - k, a + m];
+    const w = 4 * (a + b + c);
+    return zadanieCm(los, `suma:${rosnaco([a, b, c])}`, `Prostopadłościan ma długość ${a} cm. Szerokość jest o ${k} cm mniejsza od długości, a wysokość o ${m} cm większa od długości. Jaka jest suma długości wszystkich krawędzi?`,
+      w, [a + b + c, 12 * a, 2 * (a + b + c), w - 4 * k],
+      `Szerokość: ${a} − ${k} = ${b}. Wysokość: ${a} + ${m} = ${c}. Razem 4 · (${a} + ${b} + ${c}) = ${w}.`);
+  },
+};
+
+const BRYLY_NA_POZIOMIE = [
+  ['fakt', 'fakt', 'fakt', 'rowne', 'szescian', 'suma', 'naroznik', 'krawedz'],
+  ['suma', 'szescian', 'rowne', 'krawedz', 'drut', 'drut', 'trzecia', 'trzecia', 'opisany'],
+];
+
+const prostopadloscian = g('prostopadloscian', (los, poziom) => {
+  // Klasa IV to poziomy 1–2.
+  if (poziom < 3) return FORMY_BRYL[los.wybierz(BRYLY_NA_POZIOMIE[poziom - 1])](los, poziom);
+  // Poziom 3 należy do klasy V: pole powierzchni.
+  const [a, b, c] = [0, 1, 2].map(() => los.calkowita(2, 10));
   const pary = a * b + a * c + b * c;
-  const w = suma ? 4 * (a + b + c) : 2 * pary;
-  const jednostka = suma ? 'cm' : 'cm²';
-  const jako = (x) => zJednostka(x, jednostka);
+  const w = 2 * pary;
+  const jako = (x) => zJednostka(x, 'cm²');
   return {
-    klucz: `kl4.prostopadloscian:${suma ? 'suma' : 'pole'}:${rosnaco([a, b, c])}`,
-    tresc: `Prostopadłościan ma wymiary ${a} cm × ${b} cm × ${c} cm. ${suma ? 'Jaka jest suma długości wszystkich jego krawędzi?' : 'Jakie jest pole powierzchni tego prostopadłościanu?'}`,
+    klucz: `kl4.prostopadloscian:pole:${rosnaco([a, b, c])}`,
+    tresc: `Prostopadłościan ma wymiary ${a} cm × ${b} cm × ${c} cm. Jakie jest pole powierzchni tego prostopadłościanu?`,
     poprawna: jako(w),
-    dystraktory: trzy(los, w, suma ? [a + b + c, 2 * (a + b + c), 8 * (a + b + c), w - 4 * c] : [pary, a * b * c, 4 * (a + b + c), 6 * a * b], jako),
-    omowienie: suma
-      ? `Każdy z trzech wymiarów występuje 4 razy. ${a} + ${b} + ${c} = ${a + b + c}, potem 4 · ${a + b + c} = ${w}. Odpowiedź: ${w} cm.`
-      : `Są trzy pary jednakowych ścian. Pola trzech różnych ścian: ${a} · ${b} = ${a * b}, ${a} · ${c} = ${a * c}, ${b} · ${c} = ${b * c}. Razem: ${a * b} + ${a * c} + ${b * c} = ${pary}. Ścian każdego rodzaju są dwie: 2 · ${pary} = ${w}. Odpowiedź: ${lb(w)} cm².`,
+    dystraktory: trzy(los, w, [pary, a * b * c, 4 * (a + b + c), 6 * a * b], jako),
+    omowienie: `Są trzy pary jednakowych ścian. Pola trzech różnych ścian: ${a} · ${b} = ${a * b}, ${a} · ${c} = ${a * c}, ${b} · ${c} = ${b * c}. Razem: ${a * b} + ${a * c} + ${b * c} = ${pary}. Ścian każdego rodzaju są dwie: 2 · ${pary} = ${w}. Odpowiedź: ${lb(w)} cm².`,
   };
 });
 

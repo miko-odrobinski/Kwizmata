@@ -194,42 +194,14 @@ const SPRAWDZ = {
     const [start, tydzien, ile] = t.startsWith('W skarbonce') ? n : [0, ...n];
     return jest(start + tydzien * ile, 'zł');
   },
-  'figury.katy': (t) => {
-    const n = liczby(t);
-    const s = t.includes('sumie') ? n[0] + n[1] : t.includes('mniejsza niż') ? n[1] - n[0] : n[0];
-    return napis(s === 90 ? 'prosty' : s === 180 ? 'półpełny' : s === 360 ? 'pełny' : s < 90 ? 'ostry' : s < 180 ? 'rozwarty' : 'wklęsły');
-  },
-  'figury.proste': (t) => {
-    // Kierunki prostych w stopniach, liczone od prostej a, w dowolnej kolejności zdań.
-    const zdania = [...t.matchAll(/Prosta (\w) jest (prostopadła|równoległa) do prostej (\w)\./g)];
-    const kat = { a: 0 };
-    for (let i = 0; i < zdania.length; i++) {
-      for (const [, x, r, y] of zdania) if (y in kat) kat[x] = (kat[y] + (r === 'prostopadła' ? 90 : 0)) % 180;
-    }
-    const ostatnia = /proste a i (\w)\?/.exec(t)[1];
-    return napis(kat[ostatnia] === 0 ? 'równoległe' : 'prostopadłe');
-  },
+  'figury.katy': katy,
+  'figury.proste': proste,
   'figury.okrag': (t) => {
     const d = Number(/długość (\d+) cm/.exec(t)[1]);
     const w = t.startsWith('Promień') ? q(2 * d) : q(d, 2);
     return t.includes('milimetrów') ? jest(q(w[0] * 10n, w[1]), 'mm') : jest(w, 'cm');
   },
-  'figury.wielokaty': (t) => {
-    const NAZWY = ['trójkąt', 'czworokąt', 'pięciokąt', 'sześciokąt', 'siedmiokąt', 'ośmiokąt', 'dziewięciokąt', 'dziesięciokąt'];
-    const boki = t.replace('?', '').split(' ').map((s) => NAZWY.indexOf(s) + 3).filter((n) => n > 2);
-    // Przekątne liczone wprost: pary wierzchołków, które nie są sąsiednie.
-    const przekatne = (n) => {
-      const pary = [];
-      for (let i = 0; i < n; i++) for (let j = i + 2; j < n; j++) if (!(i === 0 && j === n - 1)) pary.push([i, j]);
-      return pary;
-    };
-    const odwrotne = /wielokąta wychodz\S+ (\d+) /.exec(t);
-    if (odwrotne) return napis(NAZWY.find((_, i) => przekatne(i + 3).filter(([a]) => a === 0).length === Number(odwrotne[1])));
-    if (t.includes('łącznie')) return jest(boki[0] + boki[1]);
-    if (t.includes('z jednego wierzchołka')) return jest(przekatne(boki[0]).filter(([a]) => a === 0).length);
-    if (t.includes('wszystkich przekątnych')) return jest(przekatne(boki[0]).length);
-    return jest(boki[0]);
-  },
+  'figury.wielokaty': wielokaty,
   'figury.obwod': (t) => {
     const n = liczby(t);
     if (t.startsWith('Prostokąt')) return jest(2 * (n[0] + n[1]), 'cm');
@@ -242,14 +214,7 @@ const SPRAWDZ = {
     if (t.startsWith('Pole')) return jest(q(n[0], n[1]), 'cm');
     return jest(n[0] * n[0] * n[1], 'cm²');
   },
-  'figury.prostopadloscian': (t) => {
-    const licznik = /^Ile (\S+) ma (?:sześcian|prostopadłościan)\?/.exec(t);
-    if (licznik) return jest({ wierzchołków: 8, krawędzi: 12, ścian: 6 }[licznik[1]]);
-    const n = liczby(t);
-    if (t.startsWith('Krawędź')) return jest(12 * n[0], 'cm');
-    const [a, b, c] = n;
-    return t.includes('suma') ? jest(4 * (a + b + c), 'cm') : jest(2 * (a * b + b * c + c * a), 'cm²');
-  },
+  'figury.prostopadloscian': bryly,
   'dane.tabela': (t) => {
     const dane = Object.fromEntries([...t.matchAll(/(\S+) – (\d+)/g)].map((m) => [m[1], Number(m[2])]));
     const pary = Object.entries(dane).sort((a, b) => a[1] - b[1]);
@@ -274,6 +239,151 @@ function jednostki(t) {
   const cel = NAZWY[ile];
   const suma = [...lewa.matchAll(/(\d+(?: \d{3})*) (\D+?)(?= \d|$)/g)].reduce((s, [, n, j]) => s + N(n) * W_BAZOWEJ[j], 0);
   return jest(q(suma, W_BAZOWEJ[cel]), cel);
+}
+
+// --- Weryfikatory działu Figury ---
+
+const rodzajKata = (s) => (s === 90 ? 'prosty' : s === 180 ? 'półpełny' : s === 360 ? 'pełny' : s < 90 ? 'ostry' : s < 180 ? 'rozwarty' : 'wklęsły');
+
+function katy(t) {
+  const n = liczby(t);
+  if (t.startsWith('Dane są miary')) {
+    const jaki = /„kąt (\S+)”/.exec(t)[1];
+    return (o) => /^\d+°$/.test(o) && rodzajKata(parseInt(o, 10)) === jaki;
+  }
+  if (t.startsWith('Dane są kąty')) {
+    const jaki = /„kąt (\S+)”/.exec(t)[1];
+    const miary = [...t.matchAll(/(\d+)°/g)].map((m) => Number(m[1]));
+    return jest(miary.filter((x) => rodzajKata(x) === jaki).length);
+  }
+  if (t.startsWith('O ile stopni')) {
+    const cel = /od kąta (\S+)\?/.exec(t)[1];
+    return napis(`${{ prostego: 90, półpełnego: 180, pełnego: 360 }[cel] - n[0]}°`);
+  }
+  if (t.startsWith('O godzinie')) {
+    const kat = (n[0] % 12) * 30;
+    const mniejszy = Math.min(kat, 360 - kat);
+    return napis(rodzajKata(t.includes('większy z nich') ? 360 - mniejszy : mniejszy));
+  }
+  if (t.includes('podzielono')) return napis(rodzajKata((t.includes('półpełny') ? 180 : 360) - n[0]));
+  if (t.includes('sumie')) return napis(rodzajKata(n[0] + n[1]));
+  if (t.includes('mniejsza niż')) return napis(rodzajKata(n[1] - n[0]));
+  if (t.includes('razy większa')) return napis(rodzajKata(n[0] * n[1]));
+  return napis(rodzajKata(n[0]));
+}
+
+const POLOZENIA = { równoległe: 'r', prostopadłe: 'p', 'przecinają się, ale nie są prostopadłe': 'u', 'nie można tego ustalić': 'n' };
+const miedzy = (x, y) => (x === y ? 'r' : Math.abs(x - y) === 90 ? 'p' : 'u');
+
+function zdaniaProstych(t) {
+  const proste = /różne proste (.+?)\. /.exec(t)[1].split(/, | i /);
+  const zdania = [
+    ...[...t.matchAll(/Prosta (\w) jest (prostopadła|równoległa) do prostej (\w)\./g)].map(([, x, r, y]) => [x, r === 'prostopadła' ? 'p' : 'r', y]),
+    ...[...t.matchAll(/Prosta (\w) przecina prostą (\w), ale nie jest do niej prostopadła\./g)].map(([, x, y]) => [x, 'u', y]),
+  ];
+  return { proste, zdania };
+}
+
+// Wszystkie układy kierunków (co 30°) zgodne z treścią. Jeśli para ma w nich
+// zawsze to samo położenie, jest ono wyznaczone, w przeciwnym razie nie.
+const UKLADY = new Map();
+function polozenia(t) {
+  const { proste, zdania } = zdaniaProstych(t);
+  const id = `${proste.join('')}|${zdania.join(';')}`;
+  if (!UKLADY.has(id)) {
+    const rozwiazania = [];
+    (function dalej(kat) {
+      if (zdania.some(([x, r, y]) => x in kat && y in kat && miedzy(kat[x], kat[y]) !== r)) return;
+      const x = proste.find((p) => !(p in kat));
+      if (!x) rozwiazania.push(kat);
+      else for (let k = 0; k < 180; k += 30) dalej({ ...kat, [x]: k });
+    })({});
+    assert.ok(rozwiazania.length > 0, `sprzeczne dane: ${t}`);
+    UKLADY.set(id, rozwiazania);
+  }
+  return (a, b) => {
+    const mozliwe = new Set(UKLADY.get(id).map((k) => miedzy(k[a], k[b])));
+    return mozliwe.size === 1 ? [...mozliwe][0] : 'n';
+  };
+}
+
+function proste(t) {
+  if (t.includes('nie przetną się')) return napis('równoległe');
+  const kat = /kątów ma (\d+)°/.exec(t);
+  if (kat) return napis(Number(kat[1]) === 90 ? 'prostopadłe' : 'przecinają się, ale nie są prostopadłe');
+  const stan = polozenia(t);
+  const ktora = /jest (równoległa|prostopadła) do prostej (\w)\?/.exec(t);
+  if (ktora) {
+    const [, slowo, a] = ktora;
+    const rel = slowo === 'prostopadła' ? 'p' : 'r';
+    const pasuje = zdaniaProstych(t).proste.filter((x) => x !== a && stan(a, x) === rel);
+    return (o) => (o === 'żadna z nich' ? pasuje.length === 0 : pasuje.includes(o.replace('prosta ', '')));
+  }
+  if (t.endsWith('Które zdanie jest prawdziwe?')) {
+    return (o) => {
+      const [, a, b, r] = /^Proste (\w) i (\w) są (\S+)$/.exec(o);
+      return stan(a, b) === POLOZENIA[r];
+    };
+  }
+  const [, a, b] = /proste (\w) i (\w)\?$/.exec(t);
+  return (o) => POLOZENIA[o] === stan(a, b);
+}
+
+const WIELOKATY = ['trój', 'czworo', 'pięcio', 'sześcio', 'siedmio', 'ośmio', 'dziewięcio', 'dziesięcio'];
+const nazwaFigury = (n) => `${WIELOKATY[n - 3]}kąt`;
+const figuryW = (t) => [...t.matchAll(new RegExp(`(${WIELOKATY.join('|')})kąt`, 'g'))].map((m) => WIELOKATY.indexOf(m[1]) + 3);
+// Przekątne liczone wprost: pary wierzchołków, które nie są sąsiednie.
+const paryPrzekatnych = (n) => {
+  const pary = [];
+  for (let i = 0; i < n; i++) for (let j = i + 2; j < n; j++) if (!(i === 0 && j === n - 1)) pary.push([i, j]);
+  return pary;
+};
+const zWierzcholka = (n) => paryPrzekatnych(n).filter(([a]) => a === 0).length;
+
+function wielokaty(t) {
+  const f = figuryW(t);
+  const n = liczby(t);
+  const odwrotne = /wielokąta wychodz\S+ (\d+) /.exec(t);
+  if (odwrotne) return napis(nazwaFigury([3, 4, 5, 6, 7, 8, 9, 10].find((k) => zWierzcholka(k) === Number(odwrotne[1]))));
+  const porownanie = /^Który wielokąt ma o (\d+) \S+ (więcej|mniej) niż/.exec(t);
+  if (porownanie) return napis(nazwaFigury(f[0] + (porownanie[2] === 'więcej' ? 1 : -1) * Number(porownanie[1])));
+  if (t.includes('trójkątów ją podzieliły')) return jest(zWierzcholka(f[0]) + 1);
+  if (t.startsWith('O ile więcej')) return jest(f[0] - f[1]);
+  if (t.startsWith('Z patyczków')) return jest(n[0] * f[0]);
+  if (t.startsWith('Masz')) return jest(q(n[0] - n[1] * f[0], f[1]));
+  if (/^Z \d+ patyczków/.test(t)) return jest(q(n[0], f[0]));
+  if (t.includes('mają łącznie')) return jest(n.length ? n[0] * f[0] + n[1] * f[1] : f[0] + f[1]);
+  if (t.includes('z jednego wierzchołka')) return jest(zWierzcholka(f[0]));
+  if (t.includes('wszystkich przekątnych')) return jest(paryPrzekatnych(f[0]).length);
+  assert.match(t, /^Ile (boków|wierzchołków|kątów wewnętrznych) ma /);
+  return jest(f[0]);
+}
+
+// Krawędzie jako pary wierzchołków sześcianu o współrzędnych 0/1; kierunek to jeden z trzech wymiarów.
+const KRAWEDZIE = [...Array(8).keys()].flatMap((w) => [0, 1, 2].filter((k) => !(w & (1 << k))).map((k) => ({ wymiar: k, konce: [w, w | (1 << k)] })));
+const sumaKrawedzi = (wymiary) => KRAWEDZIE.reduce((s, k) => s + wymiary[k.wymiar], 0);
+
+function bryly(t) {
+  const n = liczby(t);
+  const licznik = /^Ile (wierzchołków|krawędzi|ścian) ma (?:sześcian|prostopadłościan)\?/.exec(t);
+  if (licznik) return jest({ wierzchołków: 8, krawędzi: KRAWEDZIE.length, ścian: 6 }[licznik[1]]);
+  const zW0 = KRAWEDZIE.filter((k) => k.konce.includes(0));
+  if (t.startsWith('Ile krawędzi wychodzi')) return jest(zW0.length);
+  if (t.startsWith('Ile ścian spotyka')) return jest(3);
+  if (t.startsWith('Ile krawędzi ma jedna ściana')) return jest(KRAWEDZIE.filter((k) => k.konce.every((w) => !(w & 1))).length);
+  if (t.startsWith('Ile ścian ma wspólną')) return jest(2);
+  if (t.startsWith('O ile więcej krawędzi niż ścian')) return jest(KRAWEDZIE.length - 6);
+  if (t.startsWith('O ile więcej krawędzi niż wierzchołków')) return jest(KRAWEDZIE.length - 8);
+  if (t.startsWith('Model szkieletowy')) return jest(KRAWEDZIE.length + 8);
+  if (t.includes('krawędzi ma długość')) return jest(KRAWEDZIE.filter((k) => n[k.wymiar] === n[3]).length);
+  if (t.includes('pole powierzchni')) return jest(2 * (n[0] * n[1] + n[1] * n[2] + n[2] * n[0]), 'cm²');
+  if (t.startsWith('Z drutu')) return jest(n[0] - sumaKrawedzi([n[1], n[1], n[1]]), 'cm');
+  if (t.startsWith('Suma długości wszystkich krawędzi sześcianu')) return jest(q(n[0], KRAWEDZIE.length), 'cm');
+  if (t.startsWith('Suma długości')) return jest(q(n[0] - sumaKrawedzi([n[1], n[2], 0]), 4), 'cm');
+  if (t.includes('Szerokość jest')) return jest(sumaKrawedzi([n[0], n[0] - n[1], n[0] + n[2]]), 'cm');
+  if (t.includes('z jednego wierzchołka')) return jest(zW0.reduce((s, k) => s + n[k.wymiar], 0), 'cm');
+  if (/(?:Krawędź|krawędzi) sześcianu|sześcianu o krawędzi/.test(t)) return jest(sumaKrawedzi([n[0], n[0], n[0]]), 'cm');
+  return jest(sumaKrawedzi(n), 'cm');
 }
 
 test('każdy generator ma niezależny weryfikator', () => {
@@ -304,7 +414,8 @@ for (const g of GENERATORY) {
 
         // Klucz kanoniczny: ten sam klucz to ta sama odpowiedź, ta sama treść to ten sam klucz.
         const dobra = odpowiedzi[indeksPoprawnej];
-        assert.equal(odpowiedziKlucza.get(klucz) ?? dobra, dobra, `${klucz}: ${kontekst}`);
+        // Wyjątek: w tych zadaniach o prostych odpowiedzią jest litera, a klucz celowo ją pomija.
+        if (!/^kl4\.proste:(ktora|zdania):/.test(klucz)) assert.equal(odpowiedziKlucza.get(klucz) ?? dobra, dobra, `${klucz}: ${kontekst}`);
         assert.equal(kluczeTresci.get(tresc) ?? klucz, klucz, kontekst);
         odpowiedziKlucza.set(klucz, dobra);
         kluczeTresci.set(tresc, klucz);
@@ -403,11 +514,16 @@ test('K3: początkowa zawartość skarbonki jest podana', () => {
 test('kąty: odpowiedzi rozłożone równomiernie, poziomy się różnią', () => {
   for (const [poziom, ile] of [[1, 4], [2, 6], [3, 5]]) {
     const licznik = {};
-    for (const p of zadania('katy', poziom, 6000)) licznik[dobra(p)] = (licznik[dobra(p)] ?? 0) + 1;
+    let razem = 0;
+    for (const p of zadania('katy', poziom, 20000)) {
+      if (!/^(Kąt ma miarę|Miara kąta)/.test(p.tresc)) continue;
+      licznik[dobra(p)] = (licznik[dobra(p)] ?? 0) + 1;
+      razem++;
+    }
     assert.equal(Object.keys(licznik).length, ile, JSON.stringify(licznik));
-    for (const n of Object.values(licznik)) assert.ok(Math.abs(n / 6000 - 1 / ile) < 0.03, JSON.stringify(licznik));
+    for (const n of Object.values(licznik)) assert.ok(Math.abs(n / razem - 1 / ile) < 0.03, JSON.stringify(licznik));
   }
-  for (const p of zadania('katy', 3, 500)) assert.match(p.tresc, /sumie|mniejsza niż/);
+  for (const p of zadania('katy', 3, 500)) assert.doesNotMatch(p.tresc, /^Kąt ma miarę/);
 });
 
 test('ułamki: polecenie mówi o skracaniu, a omówienia nie kłamią', () => {
@@ -553,5 +669,82 @@ test('klasa IV: bez tysięcznych i pola powierzchni prostopadłościanu', () => 
         assert.doesNotMatch(tekst, /\d,\d{3}(?!\d)|\d\/1000(?!\d)|tysięczn|pole powierzchni/i, `${x.id} p${poziom} seed ${seed}: ${tekst}`);
       }
     }
+  }
+});
+
+// --- Regresje różnorodności działu Figury (Q7b) ---
+
+test('proste: każda z czterech odpowiedzi bywa poprawna na każdym poziomie', () => {
+  for (const poziom of [1, 2, 3]) {
+    const licznik = {};
+    for (const p of zadania('proste', poziom)) {
+      if (/są względem siebie proste \w i \w\?$/.test(p.tresc)) licznik[dobra(p)] = (licznik[dobra(p)] ?? 0) + 1;
+    }
+    assert.deepEqual(Object.keys(licznik).sort(), Object.keys(POLOZENIA).sort(), `p${poziom}`);
+    const razem = Object.values(licznik).reduce((a, b) => a + b);
+    for (const n of Object.values(licznik)) assert.ok(n / razem > 0.2, `p${poziom} ${JSON.stringify(licznik)}`);
+  }
+});
+
+test('proste: klucz nie zależy od liter ani kolejności zdań', () => {
+  const permutacje = (t) => (t.length < 2 ? [t] : t.flatMap((x, i) => permutacje(t.toSpliced(i, 1)).map((r) => [x, ...r])));
+  // Własna postać kanoniczna: najmniejszy zapis po wszystkich przemianowaniach prostych.
+  const kanon = (tresc) => {
+    const { proste: nazwy, zdania } = zdaniaProstych(tresc);
+    const [, a, b] = /proste (\w) i (\w)\?$/.exec(tresc);
+    return permutacje(nazwy.map((_, i) => i)).map((p) => {
+      const nr = (x) => p[nazwy.indexOf(x)];
+      const para = (x, y) => [nr(x), nr(y)].sort().join('');
+      return `${nazwy.length}:${para(a, b)}:${zdania.map(([x, r, y]) => r + para(x, y)).sort().join()}`;
+    }).sort()[0];
+  };
+  for (const poziom of [1, 2, 3]) {
+    const zKluczem = new Map();
+    const zPostacia = new Map();
+    for (const p of zadania('proste', poziom, 1500)) {
+      if (!p.klucz.startsWith('kl4.proste:relacja:')) continue;
+      const k = kanon(p.tresc);
+      assert.equal(zKluczem.get(p.klucz) ?? k, k, p.tresc);
+      assert.equal(zPostacia.get(k) ?? p.klucz, p.klucz, p.tresc);
+      zKluczem.set(p.klucz, k);
+      zPostacia.set(k, p.klucz);
+    }
+    assert.ok(zKluczem.size > 3, `p${poziom}`);
+  }
+});
+
+test('klucze: bliźniacze pytania o wielokąty i bryły mają wspólny klucz', () => {
+  const klucze = new Map();
+  const zapisz = (wzor, tresc, klucz) => {
+    if (!klucze.has(wzor)) klucze.set(wzor, { klucze: new Set(), tresci: new Set() });
+    klucze.get(wzor).klucze.add(klucz);
+    klucze.get(wzor).tresci.add(tresc);
+  };
+  for (const poziom of [1, 2]) {
+    for (const p of zadania('wielokaty', poziom, 4000)) {
+      const e = /^Ile (?:boków|wierzchołków|kątów wewnętrznych) ma (\S+)\?/.exec(p.tresc);
+      if (e) zapisz(`elementy ${e[1]}`, p.tresc, p.klucz);
+      const r = /^Ile (?:boków|wierzchołków) mają łącznie (\S+ i \S+)\?/.exec(p.tresc);
+      if (r) zapisz(`razem ${r[1]}`, p.tresc, p.klucz);
+    }
+    for (const p of zadania('prostopadloscian', poziom, 4000)) {
+      const fakt = /^(.*?)(?:sześcian|prostopadłościan)(\?.*)$/.exec(p.tresc);
+      if (fakt && p.klucz.includes(':fakt:')) zapisz(`fakt ${fakt[1]}`, p.tresc, p.klucz);
+      if (/(?:suma długości wszystkich|szkielet)/.test(p.tresc) && /^(Krawędź|Prostopadłościan ma wymiary|Ile centymetrów)/.test(p.tresc)) {
+        const n = liczby(p.tresc);
+        zapisz(`suma ${(n.length === 1 ? [n[0], n[0], n[0]] : n).sort((a, b) => a - b)}`, p.tresc, p.klucz);
+      }
+    }
+  }
+  for (const [wzor, w] of klucze) assert.equal(w.klucze.size, 1, `${wzor}: ${[...w.klucze]}`);
+  const warianty = (poczatek) => Math.max(...[...klucze].filter(([w]) => w.startsWith(poczatek)).map(([, w]) => w.tresci.size));
+  assert.ok(warianty('elementy') === 3 && warianty('razem') === 2 && warianty('fakt') === 2);
+});
+
+test('figury: nowe formy zadań występują w quizach klasy IV bez pola powierzchni', () => {
+  for (const [nazwa, poziom, ile] of [['katy', 1, 3], ['katy', 2, 5], ['katy', 3, 4], ['proste', 1, 4], ['proste', 2, 3], ['proste', 3, 3], ['wielokaty', 1, 4], ['wielokaty', 2, 5], ['wielokaty', 3, 6], ['prostopadloscian', 1, 5], ['prostopadloscian', 2, 5]]) {
+    const formy = new Set([...zadania(nazwa, poziom, 2000)].map((p) => p.klucz.split(':')[1].replace(/^\d+$/, 'miara')));
+    assert.ok(formy.size >= ile, `${nazwa} p${poziom}: ${[...formy]}`);
+    assert.ok(!formy.has('pole'), nazwa);
   }
 });
