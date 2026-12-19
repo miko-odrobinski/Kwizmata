@@ -114,7 +114,17 @@ const SPRAWDZ = {
   'nwd-nww': (t) => {
     let m;
     if ((m = /wielokrotnością liczby (\d+):/.exec(t))) return (o) => N(o) % Number(m[1]) === 0;
+    if (t.includes('w jednej paczce')) {
+      const [x, y] = liczby(t);
+      return jest((x + y) / nwd(x, y));
+    }
+    if (/O \d+:\d\d odjechały/.test(t)) {
+      const [, x, y, g, min] = /co (\d+) min.*co (\d+) min\. O (\d+):(\d\d)/.exec(t).map(Number);
+      const koniec = g * 60 + min + nww(x, y);
+      return (o) => o === `${Math.floor(koniec / 60)}:${String(koniec % 60).padStart(2, '0')}`;
+    }
     const [a, b] = liczby(t);
+    if (t.startsWith('O ile najmniejsza')) return jest(nww(a, b) - nwd(a, b));
     return jest(/dzielnik liczb|paczki/.test(t) ? nwd(a, b) : nww(a, b));
   },
   'rozklad-na-czynniki': (t) => {
@@ -125,6 +135,14 @@ const SPRAWDZ = {
     if ((m = /w miejscu □: (\d+) = (.+)\?/.exec(t))) {
       const reszta = m[2].split(' · ').filter((x) => x !== '□').reduce((s, x) => s * Number(x), 1);
       return (o) => pierwsza(N(o)) && reszta * N(o) === Number(m[1]);
+    }
+    if ((m = /największy czynnik pierwszy liczby (\d+)\?/.exec(t))) return jest(Math.max(...pierwsze(Number(m[1]))));
+    if ((m = /suma różnych czynników pierwszych liczby (\d+)\?/.exec(t))) {
+      return jest([...new Set(pierwsze(Number(m[1])))].reduce((a, b) => a + b));
+    }
+    if ((m = /pierwsze iloczynu (\d+) · (\d+)\?/.exec(t))) {
+      // Rozkład: same liczby pierwsze, w kolejności rosnącej.
+      return (o) => o === pierwsze(Number(m[1]) * Number(m[2])).join(' · ');
     }
     return jest(new Set(pierwsze(Number(/rozkładzie liczby (\d+)/.exec(t)[1]))).size);
   },
@@ -177,6 +195,18 @@ const SPRAWDZ = {
   },
   'os-ulamki': (t) => {
     let m;
+    if ((m = czytaj('odcinek od # do # podzielono na 10 równych części\\. Który z kolei.*liczbę #\\?', t))) {
+      const [a, b, x] = [m[1], m[2], m[3]].map(liczba);
+      return (o) => rowne(plus(a, razy(minus(b, a), q(numer(o), 10))), x);
+    }
+    if ((m = czytaj('Punkt A oznacza liczbę #, a punkt S – liczbę #\\.', t))) {
+      const [a, s] = [liczba(m[1]), liczba(m[2])];
+      return jest(minus(razy(s, q(2)), a));
+    }
+    if ((m = czytaj('odcinek od # do # .*Punkt P to (\\S+), a punkt Q to (\\S+) punkt', t))) {
+      const [a, b] = [liczba(m[1]), liczba(m[2])];
+      return jest(razy(minus(b, a), q(numer(m[4]) - numer(m[3]), 10)));
+    }
     if ((m = czytaj('odcinek od # do # podzielono na (\\d+) (?:równe|równych) części\\. Jaką liczbę oznacza (\\S+) punkt', t))) {
       const [a, b] = [liczba(m[1]), liczba(m[2])];
       const w = plus(a, razy(minus(b, a), q(numer(m[4]), Number(m[3]))));
@@ -190,6 +220,24 @@ const SPRAWDZ = {
     return jest(przez(plus(liczba(m[1]), liczba(m[2])), q(2)));
   },
   'zaokraglanie-dziesietnych': (t) => {
+    let n;
+    // Od wyniku zaokrąglenia do liczby: liczone w częściach tysięcznych.
+    const tys = (s) => Math.round(Number(s.replace(',', '.')) * 1000);
+    const pasuje = (x, w, miejsc) => {
+      const krok = 10 ** (3 - miejsc);
+      return Math.floor((tys(x) + krok / 2) / krok) * krok === tys(w);
+    };
+    const miejscRzedu = (s) => (/całości/.test(s) ? 0 : /dziesiątych/.test(s) ? 1 : 2);
+    if ((n = /^Jaka jest (najmniejsza|największa) liczba z (\S+) cyfr\S+ po przecinku.*do (.+) daje ([\d,]+)\?/.exec(t))) {
+      const po = n[2] === 'jedną' ? 1 : 2;
+      const krok = 10 ** (3 - po);
+      const dobre = [...Array(70000 / krok).keys()].map((i) => i * krok).filter((v) => pasuje(String(v / 1000), n[4], miejscRzedu(n[3])));
+      const cel = n[1] === 'najmniejsza' ? dobre[0] : dobre.at(-1);
+      return (o) => new RegExp(`^\\d+,\\d{${po}}$`).test(o) && tys(o) === cel;
+    }
+    if ((n = /w liczbie ([\d,]+)□, aby po zaokrągleniu do (.+) otrzymać ([\d,]+):/.exec(t))) {
+      return (o) => pasuje(n[1] + o, n[3], miejscRzedu(n[2]));
+    }
     const miejsca = /(pełnych złotych|do całości)/.test(t) ? 0 : /części dziesiątych/.test(t) ? 1 : 2;
     const zaokr = ([l, m]) => {
       const s = 10n ** BigInt(miejsca);
@@ -375,9 +423,11 @@ test('klasa V: quiz z nowych działów jest kompletny na każdym poziomie', () =
   }
 });
 
-test('klasa IV: aplikacja nadal udostępnia tylko klasę IV, bez generatorów klasy V', () => {
+test('klasa IV: domyślna w aplikacji, bez generatorów klasy V', () => {
   assert.equal(KLASA, 4);
   assert.doesNotMatch(JSON.stringify(program.klasy[0]), /kl5\./);
-  for (const poziom of [1, 2, 3]) assert.equal(dzialyDoWyboru(program, poziom).length, program.klasy[0].dzialy.length);
-  assert.match(readFileSync(new URL('../public/quiz.html', import.meta.url), 'utf8'), /value="5" disabled/);
+  for (const poziom of [1, 2, 3]) {
+    assert.deepEqual(dzialyDoWyboru(program, poziom), dzialyDoWyboru(program, poziom, 4));
+    assert.equal(dzialyDoWyboru(program, poziom).length, program.klasy[0].dzialy.length);
+  }
 });

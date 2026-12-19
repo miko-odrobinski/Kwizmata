@@ -2,6 +2,7 @@
 
 import { generator, lb, trzy, rozne, rosnaco, trzyZPuli, naCzesci } from './pomoc.js';
 import { nwd } from './ulamki.js';
+import { zTalii } from './talia5.js';
 
 const g = (dzial, nazwa, generuj) => generator(`kl5.${dzial}.${nazwa}`, dzial, `kl5.${nazwa}`, generuj);
 const nww = (a, b) => (a / nwd(a, b)) * b;
@@ -107,8 +108,7 @@ const sprawdzenie = (n, d) => {
 const DZIELNIKI_POZIOMU = [[2, 5, 10], [3, 4, 9], [3, 4, 9, 100]];
 const ROZMIAR = [[10, 999], [100, 9999], [1000, 99999]];
 
-const cechyPodzielnosci = g('podzielnosc', 'cechy-podzielnosci', (los, poziom) => {
-  const typ = los.wybierz([['tak', 'nie', 'dzielnik'], ['tak', 'nie', 'dzielnik', 'cyfra'], ['dzielnik', 'cyfra', 'obie']][poziom - 1]);
+const cechyPodzielnosci = g('podzielnosc', 'cechy-podzielnosci', zTalii([['tak', 'nie', 'dzielnik'], ['tak', 'nie', 'dzielnik', 'cyfra'], ['dzielnik', 'cyfra', 'obie']], (los, poziom, typ) => {
   const [min, max] = ROZMIAR[poziom - 1];
   const d = los.wybierz(DZIELNIKI_POZIOMU[poziom - 1]);
   const wielokrotnosc = (k) => k * los.calkowita(Math.ceil(min / k), Math.floor(max / k));
@@ -128,7 +128,7 @@ const cechyPodzielnosci = g('podzielnosc', 'cechy-podzielnosci', (los, poziom) =
       tresc: `Która z liczb ${tak ? '' : 'nie '}dzieli się przez ${d}: ${los.tasuj([dobra, ...zle]).map(lb).join('; ')}?`,
       poprawna: lb(dobra),
       dystraktory: zle.map(lb),
-      omowienie: `Liczba dzieli się przez ${d}, gdy ${CECHY[d]}. Sprawdzamy: ${sprawdzenie(dobra, d)}${tak ? '' : ', więc warunek nie jest spełniony'}. Odpowiedź: ${lb(dobra)}.`,
+      omowienie: `Liczba dzieli się przez ${d}, gdy ${CECHY[d]}. Sprawdzamy: ${sprawdzenie(dobra, d)}${tak ? `, więc dzieli się przez ${d}` : `, więc nie dzieli się przez ${d}`}. Odpowiedź: ${lb(dobra)}.`,
     };
   }
 
@@ -148,7 +148,7 @@ const cechyPodzielnosci = g('podzielnosc', 'cechy-podzielnosci', (los, poziom) =
       tresc: `Przez którą liczbę dzieli się ${lb(n)}: ${los.tasuj([dobra, ...zle]).join('; ')}?`,
       poprawna: dobra,
       dystraktory: zle,
-      omowienie: `Liczba dzieli się przez ${dobra}, gdy ${CECHY[dobra]}. Tutaj ${sprawdzenie(n, dobra)}. Odpowiedź: ${dobra}.`,
+      omowienie: `Liczba dzieli się przez ${dobra}, gdy ${CECHY[dobra]}. Tutaj ${sprawdzenie(n, dobra)}, więc ${lb(n)} dzieli się przez ${dobra}. Odpowiedź: ${dobra}.`,
     };
   }
 
@@ -168,7 +168,7 @@ const cechyPodzielnosci = g('podzielnosc', 'cechy-podzielnosci', (los, poziom) =
         tresc: `Którą cyfrę można wstawić w miejsce □ w liczbie ${wzor}, aby otrzymać liczbę podzielną przez ${d}: ${los.tasuj([dobra, ...zle]).join('; ')}?`,
         poprawna: String(dobra),
         dystraktory: zle.map(String),
-        omowienie: `Liczba dzieli się przez ${d}, gdy ${CECHY[d]}. Po wstawieniu cyfry powstaje liczba ${lb(podstaw(dobra))} i ${sprawdzenie(podstaw(dobra), d)}. Odpowiedź: ${dobra}.`,
+        omowienie: `Liczba dzieli się przez ${d}, gdy ${CECHY[d]}. Po wstawieniu cyfry powstaje liczba ${lb(podstaw(dobra))} i ${sprawdzenie(podstaw(dobra), d)}, więc ta liczba dzieli się przez ${d}. Odpowiedź: ${dobra}.`,
       };
     }
   }
@@ -187,9 +187,9 @@ const cechyPodzielnosci = g('podzielnosc', 'cechy-podzielnosci', (los, poziom) =
     tresc: `Która z liczb dzieli się jednocześnie przez ${x} i przez ${y}: ${los.tasuj([dobra, ...zle]).map(lb).join('; ')}?`,
     poprawna: lb(dobra),
     dystraktory: zle.map(lb),
-    omowienie: `Muszą być spełnione obie cechy: dla ${x} – ${CECHY[x]}, dla ${y} – ${CECHY[y]}. Tutaj ${sprawdzenie(dobra, x)} oraz ${sprawdzenie(dobra, y)}. Odpowiedź: ${lb(dobra)}.`,
+    omowienie: `Muszą być spełnione obie cechy: dla ${x} – ${CECHY[x]}, dla ${y} – ${CECHY[y]}. Tutaj ${sprawdzenie(dobra, x)} oraz ${sprawdzenie(dobra, y)}, więc obie cechy są spełnione. Odpowiedź: ${lb(dobra)}.`,
   };
-});
+}));
 
 // --- Liczby pierwsze i złożone ---
 
@@ -200,8 +200,7 @@ const powodZlozonej = (n) => {
   return `${n} = ${p} · ${n / p}`;
 };
 
-const liczbyPierwsze = g('podzielnosc', 'liczby-pierwsze', (los, poziom) => {
-  const typ = los.wybierz([['pierwsza', 'zlozona', 'dzielniki'], ['pierwsza', 'zlozona', 'dzielniki', 'ile'], ['pierwsza', 'ile', 'nastepna']][poziom - 1]);
+const liczbyPierwsze = g('podzielnosc', 'liczby-pierwsze', zTalii([['pierwsza', 'zlozona', 'dzielniki'], ['pierwsza', 'zlozona', 'dzielniki', 'ile'], ['pierwsza', 'ile', 'nastepna']], (los, poziom, typ) => {
   const pula = PULE[poziom - 1];
   const pierwsze = pula.filter(pierwsza);
   const zlozone = pula.filter((n) => !pierwsza(n) && (poziom === 1 || n % 2 === 1));
@@ -244,7 +243,7 @@ const liczbyPierwsze = g('podzielnosc', 'liczby-pierwsze', (los, poziom) => {
       tresc: `Ile liczb pierwszych jest wśród liczb: ${lista.join('; ')}?`,
       poprawna: w,
       dystraktory: trzyZPuli(los, w, [1, 2, 3, 4, 5, 6]),
-      omowienie: `Liczby pierwsze z tej listy: ${znalezione.join(', ')}. Pozostałe mają więcej niż dwa dzielniki. Odpowiedź: ${w}.`,
+      omowienie: `${w === 1 ? `Jedyna liczba pierwsza na tej liście to ${znalezione[0]}.` : `Liczby pierwsze z tej listy: ${znalezione.join(', ')}.`} Pozostałe mają więcej niż dwa dzielniki. Odpowiedź: ${w}.`,
     };
   }
 
@@ -259,7 +258,7 @@ const liczbyPierwsze = g('podzielnosc', 'liczby-pierwsze', (los, poziom) => {
     dystraktory: [...los.tasuj(zlozonePo).slice(0, 2), dalsze[0]],
     omowienie: `Sprawdzamy kolejne liczby większe od ${n}. ${w - n > 1 ? `Liczby od ${n + 1} do ${w - 1} są złożone. ` : ''}Liczba ${w} ma tylko dwa dzielniki: 1 i ${w}. Odpowiedź: ${w}.`,
   };
-});
+}));
 
 // --- Wielokrotności, NWD i NWW ---
 
@@ -273,8 +272,53 @@ function para(los, [dMin, dMax], max) {
   }
 }
 
-const nwdNww = g('podzielnosc', 'nwd-nww', (los, poziom) => {
-  const typ = los.wybierz([['wielokrotnosc', 'nwd', 'nww'], ['nwd', 'nww', 'paczki', 'spotkanie'], ['nwd', 'nww', 'paczki', 'spotkanie']][poziom - 1]);
+// Poziom 3: dwa kroki (NWD i podział owoców, NWW i zegar, NWW razem z NWD).
+function nwdNwwTrudne(los, typ) {
+  const zapis = (min) => `${Math.floor(min / 60)}:${String(min % 60).padStart(2, '0')}`;
+  if (typ === 'sklad') {
+    const [a, b] = para(los, [6, 24], 9);
+    const d = nwd(a, b);
+    const w = a / d + b / d;
+    return {
+      klucz: `kl5.nwd-nww:sklad:${a}:${b}`,
+      tresc: `Z ${a} jabłek i ${b} gruszek robimy jak najwięcej jednakowych paczek i wykorzystujemy wszystkie owoce. Ile owoców będzie w jednej paczce?`,
+      poprawna: w,
+      // Błąd: liczba paczek albo tylko jeden rodzaj owoców.
+      dystraktory: trzy(los, w, [d, a / d, b / d, w + 1, w - 1]),
+      omowienie: `Najpierw liczba paczek, czyli NWD liczb ${a} i ${b}: ${d}. Jabłek w paczce: ${a} : ${d} = ${a / d}. Gruszek w paczce: ${b} : ${d} = ${b / d}. Razem: ${a / d} + ${b / d} = ${w}. Odpowiedź: ${w}.`,
+    };
+  }
+  if (typ === 'godzina') {
+    let a;
+    let b;
+    do [a, b] = para(los, [3, 12], 7);
+    while (nww(a, b) > 360);
+    const m = nww(a, b);
+    const start = los.calkowita(6, 14) * 60;
+    const w = zapis(start + m);
+    return {
+      klucz: `kl5.nwd-nww:godzina:${a}:${b}:${start}`,
+      tresc: `Autobus linii A odjeżdża co ${a} min, a autobus linii B co ${b} min. O ${zapis(start)} odjechały razem. O której godzinie po raz pierwszy znów odjadą razem?`,
+      poprawna: w,
+      // Błędy: iloczyn albo suma zamiast NWW.
+      dystraktory: trzy(los, start + m, [start + a * b, start + a + b, start + 2 * m, start + m + a, start + m - b], zapis),
+      omowienie: `Najmniejsza wspólna wielokrotność liczb ${a} i ${b} to ${m}, więc autobusy spotkają się po ${m} min. Licząc ${m} min od ${zapis(start)}, dostajemy ${w}. Odpowiedź: ${w}.`,
+    };
+  }
+  const [a, b] = para(los, [2, 12], 9);
+  const [d, m] = [nwd(a, b), nww(a, b)];
+  const w = m - d;
+  return {
+    klucz: `kl5.nwd-nww:roznica:${a}:${b}`,
+    tresc: `O ile najmniejsza wspólna wielokrotność liczb ${a} i ${b} jest większa od ich największego wspólnego dzielnika?`,
+    poprawna: w,
+    dystraktory: trzy(los, w, [m, m + d, a * b - d, Math.abs(b - a), w - d]),
+    omowienie: `NWW liczb ${a} i ${b} to ${m}, a NWD to ${d}. Różnica: ${m} − ${d} = ${w}. Odpowiedź: ${w}.`,
+  };
+}
+
+const nwdNww = g('podzielnosc', 'nwd-nww', zTalii([['wielokrotnosc', 'nwd', 'nww'], ['nwd', 'nww', 'paczki', 'spotkanie'], ['sklad', 'godzina', 'roznica']], (los, poziom, typ) => {
+  if (poziom === 3) return nwdNwwTrudne(los, typ);
   if (typ === 'wielokrotnosc') {
     const n = los.calkowita(3, 12);
     const w = n * los.calkowita(2, 12);
@@ -295,8 +339,8 @@ const nwdNww = g('podzielnosc', 'nwd-nww', (los, poziom) => {
 
   const zNwd = typ === 'nwd' || typ === 'paczki';
   const [a, b] = zNwd
-    ? para(los, [[2, 6], [4, 15], [12, 36]][poziom - 1], [5, 7, 11][poziom - 1])
-    : para(los, [[1, 3], [2, 6], [4, 12]][poziom - 1], [5, 7, 9][poziom - 1]);
+    ? para(los, [[2, 6], [4, 15]][poziom - 1], [5, 7][poziom - 1])
+    : para(los, [[1, 3], [2, 6]][poziom - 1], [5, 7][poziom - 1]);
   const d = nwd(a, b);
   const w = zNwd ? d : nww(a, b);
   const bledy = zNwd
@@ -317,7 +361,7 @@ const nwdNww = g('podzielnosc', 'nwd-nww', (los, poziom) => {
     dystraktory: trzy(los, w, bledy),
     omowienie: `${opis} Odpowiedź: ${w}.`,
   };
-});
+}));
 
 // --- Rozkład na czynniki pierwsze ---
 
@@ -330,8 +374,7 @@ const potegowo = (lista) => [...new Set(lista)]
   })
   .join(' · ');
 
-const rozklad = g('podzielnosc', 'rozklad-na-czynniki', (los, poziom) => {
-  const typ = los.wybierz([['rozklad', 'liczba', 'brakujacy'], ['rozklad', 'liczba', 'brakujacy'], ['rozklad', 'liczba', 'rozne']][poziom - 1]);
+const rozklad = g('podzielnosc', 'rozklad-na-czynniki', zTalii([['rozklad', 'liczba', 'brakujacy'], ['najwiekszy', 'suma', 'iloczyn'], ['rozklad', 'liczba', 'rozne']], (los, poziom, typ) => {
   const [min, max] = [[12, 50], [40, 100], [100, 500]][poziom - 1];
   let n;
   let lista;
@@ -341,6 +384,46 @@ const rozklad = g('podzielnosc', 'rozklad-na-czynniki', (los, poziom) => {
     // pp2017 II.14: co najwyżej jeden czynnik pierwszy większy niż 10.
   } while (lista.length < 3 || lista.at(-1) > 13 || lista.filter((p) => p > 10).length > 1);
   const zapis = poziom === 3 ? potegowo : iloczyn;
+  const rozneCzynniki = [...new Set(lista)];
+
+  // Poziom 2: pytania, które wymagają wykonania rozkładu i użycia go.
+  if (typ === 'najwiekszy') {
+    const w = lista.at(-1);
+    return {
+      klucz: `kl5.rozklad:najwiekszy:${n}`,
+      tresc: `Jaki jest największy czynnik pierwszy liczby ${n}?`,
+      poprawna: w,
+      // Błąd: największy dzielnik, niekoniecznie pierwszy.
+      dystraktory: trzy(los, w, [n / lista[0], lista[0], lista.at(-1) * lista.at(-2), n, w + 2]),
+      omowienie: `${n} = ${iloczyn(lista)}. Największa liczba w tym rozkładzie to ${w}. Odpowiedź: ${w}.`,
+    };
+  }
+  if (typ === 'suma') {
+    const w = rozneCzynniki.reduce((s, x) => s + x, 0);
+    return {
+      klucz: `kl5.rozklad:suma:${n}`,
+      tresc: `Ile wynosi suma różnych czynników pierwszych liczby ${n}?`,
+      poprawna: w,
+      // Błąd: dodane także powtórzenia.
+      dystraktory: trzy(los, w, [lista.reduce((s, x) => s + x, 0), rozneCzynniki.length, w + 1, w - 1, w + 2]),
+      omowienie: `${n} = ${iloczyn(lista)}. Różne czynniki to ${rozneCzynniki.join(', ')}${rozneCzynniki.length > 1 ? `, a ich suma: ${rozneCzynniki.join(' + ')} = ${w}` : ''}. Odpowiedź: ${w}.`,
+    };
+  }
+  if (typ === 'iloczyn') {
+    const x = lista[0] * lista.at(-1);
+    const y = n / x;
+    const zgubiony = iloczyn(lista.slice(1));
+    const zmieniony = iloczyn([...lista.slice(0, -1), lista.at(-1) === 2 ? 3 : 2].sort((a, b) => a - b));
+    const nadmiar = iloczyn([...lista, lista.at(-1)]);
+    return {
+      klucz: `kl5.rozklad:iloczyn:${x}:${y}`,
+      tresc: `Który zapis jest rozkładem na czynniki pierwsze iloczynu ${x} · ${y}?`,
+      poprawna: iloczyn(lista),
+      // Błąd: zostawione czynniki złożone.
+      dystraktory: [`${x} · ${y}`, ...los.tasuj([zgubiony, zmieniony, nadmiar]).slice(0, 2)],
+      omowienie: `Rozkładamy każdy czynnik osobno: ${x} = ${iloczyn(czynniki(x))} oraz ${y} = ${iloczyn(czynniki(y))}. Po ułożeniu czynników od najmniejszego: ${iloczyn(lista)}. Odpowiedź: ${iloczyn(lista)}.`,
+    };
+  }
 
   if (typ === 'rozklad') {
     // Błędy: czynnik złożony, zgubiony czynnik, zły czynnik.
@@ -386,6 +469,6 @@ const rozklad = g('podzielnosc', 'rozklad-na-czynniki', (los, poziom) => {
     dystraktory: trzy(los, w, [lista.length, w + 1, w - 1, w + 2]),
     omowienie: `${n} = ${iloczyn(lista)}. Różne liczby pierwsze to ${[...new Set(lista)].join(', ')}, więc jest ich ${w}. Odpowiedź: ${w}.`,
   };
-});
+}));
 
 export default [osLiczbowa, cechyPodzielnosci, liczbyPierwsze, nwdNww, rozklad];

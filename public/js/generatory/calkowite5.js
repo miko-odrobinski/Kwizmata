@@ -2,6 +2,7 @@
 //
 // Liczby ujemne zapisujemy ze znakiem "−" (U+2212), a w działaniach w nawiasie.
 
+import { zTalii } from './talia5.js';
 import { generator, lb, dz, formy, naCzesci, trzy, rozne, rosnaco } from './pomoc.js';
 
 const g = (nazwa, generuj) => generator(`kl5.calkowite.${nazwa}`, 'calkowite', `kl5.${nazwa}`, generuj);
@@ -24,8 +25,7 @@ const SYTUACJE = [
   { id: 'dlug', opis: (n) => `Na koncie jest dług ${n} zł. Którą liczbą zapiszemy stan konta?`, znak: -1, format: zlote },
 ];
 
-const ujemne = g('liczby-ujemne', (los, poziom) => {
-  const typ = los.wybierz([['zapis', 'zmiana'], ['zapis-zmiany', 'zmiana', 'roznica'], ['poczatkowa', 'dwie-zmiany', 'roznica', 'saldo']][poziom - 1]);
+const ujemne = g('liczby-ujemne', zTalii([['zapis', 'zmiana'], ['zapis-zmiany', 'zmiana', 'roznica'], ['poczatkowa', 'dwie-zmiany', 'roznica', 'saldo']], (los, poziom, typ) => {
 
   if (typ === 'zapis') {
     const s = los.wybierz(SYTUACJE);
@@ -83,7 +83,8 @@ const ujemne = g('liczby-ujemne', (los, poziom) => {
     const nisko = -los.calkowita(2, morze ? 60 : 15);
     const wysoko = los.calkowita(2, morze ? 90 : 20);
     const w = wysoko - nisko;
-    const format = morze ? metry : stopnie;
+    // Różnica temperatur to liczba stopni, nie temperatura.
+    const format = morze ? metry : (v) => ({ tekst: stopni(v), wartosc: v });
     return {
       klucz: `kl5.liczby-ujemne:roznica:${morze ? 'm' : 'temp'}:${nisko}:${wysoko}`,
       tresc: morze
@@ -136,7 +137,7 @@ const ujemne = g('liczby-ujemne', (los, poziom) => {
     dystraktory: calkowite(los, w, [dlug + wplata - wydatek, -w, w + 2 * wydatek, wplata - wydatek, wplata - dlug], zlote),
     omowienie: `Po wpłacie: ${naw(-dlug)} + ${wplata} = ${dz(wplata - dlug)}. Po zapłacie: ${naw(wplata - dlug)} − ${wydatek} = ${dz(w)}. Odpowiedź: ${dz(w)} zł.`,
   };
-});
+}));
 
 // --- Oś liczbowa, porównywanie i porządkowanie ---
 
@@ -157,8 +158,7 @@ function zbiorLiczb(los, ile, max, przeciwne) {
   }
 }
 
-const osCalkowite = g('os-calkowite', (los, poziom) => {
-  const typ = los.wybierz([['punkt', 'skrajna'], ['kolejnosc', 'miedzy', 'skala'], ['kolejnosc', 'skala', 'srodek', 'porownanie']][poziom - 1]);
+const osCalkowite = g('os-calkowite', zTalii([['punkt', 'skrajna'], ['kolejnosc', 'miedzy', 'skala'], ['kolejnosc', 'skala', 'srodek', 'porownanie']], (los, poziom, typ) => {
 
   if (typ === 'punkt') {
     const a = los.calkowita(-9, 9);
@@ -259,6 +259,7 @@ const osCalkowite = g('os-calkowite', (los, poziom) => {
   // Jedno zdanie prawdziwe wśród czterech porównań.
   const pary = [];
   const widziane = new Set();
+  let powod = '';
   while (pary.length < 4) {
     const [x, y] = rosnaco(rozne(2, () => los.calkowita(-40, 5)));
     if (x >= 0 || widziane.has(`${x},${y}`)) continue;
@@ -266,15 +267,16 @@ const osCalkowite = g('os-calkowite', (los, poziom) => {
     const [lewa, prawa] = los.wybierz([true, false]) ? [y, x] : [x, y];
     const znak = (lewa < prawa) === (pary.length === 0) ? '<' : '>';
     pary.push(`${dz(lewa)} ${znak} ${dz(prawa)}`);
+    if (pary.length === 1) powod = `Liczba ${dz(x)} leży na lewo od liczby ${dz(y)}.`;
   }
   return {
     klucz: `kl5.os-calkowite:porownanie:${[...pary].sort().join('|')}`,
     tresc: `Które porównanie jest prawdziwe: ${wypisz(los.tasuj(pary))}?`,
     poprawna: pary[0],
     dystraktory: pary.slice(1),
-    omowienie: `Na osi liczbowej mniejsza liczba leży na lewo od większej. Zgadza się z tym tylko jedno porównanie. Odpowiedź: ${pary[0]}.`,
+    omowienie: `Na osi liczbowej mniejsza liczba leży na lewo od większej. ${powod} Pozostałe porównania mają odwrócony znak. Odpowiedź: ${pary[0]}.`,
   };
-});
+}));
 
 // --- Wartość bezwzględna ---
 
@@ -282,8 +284,7 @@ const WB = 'Wartość bezwzględna to odległość liczby od zera na osi, więc 
 const abs = (n) => `|${dz(n)}|`;
 const zeZnakiem = (los, a, b) => los.calkowita(a, b) * los.wybierz([1, -1]);
 
-const bezwzgledna = g('wartosc-bezwzgledna', (los, poziom) => {
-  const typ = los.wybierz([['oblicz', 'odleglosc', 'ujemna'], ['suma', 'para', 'skrajna'], ['wyrazenie', 'ile', 'skrajna']][poziom - 1]);
+const bezwzgledna = g('wartosc-bezwzgledna', zTalii([['oblicz', 'odleglosc', 'ujemna'], ['suma', 'para', 'skrajna'], ['wyrazenie', 'ile', 'skrajna']], (los, poziom, typ) => {
 
   if (typ === 'oblicz' || typ === 'odleglosc') {
     const n = typ === 'oblicz' ? zeZnakiem(los, 1, 30) : -los.calkowita(2, 99);
@@ -378,7 +379,7 @@ const bezwzgledna = g('wartosc-bezwzgledna', (los, poziom) => {
     dystraktory: nieujemne(los, w, [iloczyn - c, -a + Math.abs(b) + c, iloczyn, w + 1, w - 1]),
     omowienie: `Najpierw wartości bezwzględne, potem mnożenie, na końcu odejmowanie: ${-a} · ${Math.abs(b)} − ${-c} = ${w}. Odpowiedź: ${w}.`,
   };
-});
+}));
 
 // --- Proste działania na liczbach całkowitych ---
 
@@ -391,8 +392,7 @@ function paraZUjemna(los, max) {
   }
 }
 
-const dzialania = g('dzialania-calkowite', (los, poziom) => {
-  const typ = los.wybierz([['dodawanie', 'odejmowanie'], ['odejmowanie', 'mnozenie', 'dzielenie', 'brakujaca'], ['kolejnosc', 'brakujaca', 'znak', 'trzy']][poziom - 1]);
+const dzialania = g('dzialania-calkowite', zTalii([['dodawanie', 'odejmowanie'], ['odejmowanie', 'mnozenie', 'dzielenie', 'brakujaca'], ['kolejnosc', 'brakujaca', 'znak', 'trzy']], (los, poziom, typ) => {
   const oblicz = (klucz, tresc, w, bledy, opis) => ({
     klucz: `kl5.dzialania-calkowite:${klucz}`,
     tresc,
@@ -462,12 +462,15 @@ const dzialania = g('dzialania-calkowite', (los, poziom) => {
   }
 
   // Które działanie ma wynik o podanym znaku?
+  const wyniki = new Map();
   const buduj = (ujemny) => {
     for (;;) {
       const [a, b] = paraZUjemna(los, 30);
       const op = los.wybierz(['+', '−', '·']);
       const w = op === '+' ? a + b : op === '−' ? a - b : a * b;
-      if (w !== 0 && (w < 0) === ujemny) return { zapis: `${naw(a)} ${op} ${naw(b)}`, w };
+      const zapis = `${naw(a)} ${op} ${naw(b)}`;
+      wyniki.set(zapis, w);
+      if (w !== 0 && (w < 0) === ujemny) return { zapis, w };
     }
   };
   const ujemny = los.wybierz([true, false]);
@@ -479,8 +482,8 @@ const dzialania = g('dzialania-calkowite', (los, poziom) => {
     tresc: `Które działanie ma wynik ${ujemny ? 'ujemny' : 'dodatni'}: ${wypisz(wszystkie)}?`,
     poprawna: dobre.zapis,
     dystraktory: zle,
-    omowienie: `Sprawdzamy: ${dobre.zapis} = ${dz(dobre.w)}. Pozostałe działania dają wyniki o przeciwnym znaku. Odpowiedź: ${dobre.zapis}.`,
+    omowienie: `Sprawdzamy: ${dobre.zapis} = ${dz(dobre.w)}. Pozostałe wyniki mają przeciwny znak: ${zle.map((x) => `${x} = ${dz(wyniki.get(x))}`).join('; ')}. Odpowiedź: ${dobre.zapis}.`,
   };
-});
+}));
 
 export default [ujemne, osCalkowite, bezwzgledna, dzialania];

@@ -111,12 +111,12 @@ const wspolnyMianownik = zwykle('wspolny-mianownik', (los, poziom) => {
   if (typ === 'para') {
     const para = (p, q) => `${p}/${m} i ${q}/${m}`;
     const dobra = para(x, y);
-    const kandydaci = [para(a[0], b[0]), para(x, b[0]), para(a[0], y), para(a[0] + m - a[1], b[0] + m - b[1]), para(x + 1, y), para(x, y + 1), para(y, x)];
+    const kandydaci = [para(a[0], b[0]), para(x, b[0]), para(a[0], y), para(a[0] + m - a[1], b[0] + m - b[1]), para(x + 1, y), para(x, y + 1)];
     return {
       klucz: `kl5.mianownik:para:${tekst(a)}:${tekst(b)}`,
       tresc: `Sprowadź ułamki ${tekst(a)} i ${tekst(b)} do najmniejszego wspólnego mianownika. Która para jest poprawna?`,
       poprawna: dobra,
-      dystraktory: los.tasuj([...new Set(kandydaci)].filter((p) => p !== dobra)).slice(0, 3),
+      dystraktory: los.tasuj([...new Set(kandydaci)].filter((p) => p !== dobra && p !== para(y, x))).slice(0, 3),
       omowienie: `Najmniejszy wspólny mianownik to ${m}. Licznik mnożymy przez tę samą liczbę co mianownik: ${rozszerz}. Odpowiedź: ${dobra}.`,
     };
   }
@@ -287,7 +287,7 @@ const ulamekLiczby = zwykle('ulamek-liczby', (los, poziom) => {
   if (typ === 'oblicz' || typ === 'tekstowe') {
     return {
       klucz: `kl5.ulamek-liczby:${typ}:${l}/${m}:${n}`,
-      tresc: typ === 'oblicz' ? `Ile to jest ${l}/${m} liczby ${n}?` : `W bibliotece na półce ${formy(n, 'jest', 'są', 'jest')} ${n} ${formy(n, 'książka', 'książki', 'książek')}, z czego ${l}/${m} to powieści. Ile powieści jest na tej półce?`,
+      tresc: typ === 'oblicz' ? `Ile to jest ${l}/${m} liczby ${n}?` : `Na regale w bibliotece ${formy(n, 'jest', 'są', 'jest')} ${n} ${formy(n, 'książka', 'książki', 'książek')}, z czego ${l}/${m} to powieści. Ile powieści jest na tym regale?`,
       poprawna: w,
       // Błędy: tylko dzielenie, część dopełniająca, odejmowanie mianownika.
       dystraktory: trzy(los, w, [n - w, czesc, n - m, w + l, w + czesc, w - 1]),
@@ -318,7 +318,7 @@ const ulamekLiczby = zwykle('ulamek-liczby', (los, poziom) => {
       poprawna: drugie,
       // Błąd: druga część liczona od wszystkich drzew.
       dystraktory: trzy(los, drugie, [Math.round((razem / q) * p), pierwsze, zostalo, zostalo - drugie, drugie + k]),
-      omowienie: `Jabłonie: ${razem} : ${m} = ${razem / m}, razy ${l}, czyli ${pierwsze}. Pozostałych drzew jest ${razem} − ${pierwsze} = ${zostalo}. Grusze: ${zostalo} : ${q} = ${zostalo / q}, razy ${p}, czyli ${drugie}. Odpowiedź: ${drugie}.`,
+      omowienie: `Jabłonie: ${razem} : ${m} = ${razem / m}${l > 1 ? `, razy ${l}, czyli ${pierwsze}` : ''}. Pozostałych drzew jest ${razem} − ${pierwsze} = ${zostalo}. Grusze: ${zostalo} : ${q} = ${zostalo / q}${p > 1 ? `, razy ${p}, czyli ${drugie}` : ''}. Odpowiedź: ${drugie}.`,
     };
   }
   let p;
@@ -345,12 +345,12 @@ const ulamekLiczby = zwykle('ulamek-liczby', (los, poziom) => {
 const PUNKTY = [null, 'pierwszy', 'drugi', 'trzeci', 'czwarty', 'piąty', 'szósty', 'siódmy', 'ósmy', 'dziewiąty', 'dziesiąty', 'jedenasty'];
 
 const osUlamki = dziesietne('os-ulamki', (los, poziom) => {
-  const typ = los.wybierz([['zwykly', 'dziesietny'], ['zwykly', 'dziesietny', 'srodek'], ['zwykly', 'dziesietny', 'srodek']][poziom - 1]);
+  const typ = los.wybierz([['zwykly', 'dziesietny'], ['zwykly', 'dziesietny', 'srodek'], ['ktory', 'koniec', 'odleglosc']][poziom - 1]);
 
   if (typ === 'zwykly') {
     const n = los.calkowita(...[[3, 9], [4, 9], [6, 12]][poziom - 1]);
-    const c = poziom === 1 ? 0 : los.calkowita(1, poziom === 2 ? 4 : 9);
-    const d = poziom === 3 ? 2 : 1;
+    const c = poziom === 1 ? 0 : los.calkowita(1, 4);
+    const d = 1;
     let k;
     do k = los.calkowita(1, Math.min(11, d * n - 1));
     while (k % n === 0);
@@ -372,6 +372,47 @@ const osUlamki = dziesietne('os-ulamki', (los, poziom) => {
   const s = dlugosc.pomnoz(poziom === 3 ? start + 100 : start);
   const koniec = s.dodaj(dlugosc);
   const jedna = dlugosc.podziel(10);
+
+  // Poziom 3: rozumowanie w drugą stronę albo z dwoma punktami.
+  if (typ === 'ktory') {
+    const k = los.calkowita(2, 9);
+    const x = s.dodaj(jedna.pomnoz(k));
+    const inne = [...new Set([10 - k, k + 1, k - 1, k + 2, k - 2])].filter((i) => i > 0 && i < 10 && i !== k);
+    return {
+      klucz: `kl5.os-ulamki:ktory:${s}:${k}`,
+      tresc: `Na osi liczbowej odcinek od ${dz(s)} do ${dz(koniec)} podzielono na 10 równych części. Który z kolei punkt podziału, licząc od ${dz(s)}, oznacza liczbę ${dz(x)}?`,
+      poprawna: PUNKTY[k],
+      dystraktory: los.tasuj(inne).slice(0, 3).map((i) => PUNKTY[i]),
+      omowienie: `Jedna część to ${dz(jedna)}, a ${dz(x)} − ${dz(s)} = ${dz(x.odejmij(s))}. Takich części mieści się w tej różnicy ${k}, więc to ${PUNKTY[k]} punkt. Odpowiedź: ${PUNKTY[k]}.`,
+    };
+  }
+  if (typ === 'koniec') {
+    const a = s.dodaj(jedna.pomnoz(los.calkowita(1, 4)));
+    const polowa = jedna.pomnoz(los.calkowita(2, 9));
+    const m = a.dodaj(polowa);
+    const w = m.dodaj(polowa);
+    return {
+      klucz: `kl5.os-ulamki:koniec:${a}:${m}`,
+      tresc: `Na osi liczbowej punkt S leży dokładnie w połowie odcinka AB. Punkt A oznacza liczbę ${dz(a)}, a punkt S – liczbę ${dz(m)}. Jaką liczbę oznacza punkt B?`,
+      poprawna: dz(w),
+      // Błąd: środek odcinka AS zamiast przedłużenia o tę samą długość.
+      dystraktory: trzyWymierne(los, w, [a.dodaj(m).podziel(2), polowa, w.dodaj(jedna), w.odejmij(jedna), a.dodaj(m)], jedna, dz),
+      omowienie: `Odcinek AS ma długość ${dz(m)} − ${dz(a)} = ${dz(polowa)}. Odcinek SB jest tak samo długi, więc punkt B to ${dz(m)} + ${dz(polowa)} = ${dz(w)}. Odpowiedź: ${dz(w)}.`,
+    };
+  }
+  if (typ === 'odleglosc') {
+    const i = los.calkowita(1, 6);
+    const j = los.calkowita(i + 2, 9);
+    const w = jedna.pomnoz(j - i);
+    return {
+      klucz: `kl5.os-ulamki:odleglosc:${s}:${i}:${j}`,
+      tresc: `Na osi liczbowej odcinek od ${dz(s)} do ${dz(koniec)} podzielono na 10 równych części. Punkt P to ${PUNKTY[i]}, a punkt Q to ${PUNKTY[j]} punkt podziału, licząc od ${dz(s)}. O ile liczba w punkcie Q jest większa od liczby w punkcie P?`,
+      poprawna: dz(w),
+      // Błędy: zła wielkość części albo liczba w jednym z punktów.
+      dystraktory: trzyWymierne(los, w, [w.pomnoz(10), s.dodaj(w), w.dodaj(jedna), jedna.pomnoz(j - i - 1), jedna.pomnoz(i + j)], jedna, dz),
+      omowienie: `Jedna część to ${dz(jedna)}. Od P do Q jest takich części ${j - i}, więc różnica to ${j - i} · ${dz(jedna)} = ${dz(w)}. Odpowiedź: ${dz(w)}.`,
+    };
+  }
 
   if (typ === 'srodek') {
     const i = los.calkowita(1, 4);
@@ -406,8 +447,48 @@ const RZEDY = [
   { miejsca: 2, nazwa: 'części setnych', cyfra: 'części tysięcznych' },
 ];
 
+// Poziom 3: od wyniku zaokrąglenia do liczby wyjściowej.
+function zaokraglanieWstecz(los, typ) {
+  const rzad = RZEDY[los.calkowita(0, 1)];
+  const miejsca = rzad.miejsca + 1;
+  // Wynik zaokrąglenia w jednostkach rzędu; bez 0 i 9 na końcu.
+  let k;
+  do k = los.calkowita(10 ** rzad.miejsca + 1, 60 * 10 ** rzad.miejsca);
+  while (k % 10 === 0 || k % 10 === 9);
+  const wynik = zZerami(u(k, 10 ** rzad.miejsca), rzad.miejsca);
+  const zapis = (v) => zZerami(u(v, 10 ** miejsca), miejsca);
+  if (typ === 'granica') {
+    const ktora = los.wybierz(['najmniejsza', 'największa']);
+    const n = k * 10 + (ktora === 'najmniejsza' ? -5 : 4);
+    const bledne = [k * 10, k * 10 + (ktora === 'najmniejsza' ? 4 : -5), n - 1, n + 1].filter((v) => v !== n);
+    return {
+      klucz: `kl5.zaokraglanie:granica:${ktora}:${k}:${rzad.miejsca}`,
+      tresc: `Jaka jest ${ktora} liczba z ${miejsca === 1 ? 'jedną cyfrą' : 'dwiema cyframi'} po przecinku, która po zaokrągleniu do ${rzad.nazwa} daje ${wynik}?`,
+      poprawna: zapis(n),
+      dystraktory: [zapis(bledne[0]), ...los.tasuj(bledne.slice(1)).slice(0, 2).map(zapis)],
+      omowienie: `Wynik ${wynik} dają liczby od ${zapis(k * 10 - 5)} do ${zapis(k * 10 + 4)}. ${ktora === 'najmniejsza' ? 'Najmniejsza' : 'Największa'} z nich to ${zapis(n)}. Odpowiedź: ${zapis(n)}.`,
+    };
+  }
+  // W liczbie brakuje ostatniej cyfry; zaokrąglenie w górę (5–9) albo w dół (1–4).
+  const wGore = los.liczba() < 0.5;
+  const poczatek = zZerami(u(wGore ? k - 1 : k, 10 ** rzad.miejsca), rzad.miejsca);
+  const wzor = `${poczatek}${rzad.miejsca ? '' : ','}□`;
+  const [gora, dol] = [[5, 6, 7, 8, 9], [1, 2, 3, 4]];
+  const dobra = los.wybierz(wGore ? gora : dol);
+  const zle = los.tasuj(wGore ? dol : gora).slice(0, 3);
+  const cyfry = [dobra, ...zle];
+  return {
+    klucz: `kl5.zaokraglanie:cyfra:${wzor}:${wynik}:${[...cyfry].sort()}`,
+    tresc: `Którą cyfrę można wstawić w miejsce □ w liczbie ${wzor}, aby po zaokrągleniu do ${rzad.nazwa} otrzymać ${wynik}: ${los.tasuj(cyfry).join('; ')}?`,
+    poprawna: String(dobra),
+    dystraktory: zle.map(String),
+    omowienie: `Trzeba zaokrąglić ${wGore ? 'w górę, więc potrzebna jest cyfra 5 lub większa' : 'w dół, więc potrzebna jest cyfra mniejsza niż 5'}. Po wstawieniu powstaje ${wzor.replace('□', dobra)}. Odpowiedź: ${dobra}.`,
+  };
+}
+
 const zaokraglanieDziesietnych = dziesietne('zaokraglanie-dziesietnych', (los, poziom) => {
-  const typ = los.wybierz([['zaokraglij', 'praktyczne'], ['zaokraglij', 'praktyczne', 'ktora'], ['zaokraglij', 'praktyczne', 'ktora']][poziom - 1]);
+  const typ = los.wybierz([['zaokraglij', 'praktyczne'], ['zaokraglij', 'praktyczne', 'ktora'], ['praktyczne', 'granica', 'cyfra']][poziom - 1]);
+  if (typ === 'granica' || typ === 'cyfra') return zaokraglanieWstecz(los, typ);
   const rzad = typ === 'praktyczne' ? RZEDY[[0, 1, 2][poziom - 1]] : RZEDY[los.calkowita(...[[0, 1], [1, 2], [0, 2]][poziom - 1])];
   const skala = 10 ** (rzad.miejsca + 1);
   // Liczby mają jedną lub (poza najniższym rzędem) dwie cyfry więcej niż wynik.
@@ -415,9 +496,11 @@ const zaokraglanieDziesietnych = dziesietne('zaokraglanie-dziesietnych', (los, p
   const pelna = 10 ** (rzad.miejsca + dodatkowe);
   const jednostkaWyniku = u(1, 10 ** rzad.miejsca);
   const zaokr = (n) => Math.floor((n * 10 ** rzad.miejsca * 2 + pelna) / (2 * pelna));
+  // W zadaniach praktycznych: cena do 40 zł, deska do 6 m, paczka do 20 kg.
+  const max = typ === 'praktyczne' ? [40, 6, 20][rzad.miejsca] : poziom === 1 ? 20 : 60;
   const losuj = () => {
     let n;
-    do n = los.calkowita(pelna, pelna * (poziom === 1 ? 20 : 60));
+    do n = los.calkowita(pelna, pelna * max);
     while (n % 10 === 0);
     return n;
   };
@@ -451,16 +534,16 @@ const zaokraglanieDziesietnych = dziesietne('zaokraglanie-dziesietnych', (los, p
   const kandydaci = [obciety === k ? obciety + 1 : obciety, k + 1, k - 1, k + 2].map((v) => u(v, 10 ** rzad.miejsca));
   if (rzad.miejsca > 0) kandydaci.push(u(Math.round(n / (pelna / 10 ** (rzad.miejsca - 1))), 10 ** (rzad.miejsca - 1)));
   const sytuacja = [
-    { przed: 'Bilet do muzeum kosztuje', po: 'zł', cel: 'pełnych złotych' },
-    { przed: 'Deska ma długość', po: 'm', cel: 'części dziesiątych metra' },
-    { przed: 'Paczka waży', po: 'kg', cel: 'części setnych kilograma' },
+    { przed: 'Bilet do muzeum kosztuje', po: 'zł', co: 'tę cenę', cel: 'pełnych złotych' },
+    { przed: 'Deska ma długość', po: 'm', co: 'tę długość', cel: 'części dziesiątych metra' },
+    { przed: 'Paczka waży', po: 'kg', co: 'tę masę', cel: 'części setnych kilograma' },
   ][rzad.miejsca];
   const jednostka = typ === 'praktyczne' ? ` ${sytuacja.po}` : '';
   const odp = (q) => `${format(q)}${jednostka}`;
   return {
     klucz: `kl5.zaokraglanie:${typ}:${n}/${pelna}:${rzad.miejsca}`,
     tresc: typ === 'praktyczne'
-      ? `${sytuacja.przed} ${rzad.miejsca ? dz(x) : zZerami(x, 2)} ${sytuacja.po}. Zaokrąglij tę wielkość do ${sytuacja.cel}.`
+      ? `${sytuacja.przed} ${rzad.miejsca ? dz(x) : zZerami(x, 2)} ${sytuacja.po}. Zaokrąglij ${sytuacja.co} do ${sytuacja.cel}.`
       : `Zaokrąglij liczbę ${dz(x)} do ${rzad.nazwa}.`,
     poprawna: odp(w),
     dystraktory: trzyWymierne(los, w, kandydaci, jednostkaWyniku, odp),
@@ -469,6 +552,8 @@ const zaokraglanieDziesietnych = dziesietne('zaokraglanie-dziesietnych', (los, p
 });
 
 // --- Mnożenie i dzielenie ułamków dziesiętnych ---
+
+const NAZWY_CZESCI = [['dziesiąta', 'dziesiąte', 'dziesiątych'], ['setna', 'setne', 'setnych'], ['tysięczna', 'tysięczne', 'tysięcznych']];
 
 const mnozenieDziesietnych = dziesietne('mnozenie-dziesietnych', (los, poziom) => {
   const typ = los.wybierz([['rzedy', 'razy', 'przez'], ['rzedy', 'razy', 'przez'], ['razy', 'przez', 'zakupy', 'porcje']][poziom - 1]);
@@ -530,14 +615,20 @@ const mnozenieDziesietnych = dziesietne('mnozenie-dziesietnych', (los, poziom) =
     w = a.pomnoz(b);
     const [ma, mb] = [miejscaPo(a), miejscaPo(b)];
     const bez = (q, m) => lb(Number(q.pomnoz(10 ** m).licznik));
-    opis = `Mnożymy bez przecinków: ${bez(a, ma)} · ${bez(b, mb)} = ${bez(w, ma + mb)}. W czynnikach jest łącznie tyle cyfr po przecinku: ${ma + mb}.`;
+    opis = `Mnożymy bez przecinków: ${bez(a, ma)} · ${bez(b, mb)} = ${bez(w, ma + mb)}. W czynnikach jest łącznie tyle cyfr po przecinku: ${ma + mb}, więc tyle samo ma ich iloczyn.`;
   } else {
     znak = ':';
     b = poziom === 1 ? u(los.calkowita(2, 9)) : poziom === 2 ? u(los.calkowita(3, 25)) : losuj(los.calkowita(1, 2), 3);
     w = losuj(poziom === 2 ? 2 : 1, poziom === 3 ? 30 : 10);
     a = w.pomnoz(b);
     const s = 10 ** miejscaPo(b);
-    opis = `${s > 1 ? `Obie liczby mnożymy przez ${s}: ${dz(a.pomnoz(s))} : ${dz(b.pomnoz(s))}. ` : ''}Wynik dzielenia sprawdzamy mnożeniem: ${dz(w)} · ${dz(b)} = ${dz(a)}.`;
+    // Dzielimy w częściach tak drobnych, jak w wyniku, czyli na liczbach naturalnych.
+    const [A, B] = [a.pomnoz(s), b.pomnoz(s)];
+    const miejsca = miejscaPo(w);
+    const czesci = Number(A.pomnoz(10 ** miejsca).licznik);
+    const iloraz = Number(w.pomnoz(10 ** miejsca).licznik);
+    const nazwa = (n) => formy(n, ...NAZWY_CZESCI[miejsca - 1]);
+    opis = `${s > 1 ? `Obie liczby mnożymy przez ${s}, aby dzielnik był naturalny: ${dz(A)} : ${dz(B)}. ` : ''}${dz(A)} to ${lb(czesci)} ${nazwa(czesci)}. Dzielimy: ${lb(czesci)} : ${dz(B)} = ${lb(iloraz)}. To ${lb(iloraz)} ${nazwa(iloraz)}, czyli ${dz(w)}. Sprawdzenie: ${dz(w)} · ${dz(b)} = ${dz(a)}.`;
   }
   return {
     klucz: `kl5.mnozenie-dziesietnych:${znak}:${znak === '·' ? [String(a), String(b)].sort() : [a, b]}`,

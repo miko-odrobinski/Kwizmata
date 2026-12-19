@@ -1548,7 +1548,8 @@
         },
         "M.IV-VI.XI.4": {
           "opis": "jednostki pola",
-          "pokrycie": "pełne"
+          "pokrycie": "częściowe",
+          "pomija": "stosowanie jednostek pola bez zamiany w obliczeniach (zadania ćwiczą głównie zamiany jednostek, czyli rozszerzenie poza to wymaganie)"
         },
         "M.IV-VI.XI.6": {
           "opis": "objętość i pole powierzchni prostopadłościanu",

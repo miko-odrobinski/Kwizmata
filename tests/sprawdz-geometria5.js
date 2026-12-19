@@ -49,7 +49,7 @@ const figury = {
   trojkaty: (t) => {
     const n = liczby(t);
     if (t.startsWith('Trójkąt ma kąty')) return tekst(wgKatow(n));
-    if (t.startsWith('Dwa kąty trójkąta')) return tekst(wgKatow([n[0], n[1], 180 - n[0] - n[1]]));
+    if (t.startsWith('Dwa kąty trójkąta')) return tekst(n[0] + n[1] >= 180 ? 'taki trójkąt nie istnieje' : wgKatow([n[0], n[1], 180 - n[0] - n[1]]));
     if (t.startsWith('Dane są odcinki')) {
       const rozne = new Set(n).size;
       return tekst(!istnieje(n) ? 'taki trójkąt nie istnieje'
@@ -128,8 +128,17 @@ const skrajna = (t, tab, max) => {
   return (o) => miara(o, tab) === w;
 };
 
+// Długości w różnych jednostkach: wynik w jednostce wskazanej w pytaniu.
+const MM = { mm: 1, cm: 10, dm: 100, m: 1000 };
+const wJednostkach = (t, pole) => {
+  const cel = / w (mm|cm|dm|m)²\?/.exec(t)[1];
+  const dl = [...bezSpacji(t).matchAll(/(\d+) (mm|cm|dm|m)(?![\p{L}²])/gu)].map((m) => (m[1] * MM[m[2]]) / MM[cel]);
+  return rowna(pole(dl), `${cel}²`);
+};
+
 const pola = {
   'pole-rownolegloboku': (t) => {
+    if (/ w (mm|cm|dm|m)²\?/.test(t)) return wJednostkach(t, ([a, h]) => a * h);
     const n = liczby(t);
     const j = jednostkaDl(t);
     const pole = (w) => rowna(w, `${j}²`);
@@ -170,6 +179,7 @@ const pola = {
     return pole((n[0] * n[1]) / 2);
   },
   'pole-trapezu': (t) => {
+    if (/ w (mm|cm|dm|m)²\?/.test(t)) return wJednostkach(t, ([a, b, h]) => ((a + b) * h) / 2);
     const n = liczby(t);
     const j = jednostkaDl(t);
     const pole = (a, b, h) => rowna(((a + b) * h) / 2, `${j}²`);
@@ -189,7 +199,7 @@ const pola = {
   'jednostki-pola': (t) => {
     const s = bezSpacji(t);
     let m;
-    if ((m = new RegExp(`ile to ${JP}, jeśli pole jest równe (\\d+) ${JP}\\?`).exec(s))) return rowna((m[2] * P[m[3]]) / P[m[1]], m[1]);
+    if ((m = new RegExp(`^Ile ${JP} to (\\d+) ${JP}\\?`).exec(s))) return rowna((m[2] * P[m[3]]) / P[m[1]], m[1]);
     if (t.startsWith('Które z pól')) return skrajna(t, P, t.includes('największe'));
     if ((m = new RegExp(`^Ile ${JP} ma łącznie pole równe (\\d+) ${JP} (\\d+) ${JP}\\?`).exec(s))) {
       return rowna((m[2] * P[m[3]] + m[4] * P[m[5]]) / P[m[1]], m[1]);

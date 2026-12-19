@@ -18,12 +18,16 @@ const wynik = (los, klucz, tresc, w, jednostka, bledy, opis) => {
 
 const jednostkaDl = (los, poziom) => los.wybierz(poziom === 1 ? ['cm'] : ['cm', 'dm', 'm', 'mm']);
 
+// Pary jednostek długości do zadań wymagających zamiany (1 : 10).
+const PARY_DL = [['dm', 'cm'], ['m', 'dm'], ['cm', 'mm']];
+const zamiana = (dlugosci, duza, mala) => dlugosci.map((x) => `${x} ${duza} = ${10 * x} ${mala}`).join(' i ');
+
 // --- Równoległobok i romb ---
 
 const rownoleglobok = g('pole-rownolegloboku', (los, poziom) => {
   const typ = los.wybierz([
     ['rownoleglobok', 'romb-bok'],
-    ['przekatne', 'wysokosc'],
+    ['przekatne', 'wysokosc', 'rozne-jednostki'],
     ['przekatna', 'dwie-wysokosci', 'obwod-rombu'],
   ][poziom - 1]);
   const j = jednostkaDl(los, poziom);
@@ -32,6 +36,14 @@ const rownoleglobok = g('pole-rownolegloboku', (los, poziom) => {
   const a = los.calkowita(4, max);
   const h = los.calkowita(2, a - 1);
 
+  if (typ === 'rozne-jednostki') {
+    const [duza, mala] = los.wybierz(PARY_DL);
+    const x = los.calkowita(2, 9);
+    const y = los.calkowita(2, 10 * x - 1);
+    const w = 10 * x * y;
+    return wynik(los, `kl5.pole-rownolegloboku:${typ}:${x}:${y}:${duza}`, `Równoległobok ma podstawę długości ${x} ${duza} i wysokość ${y} ${mala} opuszczoną na tę podstawę. Jakie jest jego pole w ${mala}²?`,
+      w, `${mala}²`, [x * y, 100 * x * y, w / 2, 2 * (10 * x + y)], `Najpierw jedna jednostka długości: ${zamiana([x], duza, mala)}. Pole: ${10 * x} · ${y} = ${lb(w)}.`);
+  }
   if (typ === 'rownoleglobok') {
     return wynik(los, klucz(`${a}:${h}`), `Równoległobok ma podstawę długości ${a} ${j} i wysokość ${h} ${j} opuszczoną na tę podstawę. Jakie jest jego pole?`,
       a * h, `${j}²`, [(a * h) / 2, 2 * (a + h), a + h, a * h + a], `Pole równoległoboku to podstawa razy wysokość: ${a} · ${h} = ${a * h}.`);
@@ -143,7 +155,7 @@ const trapez = g('pole-trapezu', (los, poziom) => {
   const typ = los.wybierz([
     ['dwie-podstawy', 'prostokatny'],
     ['o-dluzsza', 'razy-dluzsza'],
-    ['wysokosc', 'podstawa', 'z-obwodu'],
+    ['wysokosc', 'podstawa', 'z-obwodu', 'rozne-jednostki'],
   ][poziom - 1]);
   const j = jednostkaDl(los, poziom);
   const klucz = (dane) => `kl5.pole-trapezu:${typ}:${dane}:${j}`;
@@ -156,6 +168,15 @@ const trapez = g('pole-trapezu', (los, poziom) => {
   const liczenie = `(${a} + ${b}) · ${h} : 2 = ${p}`;
   const pole = (dane, tresc, opis) => wynik(los, klucz(dane), tresc, p, `${j}²`, [(a + b) * h, a * h, b * h, a + b + h], opis);
 
+  if (typ === 'rozne-jednostki') {
+    const [duza, mala] = los.wybierz(PARY_DL);
+    const x = los.calkowita(2, 8);
+    const y = x + los.calkowita(1, 5);
+    const z = los.calkowita(3, 30);
+    const w = 5 * (x + y) * z;
+    return wynik(los, `kl5.pole-trapezu:${typ}:${x}:${y}:${z}:${duza}`, `Trapez ma podstawy długości ${x} ${duza} i ${y} ${duza} oraz wysokość ${z} ${mala}. Jakie jest jego pole w ${mala}²?`,
+      w, `${mala}²`, [((x + y) * z) / 2, 2 * w, 10 * w, x + y + z, (x + y) * z], `Najpierw jedna jednostka długości: ${zamiana([x, y], duza, mala)}. Pole: (${10 * x} + ${10 * y}) · ${z} : 2 = ${lb(w)}.`);
+  }
   if (typ === 'dwie-podstawy') {
     return pole(`${a}:${b}:${h}`, `Trapez ma podstawy długości ${a} ${j} i ${b} ${j} oraz wysokość ${h} ${j}. Jakie jest jego pole?`,
       `Pole trapezu to połowa iloczynu sumy podstaw i wysokości. Liczymy: ${liczenie}.`);
@@ -217,7 +238,7 @@ const jednostkiPola = g('jednostki-pola', (los, poziom) => {
     const wMale = typ === 'na-mniejsze';
     const [dane, z, na] = wMale ? [n, duza, mala] : [n * k, mala, duza];
     const w = wMale ? n * k : n;
-    return wynik(los, klucz(`${dane}:${z}:${na}`), `Zamień jednostki: ile to ${na}, jeśli pole jest równe ${lb(dane)} ${z}?`,
+    return wynik(los, klucz(`${dane}:${z}:${na}`), `Ile ${na} to ${lb(dane)} ${z}?`,
       w, na,
       // Błąd: przelicznik długości (10) zamiast przelicznika pola (100).
       wMale ? [n * 10 ** kroki, w * 10, w / 10, w * 100] : [n * (k / 10 ** kroki), w * 10, w * 100, w * 1000],
@@ -244,7 +265,7 @@ const jednostkiPola = g('jednostki-pola', (los, poziom) => {
       tresc: `Które z pól jest ${najwieksze ? 'największe' : 'najmniejsze'}: ${pola.map((x) => x.tekst).join('; ')}?`,
       poprawna: dobra,
       dystraktory: posortowane.slice(1).map((x) => x.tekst),
-      omowienie: `Przed porównaniem wyrażamy pola w tej samej jednostce: 1 ${trzyJ[1]} = 100 ${trzyJ[0]}, 1 ${trzyJ[2]} = 100 ${trzyJ[1]}. ${najwieksze ? 'Największe' : 'Najmniejsze'} jest ${dobra}. Odpowiedź: ${dobra}.`,
+      omowienie: `Przed porównaniem wyrażamy pola w tej samej jednostce: 1 ${trzyJ[1]} = 100 ${trzyJ[0]}, 1 ${trzyJ[2]} = 100 ${trzyJ[1]}. W ${trzyJ[0]}: ${pola.map((x) => (x.tekst.endsWith(` ${trzyJ[0]}`) ? x.tekst : `${x.tekst} = ${lb(x.mm2 / w_mm2(trzyJ[0]))} ${trzyJ[0]}`)).join('; ')}. ${najwieksze ? 'Największe' : 'Najmniejsze'} jest ${dobra}. Odpowiedź: ${dobra}.`,
     };
   }
 
@@ -269,17 +290,13 @@ const jednostkiPola = g('jednostki-pola', (los, poziom) => {
       w, mala, [n, n * 100, Math.floor(n / 10) * 100 + (n % 10), n * 1000], `1 ${duza} = 100 ${mala}, więc ${zapis} · 100 = ${lb(w)}.`);
   }
 
-  // Działka w metrach, wynik w arach albo hektarach.
+  // Działka (wynik w arach) albo park (w hektarach); wymiary w metrach.
   const [jedn, m2] = los.wybierz([['a', 100], ['ha', 10000]]);
-  let x;
-  let y;
-  do {
-    x = los.calkowita(1, 12) * (jedn === 'a' ? 10 : 100);
-    y = los.calkowita(2, jedn === 'a' ? 90 : 9) * (jedn === 'a' ? 1 : 100);
-  } while ((x * y) % m2 !== 0);
+  const x = los.calkowita(2, 6) * (jedn === 'a' ? 10 : 100);
+  const y = los.calkowita(2, jedn === 'a' ? 9 : 6) * (jedn === 'a' ? 10 : 100);
   const s = x * y;
   const w = s / m2;
-  return wynik(los, klucz(`${rosnaco([x, y])}:${jedn}`), `Prostokątna działka ma wymiary ${lb(x)} m × ${lb(y)} m. Jakie jest jej pole w ${jedn === 'a' ? 'arach' : 'hektarach'}?`,
+  return wynik(los, klucz(`${rosnaco([x, y])}:${jedn}`), `${jedn === 'a' ? 'Prostokątna działka' : 'Prostokątny park'} ma wymiary ${lb(x)} m × ${lb(y)} m. Jakie jest ${jedn === 'a' ? 'jej pole w arach' : 'jego pole w hektarach'}?`,
     w, jedn, [s, w * 10, w * 100, ...rozne(2, () => w + los.calkowita(1, 9))],
     `Pole w metrach kwadratowych: ${lb(x)} · ${lb(y)} = ${lb(s)}. 1 ${jedn} = ${lb(m2)} m² (${DLUGOSCI[jedn]}). ${lb(s)} : ${lb(m2)} = ${lb(w)}.`);
 });

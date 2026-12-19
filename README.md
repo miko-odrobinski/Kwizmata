@@ -1,11 +1,12 @@
 # Quizwanie
 
-Quiz matematyczny dla uczniów klasy IV szkoły podstawowej, do ćwiczeń na telefonie i komputerze. Strona statyczna: bez serwera aplikacji, kont i zbierania danych.
+Quiz matematyczny dla uczniów klas IV i V szkoły podstawowej, do ćwiczeń na telefonie i komputerze. Strona statyczna: bez serwera aplikacji, kont i zbierania danych.
 
 ## Funkcjonalności
 
 - Quiz ABCD z pytaniami generowanymi w przeglądarce, z omówieniem każdej odpowiedzi.
-- Działy: liczby naturalne, ułamki zwykłe i dziesiętne, miary, figury i bryły, dane.
+- Wybór klasy. IV (podstawa 2026): liczby naturalne, ułamki zwykłe i dziesiętne, miary, figury i bryły, dane.
+- V (podstawa 2017): liczby naturalne, podzielność, ułamki zwykłe, ułamki dziesiętne, figury płaskie, pola figur, liczby całkowite, bryły i objętość, dane i zadania praktyczne.
 - 20, 25 lub 30 pytań na trzech poziomach trudności.
 - Limit czasu: 2 minuty na pytanie; po jego upływie quiz kończy się sam.
 - Wynik w punktach i procentach oraz ocena: 100% – 6, od 95% – 5, od 85% – 4, od 70% – 3, od 50% – 2, poniżej – 1.
@@ -36,8 +37,8 @@ Plik `index.html` w katalogu głównym przekierowuje do `public/`.
 
 ## Ograniczenia obecnej wersji
 
-- Quiz obejmuje tylko klasę IV; klasy V–VIII są niedostępne.
-- Niektóre zagadnienia nie występują na poziomie trudnym.
+- Quiz obejmuje klasy IV i V; klasy VI–VIII są niedostępne. W klasie V nie ma jeszcze siatek brył.
+- Dostępność zagadnień zależy od poziomu: cztery (zapis dziesiętny, porównywanie ułamków dziesiętnych, wyrażenia dwumianowane, prostopadłościan) w klasie IV nie występują na poziomie trudnym, a w klasie V występują tylko na nim.
 - Encyklopedia wykracza poza materiał klasy IV.
 - Wyniki nie są zapisywane i znikają po zamknięciu lub odświeżeniu strony.
 - Brak trybu offline.

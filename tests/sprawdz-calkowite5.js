@@ -32,7 +32,11 @@ export const SPRAWDZ_CALKOWITE = {
     if (t.startsWith('W południe termometr')) return rowna(n[0] - n[1], '°C');
     if (t.startsWith('Rano termometr')) return rowna(t.includes('wzrosła') ? n[0] + n[1] : n[0] - n[1], '°C');
     if (t.startsWith('Nurek jest na wysokości')) return rowna(n[1] - n[0], 'm');
-    if (t.startsWith('W nocy')) return rowna(n[1] - n[0], '°C');
+    if (t.startsWith('W nocy')) {
+      const w = n[1] - n[0];
+      const [d, j] = [w % 10, w % 100];
+      return rowna(w, w === 1 ? 'stopień' : d >= 2 && d <= 4 && (j < 12 || j > 14) ? 'stopnie' : 'stopni');
+    }
     if (t.startsWith('Po wzroście')) return rowna(n[1] - n[0], '°C');
     if (t.startsWith('Po spadku')) return rowna(n[1] + n[0], '°C');
     if (t.startsWith('O północy')) return rowna(n[0] - n[1] + n[2], '°C');
@@ -120,13 +124,17 @@ export const SPRAWDZ_CALKOWITE = {
     const pozycja = (i) => (o) => o === nazwy[i];
 
     if (pyt.startsWith('Które zdanie')) {
-      const idx = (nazwa) => nazwy.indexOf(nazwa);
+      // Rzędy wymienione w zdaniu (klasa albo dzień), w kolejności wystąpienia.
+      const rzedyZdania = (o) => wzorce.flatMap((w, i) => {
+        const m = new RegExp(w, 'i').exec(o);
+        return m ? [{ i, gdzie: m.index }] : [];
+      }).sort((a, b) => a.gdzie - b.gdzie).map((x) => x.i);
       return (o) => {
-        let m;
-        if ((m = /^Pozycja „(.+)” ma o (\d+) więcej niż „(.+)”$/.exec(o))) return v[idx(m[1])] - v[idx(m[3])] === Number(m[2]);
-        if ((m = /razem (\d+)$/.exec(o))) return suma(v) === Number(m[1]);
-        m = /^(Najwięcej|Najmniej) ma pozycja „(.+)”$/.exec(o);
-        return v[idx(m[2])] === (m[1] === 'Najwięcej' ? Math.max(...v) : Math.min(...v));
+        const [i, j] = rzedyZdania(o);
+        const ile = Number(liczby(o.replace(/\d[a-e]\b/g, ''))[0]);
+        if (o.includes('więcej niż')) return v[i] - v[j] === ile;
+        if (o.includes('razem')) return suma(v) === ile;
+        return v[i] === (/^Najwięcej/.test(o) ? Math.max(...v) : Math.min(...v));
       };
     }
     if (pyt.startsWith('Razem było')) return jest((n[0] - suma(v.filter((x) => x !== null))) / skala);

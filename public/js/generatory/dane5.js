@@ -12,6 +12,28 @@ const SKROTY = ['pon.', 'wt.', 'śr.', 'czw.', 'pt.'];
 // Zamiana dotyczy tylko tekstu dla ucznia, klucze zostają bez zmian.
 const klasaV = (x) => (typeof x === 'string' ? x.replace(/\b4(?=[a-e]\b)/g, '5') : x);
 
+const W_DNIU = ['w poniedziałek', 'we wtorek', 'w środę', 'w czwartek', 'w piątek'];
+const wielka = (t) => t[0].toUpperCase() + t.slice(1);
+
+// Zdania o diagramie w języku jego kontekstu; "i", "j" to numery rzędów.
+function zdania(k) {
+  // Zwykła spacja: odpowiedź w zadaniu i w omówieniu ma być tym samym tekstem.
+  const ile = (n) => k.ile(n).replace('\u00a0', ' ');
+  if (k.nazwa(0).startsWith('klasa ')) {
+    return {
+      roznica: (i, j, d) => `Klasa ${k.nazwy[i]} zebrała o ${ile(d)} więcej niż klasa ${k.nazwy[j]}`,
+      razem: (n) => `Wszystkie klasy zebrały razem ${ile(n)}`,
+      skrajna: (rodzaj, i) => `${wielka(rodzaj)} makulatury zebrała klasa ${k.nazwy[i]}`,
+    };
+  }
+  const czas = k.rzecz === 'książek' ? 'wypożyczono' : 'sprzedano';
+  return {
+    roznica: (i, j, d) => `${wielka(W_DNIU[i])} ${czas} o ${ile(d)} więcej niż ${W_DNIU[j]}`,
+    razem: (n) => `Od poniedziałku do piątku ${czas} razem ${ile(n)}`,
+    skrajna: (rodzaj, i) => `${wielka(rodzaj)} ${k.rzecz} ${czas} ${W_DNIU[i]}`,
+  };
+}
+
 const DODATKOWE = {
   // Ile symboli powinien mieć ukryty rząd, jeśli znana jest suma?
   brakujacy({ k, liczby, idx, skala }) {
@@ -36,13 +58,19 @@ const DODATKOWE = {
     const razem = suma(liczby);
     const max = liczby.indexOf(Math.max(...liczby));
     const min = liczby.indexOf(Math.min(...liczby));
-    const [a, b] = [i, j].map((x) => k.nazwy[x]);
+    const zd = zdania(k);
     // Każda para: zdanie prawdziwe i jego fałszywy odpowiednik.
     const pary = [
-      [`Pozycja „${a}” ma o ${d} więcej niż „${b}”`, `Pozycja „${b}” ma o ${d} więcej niż „${a}”`],
-      [`Wszystkie rzędy to razem ${razem}`, `Wszystkie rzędy to razem ${razem + liczby[min]}`],
-      [`Najwięcej ma pozycja „${k.nazwy[max]}”`, `Najwięcej ma pozycja „${k.nazwy[min]}”`],
-      [`Najmniej ma pozycja „${k.nazwy[min]}”`, `Najmniej ma pozycja „${k.nazwy[max]}”`],
+      [zd.roznica(i, j, d), zd.roznica(j, i, d)],
+      [zd.razem(razem), zd.razem(razem + liczby[min])],
+      [zd.skrajna('najwięcej', max), zd.skrajna('najwięcej', min)],
+      [zd.skrajna('najmniej', min), zd.skrajna('najmniej', max)],
+    ];
+    const powody = [
+      `${liczby[i]} − ${liczby[j]} = ${d}`,
+      dodawanie(liczby),
+      `największa z liczb to ${liczby[max]}`,
+      `najmniejsza z liczb to ${liczby[min]}`,
     ];
     const nr = (razem / skala) % pary.length;
     const [dobre, ...reszta] = [...pary.slice(nr), ...pary.slice(0, nr)];
@@ -52,7 +80,7 @@ const DODATKOWE = {
       tekst: dobre[0],
       zle,
       klucz: [dobre[0], ...zle].sort().join('|'),
-      opis: `Po odczytaniu: ${lista(liczby.map((x, n) => `${k.nazwy[n]} – ${x}`))}. Tylko jedno zdanie zgadza się z tymi liczbami.`,
+      opis: `Po odczytaniu: ${lista(liczby.map((x, n) => `${k.nazwy[n]} – ${x}`))}. Sprawdzamy prawdziwe zdanie: ${powody[nr]}. Pozostałe zdania nie zgadzają się z tymi liczbami.`,
     };
   },
 };

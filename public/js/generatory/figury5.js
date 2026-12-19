@@ -1,11 +1,14 @@
 // Klasa V – kąty, trójkąty i czworokąty (opisy słowne, bez rysunków i konstrukcji).
 
-import { generator, lb, trzy, trzyZPuli, zJednostka, rosnaco, rozne } from './pomoc.js';
+import { generator, lb, trzy, trzyZPuli, zJednostka, rosnaco, rozne, formy } from './pomoc.js';
 
 const g = (nazwa, generuj) => generator(`kl5.figury.${nazwa}`, 'figury', `kl5.${nazwa}`, generuj);
 
 const stopnie = (x) => ({ tekst: `${x}°`, wartosc: x });
 const cm = (x) => zJednostka(x, 'cm');
+// Wniosek z największego kąta trójkąta.
+const porownanie = (k) => (k === 90 ? 'To kąt prosty.' : k > 90 ? 'To więcej niż 90°, więc jest rozwarty.' : 'To mniej niż 90°, więc wszystkie kąty są ostre.');
+const stopni = (n) => `${n} ${formy(n, 'stopień', 'stopnie', 'stopni')}`;
 
 // Zadanie, którego wynikiem jest miara kąta albo długość.
 const liczbowe = (los, klucz, tresc, w, bledne, opis, format = stopnie, max = 359) => ({
@@ -61,7 +64,7 @@ const katyPrzylegle = g('katy-przylegle', (los, poziom) => {
     const w = typ === 'o-wiecej' ? wiekszy : 180 - wiekszy;
     return liczbowe(los, klucz(d), `Dwa kąty są przyległe. Jeden z nich jest o ${d}° większy od drugiego. Jaką miarę ma ${typ === 'o-wiecej' ? 'większy' : 'mniejszy'} kąt?`,
       w, [180 - w, 180 - d, 90, d / 2, 90 + d],
-      `Po odjęciu różnicy od 180 zostaje suma dwóch kątów równych mniejszemu: 180 − ${d} = ${180 - d}. Mniejszy kąt to ${180 - d} : 2 = ${180 - wiekszy} stopni, a większy to ${180 - wiekszy} + ${d} = ${wiekszy} stopni.`);
+      `Po odjęciu różnicy od 180 zostaje suma dwóch kątów równych mniejszemu: 180 − ${d} = ${180 - d}. Mniejszy kąt to ${180 - d} : 2 = ${180 - wiekszy}, czyli ma ${stopni(180 - wiekszy)}. Większy to ${180 - wiekszy} + ${d} = ${wiekszy}, czyli ${stopni(wiekszy)}.`);
   }
   if (typ === 'razy') {
     const k = los.wybierz([2, 3, 4, 5, 8, 9, 11, 14, 17]);
@@ -70,7 +73,7 @@ const katyPrzylegle = g('katy-przylegle', (los, poziom) => {
     const w = ktory === 'mniejszy' ? x : k * x;
     return liczbowe(los, klucz(`${k}:${ktory}`), `Dwa kąty są przyległe. Jeden z nich jest ${k} razy większy od drugiego. Jaką miarę ma ${ktory} z tych kątów?`,
       w, [180 - w, Math.round(180 / k), 90, x * 2],
-      `Mniejszy kąt to jedna część, a większy ma ich ${k}. Razem części: ${k + 1}. Jedna część to 180 : ${k + 1} = ${x} stopni, a większy kąt to ${k} · ${x} = ${k * x} stopni.`);
+      `Mniejszy kąt to jedna część, a większy ma ich ${k}. Razem części: ${k + 1}. Jedna część to 180 : ${k + 1} = ${x}, czyli ${stopni(x)}. Większy kąt to ${k} · ${x} = ${k * x}, czyli ${stopni(k * x)}.`);
   }
   const czwarty = los.calkowita(4, 34) * 5;
   const x = czwarty === 90 ? 80 : czwarty;
@@ -122,15 +125,30 @@ const trojkaty = g('trojkaty', (los, poziom) => {
   const klucz = (dane) => `kl5.trojkaty:${typ}:${dane}`;
 
   if (typ === 'wg-katow' || typ === 'dwa-katy') {
-    const rodzaj = los.wybierz(RODZAJE_KATOWE.slice(0, 3));
-    const t = los.tasuj(katy(los, rodzaj));
+    const rodzaj = los.wybierz(RODZAJE_KATOWE);
+    const istnieje = rodzaj !== 'taki trójkąt nie istnieje';
     if (typ === 'wg-katow') {
+      const t = los.tasuj(katy(los, istnieje ? rodzaj : los.wybierz(RODZAJE_KATOWE.slice(0, 3))));
+      // Trójkąt nieistniejący: jeden kąt zmieniony tak, że suma nie jest równa 180°.
+      if (!istnieje) t[0] += los.calkowita(1, 6) * 5;
+      const suma = t[0] + t[1] + t[2];
       return zRodzajow(klucz(rosnaco(t)), `Trójkąt ma kąty ${t.map((x) => `${x}°`).join(', ')}. Jaki to trójkąt ze względu na kąty?`,
-        rodzaj, RODZAJE_KATOWE, `Największy kąt ma ${Math.max(...t)}°. O rodzaju trójkąta decyduje, czy jest on mniejszy, równy czy większy od 90°.`);
+        rodzaj, RODZAJE_KATOWE, istnieje
+          ? `Największy kąt ma ${Math.max(...t)}°. ${porownanie(Math.max(...t))}`
+          : `Suma kątów trójkąta to 180°, a tutaj ${t.join(' + ')} = ${suma}.`);
     }
-    const [a, b, c] = t;
+    let a;
+    let b;
+    let c;
+    if (istnieje) [a, b, c] = los.tasuj(katy(los, rodzaj));
+    else {
+      a = los.calkowita(60, 150);
+      b = 180 - a + los.calkowita(0, 25);
+    }
     return zRodzajow(klucz(rosnaco([a, b])), `Dwa kąty trójkąta mają miary ${a}° i ${b}°. Jaki to trójkąt ze względu na kąty?`,
-      rodzaj, RODZAJE_KATOWE, `Trzeci kąt ma 180° − ${a}° − ${b}° = ${c}°. Największy kąt trójkąta ma ${Math.max(...t)}°.`);
+      rodzaj, RODZAJE_KATOWE, istnieje
+        ? `Trzeci kąt ma 180° − ${a}° − ${b}° = ${c}°. ${porownanie(Math.max(a, b, c))}`
+        : `Te dwa kąty mają razem ${a + b}°, więc na trzeci kąt nic nie zostaje, a suma kątów trójkąta to tylko 180°.`);
   }
 
   if (typ === 'wg-bokow') {
@@ -167,7 +185,7 @@ const trojkaty = g('trojkaty', (los, poziom) => {
     const [a, b, c] = dobra;
     return {
       klucz: klucz(wszystkie.map((t) => t.join('-')).sort()),
-      tresc: `Z których odcinków ${szukamMozliwego ? '' : 'nie '}można zbudować trójkąt (długości w cm): ${wszystkie.map((t) => t.join(', ')).join('; ')}?`,
+      tresc: `Z których odcinków ${szukamMozliwego ? '' : 'nie '}można zbudować ${szukamMozliwego ? 'trójkąt' : 'trójkąta'} (długości w cm): ${wszystkie.map((t) => t.join(', ')).join('; ')}?`,
       poprawna: boki(dobra),
       dystraktory: [...zle.values()].map(boki),
       omowienie: `Trójkąt można zbudować, gdy suma dwóch krótszych boków jest większa od najdłuższego. Tutaj ${a} + ${b} = ${a + b}, a najdłuższy bok ma ${c} cm. Odpowiedź: ${boki(dobra)}.`,
@@ -288,6 +306,13 @@ const CECHY = {
   'przekątne równej długości': ['kwadrat', 'prostokąt'],
   'przekątne prostopadłe': ['kwadrat', 'romb'],
 };
+// Dlaczego pozostałe czworokąty nie muszą mieć danej cechy.
+const BRAK_CECHY = {
+  'wszystkie boki równej długości': 'Prostokąt, równoległobok i trapez mogą mieć boki różnej długości.',
+  'wszystkie kąty proste': 'Romb, równoległobok i trapez nie muszą mieć kątów prostych.',
+  'przekątne równej długości': 'W rombie, równoległoboku i trapezie przekątne mogą mieć różne długości.',
+  'przekątne prostopadłe': 'W prostokącie, równoległoboku i trapezie przekątne nie muszą być prostopadłe.',
+};
 const OSIE = [
   ['kwadrat', 4, 'Dwie osie łączą środki przeciwległych boków, a dwie zawierają przekątne.'],
   ['prostokąt, który nie jest kwadratem', 2, 'Osie łączą środki przeciwległych boków. Przekątne nie są osiami symetrii.'],
@@ -320,7 +345,7 @@ const czworokaty = g('czworokaty', (los, poziom) => {
       tresc: `Który z czworokątów ma zawsze ${[...wybrane].sort().join(' oraz ')}: ${los.tasuj([dobra, ...zle]).join('; ')}?`,
       poprawna: dobra,
       dystraktory: zle,
-      omowienie: `Spośród odpowiedzi tylko ${dobra} ma zawsze ${wybrane.join(' oraz ')}. Pozostałe figury mogą tej cechy nie mieć. Odpowiedź: ${dobra}.`,
+      omowienie: `Każdy ${dobra} ma ${wybrane.join(' oraz ')}. ${wybrane.map((c) => BRAK_CECHY[c]).join(' ')} Odpowiedź: ${dobra}.`,
     };
   }
   if (typ === 'osie') {

@@ -4,17 +4,28 @@ import { utworzLosowanie } from '../rdzen/losowanie.js';
 import { dobierzPytania, POZIOMY } from '../rdzen/silnik.js';
 import { GENERATORY, generatoryZProgramu } from '../generatory/rejestr.js';
 
-export const KLASA = 4;
+export const KLASA = 4; // domyślna
+// Klasy dostępne w quizie i podstawa programowa, z której pochodzą ich działy.
+export const PODSTAWY = Object.freeze({ 4: 'pp2026', 5: 'pp2017' });
 export const LICZBY_PYTAN = Object.freeze([20, 25, 30]);
 export const CZAS_NA_PYTANIE_MS = 2 * 60 * 1000;
 
 const ZAIMPLEMENTOWANE = new Set(GENERATORY.map((g) => g.id));
 
-// Działy klasy IV i zagadnienia, które mają generatory na danym poziomie.
+// Numer i wersja podstawy w postaci, której oczekuje rejestr. Program bez
+// "wersjaPodstawy" ma po jednym wpisie na klasę.
+function wyborKlasy(program, klasa) {
+  if (!Object.hasOwn(PODSTAWY, klasa)) throw new RangeError(`Klasa niedostępna: ${klasa}`);
+  return { klasa, wersja: program.wersjaPodstawy && PODSTAWY[klasa] };
+}
+
+// Działy klasy i zagadnienia, które mają generatory na danym poziomie.
 // Działy bez żadnego takiego zagadnienia są pomijane.
-export function dzialyDoWyboru(program, poziom) {
-  const klasa = program.klasy.find((k) => k.klasa === KLASA);
-  return (klasa?.dzialy ?? [])
+export function dzialyDoWyboru(program, poziom, klasa = KLASA) {
+  const { wersja } = wyborKlasy(program, klasa);
+  const opis = program.klasy.find((k) => k.klasa === klasa
+    && (!wersja || (k.wersjaPodstawy ?? program.wersjaPodstawy) === wersja));
+  return (opis?.dzialy ?? [])
     .map((d) => ({
       id: d.id,
       nazwa: d.nazwa,
@@ -25,10 +36,10 @@ export function dzialyDoWyboru(program, poziom) {
     .filter((d) => d.zagadnienia.length > 0);
 }
 
-export function przygotujQuiz(program, { dzialy, liczba, poziom }, los = utworzLosowanie()) {
+export function przygotujQuiz(program, { dzialy, liczba, poziom, klasa = KLASA }, los = utworzLosowanie()) {
   if (!LICZBY_PYTAN.includes(liczba)) throw new RangeError(`Nieprawidłowa liczba pytań: ${liczba}`);
   if (!dzialy?.length) throw new RangeError('Nie wybrano działu');
-  const wybor = generatoryZProgramu(program, { klasa: KLASA, dzialy });
+  const wybor = generatoryZProgramu(program, { ...wyborKlasy(program, klasa), dzialy });
   return dobierzPytania({ ...wybor, liczba, poziom, los });
 }
 
@@ -66,12 +77,19 @@ export function formatProcentu(punkty, maksimum) {
 }
 
 // Liczba (także z grupami tysięcy, np. "12 500") i następująca po niej jednostka.
-const PRZED_JEDNOSTKA = /(?:(?<![\d/,])\d{1,3}(?: \d{3})+(?:,\d+)?|\d) (?=(?:mm|cm|dm|km|m|mg|dag|kg|g|t|ml|l|zł|gr|h|godz|min|s)[²³]?(?![\p{L}\d]))/gu;
+const PRZED_JEDNOSTKA = /(?:(?<![\d/,])\d{1,3}(?: \d{3})+(?:,\d+)?|\d) (?=(?:(?:mm|cm|dm|km|m|mg|dag|kg|g|t|ml|l|zł|gr|h|godz|min|s|ha)[²³]?|°C)(?![\p{L}\d]))/gu;
+// "a" to także spójnik ("między 2 a 5"), więc jako ar tylko przed znakiem
+// przestankowym, działaniem, "to" albo metrami kwadratowymi.
+const PRZED_AREM = /(\d) (?=a(?:$|[.,;:?!)]| [=:·+−]| to | \d+ m²))/g;
+// Odstępy między grupami tysięcy, np. "1 080 000".
+const TYSIACE = /(?<![\d,])\d{1,3}(?: \d{3})+(?!\d)/g;
 
-// Twarde spacje (U+00A0), żeby liczba i jednostka nie trafiały do różnych wierszy.
+// Twarde spacje (U+00A0), żeby liczba i jednostka ani grupy tysięcy nie trafiały
+// do różnych wierszy.
 // Tylko do wyświetlania; dane pytań pozostają bez zmian.
 export function zlaczJednostki(tekst) {
-  return tekst.replace(PRZED_JEDNOSTKA, (dopasowanie) => dopasowanie.replaceAll(' ', '\u00a0'));
+  const sklej = (dopasowanie) => dopasowanie.replaceAll(' ', '\u00a0');
+  return tekst.replace(PRZED_JEDNOSTKA, sklej).replace(PRZED_AREM, '$1\u00a0').replace(TYSIACE, sklej);
 }
 
 // Zapis "3/4" i "1 3/4" jako TeX dla MathJax. Pozostały tekst bez zmian.

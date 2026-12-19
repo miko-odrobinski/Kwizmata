@@ -88,6 +88,67 @@ test('liczba i jednostka nie są rozdzielane przy zawijaniu', () => {
   assert.equal(z('2,50 zł za 12 cm² i 8 m³'), '2,50~zł za 12~cm² i 8~m³');
   assert.equal(z('12 500 m to 12 km 500 m'), '12~500~m to 12~km 500~m');
   assert.equal(z('1 3/4 m'), '1 3/4~m');
-  assert.equal(z('5 kulek, 3 zeszyty, 10 000 osób'), '5 kulek, 3 zeszyty, 10 000 osób');
+  assert.equal(z('5 kulek, 3 zeszyty, 10 000 osób'), '5 kulek, 3 zeszyty, 10~000 osób');
+  // Grupy tysięcy zostają razem; lista liczb i spójnik "a" bez zmian.
+  assert.equal(z('1 080 000 i 2 500,5; 120, 300'), '1~080~000 i 2~500,5; 120, 300');
+  assert.equal(z('12 a, 3 ha i 5 a = 500 m²'), '12~a, 3~ha i 5~a = 500~m²');
+  assert.equal(z('Liczby 3 a 5 oraz między 2 a 7.'), 'Liczby 3 a 5 oraz między 2 a 7.');
+  assert.equal(z('Jest −4 °C i 2 a to 200 m².'), 'Jest −4~°C i 2~a to 200~m².');
   assert.equal(naTex(zlaczJednostki('1 3/4 m')), '\\(1\\frac{3}{4}\\)\u00a0m');
+});
+
+// --- Wybór klasy IV/V ---
+
+const KLASA_V = program.klasy.find((k) => k.klasa === 5);
+const DZIALY_V = KLASA_V.dzialy.map((d) => d.id);
+
+test('quiz.html: można wybrać klasę IV (domyślnie) i V, klasy VI–VIII są zablokowane', () => {
+  const html = readFileSync(new URL('../public/quiz.html', import.meta.url), 'utf8');
+  const pola = [...html.matchAll(/name="klasa" value="(\d)"([^>]*?)\s*\/>/g)].map((m) => [m[1], m[2].trim()]);
+  assert.deepEqual(pola, [['4', 'checked'], ['5', ''], ['6', 'disabled'], ['7', 'disabled'], ['8', 'disabled']]);
+});
+
+test('klasa V: działy i zagadnienia z podstawy pp2017, bez planowanych', () => {
+  for (const poziom of [1, 2, 3]) {
+    const dzialy = dzialyDoWyboru(program, poziom, 5);
+    assert.deepEqual(dzialy.map((d) => d.id), DZIALY_V);
+    for (const d of dzialy) {
+      const oczekiwane = KLASA_V.dzialy.find((x) => x.id === d.id).zagadnienia
+        .filter((z) => z.status !== 'planowane' && (z.poziomy ?? [1, 2, 3]).includes(poziom))
+        .map((z) => z.nazwa);
+      assert.deepEqual(d.zagadnienia, oczekiwane, `${d.id} p${poziom}`);
+    }
+    assert.ok(!dzialy.flatMap((d) => d.zagadnienia).includes('Siatki brył'));
+  }
+  for (const klasa of [3, 6, 8]) {
+    assert.throws(() => dzialyDoWyboru(program, 1, klasa), RangeError);
+    assert.throws(() => przygotujQuiz(program, { dzialy: ['dane'], liczba: 20, poziom: 1, klasa }), RangeError);
+  }
+});
+
+test('klasa V: każdy dział, para działów i całość dają komplet bez powtórek', () => {
+  const zestawy = [DZIALY_V, ...DZIALY_V.flatMap((a, i) => [[a], ...DZIALY_V.slice(i + 1).map((b) => [a, b])])];
+  for (const dzialy of zestawy) {
+    for (const poziom of [1, 2, 3]) {
+      for (const liczba of LICZBY_PYTAN) {
+        const opis = `${dzialy} p${poziom} n${liczba}`;
+        const w = przygotujQuiz(program, { dzialy, liczba, poziom, klasa: 5 }, utworzLosowanie(opis));
+        assert.ok(w.kompletny, `${opis}: ${w.pytania.length}`);
+        assert.equal(new Set(w.pytania.map((p) => p.klucz)).size, liczba, opis);
+        assert.equal(new Set(w.pytania.map((p) => p.tresc)).size, liczba, opis);
+        for (const p of w.pytania) {
+          assert.ok(dzialy.includes(p.dzial), opis);
+          assert.equal(new Set(p.odpowiedzi).size, 4, opis);
+          assert.ok(p.omowienie, opis);
+        }
+      }
+    }
+  }
+});
+
+test('klasa w konfiguracji: brak "klasa" to klasa IV z tym samym losowaniem', () => {
+  const quiz = (dodatkowe) => przygotujQuiz(program, { dzialy: WSZYSTKIE, liczba: 30, poziom: 2, ...dodatkowe }, utworzLosowanie(11)).pytania;
+  assert.deepEqual(quiz({}), quiz({ klasa: 4 }));
+  // Wspólne identyfikatory działów nie mieszają klas.
+  assert.ok(quiz({}).every((p) => program.klasy[0].dzialy.some((d) => d.zagadnienia.some((z) => z.id === p.zagadnienie))));
 });

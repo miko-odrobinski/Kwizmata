@@ -65,6 +65,7 @@ function pokazEkran(nazwa) {
 
 // --- Konfiguracja ---
 
+const wybranaKlasa = () => Number(document.querySelector('input[name="klasa"]:checked').value);
 const wybranyPoziom = () => Number(document.querySelector('input[name="poziom"]:checked').value);
 const polaDzialow = () => [...document.querySelectorAll('input[name="dzial"]')];
 
@@ -79,7 +80,7 @@ function odswiezWszystkie() {
 function pokazDzialy() {
   const poprzednie = new Map(polaDzialow().map((p) => [p.value, p.checked]));
   $('dzialy').replaceChildren(
-    ...dzialyDoWyboru(program, wybranyPoziom()).map((d) => {
+    ...dzialyDoWyboru(program, wybranyPoziom(), wybranaKlasa()).map((d) => {
       const pole = element('div', 'dzial');
       const etykieta = element('label', 'wybor');
       const input = element('input');
@@ -98,6 +99,14 @@ function pokazDzialy() {
   odswiezWszystkie();
 }
 
+// Działy obu klas mają częściowo te same identyfikatory, więc po zmianie klasy
+// lista powstaje od nowa, bez przenoszenia zaznaczeń.
+function zmienKlase() {
+  if (!program) return;
+  $('dzialy').replaceChildren();
+  pokazDzialy();
+}
+
 function generuj(zdarzenie) {
   zdarzenie.preventDefault();
   const dzialy = polaDzialow().filter((p) => p.checked).map((p) => p.value);
@@ -109,7 +118,9 @@ function generuj(zdarzenie) {
 
   let wynik;
   try {
-    wynik = przygotujQuiz(program, { dzialy, liczba, poziom: wybranyPoziom() });
+    wynik = przygotujQuiz(program, {
+      dzialy, liczba, poziom: wybranyPoziom(), klasa: wybranaKlasa(),
+    });
   } catch (blad) {
     console.error(blad);
     $('blad').textContent = 'Nie udało się przygotować pytań. Spróbuj ponownie.';
@@ -301,6 +312,7 @@ async function uruchom() {
     polaDzialow().forEach((p) => { p.checked = e.target.checked; });
     odswiezWszystkie();
   });
+  document.querySelectorAll('input[name="klasa"]').forEach((p) => p.addEventListener('change', zmienKlase));
   document.querySelectorAll('input[name="poziom"]').forEach((p) => p.addEventListener('change', pokazDzialy));
   $('rozpocznij-mimo').addEventListener('click', rozpocznij);
   $('wroc').addEventListener('click', () => pokazEkran('konfiguracja'));

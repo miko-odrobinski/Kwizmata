@@ -1,5 +1,6 @@
 // Klasa V – rozpoznawanie brył, objętość oraz jednostki objętości i pojemności.
 
+import { zTalii } from './talia5.js';
 import { generator, lb, dz, u, trzy, trzyZPuli, zJednostka, rosnaco, formy } from './pomoc.js';
 
 const g = (nazwa, generuj) => generator(`kl5.bryly.${nazwa}`, 'bryly', `kl5.${nazwa}`, generuj);
@@ -19,22 +20,36 @@ const wynik = (los, klucz, tresc, w, jednostka, bledy, opis) => {
 
 // Błędne odpowiedzi nie mogą być nazwą ogólniejszą (np. sześcian to też graniastosłup).
 const PRZEDMIOTY = [
-  ['puszka z zupą', 'walec', ['kula', 'stożek', 'ostrosłup', 'sześcian']],
-  ['nieużywana okrągła świeca o równej grubości i płaskich końcach', 'walec', ['kula', 'stożek', 'ostrosłup', 'prostopadłościan']],
-  ['piłka do koszykówki', 'kula', ['walec', 'stożek', 'ostrosłup', 'sześcian']],
-  ['szklana kulka do gry', 'kula', ['walec', 'stożek', 'prostopadłościan', 'ostrosłup']],
-  ['kostka do gry z sześcioma kwadratowymi ściankami', 'sześcian', ['walec', 'stożek', 'kula', 'ostrosłup']],
-  ['pudełko po butach o prostokątnych ściankach różnych wymiarów', 'prostopadłościan', ['sześcian', 'walec', 'stożek', 'ostrosłup']],
-  ['cegła', 'prostopadłościan', ['sześcian', 'walec', 'kula', 'ostrosłup']],
-  ['urodzinowa czapeczka z okrągłym brzegiem i ostrym czubkiem', 'stożek', ['walec', 'kula', 'ostrosłup', 'prostopadłościan']],
-  ['piramida w Gizie', 'ostrosłup', ['stożek', 'walec', 'prostopadłościan', 'kula']],
+  ['puszka z zupą', 'walec', ['kula', 'stożek', 'ostrosłup', 'sześcian'],
+    'Puszka ma dwa jednakowe koła na końcach i zaokrągloną powierzchnię boczną.'],
+  ['nieużywana okrągła świeca o równej grubości i płaskich końcach', 'walec', ['kula', 'stożek', 'ostrosłup', 'prostopadłościan'],
+    'Świeca ma na obu końcach jednakowe koła i na całej długości tę samą grubość.'],
+  ['piłka do koszykówki', 'kula', ['walec', 'stożek', 'ostrosłup', 'sześcian'],
+    'Piłka jest okrągła z każdej strony, nie ma płaskich ścian ani wierzchołków.'],
+  ['szklana kulka do gry', 'kula', ['walec', 'stożek', 'prostopadłościan', 'ostrosłup'],
+    'Kulka jest okrągła z każdej strony, nie ma płaskich ścian ani wierzchołków.'],
+  ['kostka do gry z sześcioma kwadratowymi ściankami', 'sześcian', ['walec', 'stożek', 'kula', 'ostrosłup'],
+    'Sześć jednakowych kwadratowych ścian ma sześcian.'],
+  ['pudełko po butach o prostokątnych ściankach różnych wymiarów', 'prostopadłościan', ['sześcian', 'walec', 'stożek', 'ostrosłup'],
+    'Wszystkie ściany są prostokątami, ale nie są jednakowymi kwadratami.'],
+  ['cegła', 'prostopadłościan', ['sześcian', 'walec', 'kula', 'ostrosłup'],
+    'Cegła ma sześć prostokątnych ścian, a jej krawędzie mają różne długości.'],
+  ['urodzinowa czapeczka z okrągłym brzegiem i ostrym czubkiem', 'stożek', ['walec', 'kula', 'ostrosłup', 'prostopadłościan'],
+    'Czapeczka ma okrągły brzeg i jeden wierzchołek.'],
+  ['piramida w Gizie', 'ostrosłup', ['stożek', 'walec', 'prostopadłościan', 'kula'],
+    'Piramida ma kwadratową podstawę i trójkątne ściany boczne o wspólnym wierzchołku.'],
 ];
 const OPISY = [
-  ['ma dwie równoległe podstawy w kształcie kół tej samej wielkości i powierzchnię boczną, którą można rozwinąć w prostokąt', 'walec'],
-  ['ma jedną podstawę w kształcie koła i jeden wierzchołek', 'stożek'],
-  ['nie ma ani wierzchołków, ani płaskich ścian, a każdy punkt jej powierzchni jest tak samo daleko od środka', 'kula'],
-  ['ma jedną podstawę będącą wielokątem, a wszystkie ściany boczne są trójkątami o wspólnym wierzchołku', 'ostrosłup'],
-  ['ma dwie równoległe, jednakowe podstawy będące wielokątami, a ściany boczne są prostokątami', 'graniastosłup prosty'],
+  ['ma dwie równoległe podstawy w kształcie kół tej samej wielkości i powierzchnię boczną, którą można rozwinąć w prostokąt', 'walec',
+    'Dwa jednakowe koła jako podstawy to cecha walca.'],
+  ['ma jedną podstawę w kształcie koła i jeden wierzchołek', 'stożek',
+    'Koło w podstawie i jeden wierzchołek ma stożek; walec nie ma wierzchołków, a ostrosłup ma w podstawie wielokąt.'],
+  ['nie ma ani wierzchołków, ani płaskich ścian, a każdy punkt jej powierzchni jest tak samo daleko od środka', 'kula',
+    'Jednakową odległość wszystkich punktów powierzchni od środka ma tylko kula.'],
+  ['ma jedną podstawę będącą wielokątem, a wszystkie ściany boczne są trójkątami o wspólnym wierzchołku', 'ostrosłup',
+    'Trójkątne ściany boczne schodzące się w jednym punkcie ma ostrosłup.'],
+  ['ma dwie równoległe, jednakowe podstawy będące wielokątami, a ściany boczne są prostokątami', 'graniastosłup prosty',
+    'Dwie jednakowe podstawy i prostokątne ściany boczne ma graniastosłup prosty.'],
 ];
 const BRYLY = ['walec', 'stożek', 'kula', 'ostrosłup', 'graniastosłup prosty'];
 const PRZYMIOTNIK = { 3: 'trójkątn', 4: 'czworokątn', 5: 'pięciokątn', 6: 'sześciokątn', 7: 'siedmiokątn', 8: 'ośmiokątn' };
@@ -49,45 +64,53 @@ const KLASY_GRANIASTOSLUPA = [
   'sześcian', 'prostopadłościan, który nie jest sześcianem', 'graniastosłup, który nie jest prostopadłościanem', 'ostrosłup',
 ];
 
-const rozpoznawanie = g('rozpoznawanie-bryl', (los, poziom) => {
-  const typ = los.wybierz([
-    ['przedmiot', 'opis', 'elementy'],
-    ['opis', 'elementy', 'podstawa'],
-    ['razem', 'z-krawedzi', 'klasyfikacja'],
-  ][poziom - 1]);
+// Liczba ścian, krawędzi albo wierzchołków (i = 0, 1, 2) z budowy bryły.
+const zBudowy = (rodzaj, n, i) => {
+  const [sciany, krawedzie, wierzcholki] = ELEMENTY[rodzaj](n);
+  if (rodzaj === 'graniastosłup') {
+    return [`Ściany to 2 podstawy i ściany boczne (${n}), razem ${sciany}.`,
+      `Krawędzie: po ${n} w każdej z dwóch podstaw i ${n} bocznych, razem ${krawedzie}.`,
+      `Wierzchołki: po ${n} w każdej z dwóch podstaw, razem ${wierzcholki}.`][i];
+  }
+  return [`Ściany to 1 podstawa i ściany boczne (${n}), razem ${sciany}.`,
+    `Krawędzie: ${n} w podstawie i ${n} bocznych, razem ${krawedzie}.`,
+    `Wierzchołki: ${n} w podstawie i 1 poza nią, razem ${wierzcholki}.`][i];
+};
+
+const rozpoznawanie = g('rozpoznawanie-bryl', zTalii([
+  ['przedmiot', 'opis', 'elementy'],
+  ['opis', 'elementy', 'podstawa'],
+  ['razem', 'z-krawedzi', 'klasyfikacja'],
+], (los, poziom, typ) => {
   const klucz = (dane) => `kl5.rozpoznawanie-bryl:${typ}:${dane}`;
   const rodzaj = los.wybierz(['graniastosłup', 'ostrosłup']);
   const n = los.calkowita(3, poziom === 1 ? 6 : 8);
   const wszystkie = ELEMENTY[rodzaj](n);
-  const budowa = `${rodzaj === 'graniastosłup'
-    ? `Każda z dwóch podstaw graniastosłupa ma tyle wierzchołków: ${n}`
-    : `Ostrosłup ma jedną podstawę o ${n} wierzchołkach i jeden wierzchołek poza nią`}. Liczby elementów tej bryły: ${CZESCI.map((c, i) => `${c} – ${wszystkie[i]}`).join(', ')}.`;
-
   if (typ === 'przedmiot') {
-    const [co, dobra, bledne] = los.wybierz(PRZEDMIOTY);
+    const [co, dobra, bledne, powod] = los.wybierz(PRZEDMIOTY);
     return {
       klucz: klucz(co),
-      tresc: `Jaką bryłę przypomina swoim kształtem ten przedmiot – ${co}?`,
+      tresc: `Jaką bryłę przypomina kształtem ${co}?`,
       poprawna: dobra,
       dystraktory: los.tasuj(bledne).slice(0, 3),
-      omowienie: `Porównujemy ściany, podstawy i wierzchołki przedmiotu z modelami brył. Odpowiedź: ${dobra}.`,
+      omowienie: `${powod} Odpowiedź: ${dobra}.`,
     };
   }
   if (typ === 'opis') {
-    const [opis, dobra] = los.wybierz(OPISY);
+    const [opis, dobra, powod] = los.wybierz(OPISY);
     return {
       klucz: klucz(dobra),
       tresc: `Która bryła ${opis}?`,
       poprawna: dobra,
       dystraktory: trzyZPuli(los, dobra, BRYLY),
-      omowienie: `Tak opisana bryła to ${dobra}. Odpowiedź: ${dobra}.`,
+      omowienie: `${powod} Odpowiedź: ${dobra}.`,
     };
   }
   if (typ === 'elementy') {
     const i = los.calkowita(0, 2);
     const w = wszystkie[i];
     return wynik(los, klucz(`${rodzaj}:${n}:${i}`), `Ile ${CZESCI[i]} ma ${nazwaBryly(rodzaj, n)}?`,
-      w, '', [...ELEMENTY[rodzaj === 'ostrosłup' ? 'graniastosłup' : 'ostrosłup'](n), n, w + 1, w - 1], budowa);
+      w, '', [...ELEMENTY[rodzaj === 'ostrosłup' ? 'graniastosłup' : 'ostrosłup'](n), n, w + 1, w - 1], zBudowy(rodzaj, n, i));
   }
   if (typ === 'podstawa') {
     const i = los.wybierz([0, 1]);
@@ -97,7 +120,10 @@ const rozpoznawanie = g('rozpoznawanie-bryl', (los, poziom) => {
       tresc: `Pewien ${rodzaj} ma ${w} ${i === 0 ? formy(w, 'ścianę', 'ściany', 'ścian') : formy(w, 'krawędź', 'krawędzie', 'krawędzi')}. Jaki wielokąt jest jego podstawą?`,
       poprawna: WIELOKAT[n],
       dystraktory: trzyZPuli(los, WIELOKAT[n], [-3, -2, -1, 1, 2, 3].map((d) => WIELOKAT[n + d]).filter(Boolean)),
-      omowienie: `${budowa} Podstawą jest ${WIELOKAT[n]}. Odpowiedź: ${WIELOKAT[n]}.`,
+      // Od podanej liczby do liczby boków podstawy.
+      omowienie: `${i === 0
+        ? `${rodzaj === 'graniastosłup' ? 'Dwie ściany to podstawy' : 'Jedna ściana to podstawa'}, więc ścian bocznych jest ${w} − ${w - n} = ${n}. Podstawa ma tyle boków, ile jest ścian bocznych.`
+        : `W ${rodzaj === 'graniastosłup' ? 'graniastosłupie' : 'ostrosłupie'} krawędzi jest ${w / n} razy więcej niż boków podstawy: ${w} : ${w / n} = ${n}.`} Podstawą jest ${WIELOKAT[n]}. Odpowiedź: ${WIELOKAT[n]}.`,
     };
   }
   if (typ === 'razem') {
@@ -105,14 +131,14 @@ const rozpoznawanie = g('rozpoznawanie-bryl', (los, poziom) => {
     const w = wszystkie[i] + wszystkie[j];
     return wynik(los, klucz(`${rodzaj}:${n}:${i}${j}`), `Ile razem ${CZESCI[i]} i ${CZESCI[j]} ma ${nazwaBryly(rodzaj, n)}?`,
       w, '', [wszystkie[0] + wszystkie[1] + wszystkie[2], w - n, w + n, w + 2, w - 2],
-      `${budowa} Razem: ${wszystkie[i]} + ${wszystkie[j]} = ${w}.`);
+      `${zBudowy(rodzaj, n, i)} ${zBudowy(rodzaj, n, j)} Razem: ${wszystkie[i]} + ${wszystkie[j]} = ${w}.`);
   }
   if (typ === 'z-krawedzi') {
     const e = wszystkie[1];
     const i = los.wybierz([0, 2]);
     const w = wszystkie[i];
     return wynik(los, klucz(`${rodzaj}:${n}:${i}`), `Pewien ${rodzaj} ma ${e} ${formy(e, 'krawędź', 'krawędzie', 'krawędzi')}. Ile ma ${CZESCI[i]}?`,
-      w, '', [n, e - w, w + 1, w - 1, e / 2 + 2], `W bryle o nazwie ${rodzaj} krawędzi jest ${rodzaj === 'graniastosłup' ? 3 : 2} razy więcej niż boków podstawy: ${e} : ${rodzaj === 'graniastosłup' ? 3 : 2} = ${n}. ${budowa}`);
+      w, '', [n, e - w, w + 1, w - 1, e / 2 + 2], `W ${rodzaj === 'graniastosłup' ? 'graniastosłupie' : 'ostrosłupie'} krawędzi jest ${e / n} razy więcej niż boków podstawy: ${e} : ${e / n} = ${n}. ${zBudowy(rodzaj, n, i)}`);
   }
   const podstawa = los.wybierz(['kwadrat', 'kwadrat', 'prostokąt', 'trójkąt', 'trapez']);
   const a = los.calkowita(3, 12);
@@ -131,17 +157,17 @@ const rozpoznawanie = g('rozpoznawanie-bryl', (los, poziom) => {
     dystraktory: KLASY_GRANIASTOSLUPA.filter((x) => x !== dobra),
     omowienie: `${powod} Odpowiedź: ${dobra}.`,
   };
-});
+}));
 
 // --- Objętość ---
 
-const objetosc = g('objetosc', (los, poziom) => {
-  const typ = los.wybierz([
-    ['szescian', 'prostopadloscian', 'klocki'],
-    ['prostopadloscian', 'krawedz', 'pole-podstawy'],
-    ['z-sumy-krawedzi', 'z-pola-sciany', 'zaleznosci', 'male-szesciany'],
-  ][poziom - 1]);
-  const j = los.wybierz(poziom === 1 ? ['cm'] : ['cm', 'dm', 'm']);
+const objetosc = g('objetosc', zTalii([
+  ['szescian', 'prostopadloscian', 'klocki'],
+  ['prostopadloscian', 'krawedz', 'pole-podstawy'],
+  ['z-sumy-krawedzi', 'z-pola-sciany', 'zaleznosci', 'male-szesciany'],
+], (los, poziom, typ) => {
+  // Pudełko z klockami mierzymy w centymetrach.
+  const j = los.wybierz(poziom === 1 || typ === 'male-szesciany' ? ['cm'] : ['cm', 'dm', 'm']);
   const klucz = (dane) => `kl5.objetosc:${typ}:${dane}:${j}`;
   const [a, b, c] = [0, 1, 2].map(() => los.calkowita(2, [8, 15, 20][poziom - 1]));
   const v = a * b * c;
@@ -194,7 +220,7 @@ const objetosc = g('objetosc', (los, poziom) => {
   return wynik(los, klucz(`${s}:${rosnaco([p, q, r])}`), `Pudełko ma wymiary ${p * s} ${j} × ${q * s} ${j} × ${r * s} ${j}. Ile sześciennych klocków o krawędzi ${s} ${j} zmieści się w nim najwięcej?`,
     w, '', [w * s * s * s / s, w * s, p + q + r, w * s * s],
     `Liczby klocków wzdłuż kolejnych krawędzi: ${p * s} : ${s} = ${p}, ${q * s} : ${s} = ${q}, ${r * s} : ${s} = ${r}. Razem: ${p} · ${q} · ${r} = ${w}.`);
-});
+}));
 
 // --- Jednostki objętości i pojemności ---
 
@@ -203,12 +229,11 @@ const V = { ml: 1, 'cm³': 1, l: 1000, 'dm³': 1000, 'm³': 1000000 };
 const PARY = [['l', 'ml'], ['dm³', 'cm³'], ['l', 'cm³'], ['dm³', 'ml'], ['m³', 'dm³'], ['m³', 'l']];
 const ZALEZNOSCI = '1 cm³ = 1 ml, 1 dm³ = 1 l, 1 l = 1000 ml, 1 m³ = 1000 dm³.';
 
-const jednostkiObjetosci = g('jednostki-objetosci', (los, poziom) => {
-  const typ = los.wybierz([
-    ['na-mniejsze', 'na-wieksze', 'rownowazne'],
-    ['dwumianowane', 'porcje', 'porownanie'],
-    ['akwarium-dm', 'akwarium-cm', 'z-przecinkiem', 'zostalo'],
-  ][poziom - 1]);
+const jednostkiObjetosci = g('jednostki-objetosci', zTalii([
+  ['na-mniejsze', 'na-wieksze', 'rownowazne'],
+  ['dwumianowane', 'porcje', 'porownanie'],
+  ['akwarium-dm', 'akwarium-cm', 'z-przecinkiem', 'zostalo'],
+], (los, poziom, typ) => {
   const klucz = (dane) => `kl5.jednostki-objetosci:${typ}:${dane}`;
 
   if (typ === 'na-mniejsze' || typ === 'na-wieksze') {
@@ -259,7 +284,7 @@ const jednostkiObjetosci = g('jednostki-objetosci', (los, poziom) => {
       tresc: `Która z objętości jest ${najwieksza ? 'największa' : 'najmniejsza'}: ${los.tasuj(ilosci).map((x) => x.tekst).join('; ')}?`,
       poprawna: dobra,
       dystraktory: posortowane.slice(1).map((x) => x.tekst),
-      omowienie: `${ZALEZNOSCI} Po zamianie na tę samą jednostkę widać, że ${najwieksza ? 'największa' : 'najmniejsza'} jest objętość ${dobra}. Odpowiedź: ${dobra}.`,
+      omowienie: `${ZALEZNOSCI} W mililitrach: ${ilosci.map((x) => (x.tekst.endsWith(' ml') ? x.tekst : `${x.tekst} = ${lb(x.cm3)} ml`)).join('; ')}. ${najwieksza ? 'Największa' : 'Najmniejsza'} jest objętość ${dobra}. Odpowiedź: ${dobra}.`,
     };
   }
   if (typ === 'akwarium-dm') {
@@ -289,6 +314,6 @@ const jednostkiObjetosci = g('jednostki-objetosci', (los, poziom) => {
   const w = l * 1000 - k * porcja;
   return wynik(los, klucz(`${l}:${k}:${porcja}`), `W baniaku było ${l} l wody. Odlano z niego ${k} ${formy(k, 'porcję', 'porcje', 'porcji')} po ${porcja} ml. Ile mililitrów wody zostało?`,
     w, 'ml', [l * 1000 - porcja, k * porcja, l * 100 - k * porcja, w + porcja], `${l} l to ${lb(l * 1000)} ml. Odlano ${k} · ${porcja} = ${lb(k * porcja)} ml. Zostało ${lb(l * 1000)} − ${lb(k * porcja)} = ${lb(w)}.`);
-});
+}));
 
 export default [rozpoznawanie, objetosc, jednostkiObjetosci];
