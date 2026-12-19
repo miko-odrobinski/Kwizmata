@@ -1,0 +1,557 @@
+// Poprawność generatorów klasy IV. Odpowiedzi są liczone na nowo z samej treści
+// zadania, własną arytmetyką testu (bez kodu generatorów i bez Ulamek).
+
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { utworzLosowanie } from '../public/js/rdzen/losowanie.js';
+import { utworzPytanie, dobierzPytania } from '../public/js/rdzen/silnik.js';
+import { GENERATORY, generatoryZProgramu } from '../public/js/generatory/rejestr.js';
+
+const program = JSON.parse(readFileSync(new URL('../public/data/program.json', import.meta.url), 'utf8'));
+const SEEDY = 600;
+
+// --- Liczby wymierne jako [licznik, mianownik] na BigInt ---
+const nwd = (a, b) => (b === 0n ? (a < 0n ? -a : a) : nwd(b, a % b));
+const q = (l, m = 1n) => {
+  const d = nwd(BigInt(l), BigInt(m));
+  return [BigInt(l) / d, BigInt(m) / d];
+};
+const plus = (a, b) => q(a[0] * b[1] + b[0] * a[1], a[1] * b[1]);
+const minus = (a, b) => plus(a, [-b[0], b[1]]);
+const por = (a, b) => Number(a[0] * b[1] - b[0] * a[1] > 0n) - Number(a[0] * b[1] - b[0] * a[1] < 0n);
+
+// "1 000", "0,25", "3/4", "1 1/2"
+function liczba(t) {
+  const s = t.trim();
+  let m;
+  if ((m = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(s))) return q(BigInt(m[1] ?? 0) * BigInt(m[3]) + BigInt(m[2]), m[3]);
+  if ((m = /^(\d{1,3}(?: \d{3})+|\d+)(?:,(\d+))?$/.exec(s))) {
+    const po = m[2] ?? '';
+    return q(m[1].replace(/ /g, '') + po, 10n ** BigInt(po.length));
+  }
+  throw new Error(`Nie jest liczbą: ${t}`);
+}
+const N = (t) => Number(t.replace(/ /g, ''));
+const liczby = (t) => (t.match(/\d+(?: \d{3})*/g) ?? []).map(N);
+const rowne = (a, b) => por(a, b) === 0;
+
+const RZYM = { I: 1, V: 5, X: 10, L: 50, C: 100, D: 500, M: 1000 };
+const zRzymskiej = (s) => [...s].reduce((w, z, i) => w + (RZYM[z] < RZYM[s[i + 1]] ? -RZYM[z] : RZYM[z]), 0);
+
+const W_BAZOWEJ = { mm: 1, cm: 10, dm: 100, m: 1000, km: 1000000, g: 1, dag: 10, kg: 1000, t: 1000000, zł: 100, gr: 1 };
+const DWUMIAN = { zł: 100, cm: 10, m: 100, km: 1000, kg: 1000 };
+const minuty = (t) => { const [h, m] = t.split(':').map(Number); return 60 * h + m; };
+const trwanie = (t) => { const m = /^(?:(\d+) h)? ?(?:(\d+) min)?$/.exec(t); return 60 * Number(m[1] ?? 0) + Number(m[2] ?? 0); };
+
+// Sprawdzenie opcji: liczba z opcjonalną jednostką równa oczekiwanej.
+const jest = (oczekiwana, jednostka) => (o) => {
+  if (jednostka) {
+    if (!o.endsWith(` ${jednostka}`)) return false;
+    o = o.slice(0, -jednostka.length - 1);
+  }
+  return rowne(liczba(o), Array.isArray(oczekiwana) ? oczekiwana : q(oczekiwana));
+};
+const napis = (oczekiwany) => (o) => o === oczekiwany;
+
+function skrajna(tresc) {
+  const [, rodzaj, lista] = /jest (największa|najmniejsza): (.+)\?$/.exec(tresc);
+  const w = lista.split('; ').map(liczba).sort(por);
+  return jest(rodzaj === 'największa' ? w.at(-1) : w[0]);
+}
+
+function wyrazenie(t) {
+  const js = t.replaceAll('·', '*').replaceAll(':', '/').replaceAll('−', '-').replaceAll('²', '**2').replaceAll('³', '**3').replaceAll(' ', '');
+  assert.match(js, /^[\d+\-*/()]+$/);
+  return Function(`return ${js}`)();
+}
+
+// Dla każdego generatora: treść → predykat "czy ta opcja jest poprawna".
+const SPRAWDZ = {
+  'liczby.porownywanie': skrajna,
+  'liczby.zaokraglanie': (t) => {
+    const [, n, jak] = /liczbę ([\d ]+) do (.+)\./.exec(t);
+    const rzad = { dziesiątek: 10, setek: 100, tysięcy: 1000 }[jak];
+    return jest(Math.floor((N(n) + rzad / 2) / rzad) * rzad);
+  },
+  'liczby.rzymskie': (t) => {
+    const a = /liczbę (\d+) w systemie/.exec(t);
+    if (a) return (o) => /^[IVXLCDM]+$/.test(o) && zRzymskiej(o) === Number(a[1]);
+    return jest(zRzymskiej(/rzymski ([IVXLCDM]+)\?/.exec(t)[1]));
+  },
+  'liczby.dodawanie-odejmowanie': (t) => {
+    const [, a, z, b] = /Oblicz: ([\d ]+) (\+|−) ([\d ]+)\./.exec(t);
+    return jest(z === '+' ? N(a) + N(b) : N(a) - N(b));
+  },
+  'liczby.mnozenie-dzielenie': (t) => {
+    const [, a, z, b] = /Oblicz: ([\d ]+) (·|:) ([\d ]+)\./.exec(t);
+    return jest(z === '·' ? N(a) * N(b) : q(N(a), N(b)));
+  },
+  'liczby.porownywanie-roznicowe': (t) => {
+    const a = Number(/pudełku A (?:jest|są) (\d+)/.exec(t)[1]);
+    const r = /B jest (\d+) razy (więcej|mniej)/.exec(t);
+    if (r) return jest(r[2] === 'więcej' ? q(a * Number(r[1])) : q(a, Number(r[1])));
+    const [, k, kier] = /B jest o (\d+) kul\S+ (więcej|mniej)/.exec(t);
+    return jest(kier === 'więcej' ? a + Number(k) : a - Number(k));
+  },
+  'liczby.dzielenie-z-reszta': (t) => {
+    const [a, b] = liczby(t);
+    return napis(`${Math.floor(a / b)} reszta ${a % b}`);
+  },
+  'liczby.kolejnosc-dzialan': (t) => jest(wyrazenie(/Oblicz: (.+)\./.exec(t)[1])),
+  'liczby.potegi': (t) => jest(wyrazenie(/Oblicz: (.+)\./.exec(t)[1])),
+  'liczby.szacowanie': (t) => {
+    const [, dzialanie, jak] = /działania (.+?)\. Najpierw.*do (\S+)\./.exec(t);
+    const r = { dziesiątek: 10, setek: 100, tysięcy: 1000 }[jak];
+    const n = dzialanie.split(/ [+−] /).map((x) => Math.round(N(x) / r) * r);
+    return jest(dzialanie.includes('−') ? n[0] - n[1] : n.reduce((a, b) => a + b));
+  },
+  'liczby.zakupy': (t) => {
+    const n = liczby(t);
+    if (t.startsWith('Jeden')) return jest(n[0] * n[1], 'zł');
+    if (t.startsWith('Zestaw')) return jest(q(n[1], n[0]), 'zł');
+    return jest(n[2] - n[0] * n[1], 'zł');
+  },
+  'ulamki.czesc-calosci': (t) => {
+    const [m, k] = liczby(t);
+    const dopelnienie = /została|innych kolorach/.test(t);
+    return (o) => o === `${dopelnienie ? m - k : k}/${m}`;
+  },
+  'ulamki.iloraz': (t) => {
+    const [a, b] = liczby(t);
+    return (o) => o === `${a}/${b}`;
+  },
+  'ulamki.skracanie-rozszerzanie': (t) => {
+    const [a, b, k] = liczby(t);
+    if (t.startsWith('Skróć')) {
+      const [l, m] = q(a, b);
+      return (o) => o === `${l}/${m}`;
+    }
+    const mnoznik = t.includes('mianowniku') ? k / b : k;
+    return (o) => o === `${a * mnoznik}/${b * mnoznik}`;
+  },
+  'ulamki.liczby-mieszane': (t) => {
+    if (t.startsWith('Zapisz')) {
+      const [l, m] = liczby(t);
+      return (o) => /^\d+ \d+\/\d+$/.test(o) && rowne(liczba(o), q(l, m));
+    }
+    const [c, r, m] = liczby(t);
+    return (o) => o === `${c * m + r}/${m}`;
+  },
+  'ulamki.porownywanie-ulamkow': skrajna,
+  'ulamki.dodawanie-ulamkow': (t) => {
+    const [, a, z, b] = /Oblicz: (.+) (\+|−) (.+?)\. Nie skracaj/.exec(t);
+    const m = BigInt(/\/(\d+)/.exec(a + ' ' + b)[1]);
+    const w = (z === '+' ? plus : minus)(liczba(a), liczba(b));
+    // Zapis bez skracania, z całościami wyłączonymi.
+    const l = (w[0] * m) / w[1];
+    const tekst = l % m === 0n ? `${l / m}` : l > m ? `${l / m} ${l % m}/${m}` : `${l}/${m}`;
+    return (o) => o === tekst;
+  },
+  'ulamki.zapis-dziesietny': (t) => {
+    const a = /ułamek (\d+\/\d+) w postaci dziesiętnej/.exec(t);
+    if (a) return (o) => !o.includes('/') && rowne(liczba(o), liczba(a[1]));
+    const [, x, mian] = /liczbę ([\d,]+) w postaci ułamka o mianowniku (\d+)/.exec(t);
+    return (o) => o.endsWith(`/${mian}`) && rowne(liczba(o), liczba(x));
+  },
+  'ulamki.porownywanie-dziesietnych': skrajna,
+  'ulamki.dzialania-dziesietne': (t) => {
+    const [, a, z, b] = /Oblicz: ([\d,]+) (\+|−) ([\d,]+)\./.exec(t);
+    return jest((z === '+' ? plus : minus)(liczba(a), liczba(b)));
+  },
+  'miary.dlugosc': jednostki,
+  'miary.masa': jednostki,
+  'miary.zegar': (t) => {
+    const [od, doKiedy] = t.match(/\d+:\d\d/g);
+    if (doKiedy) return (o) => trwanie(o) === minuty(doKiedy) - minuty(od);
+    const trwa = trwanie(/trwają (.+?)\. O której/.exec(t)[1]);
+    return (o) => /^\d+:[0-5]\d$/.test(o) && minuty(o) === minuty(od) + trwa;
+  },
+  'miary.kalendarz': (t) => {
+    const m = /^Ile (dni|miesięcy) to (\d+) \S+(?: i (\d+) \S+)?\?$/.exec(t);
+    if (m) return jest(Number(m[2]) * (m[1] === 'dni' ? 7 : 12) + Number(m[3] ?? 0));
+    const [, d, miesiac, ile] = /Dziś jest (\d+) (\S+)\. Jaka data będzie za (\d+) /.exec(t);
+    const nr = ['marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'].indexOf(miesiac) + 2;
+    const data = new Date(Date.UTC(2027, nr, Number(d) + Number(ile)));
+    return napis(new Intl.DateTimeFormat('pl-PL', { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(data));
+  },
+  'miary.dwumianowane': (t) => {
+    const [, a, duza, r] = /Zapisz (\d+) (\S+) (\d+) /.exec(t);
+    return jest(plus(q(a), q(r, DWUMIAN[duza])), duza);
+  },
+  'miary.skala': (t) => {
+    const k = Number(/1 : (\d+)/.exec(t)[1]);
+    if (t.startsWith('Na planie')) {
+      const cm = Number(/długość (\d+) cm/.exec(t)[1]) * k;
+      return t.includes('Ile metrów') ? jest(q(cm, 100), 'm') : jest(cm, 'cm');
+    }
+    const [, d, j] = /długość ([\d ]+) (cm|m)\./.exec(t);
+    return jest(q(N(d) * (j === 'm' ? 100 : 1), k), 'cm');
+  },
+  'miary.oszczedzanie': (t) => {
+    const n = liczby(t);
+    if (t.startsWith('Chcesz')) return jest(q(n[0] - n[1], n[2]));
+    const [start, tydzien, ile] = t.startsWith('W skarbonce') ? n : [0, ...n];
+    return jest(start + tydzien * ile, 'zł');
+  },
+  'figury.katy': (t) => {
+    const n = liczby(t);
+    const s = t.includes('sumie') ? n[0] + n[1] : t.includes('mniejsza niż') ? n[1] - n[0] : n[0];
+    return napis(s === 90 ? 'prosty' : s === 180 ? 'półpełny' : s === 360 ? 'pełny' : s < 90 ? 'ostry' : s < 180 ? 'rozwarty' : 'wklęsły');
+  },
+  'figury.proste': (t) => {
+    // Kierunki prostych w stopniach, liczone od prostej a, w dowolnej kolejności zdań.
+    const zdania = [...t.matchAll(/Prosta (\w) jest (prostopadła|równoległa) do prostej (\w)\./g)];
+    const kat = { a: 0 };
+    for (let i = 0; i < zdania.length; i++) {
+      for (const [, x, r, y] of zdania) if (y in kat) kat[x] = (kat[y] + (r === 'prostopadła' ? 90 : 0)) % 180;
+    }
+    const ostatnia = /proste a i (\w)\?/.exec(t)[1];
+    return napis(kat[ostatnia] === 0 ? 'równoległe' : 'prostopadłe');
+  },
+  'figury.okrag': (t) => {
+    const d = Number(/długość (\d+) cm/.exec(t)[1]);
+    const w = t.startsWith('Promień') ? q(2 * d) : q(d, 2);
+    return t.includes('milimetrów') ? jest(q(w[0] * 10n, w[1]), 'mm') : jest(w, 'cm');
+  },
+  'figury.wielokaty': (t) => {
+    const NAZWY = ['trójkąt', 'czworokąt', 'pięciokąt', 'sześciokąt', 'siedmiokąt', 'ośmiokąt', 'dziewięciokąt', 'dziesięciokąt'];
+    const boki = t.replace('?', '').split(' ').map((s) => NAZWY.indexOf(s) + 3).filter((n) => n > 2);
+    // Przekątne liczone wprost: pary wierzchołków, które nie są sąsiednie.
+    const przekatne = (n) => {
+      const pary = [];
+      for (let i = 0; i < n; i++) for (let j = i + 2; j < n; j++) if (!(i === 0 && j === n - 1)) pary.push([i, j]);
+      return pary;
+    };
+    const odwrotne = /wielokąta wychodz\S+ (\d+) /.exec(t);
+    if (odwrotne) return napis(NAZWY.find((_, i) => przekatne(i + 3).filter(([a]) => a === 0).length === Number(odwrotne[1])));
+    if (t.includes('łącznie')) return jest(boki[0] + boki[1]);
+    if (t.includes('z jednego wierzchołka')) return jest(przekatne(boki[0]).filter(([a]) => a === 0).length);
+    if (t.includes('wszystkich przekątnych')) return jest(przekatne(boki[0]).length);
+    return jest(boki[0]);
+  },
+  'figury.obwod': (t) => {
+    const n = liczby(t);
+    if (t.startsWith('Prostokąt')) return jest(2 * (n[0] + n[1]), 'cm');
+    if (t.startsWith('Wielokąt')) return jest(n.reduce((s, x) => s + x, 0), 'cm');
+    return jest(q(n[0] - 2 * n[1], 2), 'cm');
+  },
+  'figury.pole-prostokata': (t) => {
+    const n = liczby(t);
+    if (t.startsWith('Prostokąt')) return jest(n[0] * n[1], 'cm²');
+    if (t.startsWith('Pole')) return jest(q(n[0], n[1]), 'cm');
+    return jest(n[0] * n[0] * n[1], 'cm²');
+  },
+  'figury.prostopadloscian': (t) => {
+    const licznik = /^Ile (\S+) ma (?:sześcian|prostopadłościan)\?/.exec(t);
+    if (licznik) return jest({ wierzchołków: 8, krawędzi: 12, ścian: 6 }[licznik[1]]);
+    const n = liczby(t);
+    if (t.startsWith('Krawędź')) return jest(12 * n[0], 'cm');
+    const [a, b, c] = n;
+    return t.includes('suma') ? jest(4 * (a + b + c), 'cm') : jest(2 * (a * b + b * c + c * a), 'cm²');
+  },
+  'dane.tabela': (t) => {
+    const dane = Object.fromEntries([...t.matchAll(/(\S+) – (\d+)/g)].map((m) => [m[1], Number(m[2])]));
+    const pary = Object.entries(dane).sort((a, b) => a[1] - b[1]);
+    const dzien = /W którym dniu wypożyczono (najwięcej|najmniej)/.exec(t);
+    if (dzien) return napis((dzien[1] === 'najwięcej' ? pary.at(-1) : pary[0])[0]);
+    const r = /wypożyczono we? (\S+) niż we? (\S+)\?/.exec(t);
+    const mianownik = (x) => (x === 'środę' ? 'środa' : x);
+    if (r) return jest(dane[mianownik(r[1])] - dane[mianownik(r[2])]);
+    return jest(pary.reduce((s, [, x]) => s + x, 0));
+  },
+  'dane.cennik': (t) => {
+    const [z, d, l, a, b, c] = liczby(t);
+    if (t.includes('za zeszyt, długopis')) return jest(z + d + l, 'zł');
+    if (!t.includes('banknotem')) return jest(a * z + b * d, 'zł');
+    return jest(c - a * z - b * l, 'zł');
+  },
+};
+
+function jednostki(t) {
+  const NAZWY = { milimetrów: 'mm', centymetrów: 'cm', decymetrów: 'dm', metrów: 'm', kilometrów: 'km', gramów: 'g', dekagramów: 'dag', kilogramów: 'kg', ton: 't' };
+  const [, ile, lewa] = /^Ile (\S+) to (.+)\?$/.exec(t);
+  const cel = NAZWY[ile];
+  const suma = [...lewa.matchAll(/(\d+(?: \d{3})*) (\D+?)(?= \d|$)/g)].reduce((s, [, n, j]) => s + N(n) * W_BAZOWEJ[j], 0);
+  return jest(q(suma, W_BAZOWEJ[cel]), cel);
+}
+
+test('każdy generator ma niezależny weryfikator', () => {
+  assert.deepEqual(GENERATORY.map((g) => g.id).sort(), Object.keys(SPRAWDZ).map((k) => `kl4.${k}`).sort());
+});
+
+for (const g of GENERATORY) {
+  test(`${g.id}: ${SEEDY} seedów × poziomy 1–3`, () => {
+    const sprawdz = SPRAWDZ[g.id.slice(4)];
+    const odpowiedziKlucza = new Map();
+    const kluczeTresci = new Map();
+    for (const poziom of [1, 2, 3]) {
+      for (let seed = 0; seed < SEEDY; seed++) {
+        const opis = `seed ${seed}, poziom ${poziom}`;
+        const surowe = g.generuj(utworzLosowanie(seed), poziom);
+        assert.equal(surowe.dystraktory.length, 3, opis);
+        // Pierwsza próba musi się udać: bez polegania na ponowieniach silnika.
+        const wynik = utworzPytanie(g, { los: utworzLosowanie(seed), poziom, limitProb: 1 });
+        assert.ok(wynik.ok, `${opis}: ${wynik.powod}`);
+        const { tresc, odpowiedzi, indeksPoprawnej, omowienie, klucz } = wynik.pytanie;
+        const kontekst = `${opis}: ${tresc} ${JSON.stringify(odpowiedzi)}`;
+
+        assert.equal(new Set(odpowiedzi).size, 4, kontekst);
+        const dobre = odpowiedzi.map((o, i) => (sprawdz(tresc)(o) ? i : -1)).filter((i) => i >= 0);
+        assert.deepEqual(dobre, [indeksPoprawnej], kontekst);
+        assert.ok(omowienie.includes(odpowiedzi[indeksPoprawnej]), `${kontekst} | ${omowienie}`);
+        assert.doesNotMatch(tresc + odpowiedzi.join() + omowienie, /undefined|NaN|null|Infinity|−\d|-\d/, kontekst);
+
+        // Klucz kanoniczny: ten sam klucz to ta sama odpowiedź, ta sama treść to ten sam klucz.
+        const dobra = odpowiedzi[indeksPoprawnej];
+        assert.equal(odpowiedziKlucza.get(klucz) ?? dobra, dobra, `${klucz}: ${kontekst}`);
+        assert.equal(kluczeTresci.get(tresc) ?? klucz, klucz, kontekst);
+        odpowiedziKlucza.set(klucz, dobra);
+        kluczeTresci.set(tresc, klucz);
+      }
+    }
+  });
+}
+
+test('program.json: struktura, wymagania i mapowanie 1:1 na rejestr', () => {
+  assert.equal(program.wersjaPodstawy, 'pp2026');
+  assert.deepEqual(program.klasy.map((k) => [k.klasa, k.podzial]), [[4, 'dydaktyczny'], [5, 'dydaktyczny']]);
+  const zagadnienia = program.klasy[0].dzialy.flatMap((d) => d.zagadnienia.map((z) => ({ ...z, dzial: d.id })));
+  assert.equal(new Set(zagadnienia.map((z) => z.id)).size, zagadnienia.length);
+  const uzyte = new Set();
+  for (const z of zagadnienia) {
+    assert.ok(z.generatory.length > 0 && z.wymagania.length > 0, z.id);
+    for (const w of z.wymagania) {
+      assert.ok(program.wymagania[w], w);
+      uzyte.add(w);
+    }
+    for (const id of z.generatory) {
+      const g = GENERATORY.find((x) => x.id === id);
+      assert.ok(g, `brak generatora ${id}`);
+      assert.deepEqual([g.dzial, g.zagadnienie], [z.dzial, z.id]);
+    }
+  }
+  for (const z of program.klasy[1].dzialy.flatMap((d) => d.zagadnienia)) z.wymagania.forEach((w) => uzyte.add(w));
+  assert.deepEqual(Object.keys(program.wymagania).sort(), [...uzyte].sort());
+  assert.deepEqual(zagadnienia.flatMap((z) => z.generatory).sort(), GENERATORY.map((g) => g.id).sort());
+});
+
+test('wybór wielu działów: komplet, równy podział, bez powtórek', () => {
+  const ids = program.klasy[0].dzialy.map((d) => d.id);
+  for (let seed = 0; seed < 300; seed++) {
+    const los = utworzLosowanie(seed);
+    const dzialy = los.tasuj(ids).slice(0, 1 + (seed % ids.length));
+    const poziom = 1 + (seed % 3);
+    const wybor = generatoryZProgramu(program, { klasa: 4, dzialy });
+    const wynik = dobierzPytania({ ...wybor, liczba: 20, poziom, los });
+    assert.ok(wynik.kompletny, `${dzialy} p${poziom}: ${JSON.stringify(wynik.braki)}`);
+    assert.ok(wynik.pytania.every((p) => dzialy.includes(p.dzial)));
+    assert.equal(new Set(wynik.pytania.map((p) => p.klucz)).size, 20);
+    assert.equal(new Set(wynik.pytania.map((p) => p.tresc)).size, 20);
+    const n = Object.values(wynik.uzyskane);
+    assert.ok(Math.max(...n) - Math.min(...n) <= 1);
+  }
+});
+
+test('obsługa braków: nieznany dział, nieznana klasa, brak generatora', () => {
+  const nieznany = generatoryZProgramu(program, { klasa: 4, dzialy: ['liczby', 'brak'] });
+  const a = dobierzPytania({ ...nieznany, liczba: 10, poziom: 1, los: utworzLosowanie(1) });
+  assert.ok(a.kompletny);
+  assert.deepEqual(a.braki.dzialy, [{ dzial: 'brak', zaplanowane: 5, uzyskane: 0 }]);
+
+  const b = dobierzPytania({ ...generatoryZProgramu(program, { klasa: 7 }), liczba: 5, poziom: 1, los: utworzLosowanie(1) });
+  assert.deepEqual([b.pytania.length, b.braki.brakujace], [0, 5]);
+
+  const zepsuty = structuredClone(program);
+  zepsuty.klasy[0].dzialy[0].zagadnienia[0].generatory = ['kl4.liczby.nie-ma'];
+  const c = dobierzPytania({ ...generatoryZProgramu(zepsuty, { klasa: 4 }), liczba: 10, poziom: 2, los: utworzLosowanie(1) });
+  assert.ok(c.kompletny);
+  assert.deepEqual(c.braki.generatory, [{ generator: 'kl4.liczby.nie-ma', dzial: 'liczby', powod: 'niedostępny' }]);
+});
+
+// --- Regresje po audycie dydaktycznym Q4 ---
+
+const g = (nazwa) => GENERATORY.find((x) => x.id.endsWith(`.${nazwa}`));
+function* zadania(nazwa, poziom, ile = 3000) {
+  for (let seed = 0; seed < ile; seed++) yield utworzPytanie(g(nazwa), { los: utworzLosowanie(seed), poziom, limitProb: 1 }).pytanie;
+}
+const dobra = (p) => p.odpowiedzi[p.indeksPoprawnej];
+const bledne = (p) => p.odpowiedzi.filter((_, i) => i !== p.indeksPoprawnej);
+const KONTROLA = () => GENERATORY.flatMap((x) => [1, 2, 3].map((p) => [x.id.split('.')[2], p]));
+
+test('K1: boki wielokąta zawsze spełniają nierówność wielokąta', () => {
+  for (const p of zadania('obwod', 2)) {
+    const boki = /\(w cm\): (.+)\. Jaki/.exec(p.tresc)[1].split(', ').map(Number);
+    assert.ok(boki.length >= 3 && 2 * Math.max(...boki) < boki.reduce((a, b) => a + b), p.tresc);
+  }
+});
+
+test('K2: poprawne formy dni tygodnia', () => {
+  const formy = new Set();
+  for (const p of zadania('tabela', 2)) {
+    assert.doesNotMatch(p.tresc, /w dniu|w wtorek|w środa/);
+    for (const m of p.tresc.matchAll(/(?:wypożyczono|niż) (we? \S+?)(?=[ ?])/g)) formy.add(m[1]);
+  }
+  assert.deepEqual([...formy].sort(), ['w czwartek', 'w piątek', 'w poniedziałek', 'w środę', 'we wtorek']);
+});
+
+test('K3: początkowa zawartość skarbonki jest podana', () => {
+  for (const p of zadania('oszczedzanie', 1)) assert.match(p.tresc, /^Skarbonka jest pusta\./);
+  for (const p of zadania('oszczedzanie', 2)) assert.match(p.tresc, /^W skarbonce jest \d+ zł\./);
+});
+
+test('kąty: odpowiedzi rozłożone równomiernie, poziomy się różnią', () => {
+  for (const [poziom, ile] of [[1, 4], [2, 6], [3, 5]]) {
+    const licznik = {};
+    for (const p of zadania('katy', poziom, 6000)) licznik[dobra(p)] = (licznik[dobra(p)] ?? 0) + 1;
+    assert.equal(Object.keys(licznik).length, ile, JSON.stringify(licznik));
+    for (const n of Object.values(licznik)) assert.ok(Math.abs(n / 6000 - 1 / ile) < 0.03, JSON.stringify(licznik));
+  }
+  for (const p of zadania('katy', 3, 500)) assert.match(p.tresc, /sumie|mniejsza niż/);
+});
+
+test('ułamki: polecenie mówi o skracaniu, a omówienia nie kłamią', () => {
+  for (const nazwa of ['czesc-calosci', 'iloraz', 'dodawanie-ulamkow']) {
+    for (const poziom of [1, 2, 3]) {
+      for (const p of zadania(nazwa, poziom, 600)) assert.match(p.tresc, /Nie skracaj ułamka\./);
+    }
+  }
+  for (const [nazwa, poziom] of KONTROLA()) {
+    for (const p of zadania(nazwa, poziom, 100)) assert.doesNotMatch(p.omowienie, /po skróceniu/, nazwa);
+  }
+  for (const poziom of [1, 2, 3]) {
+    for (const p of zadania('zapis-dziesietny', poziom, 1000)) {
+      assert.ok(!p.odpowiedzi.some((o) => o.endsWith('/1')), p.tresc);
+    }
+  }
+});
+
+test('typowe błędy są zawsze wśród odpowiedzi', () => {
+  for (const poziom of [1, 2]) {
+    for (const p of zadania('potegi', poziom)) {
+      const [, a, z] = /(\d+)([²³])/.exec(p.tresc);
+      const blad = Number(a) * (z === '²' ? 2 : 3);
+      if (blad !== N(dobra(p))) assert.ok(bledne(p).includes(String(blad)), p.tresc);
+    }
+  }
+  for (const p of zadania('dodawanie-ulamkow', 2)) {
+    const m = /(\d+)\/(\d+) \+ (\d+)\/\d+/.exec(p.tresc);
+    if (!m) continue;
+    const blad = `${Number(m[1]) + Number(m[3])}/${2 * Number(m[2])}`;
+    if (!rowne(liczba(blad), plus(q(m[1], m[2]), q(m[3], m[2])))) assert.ok(bledne(p).includes(blad), `${p.tresc} ${JSON.stringify(p.odpowiedzi)} ${blad}`);
+  }
+});
+
+test('dystraktory: zaokrąglone, dodatnie i nieabsurdalne', () => {
+  for (const [poziom, rzad] of [[1, 10], [2, 100], [3, 1000]]) {
+    for (const p of zadania('zaokraglanie', poziom)) {
+      for (const o of p.odpowiedzi) assert.equal(N(o) % rzad, 0, p.tresc);
+    }
+  }
+  for (const poziom of [1, 2, 3]) {
+    for (const p of zadania('porownywanie-roznicowe', poziom)) {
+      const a = Number(/A (?:jest|są) (\d+)/.exec(p.tresc)[1]);
+      const limit = 3 * Math.max(a, Number(dobra(p)));
+      for (const o of p.odpowiedzi) assert.ok(Number(o) > 0 && Number(o) <= limit, p.tresc);
+    }
+    for (const p of zadania('liczby-mieszane', poziom)) {
+      if (p.tresc.startsWith('Zapisz')) for (const o of p.odpowiedzi) assert.match(o, /^\d+ \d+\/\d+$/, p.tresc);
+    }
+  }
+});
+
+test('język: bez "0 min", form urzędowych i błędnej odmiany', () => {
+  for (const [nazwa, poziom] of KONTROLA()) {
+    for (const p of zadania(nazwa, poziom, 300)) {
+      const tekst = `${p.tresc} ${p.odpowiedzi.join(' | ')} ${p.omowienie}`;
+      assert.doesNotMatch(tekst, /(^|[^\d])0 min|sztuk:|po tylu|za tyle|w dniu \S+ek niż/, `${nazwa} p${poziom}: ${tekst}`);
+      assert.doesNotMatch(tekst, /(?<![\d,/])[234] (biletów|zeszytów\b(?! kosztuje)|kulek|tygodni\b|lat\b|długopisów i)/, `${nazwa} p${poziom}: ${tekst}`);
+    }
+  }
+});
+
+test('omówienia: każda zapisana równość liczbowa jest prawdziwa', () => {
+  let sprawdzone = 0;
+  const licz = (w) => Function(`return ${w.replace(/(\d) (?=\d{3})/g, '$1').replace(/,/g, '.').replace(/·/g, '*').replace(/:/g, '/').replace(/−/g, '-').replace(/²/g, '**2').replace(/³/g, '**3')}`)();
+  for (const [nazwa, poziom] of KONTROLA()) {
+    for (const p of zadania(nazwa, poziom, 300)) {
+      for (const zdanie of p.omowienie.split(/\. |; |, |(?<=[^\d ]): /)) {
+        // Ułamki zwykłe i dzielenie z resztą są sprawdzane osobno.
+        if (/\d\/\d|reszta|°|≈/.test(zdanie)) continue;
+        for (const [rownosc] of zdanie.matchAll(/[\d(][\d ,()+−·:²³]*(?:= [\d(][\d ,()+−·:²³]*)+/g)) {
+          const strony = rownosc.split("=").map((x) => { const e = x.trim().replace(/[ ,:(+−·]+$/, ""); try { return licz(e); } catch { throw new Error(`${nazwa} p${poziom}: "${rownosc}" | ${p.omowienie}`); } });
+          for (const x of strony) assert.ok(Math.abs(x - strony[0]) < 1e-9, `${nazwa} p${poziom}: ${rownosc} | ${p.omowienie}`);
+          sprawdzone++;
+        }
+      }
+    }
+  }
+  assert.ok(sprawdzone > 20000, `${sprawdzone}`);
+});
+
+test('program.json: pokrycie pełne i częściowe', () => {
+  for (const [id, w] of Object.entries(program.wymagania)) {
+    assert.ok(w.opis, id);
+    assert.ok(w.pokrycie === 'pełne' ? !w.pomija : w.pokrycie === 'częściowe' && w.pomija, id);
+  }
+  assert.equal(program.wymagania['M.IV-VI.4.3'].pokrycie, 'częściowe');
+});
+
+test('dystraktory: pasują do postaci wymaganej w poleceniu', () => {
+  const nwd = (a, b) => (b === 0 ? a : nwd(b, a % b));
+  for (const poziom of [1, 2, 3]) {
+    for (const p of zadania('czesc-calosci', poziom)) {
+      for (const o of p.odpowiedzi) assert.ok(liczba(o)[0] < liczba(o)[1], `${p.tresc} ${p.odpowiedzi}`);
+    }
+    for (const p of zadania('szacowanie', poziom, 1000)) {
+      const rzad = 10 ** poziom;
+      for (const n of /działania (.+?)\. Najpierw/.exec(p.tresc)[1].split(/ [+−] /)) assert.notEqual(N(n) % rzad, 0, p.tresc);
+    }
+  }
+  for (const p of zadania('skracanie-rozszerzanie', 3)) {
+    for (const o of p.odpowiedzi) assert.equal(nwd(...o.split('/').map(Number)), 1, `${p.tresc} ${p.odpowiedzi}`);
+  }
+});
+
+// --- Dostępność poziomów według klasy ---
+
+const PRZENIESIONE = ['dwumianowane', 'porownywanie-dziesietnych', 'prostopadloscian', 'zapis-dziesietny'];
+const nazwaId = (id) => id.split('.')[2];
+const dostepne = (klasa, poziom) =>
+  generatoryZProgramu(program, { klasa }).generatory.filter((x) => (x.poziomy ?? [1, 2, 3]).includes(poziom));
+
+test('poziomy według klasy: przeniesione zagadnienia mają 1–2 w IV i 3 w V', () => {
+  for (const poziom of [1, 2, 3]) {
+    const iv = dostepne(4, poziom).map((x) => nazwaId(x.id));
+    assert.equal(iv.length, poziom === 3 ? 32 : 36);
+    assert.deepEqual(iv.filter((n) => PRZENIESIONE.includes(n)).sort(), poziom === 3 ? [] : PRZENIESIONE);
+    assert.deepEqual(dostepne(5, poziom).map((x) => nazwaId(x.id)).sort(), poziom === 3 ? PRZENIESIONE : []);
+  }
+});
+
+test('poziomy według klasy: silnik nie wydaje niedostępnych i zgłasza braki', () => {
+  for (const klasa of [4, 5]) {
+    for (const poziom of [1, 2, 3]) {
+      for (let seed = 0; seed < 100; seed++) {
+        const wynik = dobierzPytania({ ...generatoryZProgramu(program, { klasa }), liczba: 40, poziom, los: utworzLosowanie(seed) });
+        const wolno = new Set(dostepne(klasa, poziom).map((x) => x.id));
+        assert.ok(wynik.pytania.every((p) => wolno.has(p.generator)), `kl${klasa} p${poziom}`);
+        assert.equal(wynik.kompletny, wolno.size > 0, `kl${klasa} p${poziom}`);
+        const zgloszone = wynik.braki.generatory.filter((b) => b.powod === `brak poziomu ${poziom}`);
+        assert.equal(zgloszone.length, generatoryZProgramu(program, { klasa }).generatory.length - wolno.size);
+      }
+    }
+  }
+});
+
+test('klasa IV: bez tysięcznych i pola powierzchni prostopadłościanu', () => {
+  for (const poziom of [1, 2, 3]) {
+    for (const x of dostepne(4, poziom)) {
+      for (let seed = 0; seed < 2000; seed++) {
+        const s = x.generuj(utworzLosowanie(seed), poziom);
+        const tekst = [s.tresc, s.poprawna, ...s.dystraktory, s.omowienie].map((t) => String(t?.tekst ?? t)).join(' | ');
+        assert.doesNotMatch(tekst, /\d,\d{3}(?!\d)|\d\/1000(?!\d)|tysięczn|pole powierzchni/i, `${x.id} p${poziom} seed ${seed}: ${tekst}`);
+      }
+    }
+  }
+});
