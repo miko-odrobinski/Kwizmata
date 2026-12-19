@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Definicje matematyczne</title>
+  <meta name="theme-color" content="#0B0B0F" />
+  <title>Quizwanie – definicje</title>
   <link rel="stylesheet" href="css/style.css" />
 
   <!-- MathJax do renderowania LaTeX -->
@@ -14,21 +15,23 @@
 <body>
   <main class="quiz-container">
     <!-- Przycisk na górze -->
-    <button onclick="location.href='index.html'" style="margin-top: 20px;">⬅️ Wróć do menu</button>
+    <button type="button" class="do-menu" onclick="location.href='index.html'">‹ Wróć do menu</button>
 
-    <h1>📖 Definicje matematyczne – klasy 4–6</h1>
+    <h1>Definicje – klasy 4–6</h1>
 
-    <label for="category-select">Wybierz kategorię:</label>
-    <select id="category-select">
-      <option value="wszystkie">Wszystkie</option>
-      <option value="Arytmetyka">Arytmetyka</option>
-      <option value="Ułamki">Ułamki</option>
-      <option value="Geometria">Geometria</option>
-      <option value="Procenty">Procenty</option>
-      <option value="Statystyka">Statystyka</option>
-      <option value="Logika">Logika</option>
-      <option value="Jednostki miary">Jednostki miary</option>
-    </select>
+    <fieldset id="filtry" class="filtry">
+      <legend class="ukryte">Kategoria</legend>
+      <div class="pigulki">
+        <label class="wybor"><input type="radio" name="kategoria" value="wszystkie" checked /><span>Wszystkie</span></label>
+        <label class="wybor"><input type="radio" name="kategoria" value="Arytmetyka" /><span>Arytmetyka</span></label>
+        <label class="wybor"><input type="radio" name="kategoria" value="Ułamki" /><span>Ułamki</span></label>
+        <label class="wybor"><input type="radio" name="kategoria" value="Geometria" /><span>Geometria</span></label>
+        <label class="wybor"><input type="radio" name="kategoria" value="Procenty" /><span>Procenty</span></label>
+        <label class="wybor"><input type="radio" name="kategoria" value="Statystyka" /><span>Statystyka</span></label>
+        <label class="wybor"><input type="radio" name="kategoria" value="Logika" /><span>Logika</span></label>
+        <label class="wybor"><input type="radio" name="kategoria" value="Jednostki miary" /><span>Jednostki miary</span></label>
+      </div>
+    </fieldset>
 
     <div id="definitions"></div>
   </main>
@@ -46,7 +49,7 @@
 
     async function loadDefinitions(category) {
       const container = document.getElementById('definitions');
-      container.innerHTML = "<p>⏳ Ładowanie definicji...</p>";
+      container.innerHTML = "<p>Ładowanie definicji...</p>";
 
       try {
         let definitions = [];
@@ -78,12 +81,13 @@
         div.className = 'definition';
 
         div.innerHTML = `
-          <strong>${def.term}</strong>
+          <span class="kategoria">${def.category}</span>
+          <h2>${def.term}</h2>
           <p>${def.description}</p>
-          ${def.example ? `<p><em>Przykład:</em> ${def.example}</p>` : ""}
           ${def.formula ? `<p><em>Wzór na pole:</em> ${def.formula}</p>` : ""}
+          ${def.latex ? `<div class="wzor-pole">\\(${def.latex}\\)</div>` : ""}
+          ${def.example ? `<p><em>Przykład:</em> ${def.example}</p>` : ""}
           ${def.formulaExample ? `<p><em>Przykład obliczenia:</em> ${def.formulaExample}</p>` : ""}
-          <p><em>Kategoria:</em> ${def.category}</p>
         `;
 
         // Dodaj kroki, jeśli istnieją
@@ -100,13 +104,6 @@
           div.appendChild(stepsList);
         }
 
-        // Dodaj LaTeX, jeśli istnieje
-        if (def.latex) {
-          const latexBlock = document.createElement('div');
-          latexBlock.innerHTML = `\\(${def.latex}\\)`;
-          div.appendChild(latexBlock);
-        }
-
         container.appendChild(div);
       });
 
@@ -116,7 +113,7 @@
       }
     }
 
-    document.getElementById('category-select').addEventListener('change', e => {
+    document.getElementById('filtry').addEventListener('change', e => {
       loadDefinitions(e.target.value);
     });
 

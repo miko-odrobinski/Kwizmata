@@ -65,6 +65,15 @@ export function formatProcentu(punkty, maksimum) {
   return `${String(Math.floor((punkty * 1000) / maksimum) / 10).replace('.', ',')}%`;
 }
 
+// Liczba (także z grupami tysięcy, np. "12 500") i następująca po niej jednostka.
+const PRZED_JEDNOSTKA = /(?:(?<![\d/,])\d{1,3}(?: \d{3})+(?:,\d+)?|\d) (?=(?:mm|cm|dm|km|m|mg|dag|kg|g|t|ml|l|zł|gr|h|godz|min|s)[²³]?(?![\p{L}\d]))/gu;
+
+// Twarde spacje (U+00A0), żeby liczba i jednostka nie trafiały do różnych wierszy.
+// Tylko do wyświetlania; dane pytań pozostają bez zmian.
+export function zlaczJednostki(tekst) {
+  return tekst.replace(PRZED_JEDNOSTKA, (dopasowanie) => dopasowanie.replaceAll(' ', '\u00a0'));
+}
+
 // Zapis "3/4" i "1 3/4" jako TeX dla MathJax. Pozostały tekst bez zmian.
 export function naTex(tekst) {
   return tekst.replace(/(?:(\d+) )?(\d+)\/(\d+)/g, (_, calosci, l, m) => `\\(${calosci ?? ''}\\frac{${l}}{${m}}\\)`);

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { utworzLosowanie } from '../public/js/rdzen/losowanie.js';
 import {
-  LICZBY_PYTAN, dzialyDoWyboru, przygotujQuiz, utworzSesje, formatCzasu, formatProcentu, naTex,
+  LICZBY_PYTAN, dzialyDoWyboru, przygotujQuiz, utworzSesje, formatCzasu, formatProcentu, naTex, zlaczJednostki,
 } from '../public/js/aplikacja/logika.js';
 
 const program = JSON.parse(readFileSync(new URL('../public/data/program.json', import.meta.url), 'utf8'));
@@ -80,4 +80,14 @@ test('formaty czasu, procentu i ułamków', () => {
   assert.equal(formatProcentu(1999, 2000), '99,9%');
   assert.equal(naTex('Od: 1 3/4 < 10/4.'), 'Od: \\(1\\frac{3}{4}\\) < \\(\\frac{10}{4}\\).');
   assert.equal(naTex('1 000 zł, 5 : 6'), '1 000 zł, 5 : 6');
+});
+
+test('liczba i jednostka nie są rozdzielane przy zawijaniu', () => {
+  const z = (t) => zlaczJednostki(t).replaceAll('\u00a0', '~');
+  assert.equal(z('20 cm, 5 mm, 3 m i 2 km; 7 g, 4 kg.'), '20~cm, 5~mm, 3~m i 2~km; 7~g, 4~kg.');
+  assert.equal(z('2,50 zł za 12 cm² i 8 m³'), '2,50~zł za 12~cm² i 8~m³');
+  assert.equal(z('12 500 m to 12 km 500 m'), '12~500~m to 12~km 500~m');
+  assert.equal(z('1 3/4 m'), '1 3/4~m');
+  assert.equal(z('5 kulek, 3 zeszyty, 10 000 osób'), '5 kulek, 3 zeszyty, 10 000 osób');
+  assert.equal(naTex(zlaczJednostki('1 3/4 m')), '\\(1\\frac{3}{4}\\)\u00a0m');
 });

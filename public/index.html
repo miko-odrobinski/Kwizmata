@@ -3,20 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kwizmat – Quiz matematyczny</title>
+  <meta name="theme-color" content="#0B0B0F" />
+  <title>Quizwanie – quiz matematyczny</title>
   <link rel="stylesheet" href="css/style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet" />
 </head>
 <body>
   <main class="main-menu">
-    <img src="img/kwizmat-logo.png" alt="Kwizmat Logo" class="logo" />
-    <p class="intro">Choose your destiny:</p>
+    <!-- Znak: złoty krąg z symbolami matematycznymi -->
+    <svg class="znak" viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke="#d4af37" stroke-linecap="round">
+      <circle cx="100" cy="100" r="96" stroke-width="2" />
+      <circle cx="100" cy="100" r="86" stroke="#8c742a" stroke-dasharray="2 9" stroke-width="5" />
+      <circle cx="100" cy="100" r="76" stroke-width="1" />
+      <path d="M100 24 166 138 34 138Z" stroke="#4a3f1c" stroke-width="1.5" />
+      <g stroke="#f2d675" stroke-width="7" stroke-linejoin="round">
+        <path d="M76 82q6-10 18-9h32M93 75q0 30-13 48M112 74v34q1 15 14 11" />
+        <path d="M46 140h28" stroke-width="5" />
+        <path d="M128 141l5-4 7 12 9-24h20" stroke-width="4" />
+      </g>
+      <g fill="#f2d675" stroke="none">
+        <circle cx="60" cy="129" r="3.5" />
+        <circle cx="60" cy="151" r="3.5" />
+      </g>
+    </svg>
 
-    <div class="menu-buttons">
-      <a href="quiz.html" class="menu-button">🧮 Quiz matematyczny</a>
-      <a href="definicje.html" class="menu-button">📖 Definicje matematyczne</a>
-    </div>
+    <h1>Quizwanie</h1>
+    <p class="intro">Wybierz swoją ścieżkę</p>
+
+    <nav class="menu-buttons">
+      <a href="quiz.html" class="menu-button glowny"><strong>Quiz</strong><small>Sprawdź swoją wiedzę</small></a>
+      <a href="definicje.html" class="menu-button"><strong>Definicje</strong><small>Pojęcia, wzory i przykłady</small></a>
+    </nav>
   </main>
-
 </body>
 </html>

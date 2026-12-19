@@ -1,372 +1,864 @@
-/* Ogólne ustawienia */
-body {
-  font-family: 'Nunito', sans-serif;
-  margin: 10px;
-  padding: 10px;
-  background-color: #121212;
-  color: #f0f0f0;
-  transition: background-color 0.3s, color 0.3s;
+/* Quizwanie — motyw „Złoty grymuar” */
+
+/* Fonty lokalne (OFL, licencje w public/fonts) */
+@font-face {
+  font-family: 'Cinzel';
+  font-weight: 700;
+  font-display: swap;
+  src: url(../fonts/cinzel-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212;
 }
 
-/* Kontenery stron */
-.quiz-container,
-.main-menu {
-  max-width: 600px;
-  width: 100%;
-  margin: 0 auto;
-  padding: 10px;
+@font-face {
+  font-family: 'Cinzel';
+  font-weight: 700;
+  font-display: swap;
+  src: url(../fonts/cinzel-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F;
+}
+
+@font-face {
+  font-family: 'Nunito';
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fonts/nunito-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Nunito';
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fonts/nunito-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F;
+}
+
+:root {
+  --tlo: #0b0b0f;
+  --panel: #15151c;
+  --panel-aktywny: #211c10;
+  --zloto: #d4af37;
+  --jasne-zloto: #f2d675;
+  --tekst: #f4efe3;
+  --tekst-pomocniczy: #b8b0a0;
+  --obrys: #8c742a;
+  --linia: #4a3f1c;
+  --dobrze: #6fd3a0;
+  --zle: #ff7a7a;
+  --naglowki: 'Cinzel', Georgia, serif;
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
-/* Nagłówki */
-h1 {
-  font-size: 2em;
-  text-align: center;
-  margin-bottom: 20px;
-}
-
-/* Wprowadzenie na stronie głównej */
-.intro {
-  font-size: 1.2em;
-  font-weight: 600;
-  text-align: center;
-  margin-bottom: 30px;
-  color: #f0f0f0;
-}
-
-/* Logo */
-.logo {
-  display: block;
-  margin: 0 auto 30px auto;
-  max-width: 280px;
-  height: auto;
-  animation: fadeIn 1s ease-in-out;
-}
-
-/* Animacja logo */
-@keyframes fadeIn {
-  from { opacity: 0; transform: scale(0.95); }
-  to { opacity: 1; transform: scale(1); }
-}
-
-/* Menu przycisków */
-.menu-buttons {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
-  justify-content: center;
-}
-
-.menu-buttons button {
-  padding: 14px;
-  font-size: 1em;
-  background-color: #005fa3;
-  color: white;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.menu-buttons button:hover {
-  transform: scale(1.03);
-  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-}
-
-button:disabled {
-  background-color: #444;
-  color: #aaa;
-  cursor: not-allowed;
-}
-
-/* Pojedyncze pytanie w quizie */
-.question {
-  margin-bottom: 25px;
-  padding: 15px;
-  border: 2px solid #3399ff;
-  border-radius: 8px;
-  background-color: #1a2a3a;
-  color: #f0f0f0;
-}
-
-/* Definicje matematyczne */
-.definition {
-  margin-bottom: 20px;
-  padding: 10px;
-  border: 1px solid #444;
-  border-radius: 6px;
-  background-color: #1e1e1e;
-  color: #f0f0f0;
-}
-
-/* Linie opcji odpowiedzi */
-.option-line {
-  margin-top: 10px;
-}
-
-/* Powiększenie kółek wyboru i wyrównanie */
-input[type="radio"] {
-  margin-right: 8px;
-  transform: scale(1.2);
-  accent-color: #3399ff;
-  vertical-align: middle;
-}
-
-/* Etykiety odpowiedzi */
-label {
-  font-size: 1em;
-  line-height: 1.4;
-  vertical-align: middle;
-  color: #f0f0f0;
-}
-
-/* Pola wyboru i tekstowe */
-select,
-input[type="text"],
-input[type="number"] {
-  padding: 8px;
-  margin: 10px 0;
-  font-size: 16px;
-  background-color: #1e1e1e;
-  color: #f0f0f0;
-  border: 1px solid #444;
-  border-radius: 6px;
-  width: 100%;
-  box-sizing: border-box;
-}
-
-/* Wiersz przycisków */
-.button-row {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin-top: 20px;
-}
-
-/* Informacja zwrotna */
-.correct {
-  color: #90ee90;
-  font-weight: bold;
-  margin-top: 8px;
-}
-
-.incorrect {
-  color: #ff7f7f;
-  font-weight: bold;
-  margin-top: 8px;
-}
-
-/* Wynik i czas */
-#result {
-  font-size: 1.2em;
-  margin-top: 30px;
-  text-align: center;
-}
-
-#time-left {
-  font-size: 1.2em;
-  font-weight: bold;
-  margin-bottom: 20px;
-  text-align: center;
-}
-
-/* Responsywność na telefonach */
-@media (max-width: 600px) {
-  .menu-buttons {
-    grid-template-columns: 1fr;
-  }
-}
-
-/* Przyciski menu jako stylowane linki */
-.menu-button {
-  display: block;
-  padding: 14px;
-  font-size: 1em;
-  background-color: #005fa3;
-  color: white;
-  text-align: center;
-  text-decoration: none;
-  border-radius: 8px;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.menu-button:hover {
-  transform: scale(1.03);
-  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-}
-
-/* Przycisk „Wróć do menu” */
-.back-button {
-  display: inline-block;
-  padding: 10px 16px;
-  background-color: #005fa3;
-  color: white;
-  text-decoration: none;
-  border-radius: 6px;
-  font-size: 1em;
-  margin-top: 20px;
-  transition: background-color 0.2s ease;
-}
-
-.back-button:hover {
-  background-color: #0078D4;
-}
-/* Przycisk */
-button {
-  display: block;
-  width: 100%;
-  padding: 12px;
-  font-size: 1em;
-  margin-top: 10px;
-  background-color: #0078D4;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-}
-
-button:hover {
-  background-color: #005fa3;
-}
-
-button:disabled {
-  background-color: #ccc;
-  cursor: not-allowed;
-}
-/* Quiz: konfiguracja, duże pola dotykowe i wąskie ekrany */
 [hidden] {
   display: none !important;
 }
 
-.quiz-container {
-  overflow-wrap: anywhere;
+body {
+  margin: 0;
+  padding: 12px;
+  background-color: var(--tlo);
+  color: var(--tekst);
+  font-family: 'Nunito', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-tap-highlight-color: rgba(212, 175, 55, 0.2);
 }
 
+/* Ornament 1: raster mangowy w narożniku */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: -1;
+  width: 180px;
+  height: 180px;
+  background-image: radial-gradient(rgba(212, 175, 55, 0.22) 1.5px, transparent 2px);
+  background-size: 12px 12px;
+  -webkit-mask-image: radial-gradient(circle at top right, #000, transparent 70%);
+  mask-image: radial-gradient(circle at top right, #000, transparent 70%);
+  pointer-events: none;
+}
+
+.quiz-container,
+.main-menu {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  overflow-wrap: break-word;
+  animation: pojawienie 180ms ease-out;
+}
+
+@keyframes pojawienie {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+
+h1,
+h2,
+legend {
+  font-family: var(--naglowki);
+  font-weight: 700;
+  color: var(--jasne-zloto);
+}
+
+h1 {
+  margin: 20px 0;
+  font-size: 1.5rem;
+  line-height: 1.3;
+  text-align: center;
+}
+
+/* Ornament 2: pociągnięcie pędzlem pod tytułem */
+.quiz-container h1::after {
+  content: '';
+  display: block;
+  width: 140px;
+  height: 6px;
+  margin: 8px auto 0;
+  background: linear-gradient(90deg, transparent, var(--zloto) 20%, var(--jasne-zloto) 70%, transparent);
+  border-radius: 100% 40% 80% 30%;
+  transform: rotate(-1deg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--jasne-zloto);
+  outline-offset: 2px;
+}
+
+.ukryte {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Panele ze złotymi narożnikami */
+.panel,
+.question,
+.definition,
 #ekran-konfiguracja fieldset {
   min-width: 0;
-  margin: 0 0 15px;
-  padding: 10px;
-  border: 1px solid #444;
+  margin: 0 0 16px;
+  padding: 14px 12px;
+  border: 1px solid var(--linia);
   border-radius: 8px;
+  background-color: var(--panel);
+  background-image:
+    linear-gradient(var(--zloto), var(--zloto)), linear-gradient(var(--zloto), var(--zloto)),
+    linear-gradient(var(--zloto), var(--zloto)), linear-gradient(var(--zloto), var(--zloto));
+  background-repeat: no-repeat;
+  background-size: 18px 2px, 2px 18px, 18px 2px, 2px 18px;
+  background-position: top left, top left, bottom right, bottom right;
 }
 
-fieldset.question {
-  min-width: 0;
+legend {
+  padding: 0 8px;
+  font-size: 1rem;
+  background-color: var(--tlo);
 }
 
+/* --- Przyciski --- */
+
+button {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  margin: 10px 0 0;
+  padding: 10px 16px;
+  border: 1px solid var(--zloto);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--jasne-zloto);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 160ms, transform 160ms;
+}
+
+button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.glowny {
+  min-height: 56px;
+  border: 0;
+  border-radius: 0;
+  background-color: var(--zloto);
+  color: var(--tlo);
+  font-size: 1.05rem;
+  clip-path: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px);
+}
+
+.glowny:focus-visible {
+  clip-path: none;
+}
+
+.grozny {
+  border-color: var(--zle);
+  color: var(--zle);
+}
+
+button:disabled {
+  border: 1px dashed #77736a;
+  background-color: transparent;
+  color: var(--tekst-pomocniczy);
+  clip-path: none;
+  cursor: not-allowed;
+}
+
+@media (hover: hover) {
+  button:hover:not(:disabled) {
+    background-color: var(--panel-aktywny);
+  }
+
+  .glowny:hover:not(:disabled) {
+    background-color: var(--jasne-zloto);
+  }
+}
+
+.do-menu {
+  border-color: var(--linia);
+  color: var(--tekst-pomocniczy);
+}
+
+/* --- Menu główne --- */
+
+.main-menu {
+  padding-top: 16px;
+  text-align: center;
+}
+
+.znak {
+  display: block;
+  width: min(52vw, 200px);
+  height: auto;
+  margin: 0 auto;
+}
+
+.main-menu h1 {
+  margin: 14px 0 4px;
+  font-size: clamp(2rem, 11vw, 3rem);
+  letter-spacing: 0.04em;
+}
+
+.intro {
+  margin: 0 0 28px;
+  color: var(--tekst-pomocniczy);
+  font-size: 1.1rem;
+}
+
+.menu-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.menu-button {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 80px;
+  padding: 12px 40px;
+  position: relative;
+  border: 1px solid var(--zloto);
+  border-radius: 8px;
+  background-color: var(--panel);
+  color: var(--jasne-zloto);
+  text-decoration: none;
+  transition: transform 160ms;
+}
+
+.menu-button strong {
+  font-family: var(--naglowki);
+  font-size: 1.35rem;
+}
+
+.menu-button small {
+  font-size: 0.9rem;
+  color: var(--tekst-pomocniczy);
+}
+
+.menu-button::after {
+  content: '›';
+  position: absolute;
+  right: 16px;
+  font-size: 1.8rem;
+}
+
+.menu-button.glowny {
+  border: 0;
+  border-radius: 0;
+  background-color: var(--zloto);
+  color: var(--tlo);
+}
+
+.menu-button.glowny small {
+  color: var(--tlo);
+}
+
+.menu-button:active {
+  transform: scale(0.98);
+}
+
+/* --- Kafle wyboru (radio / checkbox) --- */
+
+/* Pole formularza jest tłem całego kafla: zostaje prawdziwym radio/checkbox,
+   a stan i fokus widać na całej powierzchni. */
 .wybor {
+  position: relative;
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 8px;
-  min-height: 48px;
-  padding: 6px 10px;
-  box-sizing: border-box;
-  border: 1px solid #444;
-  border-radius: 8px;
+  gap: 4px 10px;
+  min-width: 0;
+  min-height: 52px;
+  padding: 10px 12px;
   cursor: pointer;
 }
 
 .wybor input {
-  flex: none;
-  width: 18px;
-  height: 18px;
-  margin: 0 4px 0 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  -webkit-appearance: none;
+  appearance: none;
+  border: 1px solid var(--obrys);
+  border-radius: 8px;
+  background-color: var(--tlo);
+  cursor: pointer;
+  transition: background-color 160ms, border-color 160ms;
 }
 
-.wybor span {
+.wybor input:checked {
+  border: 2px solid var(--zloto);
+  background-color: var(--panel-aktywny);
+}
+
+.wybor input:disabled {
+  cursor: default;
+}
+
+.wybor > :not(input) {
+  position: relative;
   min-width: 0;
+  pointer-events: none;
 }
 
-.option-line {
-  margin-top: 8px;
+input[type='checkbox'] + span {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
+input[type='checkbox'] + span::before {
+  content: '';
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border: 2px solid var(--obrys);
+  border-radius: 4px;
+  font-weight: 700;
+  line-height: 18px;
+  text-align: center;
+}
+
+input[type='checkbox']:checked + span::before,
+input[type='checkbox']:indeterminate + span::before {
+  content: '✓';
+  border-color: var(--zloto);
+  background-color: var(--zloto);
+  color: var(--tlo);
+}
+
+input[type='checkbox']:indeterminate + span::before {
+  content: '–';
+}
+
+/* Przyciski segmentowane: liczba pytań, trudność, klasa */
 .rzad {
   display: flex;
-  flex-wrap: wrap;
   gap: 8px;
 }
 
 .rzad .wybor {
-  flex: 1 1 60px;
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: center;
+  padding: 8px 2px;
+  text-align: center;
 }
 
-.niedostepna {
-  opacity: 0.4;
+.rzad input:checked {
+  border-width: 3px;
+  background-color: var(--zloto);
+}
+
+.rzad input:checked ~ span {
+  color: var(--tlo);
+  font-weight: 700;
+}
+
+.gwiazdki {
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  color: var(--jasne-zloto);
+}
+
+.klasy {
+  display: grid;
+  grid-template-columns: 2fr repeat(4, 1fr);
+  gap: 6px;
+}
+
+.klasy .niedostepna {
+  color: #77736a;
+  cursor: not-allowed;
+}
+
+.klasy .niedostepna input {
+  border: 1px dashed #55524c;
   cursor: not-allowed;
 }
 
 .dzial {
-  margin-top: 8px;
+  margin-top: 10px;
 }
 
 summary {
-  padding: 8px 4px;
+  display: list-item;
+  min-height: 48px;
+  padding: 12px 6px;
+  color: var(--tekst-pomocniczy);
+  font-size: 0.95rem;
   cursor: pointer;
+}
+
+details p {
+  margin: 0 0 6px;
+  padding: 0 6px;
+  color: var(--tekst-pomocniczy);
+  font-size: 0.95rem;
 }
 
 .podpowiedz {
   margin: 8px 0 0;
-  font-size: 0.9em;
-  color: #bbb;
+  font-size: 0.9rem;
+  color: var(--tekst-pomocniczy);
+  text-align: center;
 }
+
+#braki-opis {
+  text-align: center;
+}
+
+/* --- Quiz --- */
 
 #pasek {
   position: sticky;
   top: 0;
-  z-index: 1;
+  z-index: 2;
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
+  align-items: center;
   gap: 4px 12px;
-  padding: 10px 0;
-  margin-bottom: 10px;
-  background-color: #121212;
-  font-weight: bold;
+  margin-bottom: 20px;
+  padding: 10px 0 0;
+  background-color: var(--tlo);
+  font-weight: 700;
 }
 
-#pasek #time-left {
-  margin: 0;
+#time-left {
+  color: var(--jasne-zloto);
+  font-size: 1.25rem;
+  font-variant-numeric: tabular-nums;
 }
 
-.wybor.poprawna {
-  border: 2px solid #90ee90;
+#time-left.malo {
+  color: var(--zle);
 }
 
-.wybor.bledna {
-  border: 2px solid #ff7f7f;
+#time-left.malo::before {
+  content: '⚠ ';
 }
 
-.znacznik {
-  margin-left: auto;
-  font-size: 0.9em;
+.linia {
+  width: 100%;
+  height: 3px;
+  background-color: var(--linia);
+}
+
+.linia i {
+  display: block;
+  height: 100%;
+  background-color: var(--zloto);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 180ms;
+}
+
+.question {
+  margin-bottom: 28px;
+  scroll-margin-top: 70px;
+}
+
+.tresc {
+  margin: 4px 0 12px;
+  font-size: 1.125rem;
+}
+
+.option-line {
+  margin-top: 10px;
+}
+
+.litera {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  color: var(--jasne-zloto);
+}
+
+.litera::before {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  z-index: -1;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--zloto);
+  transform: rotate(45deg);
+}
+
+.wybor > .litera {
+  z-index: 0;
+}
+
+input:checked ~ .litera {
+  color: var(--tlo);
+}
+
+input:checked ~ .litera::before {
+  background-color: var(--zloto);
+}
+
+.litera + span {
+  flex: 1 1 0;
+}
+
+/* Znak interpunkcyjny nie odrywa się od wzoru */
+.razem {
+  white-space: nowrap;
 }
 
 mjx-container {
   max-width: 100%;
 }
 
+.tresc mjx-container,
+.omowienie mjx-container {
+  font-size: 122% !important;
+}
+
+.option-line mjx-container {
+  font-size: 140% !important;
+}
+
+/* --- Wyniki --- */
+
+.karta-wyniku {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+/* Linie prędkości za oceną (w wynikach zamiast pędzla) */
+.karta-wyniku::before {
+  content: '';
+  position: absolute;
+  top: -40%;
+  left: -20%;
+  width: 140%;
+  height: 180%;
+  background: repeating-conic-gradient(from 0deg, rgba(212, 175, 55, 0.13) 0deg 2deg, transparent 2deg 11deg);
+  -webkit-mask-image: radial-gradient(closest-side, transparent 30%, #000);
+  mask-image: radial-gradient(closest-side, transparent 30%, #000);
+  pointer-events: none;
+}
+
+.karta-wyniku > * {
+  position: relative;
+}
+
+.karta-wyniku h2 {
+  margin: 0 0 10px;
+  font-size: 1.15rem;
+}
+
+.karta-wyniku .ocena {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 128px;
+  height: 128px;
+  margin: 0 auto 12px;
+  border: 3px double var(--zloto);
+  border-width: 6px;
+  border-radius: 50%;
+  background-color: var(--tlo);
+  color: var(--jasne-zloto);
+  line-height: 1;
+}
+
+.ocena small {
+  color: var(--tekst-pomocniczy);
+  font-size: 0.85rem;
+}
+
+.ocena strong {
+  font-family: var(--naglowki);
+  font-size: 3.5rem;
+}
+
+.karta-wyniku p {
+  margin: 4px 0;
+}
+
+.punkty {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.plakietka {
+  margin: 14px 0 8px;
+  padding: 8px 12px;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+.correct {
+  color: var(--dobrze);
+}
+
+.incorrect {
+  color: var(--zle);
+  font-weight: 700;
+}
+
+.incorrect:empty {
+  margin: 0;
+}
+
+.wybor.poprawna input {
+  border: 2px solid var(--dobrze);
+}
+
+.wybor.bledna input {
+  border: 2px solid var(--zle);
+}
+
+.znacznik {
+  width: 100%;
+  padding-left: 40px;
+  font-size: 0.9rem;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.poprawna .znacznik {
+  color: var(--dobrze);
+}
+
+.bledna .znacznik {
+  color: var(--zle);
+}
+
+.omowienie {
+  margin-top: 8px;
+  padding: 2px 0 2px 12px;
+  border-left: 3px solid var(--zloto);
+}
+
+.omowienie p {
+  margin: 4px 0;
+}
+
+/* --- Definicje --- */
+
+.filtry {
+  min-width: 0;
+  margin: 0 0 20px;
+  padding: 0;
+  border: 0;
+}
+
+.pigulki {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.pigulki .wybor {
+  min-height: 48px;
+  justify-content: center;
+  padding: 8px 16px;
+}
+
+.pigulki input {
+  border-radius: 24px;
+}
+
+.pigulki input:checked {
+  background-color: var(--zloto);
+}
+
+.pigulki input:checked + span {
+  color: var(--tlo);
+  font-weight: 700;
+}
+
+.pigulki input:checked + span::before {
+  content: '✓ ';
+}
+
+.definition h2 {
+  margin: 6px 0;
+  font-size: 1.2rem;
+}
+
+.definition p {
+  margin: 8px 0;
+}
+
+.definition em {
+  color: var(--jasne-zloto);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.kategoria {
+  display: inline-block;
+  padding: 2px 10px;
+  border: 1px solid var(--obrys);
+  border-radius: 12px;
+  color: var(--tekst-pomocniczy);
+  font-size: 0.85rem;
+}
+
+/* Szeroki wzór przewija się tylko we własnym polu */
+.wzor-pole {
+  max-width: 100%;
+  margin-top: 10px;
+  padding: 4px 10px;
+  overflow-x: auto;
+  border-radius: 6px;
+  background-color: var(--tlo);
+}
+
+.wzor-pole mjx-container {
+  max-width: none;
+}
+
+.definition ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: krok;
+}
+
+.definition li {
+  position: relative;
+  min-height: 28px;
+  margin-top: 8px;
+  padding-left: 38px;
+  counter-increment: krok;
+}
+
+.definition li::before {
+  content: counter(krok);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 28px;
+  height: 28px;
+  color: var(--jasne-zloto);
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 28px;
+  text-align: center;
+  background: var(--panel-aktywny);
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+
+/* --- Okna potwierdzenia --- */
+
 dialog {
-  width: min(90vw, 400px);
-  box-sizing: border-box;
-  border: 2px solid #3399ff;
+  width: calc(100% - 32px);
+  max-width: 400px;
+  max-height: calc(100% - 32px);
+  padding: 20px 18px;
+  overflow: auto;
+  border: 2px solid var(--zloto);
   border-radius: 8px;
-  background-color: #1a2a3a;
-  color: #f0f0f0;
+  outline: 1px solid var(--obrys);
+  outline-offset: -7px;
+  background-color: var(--panel);
+  color: var(--tekst);
+  text-align: center;
+}
+
+dialog[open] {
+  animation: pojawienie 160ms ease-out;
 }
 
 dialog::backdrop {
-  background: rgba(0, 0, 0, 0.7);
+  background: rgba(0, 0, 0, 0.78);
 }
 
-.klasy .wybor {
-  flex: 1 1 0;
-  flex-direction: column;
-  justify-content: center;
-  padding: 6px 2px;
-}
-
-.klasy .wybor input {
+dialog h2 {
   margin: 0;
+  font-size: 1.25rem;
+}
+
+/* --- Szerokości i ograniczenie ruchu --- */
+
+@media (min-width: 360px) {
+  body {
+    padding: 12px 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  button:active:not(:disabled),
+  .menu-button:active {
+    transform: none;
+  }
 }

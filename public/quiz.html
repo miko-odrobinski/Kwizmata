@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Quiz matematyczny</title>
+  <meta name="theme-color" content="#0B0B0F" />
+  <title>Quizwanie – quiz</title>
   <link rel="stylesheet" href="css/style.css" />
   <!-- MathJax do renderowania LaTeX (bez menu kontekstowego, by nie blokować dotyku) -->
   <script>window.MathJax = { options: { enableMenu: false } };</script>
@@ -15,9 +16,9 @@
 <body>
   <main class="quiz-container">
     <!-- Przycisk na górze -->
-    <button type="button" class="do-menu" style="margin-top: 20px;">⬅️ Wróć do menu</button>
+    <button type="button" class="do-menu">‹ Wróć do menu</button>
 
-    <h1>🧠 Quiz matematyczny</h1>
+    <h1>Quiz matematyczny</h1>
 
     <section id="ekran-konfiguracja">
       <form id="konfiguracja" autocomplete="off">
@@ -34,15 +35,6 @@
         </fieldset>
 
         <fieldset>
-          <legend>Poziom trudności</legend>
-          <div class="rzad">
-            <label class="wybor"><input type="radio" name="poziom" value="1" checked /><span>1</span></label>
-            <label class="wybor"><input type="radio" name="poziom" value="2" /><span>2</span></label>
-            <label class="wybor"><input type="radio" name="poziom" value="3" /><span>3</span></label>
-          </div>
-        </fieldset>
-
-        <fieldset>
           <legend>Działy</legend>
           <label class="wybor"><input type="checkbox" id="wszystkie" checked /><span>Wszystkie działy</span></label>
           <div id="dzialy"></div>
@@ -51,17 +43,26 @@
         <fieldset>
           <legend>Liczba pytań</legend>
           <div class="rzad" id="liczby"></div>
-          <p class="podpowiedz">Na każde pytanie przypadają 2 minuty.</p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Poziom trudności</legend>
+          <div class="rzad">
+            <label class="wybor"><input type="radio" name="poziom" value="1" checked /><span class="gwiazdki" aria-hidden="true">✦</span><span>Łatwy</span></label>
+            <label class="wybor"><input type="radio" name="poziom" value="2" /><span class="gwiazdki" aria-hidden="true">✦✦</span><span>Średni</span></label>
+            <label class="wybor"><input type="radio" name="poziom" value="3" /><span class="gwiazdki" aria-hidden="true">✦✦✦</span><span>Trudny</span></label>
+          </div>
         </fieldset>
 
         <p id="blad" class="incorrect" role="alert"></p>
-        <button type="submit" id="generuj" disabled>Rozpocznij quiz</button>
+        <p class="podpowiedz">Na każde pytanie przypadają 2 minuty.</p>
+        <button type="submit" id="generuj" class="glowny" disabled>Rozpocznij quiz</button>
       </form>
     </section>
 
     <section id="ekran-braki" hidden>
       <p id="braki-opis" role="alert"></p>
-      <button type="button" id="rozpocznij-mimo"></button>
+      <button type="button" id="rozpocznij-mimo" class="glowny"></button>
       <button type="button" id="wroc">Wróć do konfiguracji</button>
     </section>
 
@@ -69,34 +70,36 @@
       <div id="pasek">
         <span id="time-left" role="timer"></span>
         <span id="postep"></span>
+        <span class="linia" aria-hidden="true"><i id="linia-postepu"></i></span>
       </div>
 
       <div id="result" role="status"></div>
+      <button type="button" id="nowy-quiz-gora" class="glowny" hidden>Nowy quiz</button>
 
       <form id="quiz-form" autocomplete="off"></form>
 
       <div class="button-row">
-        <button type="button" id="send-button">Zakończ quiz</button>
-        <button type="button" id="nowy-quiz" hidden>Nowy quiz</button>
+        <button type="button" id="send-button" class="glowny">Zakończ quiz</button>
+        <button type="button" id="nowy-quiz" class="glowny" hidden>Nowy quiz</button>
       </div>
     </section>
 
     <dialog id="potwierdzenie" aria-labelledby="potwierdz-tytul">
       <h2 id="potwierdz-tytul">Zakończyć quiz?</h2>
       <p id="potwierdz-opis"></p>
-      <button type="button" id="potwierdz-nie">Wróć do pytań</button>
-      <button type="button" id="potwierdz-tak">Zakończ</button>
+      <button type="button" id="potwierdz-nie" class="glowny">Wróć do pytań</button>
+      <button type="button" id="potwierdz-tak" class="grozny">Zakończ</button>
     </dialog>
 
     <dialog id="wyjscie" aria-labelledby="wyjscie-opis">
       <p id="wyjscie-opis">Czy na pewno chcesz opuścić quiz?
         Twój postęp zostanie utracony.</p>
-      <button type="button" id="zostan" autofocus>Zostań w quizie</button>
-      <button type="button" id="opusc">Opuść quiz</button>
+      <button type="button" id="zostan" class="glowny" autofocus>Zostań w quizie</button>
+      <button type="button" id="opusc" class="grozny">Opuść quiz</button>
     </dialog>
 
     <!-- Przycisk na dole -->
-    <button type="button" class="do-menu" style="margin-top: 20px;">⬅️ Wróć do menu</button>
+    <button type="button" class="do-menu">‹ Wróć do menu</button>
   </main>
 </body>
 </html>

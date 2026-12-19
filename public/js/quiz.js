@@ -3,7 +3,7 @@
 
 import { ocenOdpowiedzi } from './rdzen/ocena.js';
 import {
-  LICZBY_PYTAN, dzialyDoWyboru, przygotujQuiz, utworzSesje, formatCzasu, formatProcentu, naTex,
+  LICZBY_PYTAN, dzialyDoWyboru, przygotujQuiz, utworzSesje, formatCzasu, formatProcentu, naTex, zlaczJednostki,
 } from './aplikacja/logika.js';
 import { utworzWyjscie, utworzStraznika } from './aplikacja/wyjscie.js';
 
@@ -34,8 +34,15 @@ function element(znacznik, klasa, tekst) {
   return e;
 }
 
+// Dzieli tekst tak, aby nawias i interpunkcja zostały w jednym wierszu ze wzorem.
+function wstawTex(e, tex) {
+  const czesci = tex.split(/([(„]*\\\(.*?\\\)[)”.,;:?!%…]*(?:\u00a0[^\s]+)?)/);
+  e.replaceChildren(...czesci.map((c, i) => (i % 2 ? element('span', 'razem', c) : c)));
+}
+
 // Element z treścią matematyczną. Do czasu załadowania MathJax widać zapis "3/4".
-function wzor(znacznik, klasa, tekst) {
+function wzor(znacznik, klasa, surowy) {
+  const tekst = zlaczJednostki(surowy);
   const e = element(znacznik, klasa, tekst);
   if (naTex(tekst) !== tekst) e.dataset.wzor = tekst;
   return e;
@@ -45,7 +52,7 @@ function skladajWzory() {
   if (!window.MathJax?.typesetPromise) return;
   const elementy = [...document.querySelectorAll('[data-wzor]')];
   for (const e of elementy) {
-    e.textContent = naTex(e.dataset.wzor);
+    wstawTex(e, naTex(e.dataset.wzor));
     delete e.dataset.wzor;
   }
   if (elementy.length) window.MathJax.typesetPromise(elementy).catch((b) => console.error(b));
@@ -135,7 +142,7 @@ function kartaPytania(pytanie, i) {
     input.name = `odp-${i}`;
     input.value = String(j);
     input.autocomplete = 'off';
-    etykieta.append(input, element('strong', '', `${LITERY[j]})`), wzor('span', '', odpowiedz));
+    etykieta.append(input, element('strong', 'litera', LITERY[j]), wzor('span', '', odpowiedz));
     karta.append(etykieta);
   });
   return karta;
@@ -148,13 +155,15 @@ const wybraneOdpowiedzi = () => pytania.map((_, i) => {
 
 function odswiezPostep() {
   const liczba = wybraneOdpowiedzi().filter((w) => w !== undefined).length;
-  $('postep').textContent = `Odpowiedzi: ${liczba} / ${pytania.length}`;
+  $('postep').textContent = `Odpowiedziano: ${liczba} / ${pytania.length}`;
+  $('linia-postepu').style.transform = `scaleX(${liczba / pytania.length})`;
 }
 
 function tik() {
   if (!sesja || sesja.czyZakonczona()) return;
   const teraz = Date.now();
   $('time-left').textContent = `Czas: ${formatCzasu(sesja.pozostalo(teraz), Math.ceil)}`;
+  $('time-left').classList.toggle('malo', sesja.pozostalo(teraz) <= 60_000);
   if (sesja.czyMinal(teraz)) zakoncz();
 }
 
@@ -172,6 +181,7 @@ function rozpocznij() {
   $('send-button').hidden = false;
   $('send-button').disabled = false;
   $('nowy-quiz').hidden = true;
+  $('nowy-quiz-gora').hidden = true;
   pokazEkran('quiz');
   straznik.uzbroj();
   odswiezPostep();
@@ -203,18 +213,19 @@ function opisz(karta, pytanie, wybrana, dobrze) {
     const etykieta = input.parentElement;
     if (j === pytanie.indeksPoprawnej) {
       etykieta.classList.add('poprawna');
-      etykieta.append(element('em', 'znacznik', '✅ poprawna'));
+      etykieta.append(element('em', 'znacznik', '✓ Poprawna odpowiedź'));
     } else if (j === wybrana) {
       etykieta.classList.add('bledna');
-      etykieta.append(element('em', 'znacznik', '❌ Twoja'));
+      etykieta.append(element('em', 'znacznik', '✕ Twoja odpowiedź'));
     }
   });
-  const ocena = dobrze ? '✅ Dobra odpowiedź!' : wybrana === undefined ? '❌ Brak odpowiedzi.' : '❌ Zła odpowiedź.';
-  karta.append(
-    element('p', dobrze ? 'correct' : 'incorrect', ocena),
-    wzor('p', 'omowienie', `Poprawna odpowiedź: ${LITERY[pytanie.indeksPoprawnej]}) ${pytanie.odpowiedzi[pytanie.indeksPoprawnej]}`),
-    wzor('p', 'omowienie', pytanie.omowienie),
+  const ocena = dobrze ? '✓ Dobrze' : wybrana === undefined ? '— Brak odpowiedzi' : '✕ Błąd';
+  const omowienie = element('div', 'omowienie');
+  omowienie.append(
+    wzor('p', '', `Poprawna odpowiedź: ${LITERY[pytanie.indeksPoprawnej]}) ${pytanie.odpowiedzi[pytanie.indeksPoprawnej]}`),
+    wzor('p', '', pytanie.omowienie),
   );
+  karta.append(element('p', `plakietka ${dobrze ? 'correct' : 'incorrect'}`, ocena), omowienie);
 }
 
 function zakoncz() {
@@ -233,14 +244,17 @@ function zakoncz() {
   $('send-button').hidden = true;
   $('send-button').disabled = true;
   $('nowy-quiz').hidden = false;
-  $('result').replaceChildren(
-    ...[
-      koniec.poCzasie ? '⏰ Czas minął! Quiz został zakończony.' : 'Quiz zakończony.',
-      `Punkty: ${wynik.punkty} / ${wynik.maksimum} (${formatProcentu(wynik.punkty, wynik.maksimum)})`,
-      `🧠 Ocena: ${wynik.ocena}`,
-      `Czas rozwiązania: ${formatCzasu(koniec.czas)}`,
-    ].map((t) => element('p', '', t)),
+  $('nowy-quiz-gora').hidden = false;
+  const ocena = element('p', 'ocena');
+  ocena.append(element('small', '', 'Ocena'), element('strong', '', String(wynik.ocena)));
+  const karta = element('div', 'panel karta-wyniku');
+  karta.append(
+    element('h2', '', koniec.poCzasie ? '⏰ Czas minął! Quiz został zakończony.' : 'Quiz zakończony'),
+    ocena,
+    element('p', 'punkty', `Punkty: ${wynik.punkty} / ${wynik.maksimum} (${formatProcentu(wynik.punkty, wynik.maksimum)})`),
+    element('p', '', `Czas rozwiązania: ${formatCzasu(koniec.czas)}`),
   );
+  $('result').replaceChildren(karta);
   skladajWzory();
   $('result').scrollIntoView();
 }
@@ -303,6 +317,7 @@ async function uruchom() {
   $('potwierdz-tak').addEventListener('click', zakoncz);
   $('potwierdz-nie').addEventListener('click', () => $('potwierdzenie').close());
   $('nowy-quiz').addEventListener('click', nowyQuiz);
+  $('nowy-quiz-gora').addEventListener('click', nowyQuiz);
   document.addEventListener('visibilitychange', tik);
   window.addEventListener('pageshow', tik);
   // Skrypt MathJax ładuje się asynchronicznie i może być gotowy po quizie.
