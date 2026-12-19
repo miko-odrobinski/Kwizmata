@@ -165,7 +165,7 @@
     },
     "M.IV-VI.4.21": {
       "opis": "pole powierzchni prostopadłościanu",
-      "pokrycie": "pełne"
+      "pokrycie": "brak"
     },
     "M.IV-VI.5.1": {
       "opis": "interpretowanie danych z tekstu i tabel",
@@ -590,12 +590,274 @@
     },
     {
       "klasa": 5,
+      "wersjaPodstawy": "pp2017",
       "podzial": "dydaktyczny",
-      "uwaga": "Zawiera na razie tylko poziom 3 zagadnień przeniesionych z klasy IV (pole powierzchni prostopadłościanu i tysięczne). Nie jest to pełny program klasy V.",
+      "uwaga": "Podstawa programowa podaje wymagania łącznie dla klas IV–VI. Przypisanie działów, zagadnień i poziomów do klasy V jest wyborem dydaktycznym, nie wymogiem rozporządzenia.",
       "dzialy": [
         {
-          "id": "ulamki",
-          "nazwa": "Ułamki zwykłe i dziesiętne",
+          "id": "liczby",
+          "nazwa": "Liczby naturalne",
+          "zagadnienia": [
+            {
+              "id": "kl4.porownywanie",
+              "nazwa": "Porównywanie liczb",
+              "generatory": [
+                "kl4.liczby.porownywanie"
+              ],
+              "wymagania": [
+                "M.IV-VI.I.3"
+              ]
+            },
+            {
+              "id": "kl4.zaokraglanie",
+              "nazwa": "Zaokrąglanie liczb",
+              "generatory": [
+                "kl4.liczby.zaokraglanie"
+              ],
+              "wymagania": [
+                "M.IV-VI.I.4"
+              ]
+            },
+            {
+              "id": "kl4.rzymskie",
+              "nazwa": "Liczby rzymskie",
+              "generatory": [
+                "kl4.liczby.rzymskie"
+              ],
+              "wymagania": [
+                "M.IV-VI.I.5"
+              ]
+            },
+            {
+              "id": "kl4.dodawanie-odejmowanie",
+              "nazwa": "Dodawanie i odejmowanie",
+              "generatory": [
+                "kl4.liczby.dodawanie-odejmowanie"
+              ],
+              "wymagania": [
+                "M.IV-VI.II.1"
+              ]
+            },
+            {
+              "id": "kl4.mnozenie-dzielenie",
+              "nazwa": "Mnożenie i dzielenie",
+              "generatory": [
+                "kl4.liczby.mnozenie-dzielenie"
+              ],
+              "wymagania": [
+                "M.IV-VI.II.3"
+              ]
+            },
+            {
+              "id": "kl4.porownywanie-roznicowe",
+              "nazwa": "Porównywanie różnicowe i ilorazowe",
+              "generatory": [
+                "kl4.liczby.porownywanie-roznicowe"
+              ],
+              "wymagania": [
+                "M.IV-VI.II.5"
+              ]
+            },
+            {
+              "id": "kl4.dzielenie-z-reszta",
+              "nazwa": "Dzielenie z resztą",
+              "generatory": [
+                "kl4.liczby.dzielenie-z-reszta"
+              ],
+              "wymagania": [
+                "M.IV-VI.II.15"
+              ]
+            },
+            {
+              "id": "kl4.kolejnosc-dzialan",
+              "nazwa": "Kolejność działań",
+              "generatory": [
+                "kl4.liczby.kolejnosc-dzialan"
+              ],
+              "wymagania": [
+                "M.IV-VI.II.9"
+              ]
+            },
+            {
+              "id": "kl4.potegi",
+              "nazwa": "Kwadraty i sześciany",
+              "generatory": [
+                "kl4.liczby.potegi"
+              ],
+              "wymagania": [
+                "M.IV-VI.II.8"
+              ]
+            },
+            {
+              "id": "kl4.szacowanie",
+              "nazwa": "Szacowanie wyników",
+              "generatory": [
+                "kl4.liczby.szacowanie"
+              ],
+              "wymagania": [
+                "M.IV-VI.II.10"
+              ]
+            },
+            {
+              "id": "kl5.os-liczbowa",
+              "nazwa": "Liczby naturalne na osi liczbowej",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.I.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "podzielnosc",
+          "nazwa": "Podzielność liczb",
+          "zagadnienia": [
+            {
+              "id": "kl5.cechy-podzielnosci",
+              "nazwa": "Cechy podzielności",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.II.6"
+              ]
+            },
+            {
+              "id": "kl5.liczby-pierwsze",
+              "nazwa": "Liczby pierwsze i złożone",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.II.7",
+                "M.IV-VI.II.12"
+              ]
+            },
+            {
+              "id": "kl5.nwd-nww",
+              "nazwa": "Wielokrotności, NWD i NWW",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.II.11",
+                "M.IV-VI.II.12"
+              ]
+            },
+            {
+              "id": "kl5.rozklad-na-czynniki",
+              "nazwa": "Rozkład na czynniki pierwsze",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.II.14"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ulamki-zwykle",
+          "nazwa": "Ułamki zwykłe",
+          "zagadnienia": [
+            {
+              "id": "kl4.czesc-calosci",
+              "nazwa": "Ułamek jako część całości",
+              "generatory": [
+                "kl4.ulamki.czesc-calosci"
+              ],
+              "wymagania": [
+                "M.IV-VI.IV.1"
+              ]
+            },
+            {
+              "id": "kl4.iloraz",
+              "nazwa": "Ułamek jako iloraz",
+              "generatory": [
+                "kl4.ulamki.iloraz"
+              ],
+              "wymagania": [
+                "M.IV-VI.IV.2"
+              ]
+            },
+            {
+              "id": "kl4.skracanie-rozszerzanie",
+              "nazwa": "Skracanie i rozszerzanie",
+              "generatory": [
+                "kl4.ulamki.skracanie-rozszerzanie"
+              ],
+              "wymagania": [
+                "M.IV-VI.IV.3"
+              ]
+            },
+            {
+              "id": "kl4.liczby-mieszane",
+              "nazwa": "Liczby mieszane",
+              "generatory": [
+                "kl4.ulamki.liczby-mieszane"
+              ],
+              "wymagania": [
+                "M.IV-VI.IV.5"
+              ]
+            },
+            {
+              "id": "kl4.porownywanie-ulamkow",
+              "nazwa": "Porównywanie ułamków zwykłych",
+              "generatory": [
+                "kl4.ulamki.porownywanie-ulamkow"
+              ],
+              "wymagania": [
+                "M.IV-VI.IV.12"
+              ]
+            },
+            {
+              "id": "kl4.dodawanie-ulamkow",
+              "nazwa": "Dodawanie i odejmowanie ułamków o jednakowych mianownikach",
+              "generatory": [
+                "kl4.ulamki.dodawanie-ulamkow"
+              ],
+              "wymagania": [
+                "M.IV-VI.V.1"
+              ]
+            },
+            {
+              "id": "kl5.wspolny-mianownik",
+              "nazwa": "Wspólny mianownik",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.IV.4"
+              ]
+            },
+            {
+              "id": "kl5.rozne-mianowniki",
+              "nazwa": "Dodawanie i odejmowanie ułamków o różnych mianownikach",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.V.1"
+              ]
+            },
+            {
+              "id": "kl5.mnozenie-ulamkow",
+              "nazwa": "Mnożenie i dzielenie ułamków zwykłych",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.V.1"
+              ]
+            },
+            {
+              "id": "kl5.ulamek-liczby",
+              "nazwa": "Ułamek danej liczby",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.V.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ulamki-dziesietne",
+          "nazwa": "Ułamki dziesiętne",
           "zagadnienia": [
             {
               "id": "kl4.zapis-dziesietny",
@@ -604,8 +866,8 @@
                 "kl4.ulamki.zapis-dziesietny"
               ],
               "wymagania": [
-                "M.IV-VI.1.22",
-                "M.IV-VI.1.23"
+                "M.IV-VI.IV.8",
+                "M.IV-VI.IV.9"
               ],
               "poziomy": [
                 3
@@ -618,18 +880,22 @@
                 "kl4.ulamki.porownywanie-dziesietnych"
               ],
               "wymagania": [
-                "M.IV-VI.1.26"
+                "M.IV-VI.IV.12"
               ],
               "poziomy": [
                 3
               ]
-            }
-          ]
-        },
-        {
-          "id": "miary",
-          "nazwa": "Miary",
-          "zagadnienia": [
+            },
+            {
+              "id": "kl4.dzialania-dziesietne",
+              "nazwa": "Dodawanie i odejmowanie ułamków dziesiętnych",
+              "generatory": [
+                "kl4.ulamki.dzialania-dziesietne"
+              ],
+              "wymagania": [
+                "M.IV-VI.V.2"
+              ]
+            },
             {
               "id": "kl4.dwumianowane",
               "nazwa": "Wyrażenia dwumianowane",
@@ -637,17 +903,224 @@
                 "kl4.miary.dwumianowane"
               ],
               "wymagania": [
-                "M.IV-VI.2.10"
+                "M.IV-VI.IV.6"
               ],
               "poziomy": [
                 3
+              ]
+            },
+            {
+              "id": "kl5.os-ulamki",
+              "nazwa": "Ułamki na osi liczbowej",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.IV.7"
+              ]
+            },
+            {
+              "id": "kl5.zaokraglanie-dziesietnych",
+              "nazwa": "Zaokrąglanie ułamków dziesiętnych",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.IV.11"
+              ]
+            },
+            {
+              "id": "kl5.mnozenie-dziesietnych",
+              "nazwa": "Mnożenie i dzielenie ułamków dziesiętnych",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.V.2"
               ]
             }
           ]
         },
         {
           "id": "figury",
-          "nazwa": "Figury i bryły",
+          "nazwa": "Figury płaskie",
+          "zagadnienia": [
+            {
+              "id": "kl4.katy",
+              "nazwa": "Rodzaje kątów",
+              "generatory": [
+                "kl4.figury.katy"
+              ],
+              "wymagania": [
+                "M.IV-VI.VIII.4"
+              ]
+            },
+            {
+              "id": "kl4.proste",
+              "nazwa": "Proste równoległe i prostopadłe",
+              "generatory": [
+                "kl4.figury.proste"
+              ],
+              "wymagania": [
+                "M.IV-VI.VII.2"
+              ]
+            },
+            {
+              "id": "kl4.okrag",
+              "nazwa": "Koło i okrąg",
+              "generatory": [
+                "kl4.figury.okrag"
+              ],
+              "wymagania": [
+                "M.IV-VI.IX.6"
+              ]
+            },
+            {
+              "id": "kl4.obwod",
+              "nazwa": "Obwód wielokąta",
+              "generatory": [
+                "kl4.figury.obwod"
+              ],
+              "wymagania": [
+                "M.IV-VI.XI.2"
+              ]
+            },
+            {
+              "id": "kl5.katy-przylegle",
+              "nazwa": "Kąty wierzchołkowe i przyległe",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.VIII.6"
+              ]
+            },
+            {
+              "id": "kl5.trojkaty",
+              "nazwa": "Rodzaje i budowa trójkątów",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.IX.1",
+                "M.IV-VI.IX.2"
+              ]
+            },
+            {
+              "id": "kl5.katy-trojkata",
+              "nazwa": "Suma kątów trójkąta",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.IX.3"
+              ]
+            },
+            {
+              "id": "kl5.czworokaty",
+              "nazwa": "Czworokąty i ich własności",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.IX.4",
+                "M.IV-VI.IX.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pola",
+          "nazwa": "Pola figur",
+          "zagadnienia": [
+            {
+              "id": "kl4.pole-prostokata",
+              "nazwa": "Pole prostokąta",
+              "generatory": [
+                "kl4.figury.pole-prostokata"
+              ],
+              "wymagania": [
+                "M.IV-VI.XI.3"
+              ]
+            },
+            {
+              "id": "kl5.pole-rownolegloboku",
+              "nazwa": "Pole równoległoboku i rombu",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.XI.3"
+              ]
+            },
+            {
+              "id": "kl5.pole-trojkata",
+              "nazwa": "Pole trójkąta",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.XI.3"
+              ]
+            },
+            {
+              "id": "kl5.pole-trapezu",
+              "nazwa": "Pole trapezu",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.XI.3"
+              ]
+            },
+            {
+              "id": "kl5.jednostki-pola",
+              "nazwa": "Jednostki pola",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.XI.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calkowite",
+          "nazwa": "Liczby całkowite",
+          "zagadnienia": [
+            {
+              "id": "kl5.liczby-ujemne",
+              "nazwa": "Liczby ujemne i temperatura",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.III.1",
+                "M.IV-VI.XII.5"
+              ]
+            },
+            {
+              "id": "kl5.os-calkowite",
+              "nazwa": "Oś liczbowa i porównywanie liczb całkowitych",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.III.2",
+                "M.IV-VI.III.4"
+              ]
+            },
+            {
+              "id": "kl5.wartosc-bezwzgledna",
+              "nazwa": "Wartość bezwzględna",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.III.3"
+              ]
+            },
+            {
+              "id": "kl5.dzialania-calkowite",
+              "nazwa": "Działania na liczbach całkowitych",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.III.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bryly",
+          "nazwa": "Bryły i objętość",
           "zagadnienia": [
             {
               "id": "kl4.prostopadloscian",
@@ -656,10 +1129,153 @@
                 "kl4.figury.prostopadloscian"
               ],
               "wymagania": [
-                "M.IV-VI.4.21"
+                "M.IV-VI.XI.6"
               ],
               "poziomy": [
                 3
+              ]
+            },
+            {
+              "id": "kl5.rozpoznawanie-bryl",
+              "nazwa": "Rozpoznawanie brył",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.X.1",
+                "M.IV-VI.X.2"
+              ]
+            },
+            {
+              "id": "kl5.siatki",
+              "nazwa": "Siatki brył",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.X.3",
+                "M.IV-VI.X.4"
+              ]
+            },
+            {
+              "id": "kl5.objetosc",
+              "nazwa": "Objętość prostopadłościanu",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.XI.6"
+              ]
+            },
+            {
+              "id": "kl5.jednostki-objetosci",
+              "nazwa": "Jednostki objętości i pojemności",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.XI.7"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dane",
+          "nazwa": "Dane i zadania praktyczne",
+          "zagadnienia": [
+            {
+              "id": "kl4.tabela",
+              "nazwa": "Odczytywanie danych",
+              "generatory": [
+                "kl4.dane.tabela"
+              ],
+              "wymagania": [
+                "M.IV-VI.XIII.2"
+              ]
+            },
+            {
+              "id": "kl4.cennik",
+              "nazwa": "Cennik i koszt zakupów",
+              "generatory": [
+                "kl4.dane.cennik"
+              ],
+              "wymagania": [
+                "M.IV-VI.XIV.5"
+              ]
+            },
+            {
+              "id": "kl4.zakupy",
+              "nazwa": "Zakupy",
+              "generatory": [
+                "kl4.liczby.zakupy"
+              ],
+              "wymagania": [
+                "M.IV-VI.XIV.5"
+              ]
+            },
+            {
+              "id": "kl4.oszczedzanie",
+              "nazwa": "Oszczędzanie",
+              "generatory": [
+                "kl4.miary.oszczedzanie"
+              ],
+              "wymagania": [
+                "M.IV-VI.XIV.5"
+              ]
+            },
+            {
+              "id": "kl4.dlugosc",
+              "nazwa": "Jednostki długości",
+              "generatory": [
+                "kl4.miary.dlugosc"
+              ],
+              "wymagania": [
+                "M.IV-VI.XII.6"
+              ]
+            },
+            {
+              "id": "kl4.masa",
+              "nazwa": "Jednostki masy",
+              "generatory": [
+                "kl4.miary.masa"
+              ],
+              "wymagania": [
+                "M.IV-VI.XII.7"
+              ]
+            },
+            {
+              "id": "kl4.zegar",
+              "nazwa": "Obliczenia zegarowe",
+              "generatory": [
+                "kl4.miary.zegar"
+              ],
+              "wymagania": [
+                "M.IV-VI.XII.3"
+              ]
+            },
+            {
+              "id": "kl4.kalendarz",
+              "nazwa": "Obliczenia kalendarzowe",
+              "generatory": [
+                "kl4.miary.kalendarz"
+              ],
+              "wymagania": [
+                "M.IV-VI.XII.4"
+              ]
+            },
+            {
+              "id": "kl4.skala",
+              "nazwa": "Skala",
+              "generatory": [
+                "kl4.miary.skala"
+              ],
+              "wymagania": [
+                "M.IV-VI.XII.8"
+              ]
+            },
+            {
+              "id": "kl5.diagramy",
+              "nazwa": "Diagramy i wykresy",
+              "status": "planowane",
+              "generatory": [],
+              "wymagania": [
+                "M.IV-VI.XIII.2"
               ]
             }
           ]
@@ -667,5 +1283,278 @@
       ]
     }
   ],
-  "pokrycie": "pełne – zagadnienia sprawdzają treść wymagania w formie ABCD w zakresie klas ujętych w programie; częściowe – tylko jego fragment (pole \"pomija\")."
+  "pokrycie": "pełne – zagadnienia sprawdzają treść wymagania w formie ABCD w zakresie klas ujętych w programie; częściowe – tylko jego fragment (pole \"pomija\"); brak – żadne zagadnienie nie sprawdza wymagania.",
+  "podstawy": {
+    "pp2017": {
+      "zrodlo": {
+        "publikator": "Dz.U. 2017 poz. 356 ze zm. (Dz.U. 2024 poz. 996)",
+        "zalacznik": "nr 2, matematyka, klasy IV–VI",
+        "url": "https://eli.gov.pl/api/acts/DU/2024/996/text/O/D20240996.pdf",
+        "okresStosowania": "w roku 2026/2027 w klasie V (Dz.U. 2026 poz. 378, § 4 ust. 2)"
+      },
+      "wymagania": {
+        "M.IV-VI.I.2": {
+          "opis": "liczby naturalne na osi liczbowej",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.I.3": {
+          "opis": "porównywanie liczb naturalnych",
+          "pokrycie": "pełne"
+        },
+        "M.IV-VI.I.4": {
+          "opis": "zaokrąglanie liczb naturalnych",
+          "pokrycie": "pełne"
+        },
+        "M.IV-VI.I.5": {
+          "opis": "system rzymski w zakresie do 3000",
+          "pokrycie": "pełne"
+        },
+        "M.IV-VI.II.1": {
+          "opis": "dodawanie i odejmowanie w pamięci",
+          "pokrycie": "pełne"
+        },
+        "M.IV-VI.II.3": {
+          "opis": "mnożenie i dzielenie liczb naturalnych",
+          "pokrycie": "częściowe",
+          "pomija": "mnożenie i dzielenie przez liczby trzycyfrowe"
+        },
+        "M.IV-VI.II.5": {
+          "opis": "porównywanie różnicowe i ilorazowe",
+          "pokrycie": "pełne"
+        },
+        "M.IV-VI.II.6": {
+          "opis": "cechy podzielności przez 2, 3, 4, 5, 9, 10, 100",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.II.7": {
+          "opis": "rozpoznawanie liczb złożonych",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.II.8": {
+          "opis": "kwadraty i sześciany liczb naturalnych",
+          "pokrycie": "pełne"
+        },
+        "M.IV-VI.II.9": {
+          "opis": "kolejność wykonywania działań",
+          "pokrycie": "pełne"
+        },
+        "M.IV-VI.II.10": {
+          "opis": "szacowanie wyników działań",
+          "pokrycie": "częściowe",
+          "pomija": "szacowanie iloczynów i ilorazów"
+        },
+        "M.IV-VI.II.11": {
+          "opis": "NWD i NWW dwóch liczb naturalnych",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.II.12": {
+          "opis": "wielokrotności, liczby pierwsze i złożone",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.II.14": {
+          "opis": "rozkład na czynniki pierwsze",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.II.15": {
+          "opis": "dzielenie z resztą",
+          "pokrycie": "częściowe",
+          "pomija": "zapis a = b · q + r"
+        },
+        "M.IV-VI.III.1": {
+          "opis": "praktyczne przykłady liczb ujemnych",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.III.2": {
+          "opis": "liczby całkowite na osi liczbowej",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.III.3": {
+          "opis": "wartość bezwzględna",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.III.4": {
+          "opis": "porównywanie liczb całkowitych",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.III.5": {
+          "opis": "proste rachunki na liczbach całkowitych",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.IV.1": {
+          "opis": "część całości jako ułamek",
+          "pokrycie": "pełne"
+        },
+        "M.IV-VI.IV.2": {
+          "opis": "ułamek jako iloraz liczb naturalnych",
+          "pokrycie": "pełne"
+        },
+        "M.IV-VI.IV.3": {
+          "opis": "skracanie i rozszerzanie ułamków",
+          "pokrycie": "pełne"
+        },
+        "M.IV-VI.IV.4": {
+          "opis": "sprowadzanie ułamków do wspólnego mianownika",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.IV.5": {
+          "opis": "ułamek niewłaściwy i liczba mieszana",
+          "pokrycie": "pełne"
+        },
+        "M.IV-VI.IV.6": {
+          "opis": "wyrażenia dwumianowane i ułamki dziesiętne",
+          "pokrycie": "częściowe",
+          "pomija": "zamiana ułamka dziesiętnego na wyrażenie dwumianowane"
+        },
+        "M.IV-VI.IV.7": {
+          "opis": "ułamki zwykłe i dziesiętne na osi liczbowej",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.IV.8": {
+          "opis": "ułamek dziesiętny jako zwykły",
+          "pokrycie": "pełne"
+        },
+        "M.IV-VI.IV.9": {
+          "opis": "ułamek zwykły jako dziesiętny skończony",
+          "pokrycie": "częściowe",
+          "pomija": "mianowniki będące dzielnikami 10, 100, 1000 (np. 1/4)"
+        },
+        "M.IV-VI.IV.11": {
+          "opis": "zaokrąglanie ułamków dziesiętnych w sytuacjach praktycznych",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.IV.12": {
+          "opis": "porównywanie ułamków zwykłych i dziesiętnych",
+          "pokrycie": "częściowe",
+          "pomija": "ułamki o różnych licznikach i mianownikach, porównywanie zwykłych z dziesiętnymi"
+        },
+        "M.IV-VI.V.1": {
+          "opis": "działania na ułamkach zwykłych",
+          "pokrycie": "częściowe",
+          "pomija": "mnożenie, dzielenie, różne mianowniki"
+        },
+        "M.IV-VI.V.2": {
+          "opis": "działania na ułamkach dziesiętnych",
+          "pokrycie": "częściowe",
+          "pomija": "mnożenie i dzielenie ułamków dziesiętnych"
+        },
+        "M.IV-VI.V.4": {
+          "opis": "ułamek danej liczby całkowitej",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.VII.2": {
+          "opis": "proste i odcinki prostopadłe i równoległe",
+          "pokrycie": "częściowe",
+          "pomija": "rozpoznawanie na rysunku; zagadnienie sprawdza tylko wnioskowanie o relacjach"
+        },
+        "M.IV-VI.VIII.4": {
+          "opis": "kąt prosty, ostry i rozwarty",
+          "pokrycie": "pełne"
+        },
+        "M.IV-VI.VIII.6": {
+          "opis": "kąty wierzchołkowe i przyległe",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.IX.1": {
+          "opis": "rodzaje trójkątów",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.IX.2": {
+          "opis": "możliwość zbudowania trójkąta o danych bokach",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.IX.3": {
+          "opis": "suma kątów trójkąta",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.IX.4": {
+          "opis": "rozpoznawanie czworokątów",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.IX.5": {
+          "opis": "własności czworokątów i osie symetrii",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.IX.6": {
+          "opis": "promień, średnica i cięciwa koła i okręgu",
+          "pokrycie": "częściowe",
+          "pomija": "wskazywanie na rysunku, cięciwa"
+        },
+        "M.IV-VI.X.1": {
+          "opis": "rozpoznawanie brył",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.X.2": {
+          "opis": "prostopadłościany i sześciany wśród graniastosłupów",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.X.3": {
+          "opis": "siatki graniastosłupów i ostrosłupów",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.X.4": {
+          "opis": "rysowanie siatek prostopadłościanów",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.XI.2": {
+          "opis": "obwód wielokąta",
+          "pokrycie": "pełne"
+        },
+        "M.IV-VI.XI.3": {
+          "opis": "pola trójkąta i czworokątów",
+          "pokrycie": "częściowe",
+          "pomija": "trójkąt, romb, równoległobok, trapez, rysunki"
+        },
+        "M.IV-VI.XI.4": {
+          "opis": "jednostki pola",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.XI.6": {
+          "opis": "objętość i pole powierzchni prostopadłościanu",
+          "pokrycie": "częściowe",
+          "pomija": "objętość"
+        },
+        "M.IV-VI.XI.7": {
+          "opis": "jednostki objętości i pojemności",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.XII.3": {
+          "opis": "obliczenia zegarowe",
+          "pokrycie": "częściowe",
+          "pomija": "obliczenia w sekundach"
+        },
+        "M.IV-VI.XII.4": {
+          "opis": "obliczenia kalendarzowe",
+          "pokrycie": "pełne"
+        },
+        "M.IV-VI.XII.5": {
+          "opis": "odczytywanie temperatury dodatniej i ujemnej",
+          "pokrycie": "brak"
+        },
+        "M.IV-VI.XII.6": {
+          "opis": "jednostki długości",
+          "pokrycie": "częściowe",
+          "pomija": "sytuacje praktyczne"
+        },
+        "M.IV-VI.XII.7": {
+          "opis": "jednostki masy",
+          "pokrycie": "częściowe",
+          "pomija": "konteksty praktyczne"
+        },
+        "M.IV-VI.XII.8": {
+          "opis": "skala",
+          "pokrycie": "pełne"
+        },
+        "M.IV-VI.XIII.2": {
+          "opis": "odczytywanie i interpretowanie danych",
+          "pokrycie": "częściowe",
+          "pomija": "diagramy i wykresy (tylko dane zapisane w tekście)"
+        },
+        "M.IV-VI.XIV.5": {
+          "opis": "zadania tekstowe w kontekście praktycznym",
+          "pokrycie": "częściowe",
+          "pomija": "zadania wieloetapowe z arytmetyki i geometrii (tylko krótkie zadania zakupowe)"
+        }
+      }
+    }
+  }
 }

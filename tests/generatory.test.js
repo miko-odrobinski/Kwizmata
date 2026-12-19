@@ -516,9 +516,65 @@ test('program.json: struktura, wymagania i mapowanie 1:1 na rejestr', () => {
       assert.deepEqual([g.dzial, g.zagadnienie], [z.dzial, z.id]);
     }
   }
-  for (const z of program.klasy[1].dzialy.flatMap((d) => d.zagadnienia)) z.wymagania.forEach((w) => uzyte.add(w));
-  assert.deepEqual(Object.keys(program.wymagania).sort(), [...uzyte].sort());
+  // 4.21 to zatwierdzone wymaganie pp2026, na razie bez aktywnego generatora.
+  assert.deepEqual(Object.keys(program.wymagania).sort(), [...uzyte, 'M.IV-VI.4.21'].sort());
   assert.deepEqual(zagadnienia.flatMap((z) => z.generatory).sort(), GENERATORY.map((g) => g.id).sort());
+});
+
+test('program.json: klasa V ma własną podstawę i zgodne przypisania do rejestru', () => {
+  const v = program.klasy[1];
+  assert.equal(v.wersjaPodstawy, 'pp2017');
+  assert.deepEqual(v.dzialy.map((d) => d.nazwa), ['Liczby naturalne', 'Podzielność liczb', 'Ułamki zwykłe', 'Ułamki dziesiętne',
+    'Figury płaskie', 'Pola figur', 'Liczby całkowite', 'Bryły i objętość', 'Dane i zadania praktyczne']);
+  const zagadnienia = v.dzialy.flatMap((d) => d.zagadnienia);
+  assert.equal(new Set(zagadnienia.map((z) => z.id)).size, zagadnienia.length);
+  const { wymagania } = program.podstawy.pp2017;
+  assert.deepEqual(Object.keys(wymagania).sort(), [...new Set(zagadnienia.flatMap((z) => z.wymagania))].sort());
+  for (const [id, w] of Object.entries(wymagania)) {
+    assert.ok(w.opis && (w.pokrycie === 'częściowe' ? w.pomija : ['pełne', 'brak'].includes(w.pokrycie) && !w.pomija), id);
+    const pokryte = zagadnienia.some((z) => z.generatory.length && z.wymagania.includes(id));
+    assert.equal(w.pokrycie !== 'brak', pokryte, id);
+  }
+  for (const z of zagadnienia) {
+    assert.ok(z.wymagania.length > 0, z.id);
+    assert.equal(z.status === 'planowane', z.generatory.length === 0, z.id);
+  }
+  const { generatory } = generatoryZProgramu(program, { klasa: 5 });
+  assert.equal(generatory.length, zagadnienia.filter((z) => z.generatory.length).length);
+  assert.ok(generatory.every((x) => x.dostepny !== false));
+});
+
+test('klasa V: każde podłączone zagadnienie daje pytanie na każdym swoim poziomie', () => {
+  for (const gen of generatoryZProgramu(program, { klasa: 5 }).generatory) {
+    for (const poziom of gen.poziomy ?? [1, 2, 3]) {
+      for (let seed = 0; seed < 50; seed++) {
+        const w = utworzPytanie(gen, { los: utworzLosowanie(seed), poziom });
+        assert.ok(w.ok, `${gen.id} p${poziom}: ${w.powod}`);
+      }
+    }
+  }
+});
+
+test('średnie: poza programem i rejestrem klas IV i V, kod zachowany', () => {
+  assert.deepEqual(SREDNIE_KLASY_V.map((x) => x.id), ['kl5.dane.srednia-tabela', 'kl5.dane.srednia-cennik']);
+  assert.doesNotMatch(JSON.stringify(program.klasy), /srednia/);
+  for (const klasa of [4, 5]) {
+    assert.ok(generatoryZProgramu(program, { klasa }).generatory.every((x) => !x.id.includes('srednia') && x.dostepny !== false));
+  }
+  assert.ok(GENERATORY.every((x) => !x.id.includes('srednia')));
+});
+
+test('klasa V: liczba zagadnień podłączonych i planowanych', () => {
+  const zagadnienia = program.klasy[1].dzialy.flatMap((d) => d.zagadnienia);
+  assert.deepEqual([zagadnienia.length, zagadnienia.filter((z) => z.status === 'planowane').length], [64, 29]);
+});
+
+test('druga podstawa dla tej samej klasy korzysta z tych samych generatorów', () => {
+  const nowy = structuredClone(program);
+  nowy.klasy.push({ ...structuredClone(program.klasy[1]), wersjaPodstawy: 'pp2026' });
+  const ids = (wersja) => generatoryZProgramu(nowy, { klasa: 5, wersja }).generatory.map((x) => x.id);
+  assert.deepEqual(ids('pp2026'), ids('pp2017'));
+  assert.equal(generatoryZProgramu(program, { klasa: 4, wersja: 'pp2017' }).generatory.length, 0);
 });
 
 test('wybór wielu działów: komplet, równy podział, bez powtórek', () => {
@@ -680,9 +736,14 @@ test('omówienia: każda zapisana równość liczbowa jest prawdziwa', () => {
 });
 
 test('program.json: pokrycie pełne i częściowe', () => {
+  // "brak" wolno tylko wymaganiu, do którego nie odwołuje się żadne zagadnienie pp2026.
+  const powiazane = new Set(program.klasy
+    .filter((k) => (k.wersjaPodstawy ?? program.wersjaPodstawy) === program.wersjaPodstawy)
+    .flatMap((k) => k.dzialy.flatMap((d) => d.zagadnienia.flatMap((z) => z.wymagania))));
   for (const [id, w] of Object.entries(program.wymagania)) {
     assert.ok(w.opis, id);
-    assert.ok(w.pokrycie === 'pełne' ? !w.pomija : w.pokrycie === 'częściowe' && w.pomija, id);
+    if (w.pokrycie === 'brak') assert.ok(!powiazane.has(id) && !w.pomija, id);
+    else assert.ok(w.pokrycie === 'pełne' ? !w.pomija : w.pokrycie === 'częściowe' && w.pomija, id);
   }
   assert.equal(program.wymagania['M.IV-VI.4.3'].pokrycie, 'częściowe');
 });
@@ -715,7 +776,8 @@ test('poziomy według klasy: przeniesione zagadnienia mają 1–2 w IV i 3 w V',
     const iv = dostepne(4, poziom).map((x) => nazwaId(x.id));
     assert.equal(iv.length, poziom === 3 ? 32 : 36);
     assert.deepEqual(iv.filter((n) => PRZENIESIONE.includes(n)).sort(), poziom === 3 ? [] : PRZENIESIONE);
-    assert.deepEqual(dostepne(5, poziom).map((x) => nazwaId(x.id)).sort(), poziom === 3 ? PRZENIESIONE : []);
+    const v = dostepne(5, poziom).map((x) => nazwaId(x.id));
+    assert.deepEqual(v.filter((n) => PRZENIESIONE.includes(n)).sort(), poziom === 3 ? PRZENIESIONE : []);
   }
 });
 

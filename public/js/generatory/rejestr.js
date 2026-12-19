@@ -14,8 +14,11 @@ const WEDLUG_ID = new Map(GENERATORY.map((g) => [g.id, g]));
 // Wynik można przekazać do dobierzPytania({ generatory, dzialy, ... }).
 // Identyfikator bez implementacji staje się generatorem niedostępnym,
 // dzięki czemu silnik wymienia go w "braki".
-export function generatoryZProgramu(program, { klasa, dzialy } = {}) {
-  const opisKlasy = program.klasy.find((k) => k.klasa === klasa);
+// Ta sama klasa może mieć osobne wpisy dla różnych podstaw ("wersjaPodstawy",
+// domyślnie z nagłówka programu); bez "wersja" wybierany jest pierwszy.
+export function generatoryZProgramu(program, { klasa, dzialy, wersja } = {}) {
+  const opisKlasy = program.klasy.find((k) => k.klasa === klasa
+    && (!wersja || (k.wersjaPodstawy ?? program.wersjaPodstawy) === wersja));
   const dostepne = opisKlasy?.dzialy ?? [];
   const wybrane = dzialy ?? dostepne.map((d) => d.id);
   const generatory = [];
