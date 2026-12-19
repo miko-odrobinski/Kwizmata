@@ -39,14 +39,14 @@ export function mieszana(x) {
 
 export const zJednostka = (n, jednostka) => ({ tekst: `${lb(n)} ${jednostka}`, wartosc: n });
 
-// Trzy różne dodatnie liczby całkowite inne od poprawnej.
+// Trzy różne liczby całkowite (domyślnie dodatnie; "min" to dolna granica) inne od poprawnej.
 // "bledy" to typowe pomyłki: pierwsza trafia do odpowiedzi zawsze (jeśli jest
-// dodatnia i różna od poprawnej), pozostałe są losowane. Gdy brakuje pomyłek,
+// dozwolona i różna od poprawnej), pozostałe są losowane. Gdy brakuje pomyłek,
 // dobierane są wyniki oddalone o wielokrotność "krok".
-export function trzy(los, poprawna, bledy, format = (n) => n, { krok = 1, dobre = () => true } = {}) {
+export function trzy(los, poprawna, bledy, format = (n) => n, { krok = 1, min = 1, dobre = () => true } = {}) {
   const wybrane = new Set();
   const dodaj = (k) => {
-    if (wybrane.size < 3 && Number.isSafeInteger(k) && k > 0 && k !== poprawna && dobre(k)) wybrane.add(k);
+    if (wybrane.size < 3 && Number.isSafeInteger(k) && k >= min && k !== poprawna && dobre(k)) wybrane.add(k);
   };
   const [glowny, ...reszta] = bledy;
   dodaj(glowny);
@@ -62,6 +62,9 @@ export function formy(n, jeden, kilka, wiele) {
   const s = n % 100;
   return d >= 2 && d <= 4 && (s < 12 || s > 14) ? kilka : wiele;
 }
+
+// "podzielono na 3 równe części", "na 5 równych części".
+export const naCzesci = (n) => `${n} ${formy(n, 'równą część', 'równe części', 'równych części')}`;
 
 // To samo dla liczb wymiernych; "krok" wyznacza odległość wyników zastępczych.
 export function trzyWymierne(los, poprawna, kandydaci, krok, format) {

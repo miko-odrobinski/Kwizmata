@@ -7,9 +7,9 @@ import { generator, formy, trzy, trzyZPuli, rozne, rosnaco, zJednostka } from '.
 
 const g = (nazwa, generuj) => generator(`kl4.dane.${nazwa}`, 'dane', `kl4.${nazwa}`, generuj);
 
-const suma = (t) => t.reduce((s, x) => s + x, 0);
-const dodawanie = (t) => `${t.join(' + ')} = ${suma(t)}`;
-const lista = (t) => (t.length < 2 ? t.join('') : `${t.slice(0, -1).join(', ')} i ${t.at(-1)}`);
+export const suma = (t) => t.reduce((s, x) => s + x, 0);
+export const dodawanie = (t) => `${t.join(' + ')} = ${suma(t)}`;
+export const lista = (t) => (t.length < 2 ? t.join('') : `${t.slice(0, -1).join(', ')} i ${t.at(-1)}`);
 // Para "nazwa – liczba" nie łamie się na telefonie: spacje nierozdzielające
 // i U+2060, bo sama spacja nierozdzielająca pozwala złamać wiersz po pauzie.
 const para = (nazwa, wartosc) => `${nazwa}\u00a0–\u2060\u00a0${wartosc}`;
@@ -22,7 +22,7 @@ const zNazwa = (n, nazwa) => `${n}\u00a0${nazwa}`;
 // odrzucenie duplikatu przez silnik nie zużywało typu z talii.
 const PROBY_NOWEGO_KLUCZA = 500;
 
-function talia(typy) {
+export function talia(typy) {
   const quizy = new WeakMap();
   return (los, poziom, zbuduj) => {
     if (!quizy.has(los)) quizy.set(los, { talie: {}, klucze: new Set() });
@@ -90,7 +90,7 @@ const makulatura = (() => {
   };
 })();
 
-const KONTEKSTY = [
+export const KONTEKSTY = [
   dniowy('Liczba wypożyczonych książek', 'wypożyczono', 'książek', ['książkę', 'książki', 'książek']),
   dniowy('Liczba sprzedanych biletów do kina', 'sprzedano', 'biletów', ['bilet', 'bilety', 'biletów']),
   makulatura,
@@ -100,7 +100,7 @@ const SREDNIA = 'Średnia to tyle, ile przypadłoby na każdą pozycję przy pod
 
 // Każdy typ zwraca pytanie, klucz, omówienie i albo "w" (liczbę), albo "wybor"
 // (indeks pozycji). null oznacza, że wylosowane liczby się nie nadają.
-const TABELA = {
+export const TABELA = {
   ekstremum({ los, k, liczby }) {
     const rodzaj = los.wybierz(['najwięcej', 'najmniej']);
     const w = rodzaj === 'najwięcej' ? Math.max(...liczby) : Math.min(...liczby);

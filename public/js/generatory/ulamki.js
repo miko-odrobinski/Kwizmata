@@ -5,10 +5,10 @@ import { generator, u, dz, formy, trzyWymierne, rozne } from './pomoc.js';
 
 const g = (nazwa, generuj) => generator(`kl4.ulamki.${nazwa}`, 'ulamki', `kl4.${nazwa}`, generuj);
 
-const nwd = (a, b) => (b === 0 ? a : nwd(b, a % b));
+export const nwd = (a, b) => (b === 0 ? a : nwd(b, a % b));
 
 // Ułamek właściwy nieskracalny o mianowniku z przedziału [min, max].
-function nieskracalny(los, min, max) {
+export function nieskracalny(los, min, max) {
   for (;;) {
     const m = los.calkowita(min, max);
     const l = los.calkowita(1, m - 1);
@@ -17,11 +17,11 @@ function nieskracalny(los, min, max) {
 }
 
 // Odpowiedź z zapisem "l/m" bez skracania.
-const zapis = (l, m) => ({ tekst: `${l}/${m}`, wartosc: u(l, m) });
-const ulamkowy = (l, m) => (l > 0 && m > 0 ? zapis(l, m) : null);
+export const zapis = (l, m) => ({ tekst: `${l}/${m}`, wartosc: u(l, m) });
+export const ulamkowy = (l, m) => (l > 0 && m > 0 ? zapis(l, m) : null);
 
 // Liczba mieszana (albo ułamek właściwy, albo całość) bez skracania.
-function zapisMieszany(l, m) {
+export function zapisMieszany(l, m) {
   const c = Math.floor(l / m);
   const r = l % m;
   return { tekst: c === 0 ? `${l}/${m}` : r === 0 ? `${c}` : `${c} ${r}/${m}`, wartosc: u(l, m) };
@@ -29,7 +29,7 @@ function zapisMieszany(l, m) {
 
 // Trzy odpowiedzi o wartościach dodatnich, różnych od poprawnej i od siebie.
 // Pierwszy kandydat (typowy błąd) trafia do odpowiedzi zawsze.
-function trzyOdpowiedzi(los, dobra, kandydaci, zapasowy) {
+export function trzyOdpowiedzi(los, dobra, kandydaci, zapasowy) {
   const wybrane = new Map();
   const dodaj = (k) => {
     if (!k || wybrane.size >= 3 || k.wartosc.porownaj(0) <= 0 || k.wartosc.rowny(dobra) || wybrane.has(String(k.wartosc))) return;
@@ -268,11 +268,11 @@ const zapisDziesietny = g('zapis-dziesietny', (los, poziom) => {
 });
 
 // Zapis z ustaloną liczbą cyfr po przecinku (dopisane zera).
-const zZerami = (q, miejsca) => {
+export const zZerami = (q, miejsca) => {
   const [c, r = ''] = dz(q).split(',');
   return miejsca ? `${c},${r.padEnd(miejsca, '0')}` : c;
 };
-const miejscaPo = (q) => (dz(q).split(',')[1] ?? '').length;
+export const miejscaPo = (q) => (dz(q).split(',')[1] ?? '').length;
 
 const porownywanieDziesietnych = g('porownywanie-dziesietnych', (los, poziom) => {
   const c = los.calkowita(0, 20);

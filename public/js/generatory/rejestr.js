@@ -5,8 +5,16 @@ import ulamki from './ulamki.js';
 import miary from './miary.js';
 import figury from './figury.js';
 import dane from './dane.js';
+import liczby5 from './liczby5.js';
+import ulamki5 from './ulamki5.js';
+import figury5 from './figury5.js';
+import pola5 from './pola5.js';
+import bryly5 from './bryly5.js';
+import calkowite5 from './calkowite5.js';
+import dane5 from './dane5.js';
 
-export const GENERATORY = Object.freeze([...liczby, ...ulamki, ...miary, ...figury, ...dane]);
+export const GENERATORY = Object.freeze([...liczby, ...ulamki, ...miary, ...figury, ...dane, ...liczby5, ...ulamki5,
+  ...figury5, ...pola5, ...bryly5, ...calkowite5, ...dane5]);
 
 const WEDLUG_ID = new Map(GENERATORY.map((g) => [g.id, g]));
 

@@ -520,6 +520,7 @@ details p {
 .tresc {
   margin: 4px 0 12px;
   font-size: 1.125rem;
+  white-space: pre-line;
 }
 
 .option-line {

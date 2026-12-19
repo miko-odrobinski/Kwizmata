@@ -459,11 +459,14 @@ function cennikDanych(t) {
   return jest(koszt(zakup), 'zł');
 }
 
+// Generatory klasy V mają własne weryfikatory w klasa5.test.js.
+const KLASA_IV = GENERATORY.filter((x) => x.id.startsWith('kl4.'));
+
 test('każdy generator ma niezależny weryfikator', () => {
-  assert.deepEqual(GENERATORY.map((g) => g.id).sort(), Object.keys(SPRAWDZ).map((k) => `kl4.${k}`).sort());
+  assert.deepEqual(KLASA_IV.map((g) => g.id).sort(), Object.keys(SPRAWDZ).map((k) => `kl4.${k}`).sort());
 });
 
-for (const g of GENERATORY) {
+for (const g of KLASA_IV) {
   test(`${g.id}: ${SEEDY} seedów × poziomy 1–3`, () => {
     const sprawdz = SPRAWDZ[g.id.slice(4)];
     const odpowiedziKlucza = new Map();
@@ -518,7 +521,7 @@ test('program.json: struktura, wymagania i mapowanie 1:1 na rejestr', () => {
   }
   // 4.21 to zatwierdzone wymaganie pp2026, na razie bez aktywnego generatora.
   assert.deepEqual(Object.keys(program.wymagania).sort(), [...uzyte, 'M.IV-VI.4.21'].sort());
-  assert.deepEqual(zagadnienia.flatMap((z) => z.generatory).sort(), GENERATORY.map((g) => g.id).sort());
+  assert.deepEqual(zagadnienia.flatMap((z) => z.generatory).sort(), KLASA_IV.map((g) => g.id).sort());
 });
 
 test('program.json: klasa V ma własną podstawę i zgodne przypisania do rejestru', () => {
@@ -566,7 +569,7 @@ test('średnie: poza programem i rejestrem klas IV i V, kod zachowany', () => {
 
 test('klasa V: liczba zagadnień podłączonych i planowanych', () => {
   const zagadnienia = program.klasy[1].dzialy.flatMap((d) => d.zagadnienia);
-  assert.deepEqual([zagadnienia.length, zagadnienia.filter((z) => z.status === 'planowane').length], [64, 29]);
+  assert.deepEqual([zagadnienia.length, zagadnienia.filter((z) => z.status === 'planowane').length], [64, 1]);
 });
 
 test('druga podstawa dla tej samej klasy korzysta z tych samych generatorów', () => {
@@ -949,7 +952,7 @@ test('Dane: średnia nie występuje w klasie IV', () => {
       for (const p of zadania(nazwa, poziom, 2000)) assert.doesNotMatch(`${p.klucz} ${p.tresc} ${p.omowienie}`, /[śs]redni/i);
     }
   }
-  assert.ok(GENERATORY.every((x) => x.id.startsWith('kl4.')));
+  assert.ok(generatoryZProgramu(program, { klasa: 4 }).generatory.every((x) => x.id.startsWith('kl4.')));
 });
 
 test('klasa V: średnie z tabeli i cennika, poziomy, matematyka i klucze', () => {
