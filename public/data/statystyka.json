@@ -1,9 +1,9 @@
 [
   {
     "term": "Średnia arytmetyczna",
-    "description": "Suma wszystkich liczb podzielona przez ich ilość.",
-    "example": "Dla zbioru: 4, 6, 10 → średnia = (4 + 6 + 10) ÷ 3 = 6,67",
-    "latex": "\\bar{x} = \\frac{4 + 6 + 10}{3} = 6{,}67",
+    "description": "Suma wszystkich liczb podzielona przez ich liczbę.",
+    "example": "Dla zbioru: 4, 6, 10 → średnia = (4 + 6 + 10) ÷ 3 ≈ 6,67",
+    "latex": "\\bar{x} = \\frac{4 + 6 + 10}{3} \\approx 6{,}67",
     "category": "Statystyka"
   },
   {
@@ -122,7 +122,7 @@
   {
     "term": "Analiza danych",
     "description": "Badanie i interpretacja informacji liczbowych.",
-    "example": "Oblicz średnią, mediana, rozstęp i wyciągnij wnioski.",
+    "example": "Oblicz średnią, medianę, rozstęp i wyciągnij wnioski.",
     "category": "Statystyka"
   },
   {

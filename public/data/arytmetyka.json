@@ -79,8 +79,8 @@
   },
   {
     "term": "Liczby naturalne",
-    "description": "Liczby całkowite dodatnie: 1, 2, 3, ...",
-    "example": "0 czasem też jest uznawane za liczbę naturalną, zależnie od definicji.",
+    "description": "Liczby 0, 1, 2, 3, ... – całkowite nieujemne.",
+    "example": "Liczby 0, 7 i 25 są naturalne, a −3 i 1/2 nie są.",
     "category": "Arytmetyka"
   },
   {
@@ -116,7 +116,7 @@
     "steps": [
       "Zapisz liczby jedna pod drugą.",
       "Mnożenie jednostek: 3 × 7 = 21 → zapisz 1, przenieś 2.",
-      "Mnożenie dziesiątek: 2 × 7 = 14 + 2 = 16 → zapisz 16.",
+      "Mnożenie dziesiątek: 2 × 7 = 14. Dodaj przeniesione 2: 14 + 2 = 16 → zapisz 16.",
       "Wynik: 161."
     ],
     "latex": "\\begin{array}{r} \\phantom{\\times}23 \\\\ \\times\\phantom{0}7 \\\\ \\hline 161 \\end{array}",
@@ -142,9 +142,9 @@
     "example": "Odejmowanie: 802 − 456",
     "steps": [
       "Zapisz liczby jedna pod drugą, wyrównując kolumny.",
-      "Odejmij jednostki: 2 − 6 → pożycz 1 z dziesiątek.",
-      "Odejmij dziesiątki: 0 − 5 (pożyczone) → pożycz 1 z setek.",
-      "Odejmij setki: 8 − 4 = 4.",
+      "Jednostki: od 2 nie odejmiesz 6, a dziesiątek jest 0. Zamień 1 setkę na 10 dziesiątek i 1 dziesiątkę na 10 jedności: 12 − 6 = 6.",
+      "Dziesiątki: zostało 9, więc 9 − 5 = 4.",
+      "Setki: zostało 7, więc 7 − 4 = 3.",
       "Wynik: 346."
     ],
     "latex": "\\begin{array}{r} \\phantom{-}802 \\\\ -456 \\\\ \\hline 346 \\end{array}",

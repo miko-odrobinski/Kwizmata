@@ -248,7 +248,7 @@ const zapisDziesietny = g('zapis-dziesietny', (los, poziom) => {
       // Błędy w położeniu przecinka.
       dystraktory: trzyWymierne(los, q, [u(l, skala * 10), u(l * 10, skala), u(calosci * skala * 10 + reszta, skala * 10), u(l + skala, skala)]
         .map((x) => (poziom < 3 && miejscaPo(x) > 2 ? null : x)), u(1, skala), dz),
-      omowienie: `W mianowniku ${skala === 10 ? 'jest' : 'są'} ${SLOWNIE[poziom][1]}, więc po przecinku ${poziom === 1 ? 'jest' : 'są'} ${SLOWNIE[poziom][0]}. ${l}/${skala} to ${dz(q)}.`,
+      omowienie: `W mianowniku ${skala === 10 ? 'jest' : 'są'} ${SLOWNIE[poziom][1]}, więc po przecinku ${poziom === 1 ? 'jest jedna cyfra' : `są ${SLOWNIE[poziom][0]}`}. ${l}/${skala} to ${dz(q)}.`,
     };
   }
   const pary = [

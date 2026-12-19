@@ -29,14 +29,14 @@
   },
   {
     "term": "Gram",
-    "description": "Podstawowa jednostka masy.",
+    "description": "Jednostka masy. 1000 g to 1 kg.",
     "example": "Jabłko waży około 150 g.",
     "latex": "1\\ \\text{kg} = 1000\\ \\text{g}",
     "category": "Jednostki miary"
   },
   {
     "term": "Kilogram",
-    "description": "Jednostka masy używana w życiu codziennym.",
+    "description": "Podstawowa jednostka masy w układzie SI, używana też na co dzień.",
     "example": "Bochenek chleba waży około 0,5 kg.",
     "latex": "1\\ \\text{kg} = 1000\\ \\text{g}",
     "category": "Jednostki miary"

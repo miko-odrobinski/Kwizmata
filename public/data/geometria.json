@@ -77,7 +77,7 @@
   {
     "term": "Romb",
     "description": "Równoległobok o równych bokach.",
-    "example": "Znak drogowy „ustąp pierwszeństwa” ma kształt rombu.",
+    "example": "Znak „Ustąp pierwszeństwa” to trójkąt, nie romb. Kształt rombu ma znak „Droga z pierwszeństwem”.",
     "formula": "Pole = (e × f) ÷ 2",
     "formulaExample": "Jeśli przekątne mają 6 cm i 4 cm, to pole = (6 × 4) ÷ 2 = 12 cm².",
     "latex": "P = \\frac{e \\times f}{2}",
@@ -85,7 +85,7 @@
   },
   {
     "term": "Koło",
-    "description": "Zbiór punktów w równej odległości od środka.",
+    "description": "Część płaszczyzny ograniczona okręgiem, razem z tym okręgiem. Okrąg to sam brzeg koła.",
     "example": "Talerz, czy zegar mają kształt koła.",
     "formula": "Pole = π × r²",
     "formulaExample": "Jeśli promień wynosi 3 cm, to pole ≈ 3,14 × 9 = 28,26 cm².",
@@ -129,7 +129,7 @@
   {
     "term": "Symetria środkowa",
     "description": "Odbicie figury względem punktu – jakby obrócona o 180°.",
-    "example": "Gwiazda pięcioramienna ma symetrię środkową względem środka.",
+    "example": "Prostokąt ma symetrię środkową względem punktu przecięcia przekątnych, a gwiazda pięcioramienna jej nie ma.",
     "category": "Geometria"
   },
   {

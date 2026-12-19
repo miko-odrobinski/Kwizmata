@@ -228,7 +228,7 @@ button:disabled {
 }
 
 .do-menu {
-  border-color: var(--linia);
+  border-color: var(--obrys);
   color: var(--tekst-pomocniczy);
 }
 

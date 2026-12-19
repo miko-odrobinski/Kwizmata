@@ -1,1 +1,48 @@
-Private repo for teaching purpose
+# Quizwanie
+
+Quiz matematyczny dla uczniów klasy IV szkoły podstawowej, do ćwiczeń na telefonie i komputerze. Strona statyczna: bez serwera aplikacji, kont i zbierania danych.
+
+## Funkcjonalności
+
+- Quiz ABCD z pytaniami generowanymi w przeglądarce, z omówieniem każdej odpowiedzi.
+- Działy: liczby naturalne, ułamki zwykłe i dziesiętne, miary, figury i bryły, dane.
+- 20, 25 lub 30 pytań na trzech poziomach trudności.
+- Limit czasu: 2 minuty na pytanie; po jego upływie quiz kończy się sam.
+- Wynik w punktach i procentach oraz ocena: 100% – 6, od 95% – 5, od 85% – 4, od 70% – 3, od 50% – 2, poniżej – 1.
+- Potwierdzenie przed zakończeniem i wyjściem z quizu (także po systemowym „Wstecz”).
+- Encyklopedia matematyczna (w menu: „Definicje”) z pojęciami, wzorami i przykładami.
+
+## Uruchamianie lokalne
+
+Strona używa modułów JavaScript i `fetch`, więc nie działa po otwarciu pliku z dysku. W katalogu repozytorium uruchom dowolny serwer plików statycznych, na przykład:
+
+```
+python -m http.server 8000
+```
+
+i otwórz http://localhost:8000/.
+
+Testy (Node.js 18 lub nowszy, bez instalowania zależności):
+
+```
+npm test
+```
+
+## GitHub Pages
+
+Publikacja z gałęzi `main`, katalog `/ (root)`: https://miko-odrobinski.github.io/quizwanie/
+
+Plik `index.html` w katalogu głównym przekierowuje do `public/`.
+
+## Ograniczenia obecnej wersji
+
+- Quiz obejmuje tylko klasę IV; klasy V–VIII są niedostępne.
+- Niektóre zagadnienia nie występują na poziomie trudnym.
+- Encyklopedia wykracza poza materiał klasy IV.
+- Wyniki nie są zapisywane i znikają po zamknięciu lub odświeżeniu strony.
+- Brak trybu offline.
+- MathJax 3.2.2 jest pobierany z CDN (jsDelivr). Bez niego ułamki w quizie wyświetlają się jako „3/4”, a wzory w encyklopedii jako zapis LaTeX.
+
+## Fonty
+
+Cinzel i Nunito na licencji SIL Open Font License; treść licencji w `public/fonts/`.
