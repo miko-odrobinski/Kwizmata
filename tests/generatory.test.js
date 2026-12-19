@@ -503,7 +503,7 @@ for (const g of KLASA_IV) {
 
 test('program.json: struktura, wymagania i mapowanie 1:1 na rejestr', () => {
   assert.equal(program.wersjaPodstawy, 'pp2026');
-  assert.deepEqual(program.klasy.map((k) => [k.klasa, k.podzial]), [[4, 'dydaktyczny'], [5, 'dydaktyczny']]);
+  assert.deepEqual(program.klasy.map((k) => [k.klasa, k.podzial]), [[4, 'dydaktyczny'], [5, 'dydaktyczny'], [6, 'dydaktyczny']]);
   const zagadnienia = program.klasy[0].dzialy.flatMap((d) => d.zagadnienia.map((z) => ({ ...z, dzial: d.id })));
   assert.equal(new Set(zagadnienia.map((z) => z.id)).size, zagadnienia.length);
   const uzyte = new Set();
@@ -532,10 +532,12 @@ test('program.json: klasa V ma własną podstawę i zgodne przypisania do rejest
   const zagadnienia = v.dzialy.flatMap((d) => d.zagadnienia);
   assert.equal(new Set(zagadnienia.map((z) => z.id)).size, zagadnienia.length);
   const { wymagania } = program.podstawy.pp2017;
-  assert.deepEqual(Object.keys(wymagania).sort(), [...new Set(zagadnienia.flatMap((z) => z.wymagania))].sort());
+  // Rejestr pp2017 i pokrycie są wspólne dla klas V i VI.
+  const obuKlas = program.klasy.slice(1).flatMap((k) => k.dzialy.flatMap((d) => d.zagadnienia));
+  assert.deepEqual(Object.keys(wymagania).sort(), [...new Set(obuKlas.flatMap((z) => [...z.wymagania, ...(z.wymaganiaPlanowane ?? [])]))].sort());
   for (const [id, w] of Object.entries(wymagania)) {
     assert.ok(w.opis && (w.pokrycie === 'częściowe' ? w.pomija : ['pełne', 'brak'].includes(w.pokrycie) && !w.pomija), id);
-    const pokryte = zagadnienia.some((z) => z.generatory.length && z.wymagania.includes(id));
+    const pokryte = obuKlas.some((z) => z.generatory.length && z.wymagania.includes(id));
     assert.equal(w.pokrycie !== 'brak', pokryte, id);
   }
   for (const z of zagadnienia) {
@@ -726,7 +728,8 @@ test('omówienia: każda zapisana równość liczbowa jest prawdziwa', () => {
     for (const p of zadania(nazwa, poziom, 300)) {
       for (const zdanie of p.omowienie.split(/\. |; |, |(?<=[^\d ]): /)) {
         // Ułamki zwykłe i dzielenie z resztą są sprawdzane osobno.
-        if (/\d\/\d|reszta|°|≈/.test(zdanie)) continue;
+        // Zdania z niewiadomymi (równania klasy VI) sprawdza klasa6-geometria.test.js.
+        if (/\d\/\d|reszta|°|≈|(^|[\s(])[abxyn]($|[\s),.²])/.test(zdanie)) continue;
         for (const [rownosc] of zdanie.matchAll(/[\d(][\d ,()+−·:²³]*(?:= [\d(][\d ,()+−·:²³]*)+/g)) {
           const strony = rownosc.split("=").map((x) => { const e = x.trim().replace(/[ ,:(+−·]+$/, ""); try { return licz(e); } catch { throw new Error(`${nazwa} p${poziom}: "${rownosc}" | ${p.omowienie}`); } });
           for (const x of strony) assert.ok(Math.abs(x - strony[0]) < 1e-9, `${nazwa} p${poziom}: ${rownosc} | ${p.omowienie}`);

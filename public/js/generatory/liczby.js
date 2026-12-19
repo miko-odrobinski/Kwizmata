@@ -8,7 +8,7 @@ const g = (nazwa, generuj) => generator(`kl4.liczby.${nazwa}`, 'liczby', `kl4.${
 const rzedy = (n) => [...String(n)].map((c, i, t) => Number(c) * 10 ** (t.length - 1 - i)).filter(Boolean);
 
 // Wynik działania wykonanego "cyfra po cyfrze" bez przeniesień i pożyczek.
-function cyframi(a, b, dzialanie) {
+export function cyframi(a, b, dzialanie) {
   const [x, y] = [String(a), String(b)];
   const n = Math.max(x.length, y.length);
   let wynik = '';

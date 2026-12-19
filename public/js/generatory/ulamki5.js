@@ -6,9 +6,9 @@ import { nwd, nieskracalny, zapis, ulamkowy, zapisMieszany, trzyOdpowiedzi, zZer
 const g = (dzial, nazwa, generuj) => generator(`kl5.${dzial}.${nazwa}`, dzial, `kl5.${nazwa}`, generuj);
 const zwykle = (nazwa, generuj) => g('ulamki-zwykle', nazwa, generuj);
 const dziesietne = (nazwa, generuj) => g('ulamki-dziesietne', nazwa, generuj);
-const nww = (a, b) => (a / nwd(a, b)) * b;
+export const nww = (a, b) => (a / nwd(a, b)) * b;
 const tekst = ([l, m]) => `${l}/${m}`;
-const NIESKRACALNY = 'Wynik podaj w postaci nieskracalnej; jeśli jest większy od 1, zapisz go jako liczbę mieszaną.';
+export const NIESKRACALNY = 'Wynik podaj w postaci nieskracalnej; jeśli jest większy od 1, zapisz go jako liczbę mieszaną.';
 
 // Dwa różne ułamki właściwe o różnych mianownikach, dobranych do poziomu:
 // 1 – jeden mianownik jest wielokrotnością drugiego, 2 i 3 – żaden nie jest.
