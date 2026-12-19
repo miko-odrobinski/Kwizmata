@@ -170,72 +170,13 @@ input[type="number"] {
   text-align: center;
 }
 
-/* === Tabela wyników === */
-.table-container {
-  width: 100%;
-  overflow-x: auto;
-}
-
-.results-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 20px;
-  table-layout: auto;
-  background-color: transparent;
-  color: #f0f0f0;
-}
-
-.results-table th,
-.results-table td {
-  border: 1px solid #444;
-  padding: 8px;
-  text-align: left;
-  vertical-align: top;
-  word-wrap: break-word;
-  background-color: #1e1e1e;
-}
-
-.results-table th {
-  background-color: #2a2a2a;
-}
-
 /* Responsywność na telefonach */
 @media (max-width: 600px) {
-  .results-table {
-    font-size: 14px;
-  }
-  .results-table th,
-  .results-table td {
-    padding: 6px;
-  }
-
   .menu-buttons {
     grid-template-columns: 1fr;
   }
 }
 
-/* Przycisk usuń */
-.usun-button {
-  background-color: #c0392b;
-  color: white;
-  border: none;
-  padding: 6px 12px;
-  font-size: 14px;
-  border-radius: 4px;
-  cursor: pointer;
-  transition: background-color 0.2s ease;
-}
-
-.usun-button:hover {
-  background-color: #e74c3c;
-}
-
-/* Komunikat błędu */
-.error-message {
-  color: #ff7f7f;
-  text-align: center;
-  margin-top: 20px;
-}
 /* Przyciski menu jako stylowane linki */
 .menu-button {
   display: block;

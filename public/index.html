@@ -14,32 +14,9 @@
 
     <div class="menu-buttons">
       <a href="quiz.html" class="menu-button">🧮 Quiz matematyczny</a>
-      <a href="#" onclick="sprawdzHasloAI()" class="menu-button">🤖 Quiz generowany przez AI</a>
       <a href="definicje.html" class="menu-button">📖 Definicje matematyczne</a>
-      <a href="#" onclick="sprawdzHaslo()" class="menu-button">📊 Wyniki</a>
     </div>
   </main>
 
-  <script>
-    function sprawdzHaslo() {
-      const haslo = prompt("🔐 Podaj hasło nauczyciela:");
-      if (haslo === "notsecret") {
-        localStorage.setItem("dostepNauczyciel", "true");
-        window.location.href = "wyniki.html";
-      } else {
-        alert("❌ Nieprawidłowe hasło.");
-      }
-    }
-
-    function sprawdzHasloAI() {
-      const haslo = prompt("🔐 Podaj hasło do quizu AI:");
-      if (haslo === "notsecret") {
-        localStorage.setItem("dostepNauczyciel", "true");
-        window.location.href = "quiz-ai.html";
-      } else {
-        alert("❌ Nieprawidłowe hasło.");
-      }
-    }
-  </script>
 </body>
 </html>
