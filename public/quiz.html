@@ -5,32 +5,98 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Quiz matematyczny</title>
   <link rel="stylesheet" href="css/style.css" />
-  <!-- MathJax do renderowania LaTeX -->
+  <!-- MathJax do renderowania LaTeX (bez menu kontekstowego, by nie blokować dotyku) -->
+  <script>window.MathJax = { options: { enableMenu: false } };</script>
   <script id="MathJax-script" async
     src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
   </script>
+  <script type="module" src="js/quiz.js"></script>
 </head>
 <body>
   <main class="quiz-container">
     <!-- Przycisk na górze -->
-    <button onclick="location.href='index.html'" style="margin-top: 20px;">⬅️ Wróć do menu</button>
+    <button type="button" class="do-menu" style="margin-top: 20px;">⬅️ Wróć do menu</button>
 
     <h1>🧠 Quiz matematyczny</h1>
 
-    <div id="time-left">Czas: 00:00</div>
+    <section id="ekran-konfiguracja">
+      <form id="konfiguracja" autocomplete="off">
+        <fieldset>
+          <legend>Klasa</legend>
+          <div class="rzad klasy">
+            <label class="wybor"><input type="radio" name="klasa" value="4" checked /><span>IV</span></label>
+            <label class="wybor niedostepna"><input type="radio" name="klasa" value="5" disabled /><span>V</span></label>
+            <label class="wybor niedostepna"><input type="radio" name="klasa" value="6" disabled /><span>VI</span></label>
+            <label class="wybor niedostepna"><input type="radio" name="klasa" value="7" disabled /><span>VII</span></label>
+            <label class="wybor niedostepna"><input type="radio" name="klasa" value="8" disabled /><span>VIII</span></label>
+          </div>
+          <p class="podpowiedz">Klasy V–VIII będą dostępne później.</p>
+        </fieldset>
 
-    <form id="quiz-form"></form>
+        <fieldset>
+          <legend>Poziom trudności</legend>
+          <div class="rzad">
+            <label class="wybor"><input type="radio" name="poziom" value="1" checked /><span>1</span></label>
+            <label class="wybor"><input type="radio" name="poziom" value="2" /><span>2</span></label>
+            <label class="wybor"><input type="radio" name="poziom" value="3" /><span>3</span></label>
+          </div>
+        </fieldset>
 
-    <div id="result"></div>
+        <fieldset>
+          <legend>Działy</legend>
+          <label class="wybor"><input type="checkbox" id="wszystkie" checked /><span>Wszystkie działy</span></label>
+          <div id="dzialy"></div>
+        </fieldset>
 
-    <div class="button-row">
-      <button id="send-button" onclick="submitQuiz()">Zakończ quiz</button>
-    </div>
+        <fieldset>
+          <legend>Liczba pytań</legend>
+          <div class="rzad" id="liczby"></div>
+          <p class="podpowiedz">Na każde pytanie przypadają 2 minuty.</p>
+        </fieldset>
+
+        <p id="blad" class="incorrect" role="alert"></p>
+        <button type="submit" id="generuj" disabled>Rozpocznij quiz</button>
+      </form>
+    </section>
+
+    <section id="ekran-braki" hidden>
+      <p id="braki-opis" role="alert"></p>
+      <button type="button" id="rozpocznij-mimo"></button>
+      <button type="button" id="wroc">Wróć do konfiguracji</button>
+    </section>
+
+    <section id="ekran-quiz" hidden>
+      <div id="pasek">
+        <span id="time-left" role="timer"></span>
+        <span id="postep"></span>
+      </div>
+
+      <div id="result" role="status"></div>
+
+      <form id="quiz-form" autocomplete="off"></form>
+
+      <div class="button-row">
+        <button type="button" id="send-button">Zakończ quiz</button>
+        <button type="button" id="nowy-quiz" hidden>Nowy quiz</button>
+      </div>
+    </section>
+
+    <dialog id="potwierdzenie" aria-labelledby="potwierdz-tytul">
+      <h2 id="potwierdz-tytul">Zakończyć quiz?</h2>
+      <p id="potwierdz-opis"></p>
+      <button type="button" id="potwierdz-nie">Wróć do pytań</button>
+      <button type="button" id="potwierdz-tak">Zakończ</button>
+    </dialog>
+
+    <dialog id="wyjscie" aria-labelledby="wyjscie-opis">
+      <p id="wyjscie-opis">Czy na pewno chcesz opuścić quiz?
+        Twój postęp zostanie utracony.</p>
+      <button type="button" id="zostan" autofocus>Zostań w quizie</button>
+      <button type="button" id="opusc">Opuść quiz</button>
+    </dialog>
 
     <!-- Przycisk na dole -->
-    <button onclick="location.href='index.html'" style="margin-top: 20px;">⬅️ Wróć do menu</button>
+    <button type="button" class="do-menu" style="margin-top: 20px;">⬅️ Wróć do menu</button>
   </main>
-
-  <script src="js/quiz.js"></script>
 </body>
 </html>
