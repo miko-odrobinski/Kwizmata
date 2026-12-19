@@ -6,7 +6,7 @@ import { GENERATORY, generatoryZProgramu } from '../generatory/rejestr.js';
 
 export const KLASA = 4; // domyślna
 // Klasy dostępne w quizie i podstawa programowa, z której pochodzą ich działy.
-export const PODSTAWY = Object.freeze({ 4: 'pp2026', 5: 'pp2017' });
+export const PODSTAWY = Object.freeze({ 4: 'pp2026', 5: 'pp2017', 6: 'pp2017' });
 export const LICZBY_PYTAN = Object.freeze([20, 25, 30]);
 export const CZAS_NA_PYTANIE_MS = 2 * 60 * 1000;
 
@@ -84,12 +84,52 @@ const PRZED_AREM = /(\d) (?=a(?:$|[.,;:?!)]| [=:·+−]| to | \d+ m²))/g;
 // Odstępy między grupami tysięcy, np. "1 080 000".
 const TYSIACE = /(?<![\d,])\d{1,3}(?: \d{3})+(?!\d)/g;
 
-// Twarde spacje (U+00A0), żeby liczba i jednostka ani grupy tysięcy nie trafiały
-// do różnych wierszy.
+// Znaki działań i przypisań otoczone spacjami.
+const DZIALANIE = /^[=·:+−×→<>≤≥≈]$/;
+// Najdłuższy fragment, który zostaje w jednym wierszu; mieści się na ekranie 320 px.
+const NAJDLUZSZY_FRAGMENT = 16;
+
+// Łączy krótkie działania i przypisania ("a = 24", "105 : 7 = 15"). Długie
+// wyrażenia zawijają się tylko przed znakiem, nigdy po nim. Spacja w liczbie
+// mieszanej zostaje zwykła, bo rozpoznaje ją naTex.
+function zlaczDzialania(tekst) {
+  const slowa = tekst.split(' ');
+  let wynik = slowa[0];
+  for (let i = 1; i < slowa.length;) {
+    if (!DZIALANIE.test(slowa[i]) || i + 1 >= slowa.length) {
+      wynik += ` ${slowa[i++]}`;
+      continue;
+    }
+    // Łańcuch "argument znak argument znak argument…".
+    const pary = [];
+    let dlugosc = slowa[i - 1].length;
+    for (; i + 1 < slowa.length && DZIALANIE.test(slowa[i]); i += 2) {
+      pary.push(`${slowa[i]}\u00a0${slowa[i + 1]}`);
+      dlugosc += pary.at(-1).length + 1;
+    }
+    let fragment = slowa[i - 2 * pary.length - 1].length;
+    for (const para of pary) {
+      const razem = dlugosc <= NAJDLUZSZY_FRAGMENT || fragment + 1 + para.length <= NAJDLUZSZY_FRAGMENT;
+      wynik += `${razem ? '\u00a0' : ' '}${para}`;
+      fragment = razem ? fragment + 1 + para.length : para.length;
+    }
+  }
+  return wynik;
+}
+
+// Twarde spacje (U+00A0), żeby liczba i jednostka, grupy tysięcy ani krótkie
+// działania nie trafiały do różnych wierszy.
 // Tylko do wyświetlania; dane pytań pozostają bez zmian.
 export function zlaczJednostki(tekst) {
   const sklej = (dopasowanie) => dopasowanie.replaceAll(' ', '\u00a0');
-  return tekst.replace(PRZED_JEDNOSTKA, sklej).replace(PRZED_AREM, '$1\u00a0').replace(TYSIACE, sklej);
+  return zlaczDzialania(tekst.replace(PRZED_JEDNOSTKA, sklej).replace(PRZED_AREM, '$1\u00a0').replace(TYSIACE, sklej));
+}
+
+// Tekst po naTex dzielony na zwykłych spacjach: nieparzyste elementy to fragmenty
+// z wzorem (z interpunkcją i częściami przyłączonymi twardą spacją), których
+// przeglądarka nie powinna łamać.
+export function podzielTex(tex) {
+  return tex.split(/([^ \n]*\\\([^ \n]*)/);
 }
 
 // Zapis "3/4" i "1 3/4" jako TeX dla MathJax. Pozostały tekst bez zmian.

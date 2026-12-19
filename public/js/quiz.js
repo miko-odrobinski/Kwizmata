@@ -3,7 +3,7 @@
 
 import { ocenOdpowiedzi } from './rdzen/ocena.js';
 import {
-  LICZBY_PYTAN, dzialyDoWyboru, przygotujQuiz, utworzSesje, formatCzasu, formatProcentu, naTex, zlaczJednostki,
+  LICZBY_PYTAN, dzialyDoWyboru, przygotujQuiz, utworzSesje, formatCzasu, formatProcentu, naTex, zlaczJednostki, podzielTex,
 } from './aplikacja/logika.js';
 import { utworzWyjscie, utworzStraznika } from './aplikacja/wyjscie.js';
 
@@ -34,10 +34,9 @@ function element(znacznik, klasa, tekst) {
   return e;
 }
 
-// Dzieli tekst tak, aby nawias i interpunkcja zostały w jednym wierszu ze wzorem.
+// Nawias, interpunkcja i krótkie działanie zostają w jednym wierszu ze wzorem.
 function wstawTex(e, tex) {
-  const czesci = tex.split(/([(„]*\\\(.*?\\\)[)”.,;:?!%…]*(?:\u00a0[^\s]+)?)/);
-  e.replaceChildren(...czesci.map((c, i) => (i % 2 ? element('span', 'razem', c) : c)));
+  e.replaceChildren(...podzielTex(tex).map((c, i) => (i % 2 ? element('span', 'razem', c) : c)));
 }
 
 // Element z treścią matematyczną. Do czasu załadowania MathJax widać zapis "3/4".

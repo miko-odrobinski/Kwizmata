@@ -35,6 +35,11 @@ function wyrazenia(los, [dobra, f], bledy) {
 // --- Wzory z oznaczeniami literowymi ---
 
 const FIGURY = [
+  { opis: 'kwadratu o boku a', dobra: ['L = 4 · a', (a) => 4 * a], zle: [['L = a · a', (a) => a * a], ['L = 2 · a', (a) => 2 * a], ['L = a + 4', (a) => a + 4]], jak: 'Kwadrat ma cztery boki długości a, więc dodajemy a cztery razy.' },
+  { opis: 'trójkąta równobocznego o boku a', dobra: ['L = 3 · a', (a) => 3 * a], zle: [['L = a + 3', (a) => a + 3], ['L = a · a · a', (a) => a ** 3], ['L = 2 · a', (a) => 2 * a]], jak: 'Trójkąt równoboczny ma trzy boki długości a, więc dodajemy a trzy razy.' },
+  { opis: 'sześciokąta foremnego o boku a', dobra: ['L = 6 · a', (a) => 6 * a], zle: [['L = a + 6', (a) => a + 6], ['L = 5 · a', (a) => 5 * a], ['L = a · a', (a) => a * a]], jak: 'Sześciokąt foremny ma sześć boków długości a.' },
+  { opis: 'trapezu równoramiennego, którego ramiona i krótsza podstawa mają długość a, a dłuższa podstawa długość b', dobra: ['L = 3 · a + b', (a, b) => 3 * a + b], zle: [['L = 2 · a + b', (a, b) => 2 * a + b], ['L = a + 3 · b', (a, b) => a + 3 * b], ['L = 2 · (a + b)', (a, b) => 2 * (a + b)]], jak: 'Sumujemy dwa ramiona i jedną podstawę długości a oraz drugą podstawę b.' },
+  { opis: 'deltoidu o dwóch bokach długości a i dwóch bokach długości b', dobra: ['L = 2 · a + 2 · b', (a, b) => 2 * a + 2 * b], zle: [['L = a · b', (a, b) => a * b], ['L = a + b', (a, b) => a + b], ['L = 4 · a + b', (a, b) => 4 * a + b]], jak: 'Deltoid ma po dwa boki długości a i b, więc każdą z nich bierzemy dwa razy.' },
   { opis: 'trójkąta równoramiennego o ramionach a i podstawie b', dobra: ['L = 2 · a + b', (a, b) => 2 * a + b], zle: [['L = a + 2 · b', (a, b) => a + 2 * b], ['L = a + b', (a, b) => a + b], ['L = 2 · (a + b)', (a, b) => 2 * (a + b)], ['L = 3 · a', (a) => 3 * a]], jak: 'Dodajemy dwa ramiona i podstawę: a + a + b.' },
   { opis: 'prostokąta o bokach a i b', dobra: ['L = 2 · (a + b)', (a, b) => 2 * (a + b)], zle: [['L = a · b', (a, b) => a * b], ['L = 2 · a + b', (a, b) => 2 * a + b], ['L = a + b', (a, b) => a + b], ['L = 4 · (a + b)', (a, b) => 4 * (a + b)]], jak: 'Każda z długości a i b występuje w obwodzie dwa razy.' },
   { opis: 'pięciokąta, którego trzy boki mają długość a, a dwa pozostałe długość b', dobra: ['L = 3 · a + 2 · b', (a, b) => 3 * a + 2 * b], zle: [['L = 2 · a + 3 · b', (a, b) => 2 * a + 3 * b], ['L = 5 · (a + b)', (a, b) => 5 * (a + b)], ['L = 3 · a + b', (a, b) => 3 * a + b], ['L = 5 · a · b', (a, b) => 5 * a * b]], jak: 'Sumujemy trzy boki długości a i dwa boki długości b.' },
@@ -131,17 +136,17 @@ const LITERY = ['x', 'a', 'n', 'y'];
 
 // Opisy jednego działania: [treść, poprawne, błędne].
 const PROSTE = [
-  (z, k) => [`liczbę o ${k} większą od ${z}`, [`${z} + ${k}`, (x) => x + k], [[`${k} · ${z}`, (x) => k * x], [`${z} − ${k}`, (x) => x - k], [`${z} : ${k}`, (x) => x / k], [`${k} − ${z}`, (x) => k - x]]],
-  (z, k) => [`liczbę o ${k} mniejszą od ${z}`, [`${z} − ${k}`, (x) => x - k], [[`${k} − ${z}`, (x) => k - x], [`${z} : ${k}`, (x) => x / k], [`${z} + ${k}`, (x) => x + k], [`${k} · ${z}`, (x) => k * x]]],
-  (z, k) => [`liczbę ${k} razy większą od ${z}`, [`${k} · ${z}`, (x) => k * x], [[`${z} + ${k}`, (x) => x + k], [`${z} : ${k}`, (x) => x / k], [`${z} − ${k}`, (x) => x - k], [`${k} : ${z}`, (x) => k / x]]],
-  (z, k) => [`liczbę ${k} razy mniejszą od ${z}`, [`${z} : ${k}`, (x) => x / k], [[`${z} − ${k}`, (x) => x - k], [`${k} : ${z}`, (x) => k / x], [`${k} · ${z}`, (x) => k * x], [`${z} + ${k}`, (x) => x + k]]],
+  (z, k) => [`liczbę o ${k} większą od ${z}`, [`${z} + ${k}`, (x) => x + k], [[`${k} · ${z}`, (x) => k * x], [`${z} − ${k}`, (x) => x - k], [`${z} : ${k}`, (x) => x / k], [`${k} − ${z}`, (x) => k - x]], `„O ${k} większą” oznacza, że do ${z} dodajemy ${k}.`],
+  (z, k) => [`liczbę o ${k} mniejszą od ${z}`, [`${z} − ${k}`, (x) => x - k], [[`${k} − ${z}`, (x) => k - x], [`${z} : ${k}`, (x) => x / k], [`${z} + ${k}`, (x) => x + k], [`${k} · ${z}`, (x) => k * x]], `„O ${k} mniejszą” oznacza, że od ${z} odejmujemy ${k}.`],
+  (z, k) => [`liczbę ${k} razy większą od ${z}`, [`${k} · ${z}`, (x) => k * x], [[`${z} + ${k}`, (x) => x + k], [`${z} : ${k}`, (x) => x / k], [`${z} − ${k}`, (x) => x - k], [`${k} : ${z}`, (x) => k / x]], `„${k} razy większą” oznacza, że ${z} mnożymy przez ${k}.`],
+  (z, k) => [`liczbę ${k} razy mniejszą od ${z}`, [`${z} : ${k}`, (x) => x / k], [[`${z} − ${k}`, (x) => x - k], [`${k} : ${z}`, (x) => k / x], [`${k} · ${z}`, (x) => k * x], [`${z} + ${k}`, (x) => x + k]], `„${k} razy mniejszą” oznacza, że ${z} dzielimy przez ${k}.`],
 ];
 
 const ZLOZONE = [
-  (z, k, m) => [`sumę liczby ${k} razy większej od ${z} i liczby ${m}`, [`${k} · ${z} + ${m}`, (x) => k * x + m], [[`${k} · (${z} + ${m})`, (x) => k * (x + m)], [`${z} + ${k} + ${m}`, (x) => x + k + m], [`${m} · ${z} + ${k}`, (x) => m * x + k], [`${k} · ${z} − ${m}`, (x) => k * x - m]]],
-  (z, k, m) => [`iloczyn liczby ${k} i sumy liczb ${z} oraz ${m}`, [`${k} · (${z} + ${m})`, (x) => k * (x + m)], [[`${k} · ${z} + ${m}`, (x) => k * x + m], [`${k} + ${z} + ${m}`, (x) => k + x + m], [`${z} + ${k} · ${m}`, (x) => x + k * m], [`${k} · (${z} − ${m})`, (x) => k * (x - m)]]],
-  (z, k, m) => [`różnicę liczby ${z} i liczby ${m}, podzieloną przez ${k}`, [`(${z} − ${m}) : ${k}`, (x) => (x - m) / k], [[`${z} − ${m} : ${k}`, (x) => x - m / k], [`${z} : ${k} − ${m}`, (x) => x / k - m], [`(${m} − ${z}) : ${k}`, (x) => (m - x) / k], [`(${z} + ${m}) : ${k}`, (x) => (x + m) / k]]],
-  (z, k, m) => [`liczbę o ${m} mniejszą od ilorazu liczb ${z} i ${k}`, [`${z} : ${k} − ${m}`, (x) => x / k - m], [[`(${z} − ${m}) : ${k}`, (x) => (x - m) / k], [`${k} : ${z} − ${m}`, (x) => k / x - m], [`${m} − ${z} : ${k}`, (x) => m - x / k], [`${z} : (${k} − ${m})`, (x) => x / (k - m)]]],
+  (z, k, m) => [`sumę liczby ${k} razy większej od ${z} i liczby ${m}`, [`${k} · ${z} + ${m}`, (x) => k * x + m], [[`${k} · (${z} + ${m})`, (x) => k * (x + m)], [`${z} + ${k} + ${m}`, (x) => x + k + m], [`${m} · ${z} + ${k}`, (x) => m * x + k], [`${k} · ${z} − ${m}`, (x) => k * x - m]], `Liczba ${k} razy większa od ${z} to ${k} · ${z}. Suma oznacza, że dodajemy do niej ${m}.`],
+  (z, k, m) => [`iloczyn liczby ${k} i sumy liczb ${z} oraz ${m}`, [`${k} · (${z} + ${m})`, (x) => k * (x + m)], [[`${k} · ${z} + ${m}`, (x) => k * x + m], [`${k} + ${z} + ${m}`, (x) => k + x + m], [`${z} + ${k} · ${m}`, (x) => x + k * m], [`${k} · (${z} − ${m})`, (x) => k * (x - m)]], `Najpierw suma liczb ${z} i ${m}. Mnożymy ją całą przez ${k}, więc potrzebny jest nawias.`],
+  (z, k, m) => [`różnicę liczby ${z} i liczby ${m}, podzieloną przez ${k}`, [`(${z} − ${m}) : ${k}`, (x) => (x - m) / k], [[`${z} − ${m} : ${k}`, (x) => x - m / k], [`${z} : ${k} − ${m}`, (x) => x / k - m], [`(${m} − ${z}) : ${k}`, (x) => (m - x) / k], [`(${z} + ${m}) : ${k}`, (x) => (x + m) / k]], `Najpierw różnica liczb ${z} i ${m}. Dzielimy ją całą przez ${k}, więc potrzebny jest nawias.`],
+  (z, k, m) => [`liczbę o ${m} mniejszą od ilorazu liczb ${z} i ${k}`, [`${z} : ${k} − ${m}`, (x) => x / k - m], [[`(${z} − ${m}) : ${k}`, (x) => (x - m) / k], [`${k} : ${z} − ${m}`, (x) => k / x - m], [`${m} − ${z} : ${k}`, (x) => m - x / k], [`${z} : (${k} − ${m})`, (x) => x / (k - m)]], `Najpierw iloraz ${z} : ${k}, a liczbę o ${m} mniejszą otrzymamy, odejmując od niego ${m}.`],
 ];
 
 const PARY = [
@@ -156,13 +161,13 @@ const zapisWyrazen = g('wyrazenia-algebraiczne', [['opis', 'kontekst', 'bok'], [
   const [k, m] = rozne(2, () => los.calkowita(2, 9));
   if (typ === 'opis' || typ === 'slowa') {
     const szablony = poziom === 1 ? PROSTE : ZLOZONE;
-    const [opis, dobra, zle] = los.wybierz(szablony)(z, k, m);
+    const [opis, dobra, zle, metoda] = los.wybierz(szablony)(z, k, m);
     if (typ === 'opis') {
       return {
         klucz: klucz(opis),
         tresc: `Które wyrażenie oznacza ${opis}?`,
         ...wyrazenia(los, dobra, zle),
-        omowienie: `Zapisujemy działania w kolejności wynikającej z opisu; nawias jest potrzebny, gdy sumę lub różnicę trzeba obliczyć najpierw. Odpowiedź: ${dobra[0]}.`,
+        omowienie: `${metoda} Odpowiedź: ${dobra[0]}.`,
       };
     }
     // Odwrotnie: opis słowny do wyrażenia.
@@ -173,7 +178,7 @@ const zapisWyrazen = g('wyrazenia-algebraiczne', [['opis', 'kontekst', 'bok'], [
       tresc: `Dokończ zdanie: wyrażenie ${dobra[0]} oznacza…`,
       poprawna: opis,
       dystraktory: [...inne, zamienione[0]],
-      omowienie: `Czytamy wyrażenie, zaczynając od ostatniego wykonywanego działania. Wyrażenie oznacza ${opis}.`,
+      omowienie: `Rozkładamy ${dobra[0]} na działania. ${metoda} Wyrażenie oznacza ${opis}.`,
     };
   }
   if (typ === 'bok') {
@@ -183,7 +188,7 @@ const zapisWyrazen = g('wyrazenia-algebraiczne', [['opis', 'kontekst', 'bok'], [
       klucz: klucz(`${n}:${z}`),
       tresc: `Bok ${figura} ma długość ${z} cm. Które wyrażenie oznacza obwód tej figury w centymetrach?`,
       ...wyrazenia(los, dobra, [[`${z} + ${n}`, (x) => x + n], [`${z} · ${z}`, (x) => x * x], [`${n - 1} · ${z}`, (x) => (n - 1) * x], [`${z} : ${n}`, (x) => x / n]]),
-      omowienie: `Figura ma ${n} równe boki, więc dodajemy ${z} dokładnie ${n} razy. Odpowiedź: ${dobra[0]}.`,
+      omowienie: `Figura ma ${n} ${formy(n, 'równy bok', 'równe boki', 'równych boków')}, więc dodajemy ${z} dokładnie ${n} razy. Odpowiedź: ${dobra[0]}.`,
     };
   }
   if (typ === 'kontekst') {
@@ -251,7 +256,8 @@ const zapisWyrazen = g('wyrazenia-algebraiczne', [['opis', 'kontekst', 'bok'], [
       omowienie: `Osobno łączymy wyrazy z ${z}: ${p} · ${z} − ${q} · ${z} = ${s} · ${z}, a osobno liczby: ${n} + ${m} = ${n + m}. Odpowiedź: ${dobra}.`,
     };
   }
-  const n = los.calkowita(1, 6);
+  // Od 2, żeby nie powstawał zapis „1 · x”.
+  const n = los.calkowita(2, 6);
   const wyr = `${k} · (${z} + ${m}) + ${n} · ${z}`;
   const t = (a, b) => [`${a} · ${z} + ${b}`, (x) => a * x + b];
   const dobra = t(k + n, k * m)[0];
@@ -274,30 +280,30 @@ function losujRownanie(los, poziom) {
   const b = los.calkowita(1, poziom === 1 ? 30 : 20);
   if (poziom === 1) {
     return los.wybierz([
-      { x, r: `x + ${b} = ${x + b}`, kroki: `x = ${x + b} − ${b} = ${x}`, bledy: [x + 2 * b, x + b, b] },
-      { x: x + b, r: `x − ${b} = ${x}`, kroki: `x = ${x} + ${b} = ${x + b}`, bledy: [Math.abs(x - b), x, b] },
-      { x, r: `${a} · x = ${a * x}`, kroki: `x = ${a * x} : ${a} = ${x}`, bledy: [a * x - a, a * x, a * x * a] },
-      { x: a * x, r: `x : ${a} = ${x}`, kroki: `x = ${x} · ${a} = ${a * x}`, bledy: [x + a, x, Math.abs(x - a)] },
+      { x, l: (v) => v + b, r: `x + ${b} = ${x + b}`, kroki: `x = ${x + b} − ${b} = ${x}`, bledy: [x + 2 * b, x + b, b] },
+      { x: x + b, l: (v) => v - b, r: `x − ${b} = ${x}`, kroki: `x = ${x} + ${b} = ${x + b}`, bledy: [Math.abs(x - b), x, b] },
+      { x, l: (v) => a * v, r: `${a} · x = ${a * x}`, kroki: `x = ${a * x} : ${a} = ${x}`, bledy: [a * x - a, a * x, a * x * a] },
+      { x: a * x, l: (v) => v / a, r: `x : ${a} = ${x}`, kroki: `x = ${x} · ${a} = ${a * x}`, bledy: [x + a, x, Math.abs(x - a)] },
     ]);
   }
   if (poziom === 2) {
     const znak = a * x > b ? los.wybierz([1, -1]) : 1;
     const c = a * x + znak * b;
-    return { x, r: `${liniowe(a, znak * b)} = ${c}`, kroki: `${a} · x = ${c} ${znak > 0 ? '−' : '+'} ${b} = ${a * x}, więc x = ${a * x} : ${a} = ${x}`, bledy: [(c + znak * b) / a, c - znak * b, c - a] };
+    return { x, l: (v) => a * v + znak * b, r: `${liniowe(a, znak * b)} = ${c}`, kroki: `${a} · x = ${c} ${znak > 0 ? '−' : '+'} ${b} = ${a * x}, więc x = ${a * x} : ${a} = ${x}`, bledy: [(c + znak * b) / a, c - znak * b, c - a] };
   }
   if (los.liczba() < 0.5) {
     const k = los.calkowita(2, 9);
     const c = k * (x + b);
-    return { x, r: `${k} · (x + ${b}) = ${c}`, kroki: `x + ${b} = ${c} : ${k} = ${x + b}, więc x = ${x + b} − ${b} = ${x}`, bledy: [(c - b) / k, x + b, c - k - b] };
+    return { x, l: (v) => k * (v + b), r: `${k} · (x + ${b}) = ${c}`, kroki: `x + ${b} = ${c} : ${k} = ${x + b}, więc x = ${x + b} − ${b} = ${x}`, bledy: [(c - b) / k, x + b, c - k - b] };
   }
   const m = los.calkowita(2, 6);
   const c = (a + m) * x;
-  return { x, r: `${a} · x + ${m} · x = ${c}`, kroki: `${a + m} · x = ${c}, więc x = ${c} : ${a + m} = ${x}`, bledy: [c - a - m, c / a, x + m] };
+  return { x, l: (v) => (a + m) * v, r: `${a} · x + ${m} · x = ${c}`, kroki: `${a + m} · x = ${c}, więc x = ${c} : ${a + m} = ${x}`, bledy: [c - a - m, c / a, x + m] };
 }
 
 const MYSLANE = [
-  (a, b, c) => [`Pomyślaną liczbę pomnożono przez ${a}, a potem dodano ${b}. Otrzymano ${c}.`, `${a} · x + ${b} = ${c}`, [`${a} · (x + ${b}) = ${c}`, `${b} · x + ${a} = ${c}`, `${a} · x − ${b} = ${c}`, `x + ${a} + ${b} = ${c}`]],
-  (a, b, c) => [`Do pomyślanej liczby dodano ${b}, a sumę pomnożono przez ${a}. Otrzymano ${c}.`, `${a} · (x + ${b}) = ${c}`, [`${a} · x + ${b} = ${c}`, `x + ${b} · ${a} = ${c}`, `${b} · (x + ${a}) = ${c}`, `x + ${b} + ${a} = ${c}`]],
+  (a, b, c) => [`Pomyślaną liczbę pomnożono przez ${a}, a potem dodano ${b}. Otrzymano ${c}.`, `${a} · x + ${b} = ${c}`, [`${a} · (x + ${b}) = ${c}`, `${b} · x + ${a} = ${c}`, `${a} · x − ${b} = ${c}`, `x + ${a} + ${b} = ${c}`], `Najpierw mnożenie: z x powstaje ${a} · x. Potem dodanie ${b} daje ${a} · x + ${b}.`],
+  (a, b, c) => [`Do pomyślanej liczby dodano ${b}, a sumę pomnożono przez ${a}. Otrzymano ${c}.`, `${a} · (x + ${b}) = ${c}`, [`${a} · x + ${b} = ${c}`, `x + ${b} · ${a} = ${c}`, `${b} · (x + ${a}) = ${c}`, `x + ${b} + ${a} = ${c}`], `Najpierw dodawanie: x + ${b}. Całą sumę mnożymy przez ${a}, więc bierzemy ją w nawias.`],
 ];
 
 const naklejki = (n) => `${n} ${formy(n, 'naklejkę', 'naklejki', 'naklejek')}`;
@@ -327,7 +333,11 @@ const rownania = g('rownania', [['rozwiaz', 'sprawdz', 'ktore'], ['rozwiaz', 'sp
       tresc: `Które równanie spełnia liczba ${x}?`,
       poprawna: e.r,
       dystraktory: [...inne.keys()],
-      omowienie: `Podstawiamy ${x} w miejsce x i porównujemy obie strony. Równość jest prawdziwa tylko w równaniu ${e.r}.`,
+      omowienie: `Podstawiamy ${x} w miejsce x i porównujemy lewą stronę z prawą. ${[...inne.values()].map((f) => {
+        const [lewa, prawa] = f.r.split(' = ');
+        const v = f.l(x);
+        return `Lewa strona ${lewa} daje ${Number.isInteger(v) && v >= 0 ? v : 'inną liczbę'}, a nie ${prawa}.`;
+      }).join(' ')} Obie strony są równe tylko w równaniu ${e.r}.`,
     };
   }
   const x = los.calkowita(3, 15);
@@ -335,13 +345,13 @@ const rownania = g('rownania', [['rozwiaz', 'sprawdz', 'ktore'], ['rozwiaz', 'sp
   if (typ === 'uloz') {
     const szablon = los.wybierz(poziom === 2 ? MYSLANE.slice(0, 1) : MYSLANE);
     const c = szablon === MYSLANE[0] ? a * x + b : a * (x + b);
-    const [opis, dobra, zle] = szablon(a, b, c);
+    const [opis, dobra, zle, metoda] = szablon(a, b, c);
     return {
       klucz: klucz(dobra),
       tresc: `${opis} Które równanie opisuje tę sytuację, gdy x oznacza pomyślaną liczbę?`,
       poprawna: dobra,
       dystraktory: los.tasuj(zle).slice(0, 3),
-      omowienie: `Zapisujemy działania w tej samej kolejności, w jakiej je wykonano, i przyrównujemy wynik do ${c}. Odpowiedź: ${dobra}.`,
+      omowienie: `${metoda} Wynik tych działań przyrównujemy do ${c}. Odpowiedź: ${dobra}.`,
     };
   }
   if (poziom === 2) {

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { utworzLosowanie } from '../public/js/rdzen/losowanie.js';
 import {
-  LICZBY_PYTAN, dzialyDoWyboru, przygotujQuiz, utworzSesje, formatCzasu, formatProcentu, naTex, zlaczJednostki,
+  LICZBY_PYTAN, dzialyDoWyboru, przygotujQuiz, utworzSesje, formatCzasu, formatProcentu, naTex, zlaczJednostki, podzielTex,
 } from '../public/js/aplikacja/logika.js';
 
 const program = JSON.parse(readFileSync(new URL('../public/data/program.json', import.meta.url), 'utf8'));
@@ -91,21 +91,34 @@ test('liczba i jednostka nie są rozdzielane przy zawijaniu', () => {
   assert.equal(z('5 kulek, 3 zeszyty, 10 000 osób'), '5 kulek, 3 zeszyty, 10~000 osób');
   // Grupy tysięcy zostają razem; lista liczb i spójnik "a" bez zmian.
   assert.equal(z('1 080 000 i 2 500,5; 120, 300'), '1~080~000 i 2~500,5; 120, 300');
-  assert.equal(z('12 a, 3 ha i 5 a = 500 m²'), '12~a, 3~ha i 5~a = 500~m²');
+  assert.equal(z('12 a, 3 ha i 5 a = 500 m²'), '12~a, 3~ha i 5~a~=~500~m²');
   assert.equal(z('Liczby 3 a 5 oraz między 2 a 7.'), 'Liczby 3 a 5 oraz między 2 a 7.');
   assert.equal(z('Jest −4 °C i 2 a to 200 m².'), 'Jest −4~°C i 2~a to 200~m².');
   assert.equal(naTex(zlaczJednostki('1 3/4 m')), '\\(1\\frac{3}{4}\\)\u00a0m');
 });
 
-// --- Wybór klasy IV/V ---
+test('krótkie działania i przypisania zostają razem, długie zawijają się przed znakiem', () => {
+  const z = (t) => zlaczJednostki(t).replaceAll('\u00a0', '~');
+  assert.equal(z('dla a = 24 i b = 17?'), 'dla a~=~24 i b~=~17?');
+  assert.equal(z('PB = 10,7 cm, więc 105 : 7 = 15.'), 'PB~=~10,7~cm, więc 105~:~7~=~15.');
+  assert.equal(z('Wynik – 5 zł: reszta.'), 'Wynik – 5~zł: reszta.');
+  const dlugie = z('12 + 345 + 678 + 901 + 234 + 567 + 890 = 3627');
+  assert.doesNotMatch(dlugie, /[=+]( |$)/);
+  assert.ok(dlugie.split(' ').length > 1);
+  assert.ok(dlugie.split(' ').every((f) => f.length <= 16), dlugie);
+  // Spacja liczby mieszanej zostaje zwykła, więc MathJax nadal ją rozpoznaje.
+  assert.equal(naTex(zlaczJednostki('2 1/2 + 3/4')), '\\(2\\frac{1}{2}\\)\u00a0+\u00a0\\(\\frac{3}{4}\\)');
+});
+
+// --- Wybór klasy IV/V/VI ---
 
 const KLASA_V = program.klasy.find((k) => k.klasa === 5);
 const DZIALY_V = KLASA_V.dzialy.map((d) => d.id);
 
-test('quiz.html: można wybrać klasę IV (domyślnie) i V, klasy VI–VIII są zablokowane', () => {
+test('quiz.html: można wybrać klasę IV (domyślnie), V i VI, klasy VII–VIII są zablokowane', () => {
   const html = readFileSync(new URL('../public/quiz.html', import.meta.url), 'utf8');
   const pola = [...html.matchAll(/name="klasa" value="(\d)"([^>]*?)\s*\/>/g)].map((m) => [m[1], m[2].trim()]);
-  assert.deepEqual(pola, [['4', 'checked'], ['5', ''], ['6', 'disabled'], ['7', 'disabled'], ['8', 'disabled']]);
+  assert.deepEqual(pola, [['4', 'checked'], ['5', ''], ['6', ''], ['7', 'disabled'], ['8', 'disabled']]);
 });
 
 test('klasa V: działy i zagadnienia z podstawy pp2017, bez planowanych', () => {
@@ -120,7 +133,7 @@ test('klasa V: działy i zagadnienia z podstawy pp2017, bez planowanych', () => 
     }
     assert.ok(!dzialy.flatMap((d) => d.zagadnienia).includes('Siatki brył'));
   }
-  for (const klasa of [3, 6, 8]) {
+  for (const klasa of [3, 7, 8]) {
     assert.throws(() => dzialyDoWyboru(program, 1, klasa), RangeError);
     assert.throws(() => przygotujQuiz(program, { dzialy: ['dane'], liczba: 20, poziom: 1, klasa }), RangeError);
   }
@@ -151,4 +164,50 @@ test('klasa w konfiguracji: brak "klasa" to klasa IV z tym samym losowaniem', ()
   assert.deepEqual(quiz({}), quiz({ klasa: 4 }));
   // Wspólne identyfikatory działów nie mieszają klas.
   assert.ok(quiz({}).every((p) => program.klasy[0].dzialy.some((d) => d.zagadnienia.some((z) => z.id === p.zagadnienie))));
+});
+
+const KLASA_VI = program.klasy.find((k) => k.klasa === 6);
+const DZIALY_VI = KLASA_VI.dzialy.map((d) => d.id);
+const PLANOWANE_VI = ['Cięciwy i promienie na rysunku', 'Siatki brył'];
+
+test('klasa VI: 86 aktywnych zagadnień pp2017, bez dwóch planowanych', () => {
+  const widoczne = new Set();
+  for (const poziom of [1, 2, 3]) {
+    const dzialy = dzialyDoWyboru(program, poziom, 6);
+    assert.deepEqual(dzialy.map((d) => d.id), DZIALY_VI);
+    for (const d of dzialy) for (const n of d.zagadnienia) widoczne.add(`${d.id}:${n}`);
+  }
+  assert.equal(widoczne.size, 86);
+  for (const nazwa of PLANOWANE_VI) assert.ok(![...widoczne].some((w) => w.endsWith(`:${nazwa}`)), nazwa);
+});
+
+test('klasa VI: każdy dział i całość dają komplet, deterministycznie i bez powtórek', () => {
+  for (const dzialy of [DZIALY_VI, ...DZIALY_VI.map((d) => [d])]) {
+    for (const poziom of [1, 2, 3]) {
+      for (const liczba of LICZBY_PYTAN) {
+        const opis = `${dzialy} p${poziom} n${liczba}`;
+        const quiz = () => przygotujQuiz(program, { dzialy, liczba, poziom, klasa: 6 }, utworzLosowanie(opis));
+        const w = quiz();
+        assert.ok(w.kompletny, `${opis}: ${w.pytania.length}`);
+        assert.deepEqual(quiz().pytania, w.pytania, opis);
+        assert.equal(new Set(w.pytania.map((p) => p.klucz)).size, liczba, opis);
+        assert.equal(new Set(w.pytania.map((p) => p.tresc)).size, liczba, opis);
+        for (const p of w.pytania) {
+          assert.ok(dzialy.includes(p.dzial), opis);
+          assert.equal(new Set(p.odpowiedzi).size, 4, opis);
+          assert.ok(p.omowienie, opis);
+        }
+      }
+    }
+  }
+});
+
+test('fragment z ułamkiem i krótkim działaniem nie jest łamany', () => {
+  const dziel = (t) => podzielTex(naTex(zlaczJednostki(t))).filter((_, i) => i % 2);
+  assert.deepEqual(dziel('Zatem 1/2 + 3/4 = 5/4. Dalej (2/3).'), [
+    '\\(\\frac{1}{2}\\)\u00a0+\u00a0\\(\\frac{3}{4}\\)\u00a0=\u00a0\\(\\frac{5}{4}\\).',
+    '(\\(\\frac{2}{3}\\)).',
+  ]);
+  // Długie wyrażenie ma nadal miejsca łamania.
+  assert.ok(dziel('1/2 + 3/4 + 5/6 + 7/8 + 9/10 + 11/12').length > 1);
 });

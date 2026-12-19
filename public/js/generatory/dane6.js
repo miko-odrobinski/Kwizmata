@@ -37,6 +37,8 @@ const ANKIETY = [
   { naglowek: 'Liczba osób w domach kolejnych uczniów', min: 2, max: 6, co: 'odpowiedzi', wartosc: (x) => `liczba osób ${x}` },
   { naglowek: 'Liczba goli w kolejnych meczach', min: 0, max: 5, co: 'meczów', wartosc: (x) => `liczba goli ${x}` },
 ];
+// "pierwsza" → "pierwszej"; "druga" odmienia się inaczej.
+const dopelniacz = (p) => (p === 'druga' ? 'drugiej' : `${p.slice(0, -1)}ej`);
 const PORZADKOWE = ['pierwsza', 'druga', 'trzecia', 'czwarta', 'piąta', 'szósta', 'siódma', 'ósma', 'dziewiąta', 'dziesiąta', 'jedenasta', 'dwunasta'];
 
 function surowe(los, n) {
@@ -111,7 +113,7 @@ const zbieranie = g('zbieranie-danych', [
     const [x, w] = los.wybierz(t);
     const znane = t.filter(([y]) => y !== x);
     return zadanie(klucz(`${tabelka(t)}:${x}`),
-      linie(`${a.naglowek} – zebrano ${dane.length} liczb i zapisano je w tabeli częstości:`,
+      linie(`${a.naglowek.replace(' w kolejności sprawdzania', '')} – zebrano ${dane.length} liczb i policzono, ile razy wystąpiła każda z nich:`,
         t.map(([y, n]) => para(a.wartosc(y), y === x ? '?' : razy(n))), 'Jaka liczba powinna stać zamiast znaku zapytania?'),
       liczbowe(los, w, [suma(znane.map(([, n]) => n)), dane.length - x, w + 1, w - 1]),
       `Znane liczebności: ${dodawanie(znane.map(([, n]) => n))}. Brakuje: ${dane.length} − ${dane.length - w} = ${w}.`);
@@ -133,7 +135,7 @@ const zbieranie = g('zbieranie-danych', [
     const w = s[j - 1] - s[i - 1];
     if (w === 0) return null;
     return zadanie(klucz(`${s}:${i}:${j}`),
-      linie(zapis, `Uporządkuj dane rosnąco. O ile ${PORZADKOWE[j - 1]} liczba jest większa od liczby, która jest ${PORZADKOWE[i - 1]}?`),
+      linie(zapis, `Uporządkuj dane rosnąco. O ile ${PORZADKOWE[j - 1]} liczba jest większa od ${dopelniacz(PORZADKOWE[i - 1])}?`),
       liczbowe(los, w, [Math.abs(dane[j - 1] - dane[i - 1]), s[j - 1] + s[i - 1], w + 1, w - 1, j - i]),
       `${uporzadkowane} ${PORZADKOWE[j - 1][0].toUpperCase()}${PORZADKOWE[j - 1].slice(1)} liczba to ${s[j - 1]}, ${PORZADKOWE[i - 1]} to ${s[i - 1]}. Różnica: ${s[j - 1]} − ${s[i - 1]} = ${w}.`);
   }
@@ -182,9 +184,9 @@ const KWADRAT = '■';
 const DYSCYPLINY = ['piłka', 'rower', 'taniec', 'szachy', 'basen'];
 const MIESIACE = ['marzec', 'kwiecień', 'maj'];
 const SKRZYNKI = [
-  { co: 'Sprzedane bilety', wiersze: ['kino', 'teatr', 'muzeum', 'zoo'] },
-  { co: 'Zebrane kilogramy makulatury', wiersze: ['6a', '6b', '6c', '6d'] },
-  { co: 'Wypożyczone książki', wiersze: ['bajki', 'komiksy', 'lektury', 'albumy'] },
+  { co: 'Sprzedane bilety', wiersze: ['kino', 'teatr', 'muzeum', 'zoo'], razem: (w) => `Ile biletów (${w}) sprzedano razem w tych trzech miesiącach?` },
+  { co: 'Zebrane kilogramy makulatury', wiersze: ['6a', '6b', '6c', '6d'], razem: (w) => `Ile kilogramów makulatury zebrała klasa ${w} w tych trzech miesiącach?` },
+  { co: 'Wypożyczone książki', wiersze: ['bajki', 'komiksy', 'lektury', 'albumy'], razem: (w) => `Ile książek z kategorii „${w}” wypożyczono w tych trzech miesiącach?` },
 ];
 const POMIARY = ['6:00', '9:00', '12:00', '15:00', '18:00', '21:00'];
 
@@ -233,7 +235,7 @@ const wykresy = g('wykresy', [
       const i = los.calkowita(0, 2);
       const w = suma(dane[i]);
       const kolumna = suma(dane.map((r) => r[i]));
-      return zadanie(klucz(`${id}:${i}`), linie(tekst(), `Ile razem przypada na wiersz „${wiersze[i]}” w tych trzech miesiącach?`),
+      return zadanie(klucz(`${id}:${i}`), linie(tekst(), s.razem(wiersze[i])),
         liczbowe(los, w, [kolumna, w - dane[i][2], w + 10, w - 10]),
         `Czytamy cały wiersz „${wiersze[i]}”: ${dodawanie(dane[i])}.`);
     }

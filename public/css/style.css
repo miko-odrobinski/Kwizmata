@@ -421,7 +421,7 @@ input[type='checkbox']:indeterminate + span::before {
 
 .klasy {
   display: grid;
-  grid-template-columns: 2fr 2fr repeat(3, 1fr);
+  grid-template-columns: repeat(3, 1.4fr) repeat(2, 1fr);
   gap: 6px;
 }
 

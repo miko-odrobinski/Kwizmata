@@ -721,15 +721,27 @@ test('język: bez "0 min", form urzędowych i błędnej odmiany', () => {
   }
 });
 
+// Ułamki zwykłe i dzielenie z resztą są sprawdzane osobno. W klasie VI pomijane są też
+// zdania z niewiadomą (literą przy znaku działania); sprawdzają je testy klasy VI.
+// W klasach IV i V litera "a" jest tylko spójnikiem albo oznaczeniem, więc nie wyłącza kontroli.
+const NIEWIADOMA = /(?<!\p{L})[abxyn](?!\p{L})[\s)²]*[·:+−=²]|[·:+−=][\s(]*(?<!\p{L})[abxyn](?!\p{L})/u;
+const pominZdanie = (id, zdanie) => /\d\/\d|reszta|°|≈/.test(zdanie) || (id.startsWith('kl6.') && NIEWIADOMA.test(zdanie));
+
+test('omówienia: filtr nie pomija spójnika „a” w klasach IV i V', () => {
+  const zdanie = 'a 20% to dwa razy tyle: 2 · 10 = 25';
+  for (const id of ['kl4.x', 'kl5.x', 'kl6.x']) assert.equal(pominZdanie(id, zdanie), false, id);
+  assert.equal(pominZdanie('kl5.x', 'Boki to 3 i 4, a potem 2 + 2 = 5'), false);
+  assert.equal(pominZdanie('kl6.x', 'więc 2 · x = 10'), true);
+  assert.equal(pominZdanie('kl6.x', 'Dla n = 5 mamy tyle'), true);
+});
+
 test('omówienia: każda zapisana równość liczbowa jest prawdziwa', () => {
   let sprawdzone = 0;
   const licz = (w) => Function(`return ${w.replace(/(\d) (?=\d{3})/g, '$1').replace(/,/g, '.').replace(/·/g, '*').replace(/:/g, '/').replace(/−/g, '-').replace(/²/g, '**2').replace(/³/g, '**3')}`)();
   for (const [nazwa, poziom] of KONTROLA()) {
     for (const p of zadania(nazwa, poziom, 300)) {
       for (const zdanie of p.omowienie.split(/\. |; |, |(?<=[^\d ]): /)) {
-        // Ułamki zwykłe i dzielenie z resztą są sprawdzane osobno.
-        // Zdania z niewiadomymi (równania klasy VI) sprawdza klasa6-geometria.test.js.
-        if (/\d\/\d|reszta|°|≈|(^|[\s(])[abxyn]($|[\s),.²])/.test(zdanie)) continue;
+        if (pominZdanie(g(nazwa).id, zdanie)) continue;
         for (const [rownosc] of zdanie.matchAll(/[\d(][\d ,()+−·:²³]*(?:= [\d(][\d ,()+−·:²³]*)+/g)) {
           const strony = rownosc.split("=").map((x) => { const e = x.trim().replace(/[ ,:(+−·]+$/, ""); try { return licz(e); } catch { throw new Error(`${nazwa} p${poziom}: "${rownosc}" | ${p.omowienie}`); } });
           for (const x of strony) assert.ok(Math.abs(x - strony[0]) < 1e-9, `${nazwa} p${poziom}: ${rownosc} | ${p.omowienie}`);

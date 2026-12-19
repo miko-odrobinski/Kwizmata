@@ -37,8 +37,22 @@ const skonczony = (m) => {
   return m === 1;
 };
 
-const OKRESOWE = [[3, 9], [6, 11, 12, 15], [18, 22, 33, 37]];
-const SKONCZONE = [[2, 4, 5], [8, 20, 25], [16, 40, 125]];
+const OKRESOWE = [[3, 9, 11], [6, 11, 12, 15], [18, 22, 33, 37]];
+const SKONCZONE = [[2, 4, 5, 10], [8, 20, 25], [16, 40, 125]];
+
+// Kolejne kroki dzielenia l : m po przecinku, aż powtórzy się reszta. Bez znaku "=",
+// bo "10 : 6 = 1 reszta 4" nie jest równością.
+function krokiDzielenia(l, m) {
+  const reszty = new Set();
+  const kroki = [];
+  let r = l;
+  while (r && !reszty.has(r)) {
+    reszty.add(r);
+    kroki.push(`${10 * r} : ${m} daje ${Math.floor((10 * r) / m)} i resztę ${(10 * r) % m}`);
+    r = (10 * r) % m;
+  }
+  return `${kroki.join('; ')}. Reszta ${r} już wystąpiła`;
+}
 
 const rozwiniecia = g('rozwiniecia', [['rozwin', 'rodzaj', 'zamiana'], ['rozwin', 'rodzaj', 'zamiana', 'odwrotnie'], ['rozwin', 'cyfra', 'odwrotnie']], (los, poziom, typ) => {
   const okresowy = () => {
@@ -95,7 +109,7 @@ const rozwiniecia = g('rozwiniecia', [['rozwin', 'rodzaj', 'zamiana'], ['rozwin'
   const [l, m] = okresowy();
   const [przed, okres] = rozwiniecie(l, m);
   const zapis = nieskonczony(przed, okres);
-  const dzielenie = `Dzielimy ${l} przez ${m}. Reszty zaczynają się powtarzać, więc ${przed ? `po ${przed.length === 1 ? 'cyfrze' : 'cyfrach'} ${przed} ` : ''}powtarza się ${okres.length === 1 ? `cyfra ${okres}` : `grupa cyfr ${okres}`}.`;
+  const dzielenie = `Dzielimy ${l} przez ${m}, dopisując do reszty zero: ${krokiDzielenia(l, m)}, więc ${przed ? `po ${przed.length === 1 ? 'cyfrze' : 'cyfrach'} ${przed} ` : ''}powtarza się ${okres.length === 1 ? `cyfra ${okres}` : `grupa cyfr ${okres}`}.`;
   if (typ === 'rozwin') {
     const urwany = `0,${`${przed}${okres.repeat(3)}`.slice(0, przed.length + 2)}`;
     const inny = okres.length === 1
@@ -140,7 +154,7 @@ const rozwiniecia = g('rozwiniecia', [['rozwin', 'rodzaj', 'zamiana'], ['rozwin'
     tresc: `Który ułamek ma rozwinięcie dziesiętne ${zapis}?`,
     poprawna: dobra,
     dystraktory: trzyWymierne(los, x, kandydaci.filter((k) => k.mianownik !== 1n && dziesietnie(Number(k.licznik), Number(k.mianownik)) !== zapis), u(1, m), String),
-    omowienie: `Dzieląc licznik przez mianownik, sprawdzamy, że ${dobra} = ${zapis} Odpowiedź: ${dobra}.`,
+    omowienie: `Każdy ułamek z odpowiedzi zamieniamy na rozwinięcie, dzieląc licznik przez mianownik, i porównujemy cyfry. Tak sprawdzamy ${dobra}. ${dzielenie} Zatem ${dobra} = ${zapis} Odpowiedź: ${dobra}.`,
   };
 });
 
@@ -180,21 +194,24 @@ const liczbaZCzesci = g('liczba-z-czesci', [['czysta', 'tekstowe'], ['czysta', '
     };
   }
   const r = los.wybierz(RZECZY);
+  // Książka ma co najmniej 60 stron; liczby rosną proporcjonalnie.
+  const skala = r.nazwa === 'ksiazka' ? [1, 5].find((s) => n * s >= 60) ?? 10 : 1;
   const ile = (x) => `${x} ${r.jedn(x)}`;
   const format = (x) => zJednostka(x, r.jedn(x));
   if (typ === 'tekstowe' || typ === 'reszta') {
     const reszta = typ === 'reszta';
-    const dane = reszta ? n - czesc : czesc;
-    const bledy = reszta ? [Math.round((dane * m) / l), dane + czesc + m, dane * m, n - jedna, n + jedna] : [dane * m, Math.round((dane * l) / m), dane + m, n - jedna, n + jedna];
+    const [calosc, porcja, cz] = [n * skala, jedna * skala, czesc * skala];
+    const dane = reszta ? calosc - cz : cz;
+    const bledy = reszta ? [Math.round((dane * m) / l), dane + cz + m, dane * m, calosc - porcja, calosc + porcja] : [dane * m, Math.round((dane * l) / m), dane + m, calosc - porcja, calosc + porcja];
     const kroki = reszta
-      ? `Zostało ${m - l}/${m} całości${m - l > 1 ? `, więc 1/${m} całości to ${dane} : ${m - l} = ${jedna}` : ''}. `
-      : l > 1 ? `1/${m} całości to ${dane} : ${l} = ${jedna}. ` : '';
+      ? `Zostało ${m - l}/${m} całości${m - l > 1 ? `, więc 1/${m} całości to ${dane} : ${m - l} = ${porcja}` : ''}. `
+      : l > 1 ? `1/${m} całości to ${dane} : ${l} = ${porcja}. ` : '';
     return {
       klucz: `kl6.liczba-z-czesci:${typ}:${r.nazwa}:${l}/${m}:${dane}`,
       tresc: r[reszta ? 'reszta' : 'czesc'](`${l}/${m}`, ile(dane)),
-      poprawna: format(n),
-      dystraktory: trzy(los, n, bledy, format),
-      omowienie: `${kroki}Całość to ${jedna} · ${m} = ${n}. Odpowiedź: ${ile(n)}.`,
+      poprawna: format(calosc),
+      dystraktory: trzy(los, calosc, bledy, format),
+      omowienie: `${kroki}Całość to ${porcja} · ${m} = ${calosc}. Odpowiedź: ${ile(calosc)}.`,
     };
   }
   // Dwa kroki wstecz: druga część dotyczy tego, co zostało po pierwszej.
@@ -267,13 +284,15 @@ const zmianaOCzesc = g('zmiana-o-czesc', [['powieksz', 'pomniejsz'], ['powieksz'
   const po = start + start / a;
   if (po % b !== 0) return null;
   const w = po - po / b;
+  // Mnożnik daje cenę roweru od kilkuset do kilku tysięcy złotych.
+  const f = start < 40 ? 50 : start < 100 ? 20 : 10;
   return {
-    klucz: `kl6.zmiana-o-czesc:dwie:${start}:1/${a}:1/${b}`,
-    tresc: `Rower kosztował ${lb(start * 10)} zł. Najpierw cenę podniesiono o 1/${a}, a potem nową cenę obniżono o 1/${b}. Ile kosztuje rower po obu zmianach?`,
-    poprawna: zl(w * 10),
+    klucz: `kl6.zmiana-o-czesc:dwie:${start * f}:1/${a}:1/${b}`,
+    tresc: `Rower kosztował ${lb(start * f)} zł. Najpierw cenę podniesiono o 1/${a}, a potem nową cenę obniżono o 1/${b}. Ile kosztuje rower po obu zmianach?`,
+    poprawna: zl(w * f),
     // Błąd: obie części liczone od ceny początkowej.
-    dystraktory: trzy(los, w, [start + start / a - start / b, po, start, w + a * b, w - a], (x) => zl(x * 10)),
-    omowienie: `Po podwyżce: ${lb(start * 10)} + ${lb((start / a) * 10)} = ${lb(po * 10)} zł. Obniżka to 1/${b} nowej ceny, czyli ${lb(po * 10)} : ${b} = ${lb((po / b) * 10)} zł. Po obniżce: ${lb(po * 10)} − ${lb((po / b) * 10)} = ${lb(w * 10)} zł. Odpowiedź: ${lb(w * 10)} zł.`,
+    dystraktory: trzy(los, w, [start + start / a - start / b, po, start, w + a * b, w - a], (x) => zl(x * f)),
+    omowienie: `Po podwyżce: ${lb(start * f)} + ${lb((start / a) * f)} = ${lb(po * f)} zł. Obniżka to 1/${b} nowej ceny, czyli ${lb(po * f)} : ${b} = ${lb((po / b) * f)} zł. Po obniżce: ${lb(po * f)} − ${lb((po / b) * f)} = ${lb(w * f)} zł. Odpowiedź: ${lb(w * f)} zł.`,
   };
 });
 
@@ -288,15 +307,16 @@ function dwaRozne(los, max) {
   }
 }
 
-// Zapis "x = a/m, y = b/m" i odejmowanie przy wspólnym mianowniku.
-function roznicaOpis(x, y) {
+// Zapis "x = a/m, y = b/m" i dodawanie lub odejmowanie przy wspólnym mianowniku.
+function dzialanieOpis(x, y, znak) {
   const [p, q] = [Number(x.mianownik), Number(y.mianownik)];
   const m = nww(p, q);
   const a = Number(x.licznik) * (m / p);
   const b = Number(y.licznik) * (m / q);
   const zamiany = [[x, a], [y, b]].filter(([q, l]) => String(q) !== `${l}/${m}`).map(([q, l]) => `${q} = ${l}/${m}`);
-  return `${zamiany.length ? `${zamiany.join(', ')}; ` : ''}${a}/${m} − ${b}/${m} = ${a - b}/${m}`;
+  return `${zamiany.length ? `${zamiany.join(', ')}; ` : ''}${a}/${m} ${znak} ${b}/${m} = ${znak === '+' ? a + b : a - b}/${m}`;
 }
+const roznicaOpis = (x, y) => dzialanieOpis(x, y, '−');
 
 const roznicaUlamkow = g('roznica-ulamkow', [['o-ile', 'tekstowe', 'blizej'], ['o-ile', 'tekstowe', 'blizej', 'mniejsza'], ['dziesietne', 'blizej', 'mniejsza']], (los, poziom, typ) => {
   if (typ === 'blizej') {
@@ -340,7 +360,11 @@ const roznicaUlamkow = g('roznica-ulamkow', [['o-ile', 'tekstowe', 'blizej'], ['
       omowienie: `Zapisujemy obie liczby dziesiętnie: ${y} = ${dz(y)}. Odejmujemy mniejszą od większej: ${dz(a)} − ${dz(b)} = ${dz(w)}. Odpowiedź: ${dz(w)}.`,
     };
   }
-  const [x, y] = dwaRozne(los, poziom === 1 ? 6 : 12);
+  // Ilości soku tylko w mianownikach spotykanych przy litrze.
+  let x;
+  let y;
+  do [x, y] = dwaRozne(los, poziom === 1 ? 6 : 12);
+  while (typ === 'tekstowe' && ![x, y].every((q) => [2n, 4n, 5n, 8n, 10n].includes(q.mianownik)));
   const w = x.odejmij(y);
   const bledy = [
     u(Math.abs(Number(x.licznik - y.licznik)) || 1, Math.abs(Number(x.mianownik - y.mianownik))),
@@ -584,7 +608,7 @@ function mieszane(los) {
     w, wyr: `(${mieszana(a)} + ${dz(d)}) : ${f} − ${dz(s)}²`, format: mieszana, polecenie: ` ${NIESKRACALNY}`,
     bledy: [suma.pomnoz(f).odejmij(kw), iloraz.odejmij(s.pomnoz(2)), a.dodaj(d.podziel(f)).odejmij(kw), iloraz.dodaj(kw)],
     krok: u(1, Number(w.mianownik)),
-    kroki: `Nawias: ${mieszana(a)} + ${dz(d)} = ${suma}. Potęga: ${dz(s)}² = ${dz(kw)} = ${kw}. Dzielenie jako mnożenie przez odwrotność: ${suma} · ${f.odwrotnosc()} = ${iloraz}. Odejmowanie: ${iloraz} − ${kw} = ${w}.`,
+    kroki: `Zamieniamy liczby na ułamki zwykłe: ${mieszana(a)} = ${a}, a ${dz(d)} = ${d}. Nawias, po sprowadzeniu do wspólnego mianownika: ${dzialanieOpis(a, d, '+')}. Potęga: ${dz(s)}² = ${dz(kw)} = ${kw}. Dzielenie jako mnożenie przez odwrotność: ${suma} · ${f.odwrotnosc()} = ${iloraz}. Odejmowanie: ${dzialanieOpis(iloraz, kw, '−')}.`,
   });
 }
 
@@ -613,13 +637,14 @@ function zadanieWieloetapowe(los, poziom) {
   const banknot = razem.porownaj(50) < 0 ? 50 : 100;
   const w = u(banknot).odejmij(razem);
   if (w.porownaj(0) <= 0) return null;
-  const zl = (q) => ({ tekst: `${q.mianownik === 1n ? dz(q) : zZerami(q, 2)} zł`, wartosc: q });
+  const kwota = (q) => (q.mianownik === 1n ? dz(q) : zZerami(q, 2));
+  const zl = (q) => ({ tekst: `${kwota(q)} zł`, wartosc: q });
   return {
     klucz: `kl6.wyrazenia-arytmetyczne:zadanie:${kg}·${cena}+${czesc}·${cena2}:${banknot}`,
     tresc: `Kupiono ${dz(kg)} kg jabłek po ${cena} zł za kilogram i ${czesc} kg sera po ${cena2} zł za kilogram. Ile reszty otrzymano z banknotu ${banknot} zł?`,
     poprawna: zl(w),
     dystraktory: trzyWymierne(los, w, [razem, u(banknot).odejmij(a), u(banknot).odejmij(kg.dodaj(cena)).odejmij(b), w.dodaj(10), w.odejmij(1)], u(1), zl),
-    omowienie: `Jabłka: ${dz(kg)} · ${cena} = ${dz(a)} zł. Ser: ${czesc} · ${cena2} = ${dz(b)} zł. Razem ${dz(a)} + ${dz(b)} = ${dz(razem)} zł. Reszta: ${banknot} − ${dz(razem)} = ${dz(w)} zł. Odpowiedź: ${zl(w).tekst}.`,
+    omowienie: `Jabłka: ${dz(kg)} · ${cena} = ${kwota(a)} zł. Ser: ${czesc} · ${cena2} = ${kwota(b)} zł. Razem ${kwota(a)} + ${kwota(b)} = ${kwota(razem)} zł. Reszta: ${banknot} − ${kwota(razem)} = ${kwota(w)} zł. Odpowiedź: ${zl(w).tekst}.`,
   };
 }
 

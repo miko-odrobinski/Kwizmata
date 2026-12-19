@@ -12,12 +12,15 @@ const procent = (p) => `${p}%`;
 
 const CZESCI = [[100, 1], [50, 2], [25, 4], [10, 10], [1, 100]];
 const OPIS = { 100: 'cała wielkość', 50: 'połowa', 25: 'ćwierć', 10: 'jedna dziesiąta', 1: 'jedna setna' };
-const PYTANIA_PROCENTOWE = [1, 10, 25, 50, 75, 90, 99, 100];
 
 const trzyProcenty = (los, w, bledy) => trzy(los, w, bledy, procent, { min: 0, dobre: (x) => x <= 100, krok: 5 });
 
-const procentJakoCzesc = g('procent-jako-czesc', [['ulamek', 'na-procent', 'reszta'], ['na-procent', 'ile', 'kratki', 'reszta'], ['kratki', 'ile', 'dwie-czesci']], (los, poziom, typ) => {
-  const [p, m] = los.wybierz(poziom === 1 ? CZESCI.slice(0, 4) : CZESCI.slice(1));
+const ZADANE_CZESCI = [['Pomalowano', 'płotu'], ['Przeczytano', 'książki'], ['Skoszono', 'łąki'], ['Zaorano', 'pola'], ['Odśnieżono', 'chodnika'], ['Pokonano', 'trasy']];
+
+const procentJakoCzesc = g('procent-jako-czesc', [['ulamek', 'na-procent', 'reszta', 'kratki'], ['na-procent', 'ile', 'kratki', 'reszta'], ['kratki', 'ile', 'dwie-czesci']], (los, poziom, typ) => {
+  // Kratek musi być co najmniej dwie na każdą część, więc bez całości (100%).
+  const czesci = poziom === 1 ? CZESCI.slice(0, 4) : CZESCI.slice(1);
+  const [p, m] = los.wybierz(typ === 'kratki' ? czesci.filter(([, x]) => x > 1) : czesci);
   if (typ === 'ulamek') {
     const dobra = m === 1 ? '1' : `1/${m}`;
     return {
@@ -41,7 +44,7 @@ const procentJakoCzesc = g('procent-jako-czesc', [['ulamek', 'na-procent', 'resz
   if (typ === 'reszta') {
     const [q] = los.wybierz(CZESCI.slice(1));
     const w = 100 - q;
-    const [kto, co] = los.wybierz([['Pomalowano', 'płotu'], ['Przeczytano', 'książki'], ['Skoszono', 'łąki']]);
+    const [kto, co] = los.wybierz(ZADANE_CZESCI);
     return {
       klucz: `kl6.procent-jako-czesc:reszta:${co}:${q}`,
       tresc: `${kto} ${q}% ${co}. Jaki procent ${co} jeszcze został?`,
@@ -50,7 +53,11 @@ const procentJakoCzesc = g('procent-jako-czesc', [['ulamek', 'na-procent', 'resz
       omowienie: `Całość to 100%, więc zostało 100% − ${q}% = ${w}%. Odpowiedź: ${w}%.`,
     };
   }
-  const n = m * los.calkowita(...[[2, 9], [3, 30], [6, 60]][poziom - 1]);
+  // Figura z kratek i kosz owoców mają liczbę elementów, którą można sobie wyobrazić.
+  const gora = [40, 200, 400][poziom - 1];
+  const limit = typ === 'ile' ? Math.min(gora, 200) : gora;
+  // Przy 1% całość to kilka pełnych setek, także na poziomie 1.
+  const n = m * los.calkowita(m === 100 ? 1 : 2, Math.max(2, Math.floor(limit / m)));
   const czesc = n / m;
   if (typ === 'ile') {
     const w = p;
@@ -87,11 +94,12 @@ const procentJakoCzesc = g('procent-jako-czesc', [['ulamek', 'na-procent', 'resz
 
 // --- 50%, 20% i 10% wielkości ---
 
+// "zakresy" to liczba dziesiątek dla poziomów 1–3, dobrana do kontekstu.
 const KONTEKSTY = [
-  { nazwa: 'klasa', tresc: (n, p) => `W szkole jest ${n} uczniów, a ${p}% z nich dojeżdża autobusem.`, czesc: 'Ilu uczniów dojeżdża autobusem?', reszta: 'Ilu uczniów nie dojeżdża autobusem?', jedn: 'uczniów' },
-  { nazwa: 'droga', tresc: (n, p) => `Wycieczka ma do przejścia ${n} km. Przeszła już ${p}% trasy.`, czesc: 'Ile kilometrów przeszła?', reszta: 'Ile kilometrów zostało?', jedn: 'km' },
-  { nazwa: 'pieniadze', tresc: (n, p) => `Zosia miała ${n} zł i wydała ${p}% tej kwoty.`, czesc: 'Ile złotych wydała?', reszta: 'Ile złotych jej zostało?', jedn: 'zł' },
-  { nazwa: 'masa', tresc: (n, p) => `Chleb waży ${n} g, a ${p}% jego masy to woda.`, czesc: 'Ile gramów waży woda w tym chlebie?', reszta: 'Ile gramów waży reszta chleba?', jedn: 'g' },
+  { nazwa: 'klasa', zakresy: [[10, 30], [20, 60], [30, 90]], tresc: (n, p) => `W szkole jest ${n} uczniów, a ${p}% z nich dojeżdża autobusem.`, czesc: 'Ilu uczniów dojeżdża autobusem?', reszta: 'Ilu uczniów nie dojeżdża autobusem?', jedn: 'uczniów' },
+  { nazwa: 'droga', zakresy: [[2, 8], [4, 12], [6, 20]], tresc: (n, p) => `Rajd rowerowy ma trasę długości ${n} km. Uczestnicy przejechali już ${p}% trasy.`, czesc: 'Ile kilometrów przejechali?', reszta: 'Ile kilometrów zostało?', jedn: 'km' },
+  { nazwa: 'pieniadze', zakresy: [[2, 10], [5, 25], [10, 40]], tresc: (n, p) => `Zosia miała ${n} zł i wydała ${p}% tej kwoty.`, czesc: 'Ile złotych wydała?', reszta: 'Ile złotych jej zostało?', jedn: 'zł' },
+  { nazwa: 'masa', zakresy: [[20, 50], [25, 75], [30, 100]], tresc: (n, p) => `Mieszanka śniadaniowa waży ${n} g, a ${p}% jej masy to orzechy.`, czesc: 'Ile gramów ważą orzechy?', reszta: 'Ile gramów waży reszta mieszanki?', jedn: 'g' },
 ];
 
 const DZIELNIK = { 50: 2, 20: 5, 10: 10 };
@@ -102,7 +110,7 @@ const sposob = (p, n) => {
 };
 const wartosc = (p, n) => n / DZIELNIK[p];
 
-const procentWielkosci = g('procent-wielkosci', [['oblicz', 'czesc'], ['czesc', 'reszta', 'oblicz'], ['reszta', 'porownaj', 'po-kolei']], (los, poziom, typ) => {
+const procentWielkosci = g('procent-wielkosci', [['oblicz', 'czesc', 'reszta'], ['czesc', 'reszta', 'porownaj'], ['reszta', 'porownaj', 'po-kolei']], (los, poziom, typ) => {
   const p = los.wybierz([50, 20, 10]);
   const n = 10 * los.calkowita(...[[2, 20], [8, 60], [20, 150]][poziom - 1]);
   const w = wartosc(p, n);
@@ -119,14 +127,16 @@ const procentWielkosci = g('procent-wielkosci', [['oblicz', 'czesc'], ['czesc', 
   if (typ === 'czesc' || typ === 'reszta') {
     const k = los.wybierz(KONTEKSTY);
     const reszta = typ === 'reszta';
-    const wynik = reszta ? n - w : w;
+    const calosc = 10 * los.calkowita(...k.zakresy[poziom - 1]);
+    const czesc = wartosc(p, calosc);
+    const wynik = reszta ? calosc - czesc : czesc;
     const format = (x) => zJednostka(x, k.jedn);
     return {
-      klucz: `kl6.procent-wielkosci:${typ}:${k.nazwa}:${p}:${n}`,
-      tresc: `${k.tresc(n, p)} ${reszta ? k.reszta : k.czesc}`,
+      klucz: `kl6.procent-wielkosci:${typ}:${k.nazwa}:${p}:${calosc}`,
+      tresc: `${k.tresc(calosc, p)} ${reszta ? k.reszta : k.czesc}`,
       poprawna: format(wynik),
-      dystraktory: trzy(los, wynik, [reszta ? w : n - w, reszta ? n - p : p, Math.round(n / p), wynik + 10, wynik - 10], format),
-      omowienie: `${sposob(p, n)}. ${reszta ? `Od całości odejmujemy tę część: ${n} − ${w} = ${wynik}. ` : ''}Odpowiedź: ${wynik} ${k.jedn}${k.jedn.endsWith('.') ? '' : '.'}`,
+      dystraktory: trzy(los, wynik, [reszta ? czesc : calosc - czesc, reszta ? calosc - p : p, Math.round(calosc / p), wynik + 10, wynik - 10], format),
+      omowienie: `${sposob(p, calosc)}. ${reszta ? `Od całości odejmujemy tę część: ${calosc} − ${czesc} = ${wynik}. ` : ''}Odpowiedź: ${wynik} ${k.jedn}.`,
     };
   }
   if (typ === 'porownaj') {
@@ -162,26 +172,34 @@ const procentWielkosci = g('procent-wielkosci', [['oblicz', 'czesc'], ['czesc', 
 
 // --- Rozszerzenie: inne procenty, obniżki i podwyżki ---
 
-const TOWARY = [['Plecak', 'plecaka'], ['Sweter', 'swetra'], ['Rower', 'roweru'], ['Namiot', 'namiotu']];
+// Towar, dopełniacz i cena w setkach złotych.
+const TOWARY = [['Plecak', 'plecaka', [1, 3]], ['Sweter', 'swetra', [1, 3]], ['Rower', 'roweru', [6, 25]], ['Namiot', 'namiotu', [3, 9]]];
+const ZBIORY = [
+  ['biblioteka', (n, p) => `W bibliotece jest ${n} książek, a ${p}% z nich to powieści. Ile jest powieści?`],
+  ['sad', (n, p) => `W sadzie rośnie ${n} drzew, a ${p}% z nich to jabłonie. Ile jest jabłoni?`],
+  ['stadion', (n, p) => `Na stadionie jest ${n} miejsc, a ${p}% z nich znajduje się pod dachem. Ile miejsc jest pod dachem?`],
+];
 const zl = (x) => zJednostka(x, 'zł');
 // p% liczby podzielnej przez 100.
 const z = (p, n) => (p * n) / 100;
 const przezProcent = (p, n) => `1% to ${lb(n)} : 100 = ${n / 100}, więc ${p}% to ${p} · ${n / 100} = ${z(p, n)}`;
 
-const inneProcenty = g('inne-procenty', [['inny', 'rabat', 'podwyzka'], ['inny', 'rabat', 'podwyzka', 'calosc'], ['calosc', 'przed', 'dwie', 'jaki']], (los, poziom, typ) => {
+const inneProcenty = g('inne-procenty', [['inny', 'rabat', 'podwyzka'], ['rabat', 'podwyzka', 'calosc'], ['calosc', 'przed', 'dwie', 'jaki']], (los, poziom, typ) => {
   const p = los.wybierz([[5, 15, 30, 40], [12, 15, 35, 45, 60], [8, 12, 24, 35, 65]][poziom - 1]);
-  const n = 100 * los.calkowita(...[[1, 6], [2, 12], [3, 25]][poziom - 1]);
+  const [towar, towaru, setki] = los.wybierz(TOWARY);
+  const towarowe = !['inny', 'calosc'].includes(typ);
+  const n = 100 * los.calkowita(...(towarowe ? setki : [[1, 6], [2, 12], [3, 25]][poziom - 1]));
   const w = z(p, n);
   if (typ === 'inny') {
+    const [zbior, opis] = los.wybierz(ZBIORY);
     return {
-      klucz: `kl6.inne-procenty:inny:${p}:${n}`,
-      tresc: `Ile to jest ${p}% liczby ${lb(n)}?`,
+      klucz: `kl6.inne-procenty:inny:${zbior}:${p}:${n}`,
+      tresc: opis(n, p),
       poprawna: w,
       dystraktory: trzy(los, w, [n - p, w * 10, n - w, z(p + 5, n), w + n / 100]),
       omowienie: `${przezProcent(p, n)}. Odpowiedź: ${w}.`,
     };
   }
-  const [towar, towaru] = los.wybierz(TOWARY);
   if (typ === 'rabat' || typ === 'podwyzka') {
     const rabat = typ === 'rabat';
     const cena = rabat ? n - w : n + w;

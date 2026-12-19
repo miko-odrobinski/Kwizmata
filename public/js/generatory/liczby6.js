@@ -79,7 +79,10 @@ function przekrecone(los, n) {
   return los.tasuj([...wynik].filter((x) => x < 1e12)).slice(0, 3);
 }
 
-const zapisLiczb = g('zapis-liczb', [['cyframi', 'slowami', 'wartosc'], ['cyframi', 'slowami', 'wartosc'], ['cyframi', 'slowami', 'wartosc']], (los, poziom, typ) => {
+// Nazwy rzędów w dopełniaczu, od jedności.
+const RZAD = ['jedności', 'dziesiątek', 'setek', 'tysięcy', 'dziesiątek tysięcy', 'setek tysięcy', 'milionów', 'dziesiątek milionów', 'setek milionów', 'miliardów', 'dziesiątek miliardów'];
+
+const zapisLiczb = g('zapis-liczb', [['cyframi', 'slowami', 'wartosc'], ['slowami', 'wartosc', 'grupy'], ['cyframi', 'grupy', 'rzad']], (los, poziom, typ) => {
   const n = duzaLiczba(los, poziom);
   const opisGrup = () => {
     const t = grupy(n);
@@ -103,8 +106,31 @@ const zapisLiczb = g('zapis-liczb', [['cyframi', 'slowami', 'wartosc'], ['cyfram
       omowienie: `Czytamy grupami po trzy cyfry od lewej strony: ${opisGrup()}. Odpowiedź: ${slownie(n)}.`,
     };
   }
-  // Cyfra różna od zera, występująca w liczbie tylko raz.
+  if (typ === 'grupy') {
+    const t = grupy(n);
+    const nazwy = ['miliardów', 'milionów', 'tysięcy', 'jedności'].slice(-t.length);
+    const opis = t.map((x, i) => `w grupie ${nazwy[i]} ${x}`);
+    return {
+      klucz: `kl6.zapis-liczb:grupy:${n}`,
+      tresc: `Która liczba ma ${opis.slice(0, -1).join(', ')}, a ${opis.at(-1)}?`,
+      poprawna: lb(n),
+      dystraktory: przekrecone(los, n).map(lb),
+      omowienie: `Każda grupa po prawej stronie pierwszej ma dokładnie trzy miejsca, więc brakujące uzupełniamy zerami: ${opisGrup()}. Odpowiedź: ${lb(n)}.`,
+    };
+  }
   const s = String(n);
+  if (typ === 'rzad') {
+    const k = los.calkowita(1, s.length - 1);
+    const w = Number(s[s.length - 1 - k]);
+    return {
+      klucz: `kl6.zapis-liczb:rzad:${n}:${k}`,
+      tresc: `Która cyfra stoi w rzędzie ${RZAD[k]} w liczbie ${lb(n)}?`,
+      poprawna: String(w),
+      dystraktory: trzy(los, w, [Number(s[s.length - k]), Number(s[s.length - 2 - k] ?? 0), ...[...s].map(Number)], String, { min: 0, dobre: (x) => x <= 9 }),
+      omowienie: `Od prawej strony stoją kolejno jedności, dziesiątki i setki, potem tak samo tysiące, miliony i miliardy. Rząd ${RZAD[k]} to ${k + 1}. miejsce od prawej, a stoi tam cyfra ${w}. Odpowiedź: ${w}.`,
+    };
+  }
+  // Cyfra różna od zera, występująca w liczbie tylko raz.
   const pojedyncze = [...s].map((c, i) => [Number(c), s.length - 1 - i]).filter(([c]) => c && s.indexOf(c) === s.lastIndexOf(c));
   if (!pojedyncze.length) return null;
   const [c, k] = los.wybierz(pojedyncze);
@@ -115,7 +141,9 @@ const zapisLiczb = g('zapis-liczb', [['cyframi', 'slowami', 'wartosc'], ['cyfram
     tresc: `Jaką wartość ma cyfra ${c} w liczbie ${lb(n)}?`,
     poprawna: lb(w),
     dystraktory: los.tasuj(inne).slice(0, 3).map(lb),
-    omowienie: `Po prawej stronie cyfry ${c} ${formy(k, 'stoi', 'stoją', 'stoi')} jeszcze ${k} ${formy(k, 'cyfra', 'cyfry', 'cyfr')}, więc jej wartość to ${c} · ${lb(10 ** k)} = ${lb(w)}. Odpowiedź: ${lb(w)}.`,
+    omowienie: k === 0
+      ? `Cyfra ${c} stoi na końcu liczby, czyli w rzędzie jedności, więc jej wartość to ${c}. Odpowiedź: ${lb(w)}.`
+      : `Po prawej stronie cyfry ${c} ${formy(k, 'stoi', 'stoją', 'stoi')} jeszcze ${k} ${formy(k, 'cyfra', 'cyfry', 'cyfr')}, więc jej wartość to ${c} · ${lb(10 ** k)} = ${lb(w)}. Odpowiedź: ${lb(w)}.`,
   };
 });
 
@@ -138,10 +166,15 @@ function kolumny(a, b, znak) {
       return `${KOLUMNY[i]}: ${skladniki} = ${suma}${dalej && i < n - 1 ? `, piszemy ${suma % 10}, 1 przenosimy` : ''}`;
     }
     const pozyczone = dalej;
-    dalej = c - pozyczone < d ? 1 : 0;
-    const gora = c - pozyczone + 10 * dalej;
-    const uwaga = dalej ? ' (rozmieniamy 1 z wyższego rzędu)' : '';
-    return `${KOLUMNY[i]}: ${gora} − ${d} = ${gora - d}${uwaga}`;
+    const zostalo = c - pozyczone;
+    dalej = zostalo < d ? 1 : 0;
+    const gora = zostalo + 10 * dalej;
+    const wynik = `${gora} − ${d} = ${gora - d}`;
+    // W zerze nie ma czego oddać, więc najpierw samo pożycza z wyższego rzędu.
+    if (zostalo < 0) return `${KOLUMNY[i]}: było 0, a 1 trzeba oddać niższemu rzędowi, więc pożyczamy z wyższego: 10 − 1 = 9, potem ${wynik}`;
+    const oddane = pozyczone ? `było ${c}, 1 pożyczyliśmy niższemu rzędowi, zostało ${c} − 1 = ${zostalo}; ` : '';
+    const pozyczka = dalej ? `${zostalo} to mniej niż ${d}, więc pożyczamy 1 z wyższego rzędu: ${zostalo} + 10 = ${gora}; ` : '';
+    return `${KOLUMNY[i]}: ${oddane}${pozyczka}${wynik}`;
   }).join('; ');
 }
 
@@ -233,9 +266,12 @@ const dzialaniaPisemne = g('dzialania-pisemne', [['pisemne', 'luka', 'wygodnie']
     const r = los.wybierz(poziom === 2 ? [-1, 1] : [-3, -2, 2, 3]);
     const a = (poziom === 2 ? 100 : los.wybierz([100, 200, 1000])) + r;
     const baza = a - r;
-    const n = los.calkowita(12, 89);
-    const znak = r < 0 ? '−' : '+';
     const d = Math.abs(r);
+    // Przy a = d · n dystraktor "baza · n ± a" miałby tę samą wartość co poprawna odpowiedź.
+    let n;
+    do n = los.calkowita(12, 89);
+    while (d * n === a);
+    const znak = r < 0 ? '−' : '+';
     const dobra = `${baza} · ${n} ${znak} ${d === 1 ? n : `${d} · ${n}`}`;
     const zle = [
       `${baza} · ${n} ${znak} ${d}`,
@@ -344,7 +380,7 @@ const liczebnoscZbiorow = g('liczebnosc-zbiorow', [['miedzy', 'od-do', 'parzyste
       [ile ** (trzycyfrowe ? 3 : 2), pierwsze * (ile - 1) * (trzycyfrowe ? ile - 2 : 1), w - ile, w + ile, ile * (trzycyfrowe ? 3 : 2)],
       `${zZerem ? 'Zero nie może stać na pierwszym miejscu. ' : ''}Na pierwszym miejscu możliwości jest ${pierwsze}, a na każdym następnym ${ile}, więc liczb jest ${czynniki.join(' · ')} = ${w}.`);
   }
-  const [a, b] = los.wybierz([[3, 5], [4, 5], [4, 6], [6, 9], [5, 7], [3, 7], [6, 8], [8, 12]]);
+  const [a, b] = los.wybierz([[2, 3], [2, 5], [2, 7], [3, 4], [3, 5], [3, 7], [3, 8], [4, 5], [4, 6], [4, 10], [5, 6], [5, 7], [6, 8], [6, 9], [6, 10], [8, 12]]);
   const [za, zb] = [a, b].map((k) => DWUCYFROWE.filter((x) => x % k === 0).length);
   const w = DWUCYFROWE.filter((x) => x % a === 0 && x % b !== 0).length;
   return odpowiedz(`jedna-z-dwoch:${a}:${b}`, `Ile jest liczb dwucyfrowych podzielnych przez ${a}, ale niepodzielnych przez ${b}?`, w, [za, za - zb, zb, w + 1, w - 1],

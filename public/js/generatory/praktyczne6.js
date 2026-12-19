@@ -18,8 +18,7 @@ const zadanie = (id, tresc, odpowiedzi, opis) => ({
   klucz: id,
   tresc,
   ...odpowiedzi,
-  // Skrót jednostki ("opak.", "tyg.") sam kończy zdanie.
-  omowienie: `${opis} Odpowiedź: ${odpowiedzi.poprawna.tekst ?? odpowiedzi.poprawna}.`.replace(/\.\.$/, '.'),
+  omowienie: `${opis} Odpowiedź: ${odpowiedzi.poprawna.tekst ?? odpowiedzi.poprawna}.`,
 });
 const zGory = (a, b) => Math.ceil(a / b);
 const godzina = (t) => `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`;
@@ -30,7 +29,8 @@ const osob = (n) => odm(n, 'osoba', 'osoby', 'osób');
 const TYPY = {
   // --- Poziom 1: dwa etapy ---
   opakowania(los) {
-    const [co, naczynie, biernik] = los.wybierz([['jajka', 'wytłaczanki', 'wytłaczanek'], ['bułki', 'torby', 'toreb'], ['soki', 'zgrzewki', 'zgrzewek']]);
+    const [co, biernik, ...formyNaczynia] = los.wybierz([['jajka', 'wytłaczanek', 'wytłaczanka', 'wytłaczanki', 'wytłaczanek'], ['bułki', 'toreb', 'torba', 'torby', 'toreb'], ['soki', 'zgrzewek', 'zgrzewka', 'zgrzewki', 'zgrzewek']]);
+    const ileNaczyn = (x) => ({ tekst: odm(x, ...formyNaczynia), wartosc: x });
     const po = los.wybierz([6, 8, 10, 12]);
     const osoby = los.calkowita(9, 30);
     const na = los.calkowita(2, 3);
@@ -39,8 +39,8 @@ const TYPY = {
     if (n % po === 0) return null;
     return zadanie(klucz('opakowania', co, po, osoby, na),
       `Na piknik potrzeba po ${na} sztuki na osobę, a uczestników jest ${osoby}. Kupujemy ${co} pakowane po ${po} sztuk. Ile co najmniej ${biernik} trzeba kupić?`,
-      liczbowe(los, w, 'opak.', [Math.floor(n / po), zGory(osoby, po), n - po, w + 1]),
-      `Potrzeba ${osoby} · ${na} = ${odm(n, 'sztuka', 'sztuki', 'sztuk')}. ${odm(Math.floor(n / po), 'opakowanie', 'opakowania', 'opakowań')} to za mało (${odm(Math.floor(n / po) * po, 'sztuka', 'sztuki', 'sztuk')}), więc trzeba kupić ${w}.`);
+      { poprawna: ileNaczyn(w), dystraktory: trzy(los, w, [Math.floor(n / po), zGory(osoby, po), n - po, w + 1], ileNaczyn) },
+      `Potrzeba ${osoby} · ${na} = ${odm(n, 'sztuka', 'sztuki', 'sztuk')}. ${ileNaczyn(Math.floor(n / po)).tekst} to za mało (${odm(Math.floor(n / po) * po, 'sztuka', 'sztuki', 'sztuk')}), więc trzeba kupić ${w}.`);
   },
   godzinaWyjscia(los) {
     const start = 60 * los.calkowita(9, 17) + 5 * los.calkowita(0, 11);
@@ -49,7 +49,7 @@ const TYPY = {
     const zapas = 5 * los.calkowita(1, 4);
     const w = start - zapas - dojazd - dojscie;
     return zadanie(klucz('wyjscie', start, dojazd, dojscie, zapas),
-      `Seans zaczyna się o ${godzina(start)}. Ola chce być w kinie ${zapas} minut wcześniej. Dojście na przystanek zajmuje ${dojscie} min, a jazda autobusem ${dojazd} min (czekania na autobus nie liczymy). O której najpóźniej musi wyjść z domu?`,
+      `Seans zaczyna się o ${godzina(start)}. Ola chce być w kinie ${zapas} min wcześniej. Dojście na przystanek zajmuje ${dojscie} min, a jazda autobusem ${dojazd} min (czekania na autobus nie liczymy). O której najpóźniej musi wyjść z domu?`,
       { poprawna: zegar(w), dystraktory: trzy(los, w, [start - dojazd - dojscie, start - dojazd - zapas, w + 2 * zapas, start - dojazd], zegar, { krok: 5 }) },
       `Od godziny seansu cofamy kolejno: zapas ${zapas} min, jazdę ${dojazd} min i dojście ${dojscie} min, razem ${zapas + dojazd + dojscie} min.`);
   },
@@ -70,20 +70,21 @@ const TYPY = {
     const n = los.calkowita(3, 9);
     const cena = los.calkowita(3, 9);
     const scena = los.wybierz([
-      { co: `Kupiono ${odm(n, 'karnet', 'karnety', 'karnetów')} na basen po ${cena * 10} zł.`, pytanie: 'Ile reszty otrzyma kupujący?', brak: 'kwota, którą zapłacono', zle: ['głębokość basenu', 'godzina otwarcia basenu', 'liczba torów'] },
-      { co: `Działka ma kształt prostokąta o długości ${n * 10} m.`, pytanie: 'Ile metrów siatki potrzeba na ogrodzenie?', brak: 'szerokość działki', zle: ['cena metra siatki', 'liczba drzew na działce', 'adres działki'] },
-      { co: `Autokar przejechał ${n * cena * 10} km.`, pytanie: 'Jaka była jego prędkość, jeśli jechał równym tempem?', brak: 'czas jazdy', zle: ['liczba pasażerów', 'cena biletu', 'kolor autokaru'] },
-      { co: `W klasie zebrano po ${cena} zł od ucznia na wycieczkę.`, pytanie: 'Ile pieniędzy zebrano razem?', brak: 'liczba uczniów, którzy wpłacili', zle: ['cel wycieczki', 'data wycieczki', 'liczba opiekunów, którzy nie płacą'] },
+      { co: `Kupiono ${odm(n, 'karnet', 'karnety', 'karnetów')} na basen po ${cena * 10} zł.`, pytanie: 'Ile reszty otrzyma kupujący?', brak: 'kwota, którą zapłacono', powod: 'Reszta to zapłacona kwota minus koszt karnetów, a kosztu nie da się od niczego odjąć bez tej kwoty.', zle: ['głębokość basenu', 'godzina otwarcia basenu', 'liczba torów'] },
+      { co: `Działka ma kształt prostokąta o długości ${n * 10} m.`, pytanie: 'Ile metrów siatki potrzeba na ogrodzenie?', brak: 'szerokość działki', powod: 'Ogrodzenie to obwód prostokąta, a do obwodu potrzebne są oba wymiary.', zle: ['cena metra siatki', 'liczba drzew na działce', 'adres działki'] },
+      { co: `Autokar przejechał ${n * cena * 10} km.`, pytanie: 'Jaka była jego prędkość, jeśli jechał równym tempem?', brak: 'czas jazdy', powod: 'Prędkość to droga podzielona przez czas, a znana jest tylko droga.', zle: ['liczba pasażerów', 'cena biletu', 'kolor autokaru'] },
+      { co: `W klasie zebrano po ${cena} zł od ucznia na wycieczkę.`, pytanie: 'Ile pieniędzy zebrano razem?', brak: 'liczba uczniów, którzy wpłacili', powod: 'Zebrana suma to wpłata jednego ucznia razy liczba wpłacających.', zle: ['cel wycieczki', 'data wycieczki', 'liczba opiekunów, którzy nie płacą'] },
     ]);
     return {
       klucz: klucz('potrzebne', scena.co),
       tresc: `${scena.co} ${scena.pytanie} Której informacji brakuje, aby to obliczyć?`,
       poprawna: scena.brak,
       dystraktory: scena.zle,
-      omowienie: `Pytanie: „${scena.pytanie}” wymaga jeszcze jednej danej. Pozostałe propozycje nie wpływają na wynik. Odpowiedź: ${scena.brak}.`,
+      omowienie: `${scena.powod} Pozostałe propozycje nie wchodzą do obliczenia. Odpowiedź: ${scena.brak}.`,
     };
   },
   zbiorka(los) {
+    const ileTygodni = (x) => ({ tekst: odm(x, 'tydzień', 'tygodnie', 'tygodni'), wartosc: x });
     const tydzien = 5 * los.calkowita(2, 9);
     const mam = 5 * los.calkowita(2, 20);
     const tygodnie = los.calkowita(4, 12);
@@ -91,7 +92,7 @@ const TYPY = {
     const wzrost = los.calkowita(5, 16);
     return zadanie(klucz('zbiorka', tydzien, mam, cena),
       `Staś ma ${wzrost} lat i odkłada ${tydzien} zł tygodniowo. Ma już ${mam} zł, a chce kupić lunetę za ${cena} zł. Po ilu tygodniach będzie go na nią stać?`,
-      liczbowe(los, tygodnie, 'tyg.', [zGory(cena, tydzien), Math.floor((cena - mam) / tydzien), tygodnie + 2]),
+      { poprawna: ileTygodni(tygodnie), dystraktory: trzy(los, tygodnie, [zGory(cena, tydzien), Math.floor((cena - mam) / tydzien), tygodnie + 2], ileTygodni) },
       `Brakuje ${cena} − ${mam} = ${cena - mam} zł. Po ${tygodnie - 1} tygodniach odłoży ${(tygodnie - 1) * tydzien} zł (za mało), po ${tygodnie} – ${tygodnie * tydzien} zł. Wiek Stasia nie jest potrzebny.`);
   },
 
@@ -200,7 +201,7 @@ const TYPY = {
     return zadanie(klucz('transport', osoby, maly, duzy, cm, cd),
       `Trzeba przewieźć ${osob(osoby)}. Mały bus ma ${maly} miejsc i kosztuje ${cm} zł, duży autokar ma ${duzy} miejsc i kosztuje ${lb(cd)} zł. Można mieszać pojazdy. Jaki jest najmniejszy koszt przewozu wszystkich?`,
       liczbowe(los, w, 'zł', [tylkoD, tylkoM, w + cm, w - cm, w + cd - cm], { krok: 100 }),
-      `Sprawdzamy kolejne liczby autokarów, a resztę osób wozimy busami: ${warianty.map((x) => `${x.d} aut. + ${x.m} bus. = ${lb(x.koszt)} zł`).join('; ')}. Najtaniej jest ${lb(w)} zł.`);
+      `Sprawdzamy kolejne liczby autokarów, a resztę osób wozimy busami: ${warianty.map((x) => `autokary: ${x.d}, busy: ${x.m}, koszt ${lb(x.koszt)} zł`).join('; ')}. Najtaniej jest ${lb(w)} zł.`);
   },
   kafelki(los) {
     const bok = los.wybierz([20, 25, 50]);
@@ -216,7 +217,7 @@ const TYPY = {
     return zadanie(klucz('kafelki', a, b, bok, po, cena),
       `Podłogę ${a} m × ${b} m wykładamy kwadratowymi płytkami o boku ${bok} cm. Na docinki dokupujemy 1 płytkę zapasu na każde rozpoczęte 20 płytek. Paczka ma ${po} płytek i kosztuje ${cena} zł. Ile trzeba zapłacić?`,
       liczbowe(los, w, 'zł', [zGory(sztuk, po) * cena, Math.floor(razem / po) * cena, razem * cena, w + cena], { krok: cena }),
-      `Płytki: ${(a * 100) / bok} · ${(b * 100) / bok} = ${sztuk}. Zapas: ${Math.ceil(zapas)}, razem ${razem}. Paczek: ${paczki} (bo ${paczki - 1} · ${po} = ${(paczki - 1) * po} to za mało). Koszt: ${paczki} · ${cena} = ${lb(w)} zł.`);
+      `Płytki: ${(a * 100) / bok} · ${(b * 100) / bok} = ${sztuk}. Zapas: ${sztuk} płytek to ${odm(Math.ceil(zapas), 'rozpoczęta dwudziestka', 'rozpoczęte dwudziestki', 'rozpoczętych dwudziestek')}, więc dokupujemy ${odm(Math.ceil(zapas), 'płytkę', 'płytki', 'płytek')}, razem ${razem}. Paczek: ${paczki} (bo ${paczki - 1} · ${po} = ${(paczki - 1) * po} to za mało). Koszt: ${paczki} · ${cena} = ${lb(w)} zł.`);
   },
   wstecz(los) {
     const x = 4 * los.calkowita(10, 60);

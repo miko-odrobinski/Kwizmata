@@ -2273,7 +2273,16 @@
               ],
               "wymagania": [
                 "M.IV-VI.XIII.2"
-              ]
+              ],
+              "typyRozszerzajace": {
+                "opis": "udziały inne niż 50%, 20% i 10% oraz szukanie całości na podstawie udziału (rozszerzenie dydaktyczne, poza XII.2)",
+                "typy": [
+                  "kolo-najwiecej",
+                  "kolo-osoby",
+                  "kolo-calosc",
+                  "kolo-roznica"
+                ]
+              }
             }
           ]
         },
@@ -2371,7 +2380,9 @@
                 "M.IV-VI.XIV.3",
                 "M.IV-VI.XIV.4",
                 "M.IV-VI.XIV.5",
-                "M.IV-VI.XIV.6",
+                "M.IV-VI.XIV.6"
+              ],
+              "wymaganiaPlanowane": [
                 "M.IV-VI.XIV.7"
               ]
             }
@@ -2537,7 +2548,8 @@
         },
         "M.IV-VI.IV.9": {
           "opis": "ułamek zwykły jako dziesiętny skończony",
-          "pokrycie": "pełne"
+          "pokrycie": "pełne",
+          "uwaga": "pełne pokrycie dzięki klasie VI (mianowniki będące dzielnikami 10, 100, 1000, np. 4, 8, 25); klasa V ćwiczy tylko mianowniki 10, 100 i 1000"
         },
         "M.IV-VI.IV.10": {
           "opis": "rozwinięcia dziesiętne nieskończone",
@@ -2579,7 +2591,8 @@
         },
         "M.IV-VI.V.5": {
           "opis": "kwadraty i sześciany ułamków i liczb mieszanych",
-          "pokrycie": "pełne"
+          "pokrycie": "częściowe",
+          "pomija": "kwadraty i sześciany ułamków dziesiętnych jako osobne zadania (pojawiają się tylko jako fragment wyrażeń arytmetycznych)"
         },
         "M.IV-VI.V.6": {
           "opis": "działania na ułamkach dziesiętnych własnymi strategiami lub kalkulatorem",
@@ -2604,7 +2617,7 @@
         "M.IV-VI.VI.3": {
           "opis": "równania pierwszego stopnia z jedną niewiadomą",
           "pokrycie": "częściowe",
-          "pomija": "równania z niewiadomą po obu stronach oraz samodzielny zapis rozwiązania"
+          "pomija": "samodzielny zapis rozwiązania (tylko wybór z czterech odpowiedzi)"
         },
         "M.IV-VI.VII.1": {
           "opis": "punkt, prosta, półprosta, odcinek",
@@ -2644,7 +2657,8 @@
         },
         "M.IV-VI.VIII.4": {
           "opis": "kąt prosty, ostry i rozwarty",
-          "pokrycie": "pełne"
+          "pokrycie": "częściowe",
+          "pomija": "rozpoznawanie kątów na rysunku (tylko na podstawie podanej miary)"
         },
         "M.IV-VI.VIII.5": {
           "opis": "porównywanie kątów",
@@ -2797,7 +2811,7 @@
         "M.IV-VI.XIII.2": {
           "opis": "odczytywanie i interpretowanie danych",
           "pokrycie": "częściowe",
-          "pomija": "diagramy kołowe i wykresy w formie graficznej (udziały i pomiary podane jako zestawienia; graficznie tylko diagram obrazkowy i proste słupki z kwadratów bez osi)"
+          "pomija": "diagramy kołowe i wykresy w formie graficznej (udziały i pomiary podane jako zestawienia; graficznie tylko diagram obrazkowy i proste słupki z kwadratów bez osi); opisywanie przebiegu zmian (wartości rosną, maleją, są stałe)"
         },
         "M.IV-VI.XIV.1": {
           "opis": "czytanie ze zrozumieniem tekstu z informacjami liczbowymi",
@@ -2822,7 +2836,7 @@
         "M.IV-VI.XIV.5": {
           "opis": "zadania tekstowe w kontekście praktycznym",
           "pokrycie": "częściowe",
-          "pomija": "samodzielny dobór i zapis własnej metody (w ABCD sprawdzany jest tylko wynik lub działanie); w zadaniach wieloetapowych geometria tylko jako pole ścian i podłogi"
+          "pomija": "samodzielny dobór i zapis własnej metody (w ABCD sprawdzany jest tylko wynik lub działanie); klasa V: tylko krótkie zadania o pieniądzach z arytmetyki, bez geometrii; klasa VI: w zadaniach wieloetapowych geometria tylko jako pole ścian i podłogi"
         },
         "M.IV-VI.XIV.6": {
           "opis": "weryfikowanie wyniku zadania tekstowego",
@@ -2831,8 +2845,7 @@
         },
         "M.IV-VI.XIV.7": {
           "opis": "układanie zadań i łamigłówek",
-          "pokrycie": "częściowe",
-          "pomija": "samodzielne układanie zadań i łamigłówek (tylko dopasowanie treści zadania do obliczenia)"
+          "pokrycie": "brak"
         }
       }
     }

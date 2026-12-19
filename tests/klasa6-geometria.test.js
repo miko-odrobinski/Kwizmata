@@ -84,12 +84,17 @@ const pierwiastek = (rownanie) => {
 
 const BOKI = { kwadratu: 4, 'trójkąta równobocznego': 3, 'pięciokąta foremnego': 5, 'sześciokąta foremnego': 6 };
 const OBWODY = [
+  [/kwadratu o boku a/, ({ a }) => a + a + a + a],
+  [/równobocznego o boku a/, ({ a }) => a + a + a],
+  [/sześciokąta foremnego o boku a/, ({ a }) => 6 * a],
+  [/trapezu równoramiennego/, ({ a, b }) => a + a + a + b],
+  [/deltoidu/, ({ a, b }) => a + a + b + b],
   [/trójkąta równoramiennego/, ({ a, b }) => a + a + b],
   [/prostokąta/, ({ a, b }) => a + b + a + b],
   [/pięciokąta/, ({ a, b }) => a + a + a + b + b],
   [/sześciokąta/, ({ a, b }) => a + a + b + b + b + b],
 ];
-const POJECIA = [[/początek i koniec/, 'odcinek'], [/początek, ale nie ma końca/, 'półprosta'], [/ani początku/, 'prosta'], [/położenie/, 'punkt'], [/którą można zmierzyć/, 'odcinek']];
+const POJECIA = [[/początek i koniec/, 'odcinek'], [/początek, ale nie ma końca/, 'półprosta'], [/bez początku i końca/, 'prosta'], [/położenie/, 'punkt'], [/którą można zmierzyć/, 'odcinek'], [/razem z tymi punktami/, 'odcinek'], [/dokładnie jeden koniec/, 'półprosta'], [/po obu stronach punktu/, 'półprosta'], [/przedłużać bez końca w obie/, 'prosta'], [/kropkę/, 'punkt']];
 const pary = (n) => { let w = 0; for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) w++; return w; };
 const ile = (t) => Number(/(\d+) (?:różne |różnych )?punkt/.exec(t)[1]);
 const CM = /^cm$/;

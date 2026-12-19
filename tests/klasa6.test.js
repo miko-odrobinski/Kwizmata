@@ -1,4 +1,4 @@
-// Struktura programu klasy VI: mapowanie na rejestr, podstawa pp2017, blokada w UI.
+// Struktura programu klasy VI: mapowanie na rejestr, podstawa pp2017, dostępność w UI.
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -125,8 +125,8 @@ test('klasa VI: każde podłączone zagadnienie daje pytanie na każdym poziomie
   assert.equal(quiz().pytania.length, 30);
 });
 
-test('klasa VI: zablokowana w aplikacji i na stronie', () => {
-  assert.equal(PODSTAWY[6], undefined);
+test('klasa VI: dostępna w aplikacji i na stronie', () => {
+  assert.equal(PODSTAWY[6], 'pp2017');
   const html = readFileSync(new URL('../public/quiz.html', import.meta.url), 'utf8');
-  assert.match(html, /name="klasa" value="6"[^>]*disabled/);
+  assert.doesNotMatch(html, /name="klasa" value="6"[^>]*disabled/);
 });

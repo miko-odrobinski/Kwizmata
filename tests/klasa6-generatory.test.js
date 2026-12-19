@@ -110,6 +110,14 @@ const SPRAWDZ = {
     let m;
     if ((m = /^Zapisz cyframi liczbę: (.+)\.$/.exec(t))) return jest(zeSlow(m[1]));
     if ((m = /^Który zapis słowny oznacza liczbę ([\d ]+)\?$/.exec(t))) return (o) => zeSlow(o) === N(m[1]);
+    if ((m = /^Która liczba ma (.+)\?$/.exec(t))) {
+      const RZAD = { miliardów: 10 ** 9, milionów: 10 ** 6, tysięcy: 1000, jedności: 1 };
+      return jest([...m[1].matchAll(/w grupie (\S+?) (\d+)/g)].reduce((s, x) => s + RZAD[x[1]] * x[2], 0));
+    }
+    if ((m = /^Która cyfra stoi w rzędzie (.+) w liczbie ([\d ]+)\?$/.exec(t))) {
+      const k = ['jedności', 'dziesiątek', 'setek', 'tysięcy', 'dziesiątek tysięcy', 'setek tysięcy', 'milionów', 'dziesiątek milionów', 'setek milionów', 'miliardów', 'dziesiątek miliardów'].indexOf(m[1]);
+      return jest([...m[2].replace(/ /g, '')].reverse()[k]);
+    }
     m = /^Jaką wartość ma cyfra (\d) w liczbie ([\d ]+)\?$/.exec(t);
     const s = m[2].replace(/ /g, '');
     assert.equal(s.split(m[1]).length, 2, t);
@@ -205,7 +213,7 @@ const SPRAWDZ = {
     const n = liczby(t);
     if (/^Jaką częścią/.test(t)) return jest(q(n[0], 100));
     if (/to ile procent/.test(t)) return proc(/^Całość/.test(t) ? 100 : mul(ulamki(t)[0], q(100)));
-    if ((m = /^(?:Pomalowano|Przeczytano|Skoszono) (\d+)%/.exec(t))) return proc(100 - m[1]);
+    if ((m = /^(?:Pomalowano|Przeczytano|Skoszono|Zaorano|Odśnieżono|Pokonano) (\d+)%/.exec(t))) return proc(100 - m[1]);
     if (/^W koszu/.test(t)) return proc(q(100 * n[1], n[0]));
     if (/krat(k|ek)/.test(t)) return proc(q(100 * (/niezamalowany/.test(t) ? n[0] - n[1] : n[1]), n[0]));
     return proc(100 - n[0] - n[1]);
@@ -219,13 +227,14 @@ const SPRAWDZ = {
     if (/^O ile/.test(t)) { const r = sub(cz(0), cz(1)); return jest(r[0] < 0n ? sub(cz(1), cz(0)) : r); }
     if (/zbiorniku/.test(t)) return jest(q(n[0] * (100 - p[0]) * (100 - p[1]), 10000), ' l');
     const jedn = / uczniów/.test(t) ? ' uczniów' : / km/.test(t) ? ' km' : / zł/.test(t) ? ' zł' : ' g';
-    const reszta = /nie dojeżdża|zostało\?|reszta chleba|jej zostało/.test(t);
+    assert.ok(n[0] <= { ' uczniów': 900, ' km': 200, ' zł': 400, ' g': 1000 }[jedn], t);
+    const reszta = /nie dojeżdża|zostało\?|reszta mieszanki|jej zostało/.test(t);
     return jest(reszta ? sub(q(n[0]), cz(0)) : cz(0), jedn);
   },
   'inne-procenty': (t) => {
     const p = [...t.matchAll(/(\d+)%/g)].map((x) => +x[1]);
     const n = liczby(t.replace(/\d+%/g, ''));
-    if (/^Ile to jest/.test(t)) return jest(q(p[0] * n[0], 100));
+    if (/powieści|jabłonie|pod dachem/.test(t)) return jest(q(p[0] * n[0], 100));
     if (/pewnej liczby/.test(t)) return jest(q(100 * n[0], p[0]));
     if (/^Po obniżce/.test(t)) return jest(q(100 * n[0], 100 - p[0]), ' zł');
     if (/obu zmianach/.test(t)) return jest(q(n[0] * (100 + p[0]) * (100 - p[1]), 10000), ' zł');
@@ -307,4 +316,47 @@ test('klasa VI: część obowiązkowa procentów nie wychodzi poza 100, 50, 25, 
       for (const [, p] of tresc.matchAll(/(\d+)%/g)) assert.ok(['100', '50', '25', '10', '1'].includes(p), tresc);
     }
   }
+});
+
+test('klasa VI K1: zapis „wygodnym sposobem” ma tylko jedną odpowiedź o poprawnej wartości', () => {
+  const g = NOWE.find((x) => x.id.endsWith('dzialania-pisemne'));
+  const sprawdzone = new Set();
+  for (let seed = 0; seed < 20000; seed++) {
+    const { tresc, poprawna, dystraktory } = g.generuj(utworzLosowanie(seed), 3);
+    const m = /^Które wyrażenie ma tę samą wartość co (.+?) i pozwala/.exec(tresc);
+    if (!m) continue;
+    sprawdzone.add(m[1]);
+    const wartosci = [poprawna, ...dystraktory].map((o) => oblicz(o.tekst ?? String(o)));
+    assert.deepEqual(wartosci.map((w) => eq(w, oblicz(m[1]))), [true, false, false, false], `seed ${seed}: ${tresc}`);
+  }
+  assert.ok(sprawdzone.size > 500, `${sprawdzone.size}`);
+});
+
+test('klasa VI W8: omówienie odejmowania pisemnego pokazuje pożyczanie między rzędami', () => {
+  const g = NOWE.find((x) => x.id.endsWith('dzialania-pisemne'));
+  const RZEDY = ['jedności', 'dziesiątki', 'setki', 'tysiące', 'dziesiątki tysięcy', 'setki tysięcy'];
+  let zZerem = 0;
+  let zwykle = 0;
+  for (let seed = 0; seed < 6000; seed++) {
+    const { tresc, omowienie } = g.generuj(utworzLosowanie(seed), 1 + (seed % 3));
+    const m = /^Oblicz sposobem pisemnym: ([\d ]+) − ([\d ]+)\.$/.exec(tresc);
+    if (!m) continue;
+    const [a, b] = [m[1], m[2]].map((x) => Number(x.replace(/ /g, '')));
+    // Niezależne odejmowanie kolumnami: każda cyfra wyniku i każda pożyczka.
+    let dlug = 0;
+    for (let i = 0; i < String(a).length; i++) {
+      const c = Math.floor(a / 10 ** i) % 10;
+      const d = Math.floor(b / 10 ** i) % 10;
+      const zostalo = c - dlug;
+      const nowy = zostalo < d ? 1 : 0;
+      const czesc = omowienie.split(`${RZEDY[i]}: `)[1]?.split(/(?:; (?=(?:jedności|dziesiątki|setki|tysiące)[ :]))|\. /)[0];
+      assert.ok(czesc, `${RZEDY[i]} | ${omowienie}`);
+      assert.ok(czesc.includes(`${zostalo + 10 * nowy} − ${d} = ${zostalo + 10 * nowy - d}`), `${RZEDY[i]}: ${czesc} | ${omowienie}`);
+      if (dlug && zostalo >= 0) { assert.ok(czesc.includes(`${c} − 1 = ${zostalo}`), `${czesc} | ${omowienie}`); zwykle++; }
+      if (zostalo < 0) { assert.ok(czesc.includes('10 − 1 = 9'), `${czesc} | ${omowienie}`); zZerem++; }
+      else if (nowy) assert.ok(czesc.includes(`${zostalo} + 10 = ${zostalo + 10}`), `${czesc} | ${omowienie}`);
+      dlug = nowy;
+    }
+  }
+  assert.ok(zwykle > 100 && zZerem > 10, `${zwykle} ${zZerem}`);
 });

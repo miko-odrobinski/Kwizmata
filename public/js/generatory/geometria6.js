@@ -27,9 +27,14 @@ const wCm = (mm) => cm(mm).tekst;
 const POJECIA = [
   ['ma początek i koniec', 'odcinek', 'Odcinek jest ograniczony z obu stron dwoma punktami.'],
   ['ma początek, ale nie ma końca', 'półprosta', 'Półprosta zaczyna się w punkcie i biegnie bez końca w jedną stronę.'],
-  ['nie ma ani początku, ani końca, a przy tym się nie zakrzywia', 'prosta', 'Prostą można przedłużać bez końca w obie strony.'],
+  ['jest linią bez początku i końca, która się nie zakrzywia', 'prosta', 'Prostą można przedłużać bez końca w obie strony.'],
   ['nie ma długości, szerokości ani grubości i oznacza tylko położenie', 'punkt', 'Punkt wskazuje samo miejsce.'],
   ['ma długość, którą można zmierzyć', 'odcinek', 'Prosta i półprosta są nieskończone, więc zmierzyć można tylko odcinek.'],
+  ['jest częścią prostej między dwoma punktami, razem z tymi punktami', 'odcinek', 'Takie dwa punkty to końce odcinka.'],
+  ['ma dokładnie jeden koniec', 'półprosta', 'Półprosta kończy się tylko w swoim początku, a w drugą stronę biegnie bez końca.'],
+  ['powstaje po obu stronach punktu, który dzieli prostą na dwie części', 'półprosta', 'Punkt dzieli prostą na dwie półproste o wspólnym początku.'],
+  ['można przedłużać bez końca w obie strony', 'prosta', 'Tak przedłuża się tylko prostą, bo nie ma ona końców.'],
+  ['rysujemy jako kropkę i oznaczamy wielką literą', 'punkt', 'Kropka wskazuje położenie punktu, a litera go nazywa.'],
 ];
 const OBIEKTY = ['punkt', 'prosta', 'półprosta', 'odcinek'];
 const PUNKTY = 'ABCDEFGHIJ';
@@ -49,7 +54,7 @@ const punktyOdcinki = g('figury', 'punkty-i-odcinki', [['pojecie', 'odcinki', 'p
     };
   }
   if (typ === 'odcinki' || typ === 'ile-punktow') {
-    const n = los.calkowita(...(poziom === 1 ? [3, 4] : poziom === 2 ? [4, 8] : [5, 10]));
+    const n = los.calkowita(...(poziom === 1 ? [3, 6] : poziom === 2 ? [4, 8] : [5, 10]));
     const w = (n * (n - 1)) / 2;
     const suma = Array.from({ length: n - 1 }, (_, i) => n - 1 - i).join(' + ');
     if (typ === 'odcinki') {

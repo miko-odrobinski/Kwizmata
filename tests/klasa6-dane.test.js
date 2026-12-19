@@ -21,7 +21,7 @@ const ileRazy = (t, x) => t.filter((y) => y === x).length;
 const czestosci = (t) => rosnaco([...new Set(t)]).map((x) => `${x} → ${ileRazy(t, x)}`).join('; ');
 const liczba = (w, jednostka = '') => (o) => {
   const m = /^(−?\d[\d ]*)(.*)$/.exec(o);
-  return !!m && N(m[1]) === w && m[2].trim() === jednostka;
+  return !!m && N(m[1]) === w && (jednostka instanceof RegExp ? jednostka.test(m[2].trim()) : m[2].trim() === jednostka);
 };
 const rowne = (w) => (o) => o === w;
 const godzina = (min) => rowne(`${Math.floor(min / 60)}:${String(min % 60).padStart(2, '0')}`);
@@ -51,7 +51,7 @@ function rozwiaz(tresc) {
     if ((m = /(rosnąco|malejąco) która liczba będzie (\S+) w/.exec(pyt))) return liczba((m[1] === 'rosnąco' ? s : [...s].reverse())[nr(m[2]) - 1]);
     if ((m = /nie mniejszych niż (\d+)/.exec(pyt))) return liczba(d.filter((x) => x >= +m[1]).length);
     if (/tabela częstości/.test(pyt)) return rowne(czestosci(d));
-    if ((m = /O ile (\S+) liczba jest większa od liczby, która jest (\S+)\?/.exec(pyt))) return liczba(s[nr(m[1]) - 1] - s[nr(m[2]) - 1]);
+    if ((m = /O ile (\S+) liczba jest większa od (\S+)\?/.exec(pyt))) return liczba(s[nr(m[1]) - 1] - s[nr(m[2] === 'drugiej' ? 'druga' : m[2].replace(/ej$/, 'a')) - 1]);
     if (pyt === 'W którym?') {
       const wiersze = w.slice(3, -1).map((l) => /^(.*) (\d+):\u00a0(\d+) raz/.exec(l));
       const zle = wiersze.filter((r) => ileRazy(d, +r[2]) !== +r[3]);
@@ -77,7 +77,7 @@ function rozwiaz(tresc) {
   if (/^\(kolumny:/.test(w[1])) {
     const wiersze = w.slice(2, -1).map((l) => { const [nazwa, reszta] = l.split(': '); return { nazwa, k: reszta.split(' | ').map((x) => (x === '?' ? null : +x)) }; });
     const wiersz = (n) => wiersze.find((r) => r.nazwa === n).k;
-    if ((m = /na wiersz „(.+)” w/.exec(pyt))) return liczba(suma(wiersz(m[1])));
+    if ((m = /^Ile (?:biletów \((.+)\) sprzedano|kilogramów makulatury zebrała klasa (\S+) w|książek z kategorii „(.+)” wypożyczono)/.exec(pyt))) return liczba(suma(wiersz(m[1] ?? m[2] ?? m[3])));
     if (/wzrosła najbardziej/.test(pyt)) return liczba(Math.max(...wiersze.map((r) => r.k[2] - r.k[0])));
     m = /W wierszu „(.+)” .* razem (\d+)\./.exec(pyt);
     return liczba(+m[2] - suma(wiersz(m[1]).filter((x) => x !== null)));
@@ -126,7 +126,7 @@ function rozwiaz(tresc) {
   }
 
   // --- Zadania wieloetapowe ---
-  if (/^Na piknik/.test(tresc)) { const [na, osoby, po] = t; return liczba(Math.ceil((na * osoby) / po), 'opak.'); }
+  if (/^Na piknik/.test(tresc)) { const [na, osoby, po] = t; return liczba(Math.ceil((na * osoby) / po), /wytłaczanek/.test(tresc) ? /^wytłaczan(ka|ki|ek)$/ : /toreb/.test(tresc) ? /^(torba|torby|toreb)$/ : /^zgrzew(ka|ki|ek)$/); }
   if (/^Seans/.test(tresc)) {
     const [h, min, zapas, dojscie, jazda] = t;
     return godzina(h * 60 + min - zapas - dojscie - jazda);
@@ -141,7 +141,7 @@ function rozwiaz(tresc) {
     if (/Autokar/.test(tresc)) return rowne('czas jazdy');
     return rowne('liczba uczniów, którzy wpłacili');
   }
-  if (/^Staś/.test(tresc)) { const [, tydzien, mam, cena] = t; return liczba(Math.ceil((cena - mam) / tydzien), 'tyg.'); }
+  if (/^Staś/.test(tresc)) { const [, tydzien, mam, cena] = t; return liczba(Math.ceil((cena - mam) / tydzien), /^(tydzień|tygodnie|tygodni)$/); }
   if (/^Samochód spala/.test(tresc)) { const [spalanie, , cena, km] = t; return liczba((2 * km * spalanie * cena) / 100, 'zł'); }
   if (/^Pokój/.test(tresc)) {
     m = /ma (\d+) m długości, (\d+) m szerokości i (\d+) m wysokości.*razem (\d+) m².*malujemy (\d+) razy.*na (\d+) m²/.exec(tresc);
@@ -248,13 +248,13 @@ test('klasa VI dane i praktyczne: mapowanie programu i komplet quizów 20/25/30'
   }
 });
 
-test('klasa VI: metadane XIV.5 i XIV.7 – częściowe, przypisane do zadań wieloetapowych', () => {
+test('klasa VI: metadane XIV.5 częściowe, XIV.7 odłożone (brak)', () => {
   const { wymagania } = program.podstawy.pp2017;
   const z = program.klasy.find((k) => k.klasa === 6).dzialy.flatMap((d) => d.zagadnienia).find((x) => x.id === 'kl6.zadania-wieloetapowe');
-  assert.deepEqual(z.wymagania, [1, 2, 3, 4, 5, 6, 7].map((n) => `M.IV-VI.XIV.${n}`));
-  for (const id of ['M.IV-VI.XIV.5', 'M.IV-VI.XIV.7']) {
-    assert.equal(wymagania[id].pokrycie, 'częściowe', id);
-    assert.ok(wymagania[id].pomija, id);
-  }
+  assert.deepEqual(z.wymagania, [1, 2, 3, 4, 5, 6].map((n) => `M.IV-VI.XIV.${n}`));
+  assert.deepEqual(z.wymaganiaPlanowane, ['M.IV-VI.XIV.7']);
+  assert.equal(wymagania['M.IV-VI.XIV.5'].pokrycie, 'częściowe');
+  assert.match(wymagania['M.IV-VI.XIV.5'].pomija, /klasa V: .*klasa VI: /);
+  assert.equal(wymagania['M.IV-VI.XIV.7'].pokrycie, 'brak');
   assert.doesNotMatch(wymagania['M.IV-VI.XIV.5'].pomija, /tylko krótkie zadania zakupowe/);
 });
