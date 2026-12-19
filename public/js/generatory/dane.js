@@ -68,7 +68,7 @@ function dniowy(naglowek, czas, rzecz, odmiana) {
   };
 }
 
-const makulatura = (() => {
+const makulatura = (KLASY) => {
   const ile = (n) => `${zNazwa(n, formy(n, 'kilogram', 'kilogramy', 'kilogramów'))} makulatury`;
   const klasy = (ids) => lista(ids.map((i) => KLASY[i]));
   const rzecz = 'kilogramów makulatury';
@@ -88,13 +88,15 @@ const makulatura = (() => {
     kontra: (lewe, prawe) => `O ile więcej ${rzecz} zebrały łącznie klasy ${klasy(lewe)} niż ${prawe.length > 1 ? 'łącznie klasy' : 'klasa'} ${klasy(prawe)}?`,
     srednia: (ids) => `Ile ${rzecz} zebrała średnio jedna z klas ${klasy(ids)}?`,
   };
-})();
+};
 
 export const KONTEKSTY = [
   dniowy('Liczba wypożyczonych książek', 'wypożyczono', 'książek', ['książkę', 'książki', 'książek']),
   dniowy('Liczba sprzedanych biletów do kina', 'sprzedano', 'biletów', ['bilet', 'bilety', 'biletów']),
-  makulatura,
+  makulatura(KLASY),
 ];
+// Te same zestawienia dla klasy VII, z jej oddziałami.
+const KONTEKSTY_VII = [KONTEKSTY[0], KONTEKSTY[1], makulatura(['7a', '7b', '7c', '7d', '7e'])];
 
 const SREDNIA = 'Średnia to tyle, ile przypadłoby na każdą pozycję przy podziale po równo.';
 
@@ -250,8 +252,8 @@ const taliaTabeli = talia([
   ['wszystkie', 'kontra', 'cel', 'prog', 'wiecejO'],
 ]);
 
-const budujTabele = (rozdaj) => (los, poziom) => rozdaj(los, poziom, (typ) => {
-  const k = los.wybierz(KONTEKSTY);
+const budujTabele = (rozdaj, konteksty = KONTEKSTY) => (los, poziom) => rozdaj(los, poziom, (typ) => {
+  const k = los.wybierz(konteksty);
   const idx = [0, 1, 2, 3, 4].slice(0, poziom === 1 ? 4 : 5);
   const max = [30, 90, 250][poziom - 1];
   const liczby = rozne(idx.length, () => los.calkowita(5, max));
@@ -522,7 +524,7 @@ const srednie = (nazwa, buduj, typy) => Object.freeze({
 });
 
 export const SREDNIE_KLASY_VII = Object.freeze([
-  srednie('srednia-tabela', budujTabele, [[], [], ['srednia']]),
+  srednie('srednia-tabela', (rozdaj) => budujTabele(rozdaj, KONTEKSTY_VII), [[], [], ['srednia']]),
   srednie('srednia-cennik', budujCennik, [[], ['srednia'], ['sredniaSztuk']]),
 ]);
 

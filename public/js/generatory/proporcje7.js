@@ -4,12 +4,12 @@
 import { generator, u, dz, rozne, formy, trzyZPuli } from './pomoc.js';
 import { zTalii } from './talia5.js';
 import { nwd } from './ulamki.js';
-import { odpQ, trzyRozne } from './pomoc7.js';
+import { odpQ, trzyRozne, kwota as kw } from './pomoc7.js';
 
 const g = (nazwa, zagadnienie, typy, zbuduj) => generator(`kl7.proporcje.${nazwa}`, 'proporcje', zagadnienie, zTalii(typy, zbuduj));
 
 function liczbowe(los, klucz, tresc, w, jednostka, bledy, omowienie) {
-  const format = (q) => (jednostka ? `${dz(q)} ${jednostka}` : dz(q));
+  const format = (q) => (jednostka ? `${jednostka === 'zł' ? kw(q) : dz(q)} ${jednostka}` : dz(q));
   const x = u(1).pomnoz(w);
   const krok = x.podziel(10);
   return {
@@ -113,13 +113,14 @@ const wielkosci = g('wielkosci-proporcjonalne', 'kl7.wielkosci-proporcjonalne', 
 
 // --- Brakujące wielkości i podział proporcjonalny ---
 
-// [początek zdania, jednostka x, jednostka y, pytanie, zakres ilorazu]
+// Realistyczne ilorazy na jednostkę (spalanie na 100 km); "polowki" dopuszcza
+// wartości z połówką, ale nie tam, gdzie wynik musi być liczbą sztuk.
 const ZALEZNOSCI = [
-  (x, y, n) => [`Samochód zużywa ${y} l paliwa na ${x} km przy stałym spalaniu. Ile litrów zużyje na ${n} km?`, 'l'],
-  (x, y, n) => [`Z kranu w ciągu ${x} minut wypływa ${y} l wody. Ile litrów wypłynie w ciągu ${n} minut przy tym samym strumieniu?`, 'l'],
-  (x, y, n) => [`Drut o długości ${x} m waży ${y} dag. Ile dekagramów waży ${n} m takiego drutu?`, 'dag'],
-  (x, y, n) => [`Maszyna w ciągu ${x} godzin wytwarza ${y} części. Ile części wytworzy w ciągu ${n} godzin przy stałym tempie?`, ''],
-  (x, y, n) => [`Sprężyna pod ciężarem ${x} kg wydłuża się o ${y} mm, a wydłużenie jest wprost proporcjonalne do ciężaru. O ile milimetrów wydłuży się pod ciężarem ${n} kg?`, 'mm'],
+  { od: 5, do: 8, polowki: true, tresc: (x, y, n) => [`Samochód zużywa ${y} l paliwa na ${100 * x} km przy stałym spalaniu. Ile litrów zużyje na ${100 * n} km?`, 'l'] },
+  { od: 4, do: 15, polowki: true, tresc: (x, y, n) => [`Z kranu w ciągu ${x} minut wypływa ${y} l wody. Ile litrów wypłynie w ciągu ${n} minut przy tym samym strumieniu?`, 'l'] },
+  { od: 2, do: 12, polowki: true, tresc: (x, y, n) => [`Drut o długości ${x} m waży ${y} dag. Ile dekagramów waży ${n} m takiego drutu?`, 'dag'] },
+  { od: 12, do: 60, polowki: false, tresc: (x, y, n) => [`Maszyna w ciągu ${x} godzin wytwarza ${y} części. Ile części wytworzy w ciągu ${n} godzin przy stałym tempie?`, ''] },
+  { od: 2, do: 8, polowki: true, tresc: (x, y, n) => [`Sprężyna pod ciężarem ${x} kg wydłuża się o ${y} mm, a wydłużenie jest wprost proporcjonalne do ciężaru. O ile milimetrów wydłuży się pod ciężarem ${n} kg?`, 'mm'] },
 ];
 const OSOBY = [['Ala', 'Bartek', 'Celina'], ['Darek', 'Ewa', 'Filip'], ['Gosia', 'Hubert', 'Iga']];
 
@@ -136,19 +137,23 @@ const podzial = g('zaleznosci-i-podzial', 'kl6.proporcjonalnosc', [['zaleznosc',
   if (typ === 'zaleznosc' || typ === 'szukana') {
     const i = los.calkowita(0, ZALEZNOSCI.length - 1);
     const [x, n] = rozne(2, () => los.calkowita(2, poziom === 1 ? 12 : 30));
-    const iloraz = poziom === 1 ? u(k) : u(2 * k + 1, 2);
+    const { od, do: doo, polowki, tresc: opisz } = ZALEZNOSCI[i];
+    const iloraz = poziom > 1 && polowki ? u(2 * los.calkowita(od, doo - 1) + 1, 2) : u(los.calkowita(od, doo));
     const y = iloraz.pomnoz(x);
     const w = iloraz.pomnoz(n);
-    const [tresc, jedn] = ZALEZNOSCI[i](x, dz(y), n);
+    const [tresc, jedn] = opisz(x, dz(y), n);
+    const rachunek = i === 0
+      ? `Na 100 km przypada ${dz(y)} : ${x} = ${dz(iloraz)} l, a ${100 * n} km to ${n} razy po 100 km: ${n} · ${dz(iloraz)} = ${dz(w)}.`
+      : `Na jedną jednostkę przypada ${dz(y)} : ${x} = ${dz(iloraz)}. Dla wartości ${n}: ${n} · ${dz(iloraz)} = ${dz(w)}.`;
     if (typ === 'zaleznosc') {
       return liczbowe(los, id(i, x, y, n), tresc, w, jedn,
         [y.dodaj(n - x), y.pomnoz(n), y.pomnoz(x).podziel(n), w.dodaj(iloraz)],
-        `Na jedną jednostkę przypada ${dz(y)} : ${x} = ${dz(iloraz)}. Dla wartości ${n}: ${n} · ${dz(iloraz)} = ${dz(w)}.`);
+        rachunek);
     }
     // Droga w drugą stronę (nadal proporcjonalność prosta): ile jednostek pierwszej wielkości odpowiada wartości w.
-    return liczbowe(los, id(i, x, y, w), `W pewnej zależności wprost proporcjonalnej wartości ${x} odpowiada wartość ${dz(y)}. Jaka wartość odpowiada wartości ${dz(w)}?`, n, '',
+    return liczbowe(los, id(i, x, y, w), `Wielkości x i y są wprost proporcjonalne. Dla x = ${x} jest y = ${dz(y)}. Dla jakiego x jest y = ${dz(w)}?`, n, '',
       [u(x).dodaj(w).odejmij(y), w.pomnoz(y).podziel(x), w.odejmij(y), n + 2],
-      `Iloraz wynosi ${dz(y)} : ${x} = ${dz(iloraz)}. Szukana wartość to ${dz(w)} : ${dz(iloraz)} = ${n}.`);
+      `Iloraz y : x jest stały: ${dz(y)} : ${x} = ${dz(iloraz)}. Szukamy x, więc dzielimy y przez iloraz: x = ${dz(w)} : ${dz(iloraz)} = ${n}.`);
   }
   if (typ === 'dwie-czesci') {
     const [a, b] = udzialy(los, 9, 2);
@@ -176,7 +181,7 @@ const podzial = g('zaleznosci-i-podzial', 'kl6.proporcjonalnosc', [['zaleznosc',
     const ile = a * k;
     return liczbowe(los, id(co, a, b, ile), `${co} powstaje z ${pierwszy} i ${drugi} w stosunku ${a} : ${b}. Użyto ${ile} kg ${pierwszy}. Ile kilogramów będzie ważyć całość?`, (a + b) * k, 'kg',
       [b * k, ile + b, ile + (b - a), ile * (a + b)],
-      `Jeden udział to ${ile} : ${a} = ${k} kg. Całość ma ${a} + ${b} = ${a + b} udziałów, czyli ${a + b} · ${k} = ${(a + b) * k} kg.`);
+      `Jeden udział to ${ile} : ${a} = ${k} kg. Razem udziałów: ${a} + ${b} = ${a + b}, więc całość waży ${a + b} · ${k} = ${(a + b) * k} kg.`);
   }
   if (typ === 'po-wydatku') {
     const i = los.calkowita(0, 2);
@@ -184,7 +189,7 @@ const podzial = g('zaleznosci-i-podzial', 'kl6.proporcjonalnosc', [['zaleznosc',
     const zostalo = u(czesc(i) * (100 - p), 100);
     return liczbowe(los, id(osoby[i], ...t, kwota, p), `Kwotę ${kwota} zł podzielono między osoby: ${osoby.join(', ')} w stosunku ${t.join(' : ')}. ${osoby[i]} wydaje ${p}% swojej części. Ile złotych zostaje tej osobie?`, zostalo, 'zł',
       [czesc(i), u(czesc(i) * p, 100), u(kwota * (100 - p), 300), czesc(i) - p],
-      `Jeden udział to ${kwota} : ${S} = ${10 * k} zł, więc część tej osoby to ${t[i]} · ${10 * k} = ${czesc(i)} zł. Zostaje ${100 - p}% tej kwoty: ${czesc(i)} · ${100 - p} : 100 = ${dz(zostalo)} zł.`);
+      `Jeden udział to ${kwota} : ${S} = ${10 * k} zł, więc część tej osoby to ${t[i]} · ${10 * k} = ${czesc(i)} zł. Zostaje ${100 - p}% tej kwoty: ${czesc(i)} · ${100 - p} : 100 = ${kw(zostalo)} zł.`);
   }
   if (typ === 'porownanie') {
     const [i, j] = los.tasuj([0, 1, 2]);

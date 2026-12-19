@@ -88,6 +88,8 @@ test('liczba i jednostka nie są rozdzielane przy zawijaniu', () => {
   assert.equal(z('2,50 zł za 12 cm² i 8 m³'), '2,50~zł za 12~cm² i 8~m³');
   assert.equal(z('12 500 m to 12 km 500 m'), '12~500~m to 12~km 500~m');
   assert.equal(z('1 3/4 m'), '1 3/4~m');
+  // Bardzo długa liczba zawija się między grupami tysięcy.
+  assert.equal(z('1 000 000 000 000 000 000 000 000'), '1 000 000 000 000 000 000 000 000');
   assert.equal(z('5 kulek, 3 zeszyty, 10 000 osób'), '5 kulek, 3 zeszyty, 10~000 osób');
   // Grupy tysięcy zostają razem; lista liczb i spójnik "a" bez zmian.
   assert.equal(z('1 080 000 i 2 500,5; 120, 300'), '1~080~000 i 2~500,5; 120, 300');
@@ -115,10 +117,10 @@ test('krótkie działania i przypisania zostają razem, długie zawijają się p
 const KLASA_V = program.klasy.find((k) => k.klasa === 5);
 const DZIALY_V = KLASA_V.dzialy.map((d) => d.id);
 
-test('quiz.html: można wybrać klasę IV (domyślnie), V i VI, klasy VII–VIII są zablokowane', () => {
+test('quiz.html: można wybrać klasę IV (domyślnie), V, VI i VII, klasa VIII jest zablokowana', () => {
   const html = readFileSync(new URL('../public/quiz.html', import.meta.url), 'utf8');
   const pola = [...html.matchAll(/name="klasa" value="(\d)"([^>]*?)\s*\/>/g)].map((m) => [m[1], m[2].trim()]);
-  assert.deepEqual(pola, [['4', 'checked'], ['5', ''], ['6', ''], ['7', 'disabled'], ['8', 'disabled']]);
+  assert.deepEqual(pola, [['4', 'checked'], ['5', ''], ['6', ''], ['7', ''], ['8', 'disabled']]);
 });
 
 test('klasa V: działy i zagadnienia z podstawy pp2017, bez planowanych', () => {
@@ -133,7 +135,7 @@ test('klasa V: działy i zagadnienia z podstawy pp2017, bez planowanych', () => 
     }
     assert.ok(!dzialy.flatMap((d) => d.zagadnienia).includes('Siatki brył'));
   }
-  for (const klasa of [3, 7, 8]) {
+  for (const klasa of [3, 8]) {
     assert.throws(() => dzialyDoWyboru(program, 1, klasa), RangeError);
     assert.throws(() => przygotujQuiz(program, { dzialy: ['dane'], liczba: 20, poziom: 1, klasa }), RangeError);
   }

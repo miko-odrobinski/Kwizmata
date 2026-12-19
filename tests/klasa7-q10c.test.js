@@ -99,7 +99,7 @@ function parsuj(napis) {
   return wynik;
 }
 const W = (s, e = {}) => parsuj(s)(e);
-const N = (s) => W(s.replace(/ (zł|cm²|cm|kg|km|mm|m\/s|dag|g|l|m|osób|sztuk)$/, '').replace(/%$/, ''));
+const N = (s) => W(s.replace(/ (zł|cm²|cm|kg|km|mm|m\/s|dag|g|l|m|osób|osoby|sztuk|sztuki)$/, '').replace(/%$/, ''));
 const liczbaT = (v) => (o) => eq(N(o), v);
 
 // Równoważność wyrażeń: zgodność w wielu punktach.
@@ -179,7 +179,7 @@ const REGULY = [
   [re(`Ile to jest ${PROC} z ${PROC} liczby ${L}\\?`), ([, p, r, n]) => liczbaT(proc(N(p), proc(N(r), N(n))))],
   [re(`O ile różnią się liczby: ${PROC} liczby ${L} oraz ${PROC} liczby ${L}\\?`), ([, p, n, r, m]) => liczbaT(abs(sub(proc(N(p), N(n)), proc(N(r), N(m)))))],
   [re(`Jakim procentem liczby ${L} jest liczba ${L}\\?`), ([, b, a]) => liczbaT(div(mul(N(a), sto), N(b)))],
-  [re(`.+ liczba wszystkich .+ to ${L}, z czego ${L} .+\\. Jaki procent \\S+ (nie należy|należy) do tej grupy\\?`), ([, n, k, czy]) => {
+  [re(`.+ liczba wszystkich .+ to ${L}, a .+ to ${L}\\. Jaki procent \\S+ (nie należy|należy) do tej grupy\\?`), ([, n, k, czy]) => {
     const u = div(mul(N(k), sto), N(n));
     return liczbaT(czy === 'należy' ? u : sub(sto, u));
   }],
@@ -232,8 +232,9 @@ const REGULY = [
   // Rozwiązania zapisane wyrażeniami
   [re('Krótszy bok prostokąta ma x cm, a dłuższy (.+) cm\\. .+'), ([, b]) => wyr(`2(x + ${b})`)],
   [re('.+ ma teraz x lat, a .+ jest o (\\d+) (?:rok|lata|lat) starszy\\. .+ za (\\d+) (?:rok|lata|lat)\\?'), ([, k, m]) => wyr(`(x + ${m}) + (x + ${k} + ${m})`)],
+  [re('.+ ma teraz x lat, a .+ jest o (\\d+) (?:rok|lata|lat) starszy\\. Które wyrażenie opisuje sumę ich lat teraz\\?'), ([, k]) => wyr(`x + (x + ${k})`)],
   [re('Klasa uzbierała x zł\\. Kupiono (\\d+) .+ po (\\d+) zł\\. .+'), ([, n, c]) => wyr(`x − ${n} · ${c}`)],
-  [re('Jeden bilet kosztował x zł\\. Jego cenę (podniesiono|obniżono) o (\\d+)%\\. .+liczba biletów: (\\d+).+'), ([, k, p, n]) => wyr(`x · ${100 + (k === 'podniesiono' ? 1 : -1) * p}/100 · ${n}`)],
+  [re('Jeden bilet kosztował x zł\\. Jego cenę (podniesiono|obniżono) o (\\d+)%\\. .+kupiono (\\d+) .+?(?: i jeden program za (\\d+) zł)?\\. Które .+'), ([, k, p, n, dodatek = '0']) => wyr(`x · ${100 + (k === 'podniesiono' ? 1 : -1) * p}/100 · ${n} + ${dodatek}`)],
   [re('Rowerzysta jechał (\\d+) h z prędkością v km/h, a potem jeszcze (\\d+) h z prędkością o (\\d+) km/h większą\\. .+'), ([, a, b, k]) => wyr(`${a}v + ${b}(v + ${k})`)],
   [re('Z kwadratowej kartki o boku (\\d+) cm wycięto kwadrat o boku x cm\\. .+'), ([, a]) => wyr(`${a} · ${a} − x²`)],
   [re('Liczba n jest najmniejszą z (\\d+) kolejnych liczb (parzystych|całkowitych)\\. .+'), ([, ile, r]) => wyr(Array.from({ length: Number(ile) }, (_, i) => `(n + ${i * (r === 'parzystych' ? 2 : 1)})`).join(' + '))],
@@ -258,7 +259,10 @@ const REGULY = [
   [re('Jeden bok prostokąta jest o (\\d+) cm dłuższy od drugiego, a obwód wynosi (\\d+) cm\\. .+'), ([, d, o]) => jedyna((x) => 2 * x + 2 * (x + Number(d)) === Number(o))],
   [re('Suma trzech kolejnych liczb naturalnych wynosi (\\d+)\\. Jaka jest (najmniejsza|największa) z nich\\?'), ([, s, k]) => liczbaT(q(Number(s) / 3 + (k === 'najmniejsza' ? -1 : 1)))],
   [re('W portfelu są tylko .+ o nominałach (\\d+) zł i (\\d+) zł, razem (\\d+) .+ o wartości (\\d+) zł\\. .+'), ([, m, d, n, k]) => jedyna((x) => x <= Number(n) && d * x + m * (n - x) === Number(k))],
-  [re('Mama jest teraz (\\d) razy starsza niż .+\\. Za (\\d+) (?:rok|lata|lat) ich wiek w sumie wyniesie (\\d+) (?:rok|lata|lat)\\. .+'), ([, k, za, s]) => jedyna((x) => (x + Number(za)) + (k * x + Number(za)) === Number(s))],
+  [re('Mama jest teraz (\\d) razy starsza niż .+\\. (Za )?(\\d+) (?:rok|lata|lat)(?: temu)? ich wiek w sumie (?:wyniesie|wynosił) (\\d+) (?:rok|lata|lat)\\. .+'), ([, k, przyszlosc, za, s]) => {
+    const d = przyszlosc ? Number(za) : -Number(za);
+    return jedyna((x) => (x + d) + (k * x + d) === Number(s));
+  }],
   [re('Po (podwyżce|obniżce) o (\\d+)% cena .+ wynosi (\\d+) zł\\. .+'), ([, k, p, po]) => jedyna((x) => x * (100 + (k === 'podwyżce' ? 1 : -1) * p) === po * 100)],
   [re('Piłka i plecak kosztują razem ([\\d ]+) zł\\. Plecak jest o (\\d+)% droższy od piłki\\. .+'), ([, s, p]) => jedyna((x) => x * (200 + Number(p)) === D(s) * 100)],
   [re('.+ ma (\\d+) zł i co tydzień odkłada (\\d+) zł, a .+ ma (\\d+) zł i co tydzień odkłada (\\d+) zł\\. .+'), ([, a, b, c, d]) => jedyna((x) => Number(a) + b * x === Number(c) + d * x)],
@@ -290,7 +294,7 @@ const REGULY = [
   [re(`Drut o długości ${L} m waży ${L} dag\\. Ile dekagramów waży ${L} m takiego drutu\\?`), ([, x, y, n]) => liczbaT(div(mul(N(y), N(n)), N(x)))],
   [re(`Maszyna w ciągu ${L} godzin wytwarza ${L} części\\. .+ w ciągu ${L} godzin .+`), ([, x, y, n]) => liczbaT(div(mul(N(y), N(n)), N(x)))],
   [re(`Sprężyna pod ciężarem ${L} kg wydłuża się o ${L} mm, .+ pod ciężarem ${L} kg\\?`), ([, x, y, n]) => liczbaT(div(mul(N(y), N(n)), N(x)))],
-  [re(`W pewnej zależności wprost proporcjonalnej wartości ${L} odpowiada wartość ${L}\\. Jaka wartość odpowiada wartości ${L}\\?`), ([, x, y, w]) => liczbaT(div(mul(N(w), N(x)), N(y)))],
+  [re(`Wielkości x i y są wprost proporcjonalne\\. Dla x = ${L} jest y = ${L}\\. Dla jakiego x jest y = ${L}\\?`), ([, x, y, w]) => liczbaT(div(mul(N(w), N(x)), N(y)))],
   [re('.+ ([\\d ]+) (?:cm|zł|dag) podzielono na dwie części proporcjonalnie do liczb (\\d) i (\\d)\\. Ile wynosi (większa|mniejsza) część\\?'), ([, s, a, b, k]) => liczbaT(
     div(mul(N(s), q(Math[k === 'większa' ? 'max' : 'min'](a, b))), q(Number(a) + Number(b))),
   )],

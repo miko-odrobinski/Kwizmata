@@ -11,6 +11,8 @@ const modul = (q) => (q.licznik < 0n ? q.przeciwny() : q);
 // Duże liczby całkowite z odstępami co trzy cyfry.
 export const zw = (q) => `${q.porownaj(0) < 0 ? '−' : ''}${q.mianownik === 1n ? lb(modul(q).licznik) : mieszana(modul(q))}`;
 export const dzs = (q) => dz(q);
+// Kwota z groszami zawsze z dwoma miejscami po przecinku: 3370,80.
+export const kwota = (x) => dz(x).replace(/,(\d)$/, ',$10');
 // Liczba ujemna w działaniu stoi w nawiasie.
 export const naw = (napis) => (napis.startsWith('−') ? `(${napis})` : napis);
 // Podstawa potęgi: nawias dla liczb ujemnych i ułamków.

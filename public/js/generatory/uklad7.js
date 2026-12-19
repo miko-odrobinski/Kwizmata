@@ -186,7 +186,7 @@ const odcinki = g('odcinki', 'kl7.uklad-odcinki', [
     const B = [A[0] + m * p[0] * los.wybierz([1, -1]), A[1] + m * p[1] * los.wybierz([1, -1])];
     return liczba(los, id(...A, ...B), `Ile punktów o obu współrzędnych całkowitych leży na odcinku o końcach ${punkt(A)} i ${punkt(B)}, licząc oba końce?`, m + 1, '',
       [m - 1, m, m * p[0] + 1, m * p[1] + 1],
-      `Współrzędne różnią się o ${m * p[0]} i ${m * p[1]}; największy wspólny dzielnik to ${m}. Odcinek dzieli się na ${m} równych kroków, więc punktów kratowych jest ${m} + 1 = ${m + 1}.`);
+      `Współrzędne różnią się o ${m * p[0]} i ${m * p[1]}; największy wspólny dzielnik to ${m}. Odcinek dzieli się na ${m} ${formy(m, 'równy krok', 'równe kroki', 'równych kroków')}, więc punktów kratowych jest ${m} + 1 = ${m + 1}.`);
   }
   const [a, b, c] = los.wybierz(TROJKI);
   const [sx, sy] = [los.wybierz([1, -1]), los.wybierz([1, -1])];
@@ -208,35 +208,35 @@ const pola = g('pola', 'kl7.uklad-odcinki', [
   const [x, y] = losowy(los, [5, 8, 10][poziom - 1]);
   const a = los.calkowita(2, [7, 10, 12][poziom - 1]);
   const h = los.calkowita(2, [7, 9, 12][poziom - 1]);
-  const pole = (w, wynik, bledy, opis, figura) => liczba(los, id(...w.flat()), `Ile jednostek kwadratowych wynosi pole figury (${figura}) o kolejnych wierzchołkach ${lista(w)}?`, wynik, '', bledy, opis);
+  const pole = (w, wynik, bledy, opis, figura) => liczba(los, id(...w.flat()), `Ile jednostek kwadratowych wynosi pole ${figura} o kolejnych wierzchołkach ${lista(w)}?`, wynik, '', bledy, opis);
   if (typ === 'prostokat') {
     return pole([[x, y], [x + a, y], [x + a, y + h], [x, y + h]], a * h, [2 * (a + h), (a + 1) * (h + 1), a + h, u(a * h, 2)],
-      `Boki równoległe do osi mają ${a} i ${h}: ${a} · ${h} = ${a * h}.`, 'prostokąt');
+      `Boki równoległe do osi mają ${a} i ${h}: ${a} · ${h} = ${a * h}.`, 'prostokąta');
   }
   if (typ === 'prostokatny') {
     return pole([[x, y], [x + a, y], [x, y + h]], u(a * h, 2), [a * h, a + h, u((a + 1) * (h + 1), 2)],
-      `Przyprostokątne są równoległe do osi i mają ${a} oraz ${h}: ${a} · ${h} : 2 = ${dz(u(a * h, 2))}.`, 'trójkąt prostokątny');
+      `Przyprostokątne są równoległe do osi i mają ${a} oraz ${h}: ${a} · ${h} : 2 = ${dz(u(a * h, 2))}.`, 'trójkąta prostokątnego');
   }
   if (typ === 'kwadrat') {
     return pole([[x, y], [x + a, y], [x + a, y + a], [x, y + a]], a * a, [4 * a, 2 * a, (a + 1) * (a + 1)],
-      `Bok kwadratu to ${a}, więc pole: ${a} · ${a} = ${a * a}.`, 'kwadrat');
+      `Bok kwadratu to ${a}, więc pole: ${a} · ${a} = ${a * a}.`, 'kwadratu');
   }
   if (typ === 'trojkat') {
     let t = los.calkowita(-3, a + 3);
     if (t === 0) t = a + 1;
     return pole([[x, y], [x + a, y], [x + t, y + h]], u(a * h, 2), [a * h, u(a * (h + 1), 2), u(Math.abs(t) * h, 2), a + h],
-      `Podstawa leży równolegle do osi x i ma ${a}, a wysokość to różnica drugich współrzędnych: ${h}. Pole: ${a} · ${h} : 2 = ${dz(u(a * h, 2))}.`, 'trójkąt');
+      `Podstawa leży równolegle do osi x i ma ${a}, a wysokość to różnica drugich współrzędnych: ${h}. Pole: ${a} · ${h} : 2 = ${dz(u(a * h, 2))}.`, 'trójkąta');
   }
   if (typ === 'trapez') {
     const b = a + los.calkowita(2, 6);
     const t = los.calkowita(0, b - a);
     return pole([[x, y], [x + b, y], [x + t + a, y + h], [x + t, y + h]], u((a + b) * h, 2), [(a + b) * h, b * h, a * h, u(b * h, 2)],
-      `Podstawy są równoległe do osi x: ${b} i ${a}, a wysokość to ${h}. Pole: (${b} + ${a}) · ${h} : 2 = ${dz(u((a + b) * h, 2))}.`, 'trapez');
+      `Podstawy są równoległe do osi x: ${b} i ${a}, a wysokość to ${h}. Pole: (${b} + ${a}) · ${h} : 2 = ${dz(u((a + b) * h, 2))}.`, 'trapezu');
   }
   if (typ === 'rownoleglobok') {
     const t = los.calkowita(1, 5);
     return pole([[x, y], [x + a, y], [x + a + t, y + h], [x + t, y + h]], a * h, [u(a * h, 2), (a + t) * h, 2 * (a + h), a * (h + 1)],
-      `Podstawa ma ${a}, a wysokość opuszczona na nią to ${h} (różnica drugich współrzędnych): ${a} · ${h} = ${a * h}.`, 'równoległobok');
+      `Podstawa ma ${a}, a wysokość opuszczona na nią to ${h} (różnica drugich współrzędnych): ${a} · ${h} = ${a * h}.`, 'równoległoboku');
   }
   if (typ === 'wysokosc') {
     const b = 2 * a;
@@ -250,7 +250,7 @@ const pola = g('pola', 'kl7.uklad-odcinki', [
     const [l, p, d, g1] = [los.calkowita(1, 6), los.calkowita(1, 6), los.calkowita(1, 6), los.calkowita(1, 6)];
     const [e, f] = [l + p, d + g1];
     return pole([[x - l, y], [x, y - d], [x + p, y], [x, y + g1]], u(e * f, 2), [e * f, 2 * (e + f), u((e + 1) * f, 2)],
-      `Przekątne są równoległe do osi, prostopadłe i mają ${e} oraz ${f}. Pole takiego czworokąta: ${e} · ${f} : 2 = ${dz(u(e * f, 2))}.`, 'czworokąt');
+      `Przekątne są równoległe do osi, prostopadłe i mają ${e} oraz ${f}. Pole takiego czworokąta: ${e} · ${f} : 2 = ${dz(u(e * f, 2))}.`, 'czworokąta');
   }
   // Trójkąt bez boków równoległych do osi: prostokąt opisany minus trzy trójkąty.
   const s = los.calkowita(3, 8);
@@ -260,7 +260,7 @@ const pola = g('pola', 'kl7.uklad-odcinki', [
   const rogi = u(s * q + (s - p) * (v - q) + p * v, 2);
   const w = u(s * v).odejmij(rogi);
   return pole([[x, y], [x + s, y + q], [x + p, y + v]], w, [s * v, u(s * v, 2), rogi, w.pomnoz(2)],
-    `Opisujemy prostokąt ${s} × ${v} o bokach równoległych do osi i odejmujemy trzy trójkąty prostokątne o polach ${dz(u(s * q, 2))}, ${dz(u((s - p) * (v - q), 2))} i ${dz(u(p * v, 2))}: ${s * v} − ${dz(rogi)} = ${dz(w)}.`, 'trójkąt');
+    `Opisujemy prostokąt ${s} × ${v} o bokach równoległych do osi i odejmujemy trzy trójkąty prostokątne o polach ${dz(u(s * q, 2))}, ${dz(u((s - p) * (v - q), 2))} i ${dz(u(p * v, 2))}: ${s * v} − ${dz(rogi)} = ${dz(w)}.`, 'trójkąta');
 });
 
 export default [punkty, odcinki, pola];

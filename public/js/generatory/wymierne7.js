@@ -1,7 +1,7 @@
 // Klasa VII – liczby wymierne dowolnego znaku i zbiory liczb na osi.
 
 import { generator, u, rozne, trzyZPuli } from './pomoc.js';
-import { nieskracalny } from './ulamki.js';
+import { nieskracalny, nwd } from './ulamki.js';
 import { zTalii } from './talia5.js';
 import { zw, dzs, naw, odp, odpQ, trzyRozne, trzyLiczby } from './pomoc7.js';
 
@@ -159,25 +159,30 @@ const liczbyWymierne = g('liczby-wymierne', [
     const plus = los.liczba() < 0.5;
     const w = plus ? a.dodaj(b) : a.odejmij(b);
     if (w.rowny(0)) return null;
+    const M = (a.mianownik * b.mianownik) / BigInt(nwd(Number(a.mianownik), Number(b.mianownik)));
+    const naM = (x) => `${x.licznik < 0n ? '−' : ''}${(x.licznik < 0n ? -x.licznik : x.licznik) * (M / x.mianownik)}/${M}`;
     return {
       klucz: `kl7.liczby-wymierne:suma:${a}:${b}:${plus}`,
       tresc: `Oblicz: ${zw(a)} ${plus ? '+' : '−'} ${naw(zw(b))}.`,
       poprawna: odpQ(w),
       dystraktory: trzyLiczby(los, w, [plus ? a.odejmij(b) : a.dodaj(b), w.przeciwny(), modul(a).dodaj(modul(b))], u(1, Number(w.mianownik))),
-      omowienie: `${plus ? 'Dodajemy' : 'Odejmowanie zastępujemy dodawaniem liczby przeciwnej, a potem sprowadzamy ułamki do wspólnego mianownika'}${plus ? ' po sprowadzeniu do wspólnego mianownika' : ''}: ${zw(a)} ${plus ? '+' : '−'} ${naw(zw(b))} = ${zw(w)}.`,
+      omowienie: `Sprowadzamy ułamki do wspólnego mianownika ${M}: ${zw(a)} = ${naM(a)} oraz ${zw(b)} = ${naM(b)}. ${plus ? 'Dodajemy' : 'Odejmujemy'} liczniki: ${naM(a)} ${plus ? '+' : '−'} ${naw(naM(b))} = ${zw(w)}.`,
     };
   }
   if (typ === 'iloczyn') {
     const a = zeZnakiem(los, ulamek(los, 9));
     const b = zeZnakiem(los, u(los.calkowita(2, 25), 10));
     const dzielenie = los.liczba() < 0.5;
+    if (modul(b).rowny(1)) return null;
     const w = dzielenie ? a.podziel(b) : a.pomnoz(b);
+    const ulamkiem = (x) => `${x.porownaj(0) < 0 ? '−' : ''}${modul(x)}`;
+    const czynnik = dzielenie ? b.odwrotnosc() : b;
     return {
       klucz: `kl7.liczby-wymierne:iloczyn:${a}:${b}:${dzielenie}`,
       tresc: `Oblicz: ${naw(zw(a))} ${dzielenie ? ':' : '·'} ${naw(dzs(b))}.`,
       poprawna: odpQ(w),
       dystraktory: trzyLiczby(los, w, [w.przeciwny(), dzielenie ? a.pomnoz(b) : a.podziel(b), a.dodaj(b)], u(1, Number(w.mianownik))),
-      omowienie: `Zamieniamy ${dzs(b)} na ułamek ${zw(b)}${dzielenie ? ' i mnożymy przez jego odwrotność' : ''}. Znaki ${w.porownaj(0) < 0 ? 'są różne, więc wynik jest ujemny' : 'są takie same, więc wynik jest dodatni'}. Wynik: ${zw(w)}.`,
+      omowienie: `${b.mianownik === 1n ? '' : `Zapisujemy ${dzs(b)} jako ułamek ${ulamkiem(b)}. `}${dzielenie ? 'Dzielenie zastępujemy mnożeniem przez odwrotność' : 'Mnożymy'}: ${naw(zw(a))} · ${naw(ulamkiem(czynnik))} = ${zw(w)}. Znaki ${w.porownaj(0) < 0 ? 'są różne, więc wynik jest ujemny' : 'są takie same, więc wynik jest dodatni'}.`,
     };
   }
   // Wyrażenie wieloetapowe: (a + b) · c − d : e.

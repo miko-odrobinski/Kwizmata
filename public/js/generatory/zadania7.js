@@ -3,7 +3,7 @@
 
 import { generator, u, dz } from './pomoc.js';
 import { zTalii } from './talia5.js';
-import { odp, trzyRozne, pierw, rozloz } from './pomoc7.js';
+import { odp, trzyRozne, pierw, rozloz, kwota } from './pomoc7.js';
 import { Ulamek } from '../rdzen/ulamek.js';
 
 // "typy" to listy rodzajów rozumowania dla poziomów 1–3.
@@ -23,7 +23,7 @@ const skonczony = (q) => {
   for (const d of [2n, 5n]) while (m % d === 0n) m /= d;
   return m === 1n;
 };
-const zJednostka = (q, jedn) => (jedn === '°' || jedn === '%' ? `${dz(q)}${jedn}` : jedn ? `${dz(q)} ${jedn}` : dz(q));
+const zJednostka = (q, jedn) => (jedn === 'zł' ? `${kwota(q)} zł` : jedn === '°' || jedn === '%' ? `${dz(q)}${jedn}` : jedn ? `${dz(q)} ${jedn}` : dz(q));
 
 // Odpowiedź liczbowa. "bledy" to typowe pomyłki (pierwsza trafia zawsze, jeśli może).
 export function liczba(los, klucz, tresc, wynik, jedn, bledy, omowienie, { ujemne = false } = {}) {

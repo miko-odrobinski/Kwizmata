@@ -104,7 +104,7 @@ function doSprawdzenia(los, poziom) {
     return {
       r,
       inne: [],
-      napis: `x³ = ${zapis([[a, 'x'], [b]])}`,
+      napis: `x³ = ${zapis(b ? [[a, 'x'], [b]] : [[a, 'x']])}`,
       L: (v) => v.pomnoz(v).pomnoz(v),
       P: (v) => v.pomnoz(a).dodaj(b),
     };
@@ -189,8 +189,8 @@ function zadanie(los, klucz, tresc, w, jednostka, bledy, omowienie) {
 const tekstowe = g('rownania-tekstowe', 'kl6.rownania', [['liczba', 'obwod', 'kolejne'], ['obwod', 'kolejne', 'monety', 'wiek'], ['monety', 'wiek', 'rabat', 'drozszy', 'skarbonki']], (los, poziom, typ) => {
   const id = (...d) => `kl7.rownania-tekstowe:${typ}:${d.join(':')}`;
   const max = [12, 25, 45][poziom - 1];
-  // Wiek dziecka jest mały, żeby rodzic miał realną liczbę lat.
-  const x = typ === 'wiek' ? los.calkowita(4, 12) : los.calkowita(3, max);
+    // Zakres wieku dziecka jest dobrany tak, żeby rodzic miał realny wiek.
+  const x = typ === 'wiek' ? los.calkowita(8, 16) : los.calkowita(3, max);
   if (typ === 'liczba') {
     const [a, c] = rozne(2, () => los.calkowita(2, 9)).sort((p, q) => q - p);
     const b = (a - c) * x;
@@ -227,11 +227,17 @@ const tekstowe = g('rownania-tekstowe', 'kl6.rownania', [['liczba', 'obwod', 'ko
     const za = los.calkowita(2, 10);
     // Po "za" latach rodzic będzie m razy starszy od dziecka.
     const dziecko = x;
-    const suma = dziecko * (k + 1) + 2 * za;
+    if (k * dziecko < 28 || k * dziecko > 52) return null;
+    // Na poziomie 3 suma dotyczy przeszłości.
+    const dawniej = poziom === 3;
+    if (dawniej && za >= dziecko) return null;
+    const suma = dziecko * (k + 1) + (dawniej ? -2 : 2) * za;
     const [a] = los.wybierz(IMIONA);
-    return zadanie(los, id(a, k, za, suma), `Mama jest teraz ${k} razy starsza niż ${a}. Za ${za} ${formy(za, 'rok', 'lata', 'lat')} ich wiek w sumie wyniesie ${suma} ${formy(suma, 'rok', 'lata', 'lat')}. Ile lat ma teraz ${a}?`, dziecko, '',
-      [Math.round(suma / (k + 1)), Math.round((suma - za) / (k + 1)), dziecko + za, k * dziecko],
-      `Teraz ${a} ma x lat, a mama ${k}x. Za ${za} ${formy(za, 'rok', 'lata', 'lat')}: x + ${za} + ${k}x + ${za} = ${suma}, czyli ${k + 1}x = ${suma - 2 * za}, więc x = ${dziecko}.`);
+    const znak = dawniej ? '−' : '+';
+    const kiedy = dawniej ? `${za} ${formy(za, 'rok', 'lata', 'lat')} temu` : `Za ${za} ${formy(za, 'rok', 'lata', 'lat')}`;
+    return zadanie(los, id(a, k, za, suma), `Mama jest teraz ${k} razy starsza niż ${a}. ${kiedy} ich wiek w sumie ${dawniej ? 'wynosił' : 'wyniesie'} ${suma} ${formy(suma, 'rok', 'lata', 'lat')}. Ile lat ma teraz ${a}?`, dziecko, '',
+      [Math.round(suma / (k + 1)), Math.round((suma + (dawniej ? za : -za)) / (k + 1)), dawniej ? dziecko - za : dziecko + za, k * dziecko],
+      `Teraz ${a} ma x lat, a mama ${k}x. ${kiedy}: x ${znak} ${za} + ${k}x ${znak} ${za} = ${suma}, czyli ${k + 1}x = ${(k + 1) * dziecko}, więc x = ${dziecko}.`);
   }
   if (typ === 'rabat') {
     const p = los.wybierz([10, 20, 30, 40, 60]);
@@ -245,7 +251,7 @@ const tekstowe = g('rownania-tekstowe', 'kl6.rownania', [['liczba', 'obwod', 'ko
   }
   if (typ === 'drozszy') {
     const p = los.wybierz([10, 20, 25, 30, 40, 50, 60]);
-    const tanszy = 20 * los.calkowita(2, 40);
+    const tanszy = 20 * los.calkowita(2, 8);
     const drozszy = (tanszy * (100 + p)) / 100;
     const razem = tanszy + drozszy;
     return zadanie(los, id(p, razem), `Piłka i plecak kosztują razem ${lb(razem)} zł. Plecak jest o ${p}% droższy od piłki. Ile kosztuje piłka?`, tanszy, 'zł',
@@ -293,6 +299,12 @@ const WZORY = [
   ],
 ];
 const NAZWY = { 'F = 9C/5 + 32': 'F = 9C/5 + 32 (skale temperatury)' };
+
+// Wstawienie danych do przekształconego wzoru: "2P/a" → "2 · 24 : 4".
+const podstaw = (wyrazenie, dane) => wyrazenie
+  .replace(/(\d|[a-zA-Z]|\))(?=[a-zA-Z(])/g, '$1 · ')
+  .replace(/[a-zA-Z]/g, (z) => dane[z])
+  .replace(/\//g, ' : ');
 
 // Wartości liczbowe dobrane tak, by wynik był liczbą naturalną.
 function przyklad(los, [wzor, co, , , , lewa, dane]) {
@@ -347,7 +359,7 @@ const wzory = g('przeksztalcanie-wzorow', 'kl7.przeksztalcanie-wzorow', [['wyzna
     tresc: `Dany jest wzór ${wzor}. Oblicz ${co}, gdy ${napisDanych.join(', ')}.`,
     poprawna: odpQ(x),
     dystraktory: trzyLiczby(los, x, [u(p.x + 2), u(p.x * 2), u(p.x - 1), u(Object.values(p.dane)[0])], u(1)),
-    omowienie: `${sposob}, więc ${co} = ${dobra}. Po wstawieniu danych otrzymujemy ${co} = ${p.x}. Odpowiedź: ${p.x}.`,
+    omowienie: `${sposob}, więc ${co} = ${dobra}. Wstawiamy dane: ${co} = ${podstaw(dobra, p.dane)} = ${p.x}. Odpowiedź: ${p.x}.`,
   };
 });
 

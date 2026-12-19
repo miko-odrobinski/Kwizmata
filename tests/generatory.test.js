@@ -386,7 +386,7 @@ function daneTabeli(t) {
 }
 
 // Pozycje wymienione w pytaniu (dni albo klasy), jako indeksy w kolejności z treści.
-const wskazane = (s) => [...s.matchAll(/poniedziałek|wtorek|środ[ęa]|czwartek|piątek|4[a-e]/g)]
+const wskazane = (s) => [...s.matchAll(/poniedziałek|wtorek|środ[ęa]|czwartek|piątek|[47][a-e]/g)]
   .map((m) => DZIEN[m[0]] ?? m[0].charCodeAt(1) - 97);
 
 function tabelaDanych(t) {
@@ -395,7 +395,7 @@ function tabelaDanych(t) {
   const wszystkie = [...v.keys()];
   const max = Math.max(...v);
   const min = Math.min(...v);
-  const n = liczby(p.replace(/4[a-e]/g, ''));
+  const n = liczby(p.replace(/[47][a-e]/g, ''));
   const ids = wskazane(p);
   const gdzie = (x) => napis(nazwy[v.indexOf(x)]);
   let m;
@@ -942,7 +942,7 @@ test('Dane: ten sam seed daje ten sam quiz', () => {
 
 test('Dane: klucz nie zależy od kolejności danych ani nazw', () => {
   // Niezależny podpis pytania wybierającego pozycję: liczby bez względu na kolejność i nazwy.
-  const posortowane = (s) => liczby(s.replace(/4[a-e]/g, '')).sort((a, b) => a - b).join();
+  const posortowane = (s) => liczby(s.replace(/[47][a-e]/g, '')).sort((a, b) => a - b).join();
   const przypadki = [
     ['cennik', 1, (p) => typ(p) === 'skrajny' && `${posortowane(p.tresc)}|${p.tresc.includes('najdroższy')}`],
     ['tabela', 1, (p) => typ(p) === 'ekstremum' && `${posortowane(p.tresc)}|${p.tresc.includes('najwięcej')}`],

@@ -13,7 +13,16 @@ const dz = (x) => dziesietnie(x).replace(/\d{5,}(?=,)/, (c) => lb(c));
 const q = (x) => Ulamek.z(x);
 // Procent z liczby: p% z n.
 const zProc = (p, n) => q(p).pomnoz(n).podziel(100);
-const jaka = (jedn) => (x) => (jedn === '%' ? `${dz(x)}%` : jedn ? `${dz(x)} ${jedn}` : dz(x));
+// Kwoty z dwoma miejscami po przecinku.
+const zl = (x) => dz(x).replace(/,(\d)$/, ',$10');
+// Liczebnik z odmienionym rzeczownikiem: 1104 osoby, 552 sztuki, 500 osób.
+const ODMIANY = { osób: ['osoba', 'osoby', 'osób'], sztuk: ['sztuka', 'sztuki', 'sztuk'] };
+const miano = (x, jedn) => {
+  if (jedn === 'zł') return `${zl(x)} zł`;
+  const w = q(x);
+  return `${dz(w)} ${ODMIANY[jedn] && w.mianownik === 1n ? formy(Number(w.licznik), ...ODMIANY[jedn]) : jedn}`;
+};
+const jaka = (jedn) => (x) => (jedn === '%' ? `${dz(x)}%` : jedn ? miano(x, jedn) : dz(x));
 
 // Trzy dodatnie dystraktory; zapas co dziesiątą część wyniku.
 function dodatnie(los, w, kandydaci, jedn = '') {
@@ -133,10 +142,10 @@ const jakiProcent = g('jaki-procent', 'kl6.procent-jako-czesc', [['liczby', 'gru
     const k = zProc(udzial, n);
     const reszta = typ === 'reszta';
     const w = reszta ? q(100).odejmij(udzial) : udzial;
-    const [miejsce, co, cecha] = los.wybierz([['W szkole', 'uczniów', 'to członkowie klubu sportowego'], ['W sadzie', 'drzew', 'to śliwy'], ['W bibliotece', 'książek', 'to słowniki'], ['Na parkingu', 'aut', 'to auta elektryczne']]);
+    const [miejsce, co, cecha] = los.wybierz([['W szkole', 'uczniów', 'liczba członków klubu sportowego'], ['W sadzie', 'drzew', 'liczba śliw'], ['W bibliotece', 'książek', 'liczba słowników'], ['Na parkingu', 'aut', 'liczba aut elektrycznych']]);
     return {
       klucz: id(co, k, n),
-      tresc: `${miejsce} liczba wszystkich ${co} to ${n}, z czego ${dz(k)} ${cecha}. Jaki procent ${co} ${reszta ? 'nie należy do tej grupy' : 'należy do tej grupy'}?`,
+      tresc: `${miejsce} liczba wszystkich ${co} to ${n}, a ${cecha} to ${dz(k)}. Jaki procent ${co} ${reszta ? 'nie należy do tej grupy' : 'należy do tej grupy'}?`,
       ...dodatnie(los, w, [reszta ? udzial : q(100).odejmij(udzial), k, q(n).odejmij(k), w.dodaj(5), w.odejmij(5)], '%'),
       omowienie: `Grupa stanowi ${iloraz(k, n)} procent całości. ${reszta ? `Reszta to 100 − ${dz(udzial)} = ${dz(w)} procent. ` : ''}Odpowiedź: ${dz(w)}%.`,
     };
@@ -188,7 +197,7 @@ const jakiProcent = g('jaki-procent', 'kl6.procent-jako-czesc', [['liczby', 'gru
   const odNowej = zProc(zmiana, stara).podziel(nowa).pomnoz(100);
   return {
     klucz: id(co, stara, nowa),
-    tresc: `${co} zmieniła się z ${stara} na ${dz(nowa)} ${jedn}. O ile procent ${wzrost ? 'wzrosła' : 'zmalała'}?`,
+    tresc: `${co} zmieniła się z ${stara} na ${dz(nowa)} ${formy(Number(nowa.licznik), ...(jedn === 'osób' ? ['osobę', 'osoby', 'osób'] : ['sztukę', 'sztuki', 'sztuk']))}. O ile procent ${wzrost ? 'wzrosła' : 'zmalała'}?`,
     ...dodatnie(los, zmiana, [skonczony(odNowej) && odNowej, zProc(zmiana, stara), nowa.podziel(stara).pomnoz(100), zmiana.dodaj(5), q(100).odejmij(zmiana)], '%'),
     omowienie: `Zmiana to ${wzrost ? `${dz(nowa)} − ${stara}` : `${stara} − ${dz(nowa)}`} = ${dz(zProc(zmiana, stara))}. Porównujemy ją z wartością początkową: ${iloraz(zProc(zmiana, stara), stara)}. Odpowiedź: ${dz(zmiana)}%.`,
   };
@@ -196,23 +205,25 @@ const jakiProcent = g('jaki-procent', 'kl6.procent-jako-czesc', [['liczby', 'gru
 
 // --- Kolejne i wieloetapowe zmiany ---
 
+// "od" to setki dodawane do wylosowanej liczby, żeby wartości były realne.
 const WIELKOSCI = [
-  { co: 'Liczba mieszkańców miasteczka', jedn: 'osób' },
-  { co: 'Liczba członków klubu', jedn: 'osób' },
-  { co: 'Ilość wody w zbiorniku', jedn: 'l' },
-  { co: 'Miesięczna pensja pana Nowaka', jedn: 'zł' },
-  { co: 'Cena komputera', jedn: 'zł' },
+  { co: 'Liczba mieszkańców miasteczka', jedn: 'osób', od: 40 },
+  { co: 'Liczba członków klubu', jedn: 'osób', od: 0 },
+  { co: 'Ilość wody w zbiorniku', jedn: 'l', od: 0 },
+  { co: 'Miesięczna pensja pana Nowaka', jedn: 'zł', od: 35 },
+  { co: 'Cena komputera', jedn: 'zł', od: 10 },
 ];
 const zmien = (x, p) => q(x).dodaj(zProc(p, x));
 const opisZmiany = (p) => `${p > 0 ? 'wzrosła' : 'zmalała'} o ${Math.abs(p)}%`;
-const krokZmiany = (x, p) => `${dz(x)} ${p > 0 ? '+' : '−'} ${dz(x)} · ${Math.abs(p)} : 100 = ${dz(zmien(x, p))}`;
+const krokZmiany = (x, p, f = dz) => `${f(x)} ${p > 0 ? '+' : '−'} ${f(x)} · ${Math.abs(p)} : 100 = ${f(zmien(x, p))}`;
 
 const zmianyProcentowe = g('zmiany-procentowe', 'kl6.inne-procenty', [['jedna', 'przyrost', 'przed'], ['dwie', 'lacznie', 'przed', 'lokata'], ['dwie', 'lacznie', 'wstecz', 'zakupy', 'lokata']], (los, poziom, typ) => {
   const id = (...d) => `kl7.zmiany-procentowe:${typ}:${d.join(':')}`;
   const losujZmiane = () => los.wybierz([10, 20, 30, 40, 50]) * (los.liczba() < 0.5 ? -1 : 1);
   const wielkosc = los.wybierz(WIELKOSCI);
-  const n = 100 * los.calkowita(...[[2, 20], [5, 60], [10, 90]][poziom - 1]);
-  const { co, jedn } = wielkosc;
+  const { co, jedn, od } = wielkosc;
+  const n = 100 * (od + los.calkowita(...[[2, 20], [5, 60], [10, 90]][poziom - 1]));
+  const f = jedn === 'zł' ? zl : dz;
   const p = losujZmiane();
   if (typ === 'jedna' || typ === 'przyrost') {
     const po = zmien(n, p);
@@ -223,17 +234,17 @@ const zmianyProcentowe = g('zmiany-procentowe', 'kl6.inne-procenty', [['jedna', 
       tresc: `${co} (początkowo ${n} ${jedn}) ${opisZmiany(p)}. ${typ === 'jedna' ? 'Ile wynosi po tej zmianie?' : 'Jak duża była ta zmiana?'}`,
       ...dodatnie(los, w, [typ === 'jedna' ? zmien(n, -p) : po, typ === 'jedna' ? d : Math.abs(p), q(n).dodaj(p), q(n).odejmij(p), w.pomnoz(2)], jedn),
       omowienie: typ === 'jedna'
-        ? `Zmianę liczymy od wartości początkowej: ${krokZmiany(n, p)} ${jedn}. Odpowiedź: ${dz(w)} ${jedn}.`
-        : `Zmiana to ${Math.abs(p)}% z ${n}, czyli ${n} · ${Math.abs(p)} : 100 = ${dz(d)} ${jedn}. Odpowiedź: ${dz(d)} ${jedn}.`,
+        ? `Zmianę liczymy od wartości początkowej: ${krokZmiany(n, p, f)}. Odpowiedź: ${miano(w, jedn)}.`
+        : `Zmiana to ${Math.abs(p)}% z ${n}, czyli ${n} · ${Math.abs(p)} : 100 = ${f(d)}. Odpowiedź: ${miano(d, jedn)}.`,
     };
   }
   if (typ === 'przed') {
     const po = zmien(n, p);
     return {
       klucz: id(co, po, p),
-      tresc: `${co} ${opisZmiany(p)} i teraz wynosi ${dz(po)} ${jedn}. Ile wynosiła przed zmianą?`,
+      tresc: `${co} ${opisZmiany(p)} i teraz wynosi ${miano(po, jedn)}. Ile wynosiła przed zmianą?`,
       ...dodatnie(los, n, [zmien(po, -p), po.dodaj(p), po.odejmij(p), q(n).dodaj(100), po], jedn),
-      omowienie: `Obecna wartość to 100 ${p > 0 ? '+' : '−'} ${Math.abs(p)} = ${100 + p} procent dawnej. 1% dawnej to ${dz(po)} : ${100 + p} = ${dz(u(n, 100))}, więc 100% to ${n} ${jedn}. Odpowiedź: ${n} ${jedn}.`,
+      omowienie: `Obecna wartość to 100 ${p > 0 ? '+' : '−'} ${Math.abs(p)} = ${100 + p} procent dawnej. 1% dawnej to ${f(po)} : ${100 + p} = ${f(u(n, 100))}, więc 100% to ${miano(n, jedn)}. Odpowiedź: ${miano(n, jedn)}.`,
     };
   }
   const r = losujZmiane();
@@ -245,7 +256,7 @@ const zmianyProcentowe = g('zmiany-procentowe', 'kl6.inne-procenty', [['jedna', 
       tresc: `${co} (początkowo ${n} ${jedn}) najpierw ${opisZmiany(p)}, a potem ${opisZmiany(r)}. Ile wynosi po obu zmianach?`,
       // Błąd: obie zmiany liczone od wartości początkowej.
       ...dodatnie(los, druga, [zmien(n, p + r), pierwsza, zmien(n, r), zmien(zmien(n, -p), r), druga.dodaj(n / 10)], jedn),
-      omowienie: `Pierwsza zmiana: ${krokZmiany(n, p)}. Drugą liczymy od nowej wartości: ${krokZmiany(pierwsza, r)}. Odpowiedź: ${dz(druga)} ${jedn}.`,
+      omowienie: `Pierwsza zmiana: ${krokZmiany(n, p, f)}. Drugą liczymy od nowej wartości: ${krokZmiany(pierwsza, r, f)}. Odpowiedź: ${miano(druga, jedn)}.`,
     };
   }
   if (typ === 'lacznie') {
@@ -268,9 +279,9 @@ const zmianyProcentowe = g('zmiany-procentowe', 'kl6.inne-procenty', [['jedna', 
   if (typ === 'wstecz') {
     return {
       klucz: id(co, druga, p, r),
-      tresc: `${co} najpierw ${opisZmiany(p)}, potem ${opisZmiany(r)} i teraz wynosi ${dz(druga)} ${jedn}. Ile wynosiła na początku?`,
+      tresc: `${co} najpierw ${opisZmiany(p)}, potem ${opisZmiany(r)} i teraz wynosi ${miano(druga, jedn)}. Ile wynosiła na początku?`,
       ...dodatnie(los, n, [zmien(zmien(druga, -r), -p), pierwsza, druga, n + 100, n * 2], jedn),
-      omowienie: `Cofamy zmiany w odwrotnej kolejności. Przed drugą zmianą było ${dz(druga)} : ${100 + r} · 100 = ${dz(pierwsza)}. Przed pierwszą: ${dz(pierwsza)} : ${100 + p} · 100 = ${n}. Odpowiedź: ${n} ${jedn}.`,
+      omowienie: `Cofamy zmiany w odwrotnej kolejności. Przed drugą zmianą było ${f(druga)} : ${100 + r} · 100 = ${f(pierwsza)}. Przed pierwszą: ${f(pierwsza)} : ${100 + p} · 100 = ${n}. Odpowiedź: ${miano(n, jedn)}.`,
     };
   }
   if (typ === 'lokata') {
@@ -282,7 +293,7 @@ const zmianyProcentowe = g('zmiany-procentowe', 'kl6.inne-procenty', [['jedna', 
       klucz: id(kapital, s),
       tresc: `Do banku wpłacono ${lb(kapital)} zł na lokatę z oprocentowaniem ${s}% w skali roku. Odsetki po każdym roku dopisuje się do kapitału (bez podatku). Ile pieniędzy będzie po 2 latach?`,
       ...dodatnie(los, rok2, [zmien(kapital, 2 * s), rok1, rok2.odejmij(kapital), q(kapital).dodaj(2 * s)], 'zł'),
-      omowienie: `Po pierwszym roku: ${krokZmiany(kapital, s)} zł. Po drugim odsetki liczymy od nowej kwoty: ${krokZmiany(rok1, s)} zł. Odpowiedź: ${dz(rok2)} zł.`,
+      omowienie: `Po pierwszym roku: ${krokZmiany(kapital, s, zl)} zł. Po drugim odsetki liczymy od nowej kwoty: ${krokZmiany(rok1, s, zl)} zł. Odpowiedź: ${zl(rok2)} zł.`,
     };
   }
   // Zakupy wieloetapowe: kilka sztuk, rabat i reszta.
@@ -297,7 +308,7 @@ const zmianyProcentowe = g('zmiany-procentowe', 'kl6.inne-procenty', [['jedna', 
     klucz: id(sztuk, cena, rabat),
     tresc: `Kupiono ${sztuk} ${formy(sztuk, 'taki sam bilet', 'takie same bilety', 'takich samych biletów')} po ${cena} zł. Od całej kwoty udzielono ${rabat}% rabatu. Zapłacono, dając ${banknoty} zł. Ile wyniosła reszta?`,
     ...dodatnie(los, reszta, [doZaplaty, banknoty - razem, q(banknoty - razem).dodaj(rabat), q(banknoty).odejmij(zmien(cena, -rabat)), reszta.dodaj(10)], 'zł'),
-    omowienie: `Bez rabatu: ${sztuk} · ${cena} = ${razem} zł. Po rabacie: ${krokZmiany(razem, -rabat)} zł. Reszta: ${banknoty} − ${dz(doZaplaty)} = ${dz(reszta)} zł. Odpowiedź: ${dz(reszta)} zł.`,
+    omowienie: `Bez rabatu: ${sztuk} · ${cena} = ${razem} zł. Po rabacie: ${krokZmiany(razem, -rabat, zl)} zł. Reszta: ${banknoty} − ${zl(doZaplaty)} = ${zl(reszta)} zł. Odpowiedź: ${zl(reszta)} zł.`,
   };
 });
 

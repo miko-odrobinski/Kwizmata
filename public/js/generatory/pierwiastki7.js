@@ -103,9 +103,9 @@ const obliczanie = g('pierwiastki-obliczanie', [
     };
   }
   // Bok kwadratu z pola; na poziomie 3 także obwód.
-  const a = los.calkowita(4, 25);
   const obwod = poziom === 3;
-  const [miejsce, zaimek] = los.wybierz([['Kwadratowa płytka', 'jej'], ['Kwadratowy dywan', 'jego'], ['Kwadratowy plakat', 'jego'], ['Kwadratowa serweta', 'jej']]);
+  const [miejsce, zaimek, od, doo] = los.wybierz([['Kwadratowa płytka', 'jej', 4, 6], ['Kwadratowy dywan', 'jego', 15, 25], ['Kwadratowy plakat', 'jego', 4, 10], ['Kwadratowa serweta', 'jej', 6, 15]]);
+  const a = los.calkowita(od, doo);
   const w = obwod ? 4 * a : a;
   const j = (v) => zJednostka(v, 'dm');
   return {
@@ -276,9 +276,8 @@ const dzialaniaPierwiastkow = g('pierwiastki-dzialania', [
   const z = ZNAK[stopien];
   if (typ === 'iloczyn') {
     // Iloczyn pod pierwiastkiem jest potęgą: ᵏ√(d) · ᵏ√(d^(k−1)·c^k).
-    const d = los.wybierz(stopien === 2 ? [2, 3, 5, 6, 7] : [2, 3, 4]);
+    const a = los.wybierz(stopien === 2 ? [2, 3, 5, 6, 7] : [2, 3, 4]);
     const c = los.calkowita(2, stopien === 2 ? 5 : 3);
-    const a = stopien === 2 ? d : los.wybierz([d, d * d]);
     const w = c * calkowity(a * a ** (stopien - 1), stopien);
     const b = w ** stopien / a;
     return {
@@ -286,7 +285,7 @@ const dzialaniaPierwiastkow = g('pierwiastki-dzialania', [
       tresc: `Oblicz: ${z}${a} · ${z}${b}.`,
       poprawna: odpQ(u(w)),
       dystraktory: trzyLiczby(los, u(w), [u(a * b), u(a + b), u(Math.round((a * b) / stopien)), u(w * w)]),
-      omowienie: `Pierwiastki tego samego stopnia mnożymy pod jednym znakiem: ${z}${a} · ${z}${b} = ${z}${a * b} = ${w}.`,
+      omowienie: `Pierwiastki tego samego stopnia mnożymy pod jednym znakiem: ${z}${a} · ${z}${b} = ${z}${a * b} = ${w}, bo ${w}${WYKL[stopien]} = ${a * b}.`,
     };
   }
   if (typ === 'iloraz') {
@@ -368,6 +367,8 @@ const dzialaniaPierwiastkow = g('pierwiastki-dzialania', [
   if (typ === 'iloraz-wspolczynniki') {
     const r = los.wybierz(POD[stopien]);
     const s = los.wybierz(stopien === 2 ? [2, 3, 5, 7] : [2, 3]);
+    // r = s dawałoby kwadrat lub sześcian pod pierwiastkiem, np. √25.
+    if (r === s) return null;
     const licz = c * d;
     return {
       klucz: `kl7.pierwiastki-dzialania:iloraz-wspolczynniki:${stopien}:${licz}:${r * s}:${d}:${s}`,

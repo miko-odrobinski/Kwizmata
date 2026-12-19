@@ -1,6 +1,6 @@
 # Quizwanie
 
-Quiz matematyczny dla uczniów klas IV, V i VI szkoły podstawowej, do ćwiczeń na telefonie i komputerze. Strona statyczna: bez serwera aplikacji, kont i zbierania danych.
+Quiz matematyczny dla uczniów klas IV, V, VI i VII szkoły podstawowej, do ćwiczeń na telefonie i komputerze. Strona statyczna: bez serwera aplikacji, kont i zbierania danych.
 
 ## Funkcjonalności
 
@@ -8,6 +8,7 @@ Quiz matematyczny dla uczniów klas IV, V i VI szkoły podstawowej, do ćwiczeń
 - Wybór klasy. IV (podstawa 2026): liczby naturalne, ułamki zwykłe i dziesiętne, miary, figury i bryły, dane.
 - V (podstawa 2017): liczby naturalne, podzielność, ułamki zwykłe, ułamki dziesiętne, figury płaskie, pola figur, liczby całkowite, bryły i objętość, dane i zadania praktyczne.
 - VI (podstawa 2017): liczby naturalne i całkowite, ułamki, procenty, wyrażenia algebraiczne i równania, proporcjonalność, geometria, dane i zadania praktyczne.
+- VII (podstawa 2017): liczby wymierne, potęgi, pierwiastki, procenty, algebra, równania, proporcjonalność, geometria płaska, pola figur i układ współrzędnych, statystyka i dane, zadania praktyczne.
 - 20, 25 lub 30 pytań na trzech poziomach trudności.
 - Limit czasu: 2 minuty na pytanie; po jego upływie quiz kończy się sam.
 - Wynik w punktach i procentach oraz ocena: 100% – 6, od 95% – 5, od 85% – 4, od 70% – 3, od 50% – 2, poniżej – 1.
@@ -38,7 +39,7 @@ Plik `index.html` w katalogu głównym przekierowuje do `public/`.
 
 ## Ograniczenia obecnej wersji
 
-- Quiz obejmuje klasy IV–VI; klasy VII–VIII są niedostępne. W klasie V nie ma jeszcze siatek brył, a w klasie VI siatek brył oraz cięciw i promieni na rysunku.
+- Quiz obejmuje klasy IV–VII; klasa VIII jest niedostępna. W klasie V nie ma jeszcze siatek brył, a w klasie VI siatek brył oraz cięciw i promieni na rysunku. W klasie VII dwa wymagania podstawy (X.3 i VIII.2) nie mają jeszcze pytań.
 - Dostępność zagadnień zależy od poziomu: cztery (zapis dziesiętny, porównywanie ułamków dziesiętnych, wyrażenia dwumianowane, prostopadłościan) w klasie IV nie występują na poziomie trudnym, a w klasie V występują tylko na nim.
 - Encyklopedia wykracza poza materiał klasy IV.
 - Wyniki nie są zapisywane i znikają po zamknięciu lub odświeżeniu strony.

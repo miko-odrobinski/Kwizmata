@@ -3,6 +3,7 @@
 
 import { u, dz, rozne, formy } from './pomoc.js';
 import { rodzina, liczba } from './zadania7.js';
+import { kwota as zl } from './pomoc7.js';
 
 const g = rodzina('kl7.praktyczne', 'praktyczne');
 const wGore = (a, b) => Math.ceil(a / b);
@@ -18,7 +19,7 @@ const zadania = g('zadania-praktyczne', 'kl6.zadania-wieloetapowe', [
     const p = los.wybierz([10, 20, 30, 50]);
     const koszt = n * cena * (100 - p) / 100;
     const banknot = koszt < 100 ? 100 : koszt < 200 ? 200 : 500;
-    return liczba(los, id(n, cena, p), `Kupiono ${n} jednakowych zeszytów w twardej oprawie po ${cena} zł i otrzymano rabat ${p}% od całego rachunku. Zapłacono banknotem ${banknot} zł. Ile wyniosła reszta?`, banknot - koszt, 'zł',
+    return liczba(los, id(n, cena, p), `Kupiono ${n} ${formy(n, 'jednakowy zeszyt', 'jednakowe zeszyty', 'jednakowych zeszytów')} w twardej oprawie po ${cena} zł i otrzymano rabat ${p}% od całego rachunku. Zapłacono banknotem ${banknot} zł. Ile wyniosła reszta?`, banknot - koszt, 'zł',
       [koszt, banknot - n * cena, banknot - (n * cena - p), banknot - n * cena * p / 100],
       `Przed rabatem: ${n} · ${cena} = ${n * cena} zł. Po rabacie płacimy ${100 - p}%: ${n * cena} · ${100 - p} : 100 = ${koszt} zł. Reszta: ${banknot} − ${koszt} = ${banknot - koszt} zł.`);
   }
@@ -39,7 +40,7 @@ const zadania = g('zadania-praktyczne', 'kl6.zadania-wieloetapowe', [
     const cena = los.calkowita(2, 9);
     return liczba(los, id(...t, cena), `Dzienne zużycie wody w litrach na podlewanie przez cztery dni: ${t.join(', ')}. Przyjmij, że przez 30 dni średnie zużycie będzie takie samo, a 10 litrów kosztuje ${cena} gr. Ile groszy będzie kosztować woda przez 30 dni?`, s * 3 * cena, 'gr',
       [s * 30 * cena, s * cena, t.reduce((x, y) => x + y) * 3 * cena, s * 3],
-      `Średnio dziennie: ${t.join(' + ')} = ${4 * s}, ${4 * s} : 4 = ${s} l. Przez 30 dni: ${30 * s} l, czyli ${3 * s} porcji po 10 l. Koszt: ${3 * s} · ${cena} = ${3 * s * cena} gr.`);
+      `Średnio dziennie: ${t.join(' + ')} = ${4 * s}, ${4 * s} : 4 = ${s} l. Przez 30 dni: ${30 * s} l, czyli ${3 * s} ${formy(3 * s, 'porcja', 'porcje', 'porcji')} po 10 l. Koszt: ${3 * s} · ${cena} = ${3 * s * cena} gr.`);
   }
   if (typ === 'malowanie') {
     const dl = los.calkowita(4, 12);
@@ -61,7 +62,7 @@ const zadania = g('zadania-praktyczne', 'kl6.zadania-wieloetapowe', [
     const ile = los.calkowita(2, 5);
     return liczba(los, id(cena, p, q, ile), `Rower kosztował ${cena} zł. Cenę podniesiono o ${p}%, a potem nową cenę obniżono o ${q}%. Ile zapłaci wypożyczalnia za ${ile} ${formy(ile, 'taki rower', 'takie rowery', 'takich rowerów')} po obu zmianach?`, w.pomnoz(ile), 'zł',
       [u(ile * cena * (100 + p - q), 100), ile * cena, ile * po, w],
-      `Po podwyżce: ${cena} · ${100 + p} : 100 = ${po} zł. Po obniżce: ${po} · ${100 - q} : 100 = ${dz(w)} zł. Razem: ${ile} · ${dz(w)} = ${dz(w.pomnoz(ile))} zł.`);
+      `Po podwyżce: ${cena} · ${100 + p} : 100 = ${po} zł. Po obniżce: ${po} · ${100 - q} : 100 = ${zl(w)} zł. Razem: ${ile} · ${zl(w)} = ${zl(w.pomnoz(ile))} zł.`);
   }
   if (typ === 'trawnik') {
     const a = 10 * los.calkowita(1, 4);
@@ -78,9 +79,9 @@ const zadania = g('zadania-praktyczne', 'kl6.zadania-wieloetapowe', [
     const k = los.calkowita(1, 4);
     const listwy = los.calkowita(2, 4);
     const cena = los.calkowita(12, 60);
-    return liczba(los, id(a, b, k, listwy, cena), `Pochylnia wznosi się o ${a * k} dm na odcinku ${b * k} dm mierzonym poziomo. Wzdłuż pochyłej powierzchni zamontowano ${listwy} listwy. Decymetr listwy kosztuje ${cena} zł. Ile kosztują wszystkie listwy?`, listwy * c * k * cena, 'zł',
+    return liczba(los, id(a, b, k, listwy, cena), `Połać dachu wznosi się o ${a * k} dm na odcinku ${b * k} dm mierzonym poziomo. Wzdłuż jej skośnej krawędzi zamontowano ${listwy} listwy. Decymetr listwy kosztuje ${cena} zł. Ile kosztują wszystkie listwy?`, listwy * c * k * cena, 'zł',
       [listwy * (a + b) * k * cena, listwy * b * k * cena, c * k * cena, listwy * a * k * cena],
-      `Długość pochylni: √(${a * k}² + ${b * k}²) = ${c * k} dm. Koszt: ${listwy} · ${c * k} · ${cena} = ${listwy * c * k * cena} zł.`);
+      `Długość skośnej krawędzi: √(${a * k}² + ${b * k}²) = ${c * k} dm. Koszt: ${listwy} · ${c * k} · ${cena} = ${listwy * c * k * cena} zł.`);
   }
   if (typ === 'abonament') {
     const taniej = los.calkowita(1, 6);
@@ -103,7 +104,7 @@ const zadania = g('zadania-praktyczne', 'kl6.zadania-wieloetapowe', [
     const w = wGore(zZapasem, wPaczce);
     return liczba(los, id(a, b, bok, zapas, wPaczce), `Podłogę ${a} m × ${b} m trzeba wyłożyć kwadratowymi płytkami o boku ${bok} cm. Należy dokupić ${zapas}% płytek zapasu (liczbę płytek zaokrągl w górę). W paczce jest ${wPaczce} płytek. Ile paczek trzeba kupić?`, w, '',
       [wGore(plytek, wPaczce), w + 1, w - 1, wGore(a * b * (100 / bok), wPaczce)],
-      `Na 1 m² wchodzi ${(100 / bok) ** 2} płytek, więc potrzeba ${plytek}. Z zapasem: ${zZapasem}. Paczek: ${zZapasem} : ${wPaczce}, w górę do ${w}.`);
+      `Liczba płytek na 1 m² to ${(100 / bok) ** 2}, więc potrzeba ich ${plytek}. Z zapasem: ${zZapasem}. Paczek: ${zZapasem} : ${wPaczce}, w górę do ${w}.`);
   }
   if (typ === 'zagiel') {
     const [a, b, c] = los.wybierz([[3, 4, 5], [6, 8, 10], [5, 12, 13], [8, 15, 17]]);
@@ -115,7 +116,7 @@ const zadania = g('zadania-praktyczne', 'kl6.zadania-wieloetapowe', [
     const w = u((tkanina + obszycie) * (100 - p), 100);
     return liczba(los, id(a, b, cena, p, tasma), `Żagiel ma kształt trójkąta prostokątnego o przyprostokątnych ${a} m i ${b} m. Metr kwadratowy tkaniny kosztuje ${cena} zł, a metr taśmy obszywającej cały brzeg ${tasma} zł. Od sumy udzielono ${p}% rabatu. Ile trzeba zapłacić?`, w, 'zł',
       [tkanina + obszycie, u((a * b * cena + obszycie) * (100 - p), 100), u((tkanina + (a + b) * tasma) * (100 - p), 100)],
-      `Trzeci bok: √(${a}² + ${b}²) = ${c} m. Tkanina: ${a} · ${b} : 2 · ${cena} = ${tkanina} zł, taśma: (${a} + ${b} + ${c}) · ${tasma} = ${obszycie} zł. Po rabacie: (${tkanina} + ${obszycie}) · ${100 - p} : 100 = ${dz(w)} zł.`);
+      `Trzeci bok: √(${a}² + ${b}²) = ${c} m. Tkanina: ${a} · ${b} : 2 · ${cena} = ${tkanina} zł, taśma: (${a} + ${b} + ${c}) · ${tasma} = ${obszycie} zł. Po rabacie: (${tkanina} + ${obszycie}) · ${100 - p} : 100 = ${zl(w)} zł.`);
   }
   const s = 10 * los.calkowita(20, 90);
   const d = 10 * los.calkowita(1, 8);

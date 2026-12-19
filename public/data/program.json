@@ -2846,12 +2846,14 @@
             {
               "id": "kl4.proste",
               "nazwa": "Proste równoległe i prostopadłe",
-              "rodzaj": "obowiązkowe",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.figury.proste"
               ],
               "wymagania": [
-                "M.IV-VI.VII.2",
+                "M.IV-VI.VII.2"
+              ],
+              "wymaganiaPlanowane": [
                 "M.VII-VIII.VIII.2"
               ]
             },
@@ -3878,8 +3880,7 @@
         "M.VII-VIII.VIII.2": {
           "opis": "położenie prostych, równoległość i prostopadłość",
           "klasa": 7,
-          "pokrycie": "częściowe",
-          "pomija": "przedstawianie prostych na rysunku"
+          "pokrycie": "brak"
         },
         "M.VII-VIII.VIII.3": {
           "opis": "kąty odpowiadające i naprzemianległe",

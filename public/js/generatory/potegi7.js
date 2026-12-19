@@ -348,8 +348,9 @@ function rozwin(cyfry, k) {
 const zwykla = (cyfry, k) => odp(rozwin(cyfry, k), liczbaN(cyfry, k));
 const cyfryZnaczace = (los, poziom) => {
   const n = los.calkowita(...(poziom === 1 ? [2, 9] : [11, 99]));
-  if (poziom === 3 && los.liczba() < 0.5) return los.calkowita(101, 999);
-  return n % 10 === 0 ? n + 1 : n;
+  const c = poziom === 3 && los.liczba() < 0.5 ? los.calkowita(101, 999) : n;
+  // Zero na końcu dałoby zapisy typu "0,000530" i "25,0".
+  return c % 10 === 0 ? c + 1 : c;
 };
 const WIELKOSCI = [
   ['Odległość między dwiema planetoidami to', 'km', 6, 9],
@@ -412,6 +413,7 @@ const notacjaWykladnicza = g('notacja-wykladnicza', [
     const p = los.wybierz([1, 2, -1]);
     const zly = dz(u(c, 10 ** (String(c).length - 1)).pomnoz(dziesiatka(p)));
     const cel = k + p;
+    if (cel === 0) return null;
     const dobra = notacja(c, cel);
     return {
       klucz: `kl7.notacja-wykladnicza:popraw:${c}:${k}:${p}`,
@@ -421,20 +423,23 @@ const notacjaWykladnicza = g('notacja-wykladnicza', [
       omowienie: `W notacji wykładniczej mnożnik musi być co najmniej 1 i mniejszy od 10. ${zly} = ${mnoznik(c)} · 10${wykl(p)}, więc wykładnik zmienia się o ${zw(u(p))}: ${dobra.tekst}.`,
     };
   }
-  // Porównywanie: najpierw wykładniki, potem mnożniki.
+  // Porównywanie: dwie liczby mają ten sam skrajny wykładnik, więc trzeba też
+  // porównać mnożniki. Pozostałe mają "lepsze" mnożniki, ale gorszy wykładnik.
   const najwieksza = los.liczba() < 0.5;
   const e = los.liczba() < 0.5 ? los.calkowita(3, 8) : -los.calkowita(3, 8);
-  const d = cyfryZnaczace(los, 2);
-  const f = d > 50 ? d - 37 : d + 41;
-  const lista = [notacja(d, e), notacja(f, e), notacja(c, e + 1), notacja(d, e - 1)];
-  if (new Set(lista.map((o) => String(o.wartosc))).size < 4) return null;
+  const cztery = new Set();
+  while (cztery.size < 4) cztery.add(cyfryZnaczace(los, 2));
+  const m = [...cztery].sort((x, y) => x - y);
+  const skrajny = najwieksza ? e + 1 : e - 1;
+  const [przy, inne] = najwieksza ? [[m[0], m[1]], [m[2], m[3]]] : [[m[2], m[3]], [m[0], m[1]]];
+  const lista = [...przy.map((x) => notacja(x, skrajny)), ...inne.map((x) => notacja(x, e))];
   const w = lista.reduce((x, y) => ((najwieksza ? y.wartosc.porownaj(x.wartosc) > 0 : y.wartosc.porownaj(x.wartosc) < 0) ? y : x));
   return {
     klucz: `kl7.notacja-wykladnicza:porownaj:${najwieksza}:${lista.map((o) => String(o.wartosc)).sort()}`,
     tresc: `Która z liczb: ${los.tasuj(lista).map((o) => o.tekst).join('; ')} jest ${najwieksza ? 'największa' : 'najmniejsza'}?`,
     poprawna: w,
     dystraktory: lista.filter((o) => o !== w),
-    omowienie: `W notacji wykładniczej o wielkości decyduje najpierw wykładnik potęgi 10 (im większy, tym większa liczba), a przy równych wykładnikach – mnożnik. Odpowiedź: ${w.tekst}.`,
+    omowienie: `Najpierw porównujemy wykładniki potęg 10: ${najwieksza ? 'największy' : 'najmniejszy'} to ${zw(u(skrajny))} i mają go dwie liczby, ${lista[0].tekst} oraz ${lista[1].tekst}. Porównujemy więc ich mnożniki: ${mnoznik(przy[0])} < ${mnoznik(przy[1])}. Odpowiedź: ${w.tekst}.`,
   };
 });
 

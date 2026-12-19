@@ -56,7 +56,7 @@ const dane = (t) => [...t.slice(t.indexOf(': ') + 2, t.indexOf('. ')).matchAll(/
 
 // Przystawanie: cecha wynikająca z wypisanych równości.
 function cecha(t) {
-  const czesc = t.slice(t.indexOf('zachodzi: ') + 10, t.indexOf('. Z której'));
+  const czesc = t.slice(t.indexOf('zachodzi: ') + 10, t.indexOf('. Czy te dane'));
   const boki = [...czesc.matchAll(/([A-Z])([A-Z]) = [A-Z]{2} = (\d+) cm/g)];
   const katy = [...czesc.matchAll(/kąty przy ([A-Z]) i [A-Z] mają po (\d+)°/g)];
   if (boki.length === 3) return 'BBB';
@@ -92,12 +92,12 @@ const REGULY = [
   [/prostą DE równoległą/, (t) => { const [a, b] = liczby(t); return ile(180 - a - b); }],
   [/^W trapezie ABCD/, (t) => { const [a, c] = liczby(t); return ile(180 - a + (180 - c)); }],
   [/jednostronne wewnętrzne mają miary/, (t) => {
-    const m = /\(x \+ (\d+)\)° oraz \((\d+)x ([+−]) (\d+)\)°/.exec(t);
-    const [n, k, b] = [+m[1], +m[2], (m[3] === '+' ? 1 : -1) * +m[4]];
+    const m = /\(x \+ (\d+)\)° oraz \((\d+)x(?: ([+−]) (\d+))?\)°/.exec(t);
+    const [n, k, b] = [+m[1], +m[2], (m[3] === '−' ? -1 : 1) * +(m[4] ?? 0)];
     return ile(180 - ((180 - n - b) / (k + 1) + n));
   }],
   // Przystawanie.
-  [/Z której cechy/, (t) => { const c = cecha(t); return (o) => o.startsWith(c); }],
+  [/Czy te dane wystarczają/, (t) => { const c = cecha(t); return (o) => o.startsWith(c); }],
   [/Który odcinek jest równy/, (t) => {
     const [, x, y] = /wierzchołkom (.+) odpowiadają kolejno (.+)\. Który/.exec(t).map((s) => s.split(', '));
     const [, s] = [null, /odcinkowi (\w\w)\?/.exec(t)[1]];
@@ -209,7 +209,7 @@ const REGULY = [
   }],
   [/Jaki procent diagramu kołowego/, (t) => ile((100 * nazwaWycinka(t)) / suma(ankieta(t)))],
   [/Jaką miarę powinien mieć kąt wycinka/, (t) => ile((360 * nazwaWycinka(t)) / suma(ankieta(t)))],
-  [/należy zaznaczyć na wykresie/, (t) => { const y = liczby(/wypożyczono: (.+?) książek/.exec(t)[1].replace(/, /g, ' ; ')); return tekst(y.map((v, i) => `(${i + 1}; ${v})`).join(', ')); }],
+  [/należy zaznaczyć na wykresie/, (t) => { const y = liczby(/\(1–4\) to: (.+?)\. Które/.exec(t)[1].replace(/, /g, ' ; ')); return tekst(y.map((v, i) => `(${i + 1}; ${v})`).join(', ')); }],
   [/Który zestaw (kątów|procentów)/, (t) => {
     const d = ankieta(t);
     const [c, z] = /kątów wycinków/.test(t) ? [360, '°'] : [100, '%'];
@@ -219,13 +219,13 @@ const REGULY = [
   [/wycinek o kącie/, (t) => { const [k, n] = liczby(t.slice(t.indexOf('wycinek'))); return ile((n * 360) / k); }],
   [/gdy 1 cm będzie oznaczać/, (t) => { const [, a, h, , b] = liczby(t); return ile((h * a) / b); }],
   // Zadania praktyczne.
-  [/jednakowych zeszytów/, (t) => { const [n, c, p, b] = liczby(t); return ile(b - n * c * (1 - p / 100)); }],
+  [/jednakow(?:e|ych) zeszyt/, (t) => { const [n, c, p, b] = liczby(t); return ile(b - n * c * (1 - p / 100)); }],
   [/trzeba ogrodzić/, (t) => { const [a, b, br, c] = liczby(t); return ile((2 * a + 2 * b - br) * c); }],
   [/^Dzienne zużycie wody/, (t) => { const d = liczby(/cztery dni: (.+?)\. Przyjmij/.exec(t)[1].replace(/, /g, ' ; ')); const c = +/kosztuje (\d+) gr/.exec(t)[1]; return ile(((srednia(d) * 30) / 10) * c); }],
   [/pomalowane dwukrotnie/, (t) => { const [dlug, h, okna, w] = liczby(t); return ile(Math.ceil((2 * (2 * dlug * h - okna)) / w)); }],
   [/^Rower kosztował/, (t) => { const [c, p, q, n] = liczby(t); return ile(Math.round(n * c * (100 + p) * (100 - q)) / 10000); }],
   [/^Ogród ma kształt/, (t) => { const [a, b, p, w] = liczby(t); return ile(Math.ceil((a * b * (100 - p)) / 100 / w)); }],
-  [/^Pochylnia/, (t) => { const [a, b, n, c] = liczby(t); return ile(n * Math.hypot(a, b) * c); }],
+  [/^Połać dachu/, (t) => { const [a, b, n, c] = liczby(t); return ile(n * Math.hypot(a, b) * c); }],
   [/^Wypożyczalnia A/, (t) => { const [a, x, b, y] = liczby(t); return (o) => blisko(a + x * wartosc(o), b + y * wartosc(o)); }],
   [/^Podłogę/, (t) => {
     const [a, b, bok, p, w] = liczby(t);

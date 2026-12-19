@@ -1,4 +1,4 @@
-// Struktura programu klasy VII: mapowanie na rejestr, podstawa pp2017, niedostępność w UI.
+// Struktura programu klasy VII: mapowanie na rejestr, podstawa pp2017, dostępność w UI.
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -90,9 +90,9 @@ test('klasa VII: aktywna pula bez planowanych, deterministyczna na każdym pozio
   }
 });
 
-test('klasa VII: zablokowana w aplikacji i na stronie', () => {
-  assert.equal(PODSTAWY[7], undefined);
-  assert.throws(() => dzialyDoWyboru(program, 1, 7), RangeError);
+test('klasa VII: dostępna w aplikacji (pp2017) i na stronie', () => {
+  assert.equal(PODSTAWY[7], 'pp2017');
+  assert.deepEqual(dzialyDoWyboru(program, 1, 7).map((d) => d.id), VII.dzialy.map((d) => d.id));
   const html = readFileSync(new URL('../public/quiz.html', import.meta.url), 'utf8');
-  assert.match(html, /name="klasa" value="7"[^>]*disabled/);
+  assert.doesNotMatch(html, /name="klasa" value="7"[^>]*disabled/);
 });

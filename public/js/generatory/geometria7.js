@@ -47,7 +47,7 @@ const katy = g('katy-przy-prostych', 'kl7.katy-przy-prostych', [
     const w = jeden * (ktory === 'większy' ? Math.max(p, q) : Math.min(p, q));
     return liczba(los, id(p, q, ktory), `${PROSTE} Miary dwóch kątów jednostronnych wewnętrznych są w stosunku ${p} : ${q}. Jaką miarę ma ${ktory} z nich?`, w, '°',
       [180 - w, jeden, u(90 * Math.max(p, q), p + q), u(360 * Math.min(p, q), p + q)],
-      `Kąty jednostronne wewnętrzne dają razem 180°. Udziałów jest ${p} + ${q} = ${p + q}, jeden to 180 : ${p + q} = ${jeden} stopni, a ${ktory} kąt ma ${w / jeden} takich udziałów: ${w / jeden} · ${jeden} = ${w}.`);
+      `Kąty jednostronne wewnętrzne dają razem 180°. Udziałów jest ${p} + ${q} = ${p + q}, jeden to 180 : ${p + q} = ${jeden} stopni, a ${ktory} kąt ma ${w / jeden} ${formy(w / jeden, 'taki udział', 'takie udziały', 'takich udziałów')}: ${w / jeden} · ${jeden} = ${w}.`);
   }
   if (typ === 'roznica') {
     const d = 2 * los.calkowita(4, 55);
@@ -91,7 +91,7 @@ const katy = g('katy-przy-prostych', 'kl7.katy-przy-prostych', [
   const k = los.calkowita(2, 3);
   const n = los.calkowita(2, 20);
   const m = 180 - (x + n) - k * x;
-  const drugi = m < 0 ? `${k}x − ${-m}` : `${k}x + ${m}`;
+  const drugi = m < 0 ? `${k}x − ${-m}` : m > 0 ? `${k}x + ${m}` : `${k}x`;
   const w = 180 - x - n;
   return liczba(los, id(k, m, n), `${PROSTE} Kąty jednostronne wewnętrzne mają miary (x + ${n})° oraz (${drugi})°. Jaką miarę ma drugi z tych kątów?`, w, '°',
     [x + n, x, 180 - x, w + n],
@@ -134,7 +134,7 @@ function cecha(los, id, rodzaj, max) {
     SSK: [[bok(A, B, D, E, 2 * c), bok(B, C, E, F, c + 1 + (a % (c - 1))), kat(A, D, 30)], ZADNA, 'Kąt nie leży między danymi bokami i znajduje się naprzeciw krótszego z nich, więc z takich danych można zbudować dwa różne trójkąty.'],
     KKK: [[kat(A, D, x), kat(B, E, y), kat(C, F, 180 - x - y)], ZADNA, 'Równe kąty dają ten sam kształt, ale boki mogą mieć różne długości (np. jeden trójkąt może być powiększeniem drugiego).'],
   }[rodzaj];
-  return wybor(los, id(rodzaj, t, s, ...dane[0]), `W trójkątach ${t} i ${s} zachodzi: ${dane[0].join('; ')}. Z której cechy wynika, że te trójkąty są przystające?`, dane[1], CECHY, dane[2]);
+  return wybor(los, id(rodzaj, t, s, ...dane[0]), `W trójkątach ${t} i ${s} zachodzi: ${dane[0].join('; ')}. Czy te dane wystarczają, by stwierdzić przystawanie trójkątów? Wskaż odpowiednią cechę albo odpowiedź „żadna”.`, dane[1], CECHY, dane[2]);
 }
 
 const przystawanie = g('przystawanie', 'kl7.przystawanie', [
@@ -232,6 +232,8 @@ const przystawanie = g('przystawanie', 'kl7.przystawanie', [
 
 // --- Twierdzenie Pitagorasa ---
 
+// Maszt: [odległość od podstawy, wysokość złamania, złamana część] w metrach.
+const MASZTY = [[3, 4, 5], [4, 3, 5], [6, 8, 10], [8, 6, 10], [5, 12, 13], [9, 12, 15], [12, 9, 15], [12, 16, 20]];
 const TROJKI = [[3, 4, 5], [5, 12, 13], [8, 15, 17], [7, 24, 25], [20, 21, 29], [9, 40, 41]];
 function trojka(los, maxK, ile = TROJKI.length) {
   const [a, b, c] = TROJKI[los.calkowita(0, ile - 1)];
@@ -323,9 +325,10 @@ const pitagoras = g('pitagoras', 'kl7.pitagoras', [
       `Przekątna kwadratu o boku a ma długość a√2, więc a = ${k} cm, a pole to ${k} · ${k} = ${k * k} cm².`);
   }
   const d = los.calkowita(1, 9);
-  return liczba(los, id(a, b, d), `Pionowy maszt złamał się na wysokości ${b} m. Złamana część nie odpadła, a jej wierzchołek dotyka poziomej ziemi ${a} m od podstawy masztu. W jego miejsce postawiono nowy, o ${d} m wyższy od dawnego. Jaką wysokość ma nowy maszt?`, b + c + d, 'm',
-    [b + a + d, c + d, b + c, b + c - d],
-    `Złamana część to przeciwprostokątna: √(${a}² + ${b}²) = ${c} m. Dawna wysokość: ${b} + ${c} = ${b + c} m, nowa: ${b + c} + ${d} = ${b + c + d} m.`);
+  const [x, h, s] = los.wybierz(MASZTY);
+  return liczba(los, id(x, h, d), `Pionowy maszt złamał się na wysokości ${h} m. Złamana część nie odpadła, a jej wierzchołek dotyka poziomej ziemi ${x} m od podstawy masztu. W jego miejsce postawiono nowy, o ${d} m wyższy od dawnego. Jaką wysokość ma nowy maszt?`, h + s + d, 'm',
+    [h + x + d, s + d, h + s, h + s - d],
+    `Złamana część to przeciwprostokątna: √(${x}² + ${h}²) = ${s} m. Dawna wysokość: ${h} + ${s} = ${h + s} m, nowa: ${h + s} + ${d} = ${h + s + d} m.`);
 });
 
 // --- Wielokąty foremne ---
@@ -350,7 +353,7 @@ const foremne = g('wielokaty-foremne', 'kl7.wielokaty-foremne', [
   if (typ === 'bok') {
     return liczba(los, id(n, a), `Obwód figury (${NAZWA_N[n]}) wynosi ${n * a} cm. Jaką długość ma jeden bok?`, a, 'cm',
       [u(n * a, 4), n * a - n, a + n, u(n * a, 2)],
-      `Boków jest ${n} i są równe: ${n * a} : ${n} = ${a} cm.`);
+      `Figura ma ${n} ${formy(n, 'równy bok', 'równe boki', 'równych boków')}, więc jeden bok to ${n * a} : ${n} = ${a} cm.`);
   }
   if (typ === 'rozpoznanie') {
     const dobra = los.wybierz([`kwadrat o boku ${a} cm`, `trójkąt o bokach ${a} cm, ${a} cm, ${a} cm`, `sześciokąt o bokach po ${a} cm i kątach po 120°`, `czworokąt o bokach po ${a} cm i kątach prostych`]);
@@ -360,7 +363,7 @@ const foremne = g('wielokaty-foremne', 'kl7.wielokaty-foremne', [
   }
   if (typ === 'osie') {
     return liczba(los, id(n, a), `Ile osi symetrii ma figura: ${NAZWA_N[n]} o boku ${a} cm?`, n, '', [2 * n, n - 2, n + 1, 1],
-      `Wielokąt foremny o n bokach ma n osi symetrii, tutaj ${n}. Długość boku nie ma znaczenia.`);
+      `Wielokąt foremny o n bokach ma n osi symetrii, więc ta figura ma ${n} ${formy(n, 'oś', 'osie', 'osi')}. Długość boku nie ma znaczenia.`);
   }
   if (typ === 'szesciokat') {
     const co = los.wybierz(['przekatna', 'obwod']);
@@ -383,7 +386,7 @@ const foremne = g('wielokaty-foremne', 'kl7.wielokaty-foremne', [
     const m = los.calkowita(5, 30);
     return liczba(los, id(m), `Ile wynosi suma kątów wewnętrznych wielokąta foremnego o ${m} bokach?`, 180 * (m - 2), '°',
       [180 * m, 180 * (m - 1), 360, 180 * (m - 3)],
-      `Przekątne z jednego wierzchołka dzielą wielokąt na ${m} − 2 = ${m - 2} trójkątów: ${m - 2} · 180° = ${180 * (m - 2)}°.`);
+      `Przekątne z jednego wierzchołka dzielą wielokąt na ${m} − 2 = ${m - 2} ${formy(m - 2, 'trójkąt', 'trójkąty', 'trójkątów')}: ${m - 2} · 180° = ${180 * (m - 2)}°.`);
   }
   if (typ === 'przekatne') {
     const m = los.calkowita(5, 40);
@@ -402,7 +405,7 @@ const foremne = g('wielokaty-foremne', 'kl7.wielokaty-foremne', [
     const m = los.wybierz(KATOWE);
     const zadanie = los.wybierz(['bokow', 'obwod']);
     const wstep = `Kąt wewnętrzny wielokąta foremnego ma ${kat(m)}°`;
-    const metoda = `Kąt zewnętrzny to 180° − ${kat(m)}° = ${360 / m}°, a wszystkie kąty zewnętrzne dają 360°, więc boków jest 360 : ${360 / m} = ${m}.`;
+    const metoda = `Kąt zewnętrzny to 180° − ${kat(m)}° = ${360 / m}°, a wszystkie kąty zewnętrzne dają 360°, więc wielokąt ma 360 : ${360 / m} = ${m} ${formy(m, 'bok', 'boki', 'boków')}.`;
     if (zadanie === 'bokow') {
       return liczba(los, id(zadanie, m), `${wstep}. Ile boków ma ten wielokąt?`, m, '', [u(360, kat(m)), m + 2, m - 2, 2 * m], metoda);
     }
@@ -412,7 +415,7 @@ const foremne = g('wielokaty-foremne', 'kl7.wielokaty-foremne', [
     const m = los.wybierz(KATOWE);
     return liczba(los, id(m, a), `Odcinki łączące środek wielokąta foremnego o boku ${a} cm z dwoma sąsiednimi wierzchołkami tworzą kąt ${360 / m}°. Ile wynosi obwód wielokąta?`, m * a, 'cm',
       [(m - 1) * a, (360 / m) * a, u(m * a, 2), 6 * a],
-      `Takich kątów wokół środka jest 360 : ${360 / m} = ${m}, więc wielokąt ma ${m} boków. Obwód: ${m} · ${a} = ${m * a} cm.`);
+      `Kąty wokół środka dają razem 360°, a 360 : ${360 / m} = ${m}, więc wielokąt ma ${m} ${formy(m, 'bok', 'boki', 'boków')}. Obwód: ${m} · ${a} = ${m * a} cm.`);
   }
   if (typ === 'styk') {
     const [p, q] = los.tasuj([3, 4, 5, 6, 8, 9, 10, 12]);
@@ -424,6 +427,7 @@ const foremne = g('wielokaty-foremne', 'kl7.wielokaty-foremne', [
   const [p, q] = los.tasuj([3, 4, 5, 6, 8]);
   const [x, y] = rozne(2, () => los.calkowita(3, 30));
   const w = Math.abs(p * x - q * y);
+  if (w === 0) return null;
   return liczba(los, id(p, q, x, y), `Figura A to ${NAZWA_N[p]} o boku ${x} cm, a figura B to ${NAZWA_N[q]} o boku ${y} cm. O ile centymetrów różnią się ich obwody?`, w, 'cm',
     [p * x + q * y, Math.abs(x - y), Math.abs(p - q) * x, w + q],
     `Obwody: ${p} · ${x} = ${p * x} cm i ${q} · ${y} = ${q * y} cm. Różnica: ${Math.max(p * x, q * y)} − ${Math.min(p * x, q * y)} = ${w} cm.`);

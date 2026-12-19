@@ -6,7 +6,7 @@ import { GENERATORY, generatoryZProgramu } from '../generatory/rejestr.js';
 
 export const KLASA = 4; // domyślna
 // Klasy dostępne w quizie i podstawa programowa, z której pochodzą ich działy.
-export const PODSTAWY = Object.freeze({ 4: 'pp2026', 5: 'pp2017', 6: 'pp2017' });
+export const PODSTAWY = Object.freeze({ 4: 'pp2026', 5: 'pp2017', 6: 'pp2017', 7: 'pp2017' });
 export const LICZBY_PYTAN = Object.freeze([20, 25, 30]);
 export const CZAS_NA_PYTANIE_MS = 2 * 60 * 1000;
 
@@ -83,6 +83,9 @@ const PRZED_JEDNOSTKA = /(?:(?<![\d/,])\d{1,3}(?: \d{3})+(?:,\d+)?|\d) (?=(?:(?:
 const PRZED_AREM = /(\d) (?=a(?:$|[.,;:?!)]| [=:·+−]| to | \d+ m²))/g;
 // Odstępy między grupami tysięcy, np. "1 080 000".
 const TYSIACE = /(?<![\d,])\d{1,3}(?: \d{3})+(?!\d)/g;
+// Dłuższa liczba nie mieści się na ekranie 320 px, więc zostaje ze zwykłymi
+// odstępami i zawija się między grupami, a nie w środku grupy.
+const NAJDLUZSZA_LICZBA = 21;
 
 // Znaki działań i przypisań otoczone spacjami.
 const DZIALANIE = /^[=·:+−×→<>≤≥≈]$/;
@@ -122,7 +125,7 @@ function zlaczDzialania(tekst) {
 // Tylko do wyświetlania; dane pytań pozostają bez zmian.
 export function zlaczJednostki(tekst) {
   const sklej = (dopasowanie) => dopasowanie.replaceAll(' ', '\u00a0');
-  return zlaczDzialania(tekst.replace(PRZED_JEDNOSTKA, sklej).replace(PRZED_AREM, '$1\u00a0').replace(TYSIACE, sklej));
+  return zlaczDzialania(tekst.replace(PRZED_JEDNOSTKA, sklej).replace(PRZED_AREM, '$1\u00a0').replace(TYSIACE, (l) => (l.length > NAJDLUZSZA_LICZBA ? l : sklej(l))));
 }
 
 // Tekst po naTex dzielony na zwykłych spacjach: nieparzyste elementy to fragmenty

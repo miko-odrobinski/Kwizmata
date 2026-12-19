@@ -15,13 +15,13 @@ function zeSrednia(los, n, od, doo) {
   }
 }
 
-// [wstęp, jednostka]
+// [wstęp, jednostka, najmniejsza i największa realna wartość]
 const KONTEKSTY = [
-  ['Liczby przeczytanych stron w kolejnych dniach', ''],
-  ['Czasy dojazdu do szkoły w kolejnych dniach (w minutach)', 'min'],
-  ['Wyniki kolejnych rzutów piłką lekarską (w metrach)', 'm'],
-  ['Liczby sprzedanych soków w kolejnych dniach', ''],
-  ['Temperatury w kolejne południa (w °C)', '°C'],
+  ['Liczby przeczytanych stron w kolejnych dniach', '', 5, 40],
+  ['Czasy dojazdu do szkoły w kolejnych dniach (w minutach)', 'min', 10, 35],
+  ['Odległości rzutów piłką lekarską na treningach w kolejnych dniach (w metrach)', 'm', 5, 12],
+  ['Liczby sprzedanych soków w kolejnych dniach', '', 5, 40],
+  ['Temperatury w kolejne południa (w °C)', '°C', 12, 24],
 ];
 const DNI = ['poniedziałek', 'wtorek', 'środa', 'czwartek', 'piątek', 'sobota'];
 const tabelka = (t) => t.map((v, i) => `${DNI[i]} – ${v}`).join(', ');
@@ -32,9 +32,12 @@ const analiza = g('analiza-danych', 'kl6.wykresy', [
   ['brakujaca', 'porownanie', 'nowa', 'najwyzsza'],
   ['polaczone', 'usunieta', 'wymagana', 'rozstep'],
 ], (los, poziom, typ, id) => {
-  const [wstep, jedn] = los.wybierz(KONTEKSTY);
+  const [wstep, jedn, od, doo] = los.wybierz(KONTEKSTY);
   const n = [4, 5, 6][poziom - 1];
-  const t = zeSrednia(los, n, 2, [12, 25, 40][poziom - 1]);
+  // Pozostałe typy nie używają kontekstu, więc mają własny zakres.
+  const rozpietosc = [12, 25, 40][poziom - 1];
+  const zKontekstem = ['srednia', 'brakujaca', 'powyzej'].includes(typ);
+  const t = zKontekstem ? zeSrednia(los, n, od, Math.min(doo, od + rozpietosc)) : zeSrednia(los, n, 2, rozpietosc);
   const s = suma(t) / n;
   if (typ === 'srednia') {
     return liczba(los, id(wstep, ...t), `${wstep}: ${tabelka(t)}. Ile wynosi średnia arytmetyczna tych danych?`, s, jedn,
@@ -196,7 +199,7 @@ const diagramy = g('tworzenie-diagramow', 'kl7.tworzenie-diagramow', [
     const zapis = (xs, ys) => xs.map((x, j) => `(${x}; ${ys[j]})`).join(', ');
     const xs = [1, 2, 3, 4];
     const przes = [...y.slice(1), y[0]];
-    return wybor(los, id(...y), `W kolejnych tygodniach (1–4) wypożyczono: ${y.join(', ')} książek. Które punkty (tydzień; liczba książek) należy zaznaczyć na wykresie?`,
+    return wybor(los, id(...y), `Liczby książek wypożyczonych w kolejnych tygodniach (1–4) to: ${y.join(', ')}. Które punkty (tydzień; liczba książek) należy zaznaczyć na wykresie?`,
       zapis(xs, y), [zapis(y, xs), zapis(xs, przes), zapis(xs, [...y].reverse()), zapis(xs, y.map((v) => v + 1))],
       'Pierwsza współrzędna to numer tygodnia, a druga – liczba książek z tego tygodnia.');
   }
@@ -218,16 +221,16 @@ const diagramy = g('tworzenie-diagramow', 'kl7.tworzenie-diagramow', [
   }
   if (typ === 'liczba-z-kata') {
     const kat = czesci[i] * 18;
-    return liczba(los, id(temat, i, t[i], kat), `Na diagramie kołowym (temat: ${temat}) wycinek o kącie ${kat}° odpowiada ${t[i]} osobom. Ile osób wzięło udział w ankiecie?`, N, '',
+    return liczba(los, id(temat, i, t[i], kat), `Na diagramie kołowym (temat: ${temat}) wycinek o kącie ${kat}° odpowiada ${t[i]} ${t[i] === 1 ? 'osobie' : 'osobom'}. Ile osób wzięło udział w ankiecie?`, N, '',
       [t[i] * 100 / 5, 360 - kat, t[i] + kat, u(t[i] * 100, czesci[i] * 10)],
       `Koło to 360°, więc wszystkich osób jest ${t[i]} · 360 : ${kat} = ${N}.`);
   }
   const [a, b] = los.tasuj([2, 4, 5, 8, 10]);
   const h = los.calkowita(1, 6) * b;
   const w = u(h * a, b);
-  return liczba(los, id(a, b, h), `Na diagramie słupkowym, na którym 1 cm oznacza ${a} osób, słupek ma ${dz(h)} cm. Jaką wysokość będzie miał ten słupek, gdy 1 cm będzie oznaczać ${b} osób?`, w, 'cm',
+  return liczba(los, id(a, b, h), `Na diagramie słupkowym, na którym 1 cm oznacza ${a} ${formy(a, 'osobę', 'osoby', 'osób')}, słupek ma ${dz(h)} cm. Jaką wysokość będzie miał ten słupek, gdy 1 cm będzie oznaczać ${b} ${formy(b, 'osobę', 'osoby', 'osób')}?`, w, 'cm',
     [u(h * b, a), h, h * a, h + a - b],
-    `Słupek oznacza ${dz(h)} · ${a} = ${dz(h * a)} osób. W nowej skali: ${dz(h * a)} : ${b} = ${dz(w)} cm.`);
+    `Liczba osób na słupku to ${dz(h)} · ${a} = ${dz(h * a)}. W nowej skali: ${dz(h * a)} : ${b} = ${dz(w)} cm.`);
 });
 
 export default [analiza, diagramy];
