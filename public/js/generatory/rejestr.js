@@ -4,7 +4,7 @@ import liczby from './liczby.js';
 import ulamki from './ulamki.js';
 import miary from './miary.js';
 import figury from './figury.js';
-import dane from './dane.js';
+import dane, { SREDNIE_KLASY_VII } from './dane.js';
 import liczby5 from './liczby5.js';
 import ulamki5 from './ulamki5.js';
 import figury5 from './figury5.js';
@@ -20,12 +20,26 @@ import proporcje6 from './proporcje6.js';
 import geometria6 from './geometria6.js';
 import dane6 from './dane6.js';
 import praktyczne6 from './praktyczne6.js';
+import wymierne7 from './wymierne7.js';
+import potegi7 from './potegi7.js';
+import pierwiastki7 from './pierwiastki7.js';
+import procenty7 from './procenty7.js';
+import algebra7 from './algebra7.js';
+import rownania7 from './rownania7.js';
+import proporcje7 from './proporcje7.js';
+import geometria7 from './geometria7.js';
+import uklad7 from './uklad7.js';
+import statystyka7 from './statystyka7.js';
+import praktyczne7 from './praktyczne7.js';
 
 export const GENERATORY = Object.freeze([...liczby, ...ulamki, ...miary, ...figury, ...dane, ...liczby5, ...ulamki5,
   ...figury5, ...pola5, ...bryly5, ...calkowite5, ...dane5,
   ...liczby6, ...ulamki6, ...procenty6,
   ...algebra6, ...proporcje6, ...geometria6,
-  ...dane6, ...praktyczne6]);
+  ...dane6, ...praktyczne6, ...SREDNIE_KLASY_VII,
+  ...wymierne7, ...potegi7, ...pierwiastki7,
+  ...procenty7, ...algebra7, ...rownania7, ...proporcje7,
+  ...geometria7, ...uklad7, ...statystyka7, ...praktyczne7]);
 
 const WEDLUG_ID = new Map(GENERATORY.map((g) => [g.id, g]));
 

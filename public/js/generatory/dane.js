@@ -514,14 +514,14 @@ const cennik = g('cennik', budujCennik(taliaCennika));
 
 // --- Klasa V: średnia arytmetyczna ---
 
-// Generatory czekają na klasy VII–VIII: nie ma ich w rejestrze ani w program.json,
-// więc quiz ich nie losuje. Listy typów są dla poziomów 1–3.
+// Przygotowane w klasie V, używane w programie klasy VII. Listy typów są dla
+// poziomów 1–3.
 const srednie = (nazwa, buduj, typy) => Object.freeze({
-  ...generator(`kl5.dane.${nazwa}`, 'dane', 'kl5.srednia', buduj(talia(typy))),
+  ...generator(`kl7.statystyka.${nazwa}`, 'statystyka', `kl7.${nazwa}`, buduj(talia(typy))),
   poziomy: Object.freeze([1, 2, 3].filter((p) => typy[p - 1].length > 0)),
 });
 
-export const SREDNIE_KLASY_V = Object.freeze([
+export const SREDNIE_KLASY_VII = Object.freeze([
   srednie('srednia-tabela', budujTabele, [[], [], ['srednia']]),
   srednie('srednia-cennik', budujCennik, [[], ['srednia'], ['sredniaSztuk']]),
 ]);

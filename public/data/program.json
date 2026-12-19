@@ -2389,6 +2389,860 @@
           ]
         }
       ]
+    },
+    {
+      "klasa": 7,
+      "wersjaPodstawy": "pp2017",
+      "podzial": "dydaktyczny",
+      "uwaga": "Podstawa programowa podaje wymagania łącznie dla klas VII i VIII; przypisanie do klasy VII jest wyborem dydaktycznym. Pole \"rodzaj\": \"obowiązkowe\" – zagadnienie odnosi się do wymagania VII–VIII; \"utrwalające\" – powtórka wymagań klas IV–VI; \"rozszerzenie\" – treść spoza wymagań. Materiał klasy VIII jest oznaczony w \"wymaganiaVII_VIII\" i nie ma tu zagadnień.",
+      "dzialy": [
+        {
+          "id": "wymierne",
+          "nazwa": "Liczby wymierne",
+          "zagadnienia": [
+            {
+              "id": "kl5.os-calkowite",
+              "nazwa": "Oś liczbowa i porównywanie liczb całkowitych",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl5.calkowite.os-calkowite"
+              ],
+              "wymagania": [
+                "M.IV-VI.III.2",
+                "M.IV-VI.III.4"
+              ]
+            },
+            {
+              "id": "kl5.wartosc-bezwzgledna",
+              "nazwa": "Wartość bezwzględna",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl5.calkowite.wartosc-bezwzgledna"
+              ],
+              "wymagania": [
+                "M.IV-VI.III.3"
+              ]
+            },
+            {
+              "id": "kl5.dzialania-calkowite",
+              "nazwa": "Działania na liczbach całkowitych",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl5.calkowite.dzialania-calkowite"
+              ],
+              "wymagania": [
+                "M.IV-VI.III.5"
+              ]
+            },
+            {
+              "id": "kl5.rozne-mianowniki",
+              "nazwa": "Dodawanie i odejmowanie ułamków o różnych mianownikach",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl5.ulamki-zwykle.rozne-mianowniki"
+              ],
+              "wymagania": [
+                "M.IV-VI.V.1"
+              ]
+            },
+            {
+              "id": "kl5.mnozenie-ulamkow",
+              "nazwa": "Mnożenie i dzielenie ułamków zwykłych",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl5.ulamki-zwykle.mnozenie-ulamkow"
+              ],
+              "wymagania": [
+                "M.IV-VI.V.1"
+              ]
+            },
+            {
+              "id": "kl5.mnozenie-dziesietnych",
+              "nazwa": "Mnożenie i dzielenie ułamków dziesiętnych",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl5.ulamki-dziesietne.mnozenie-dziesietnych"
+              ],
+              "wymagania": [
+                "M.IV-VI.V.2"
+              ]
+            },
+            {
+              "id": "kl6.rozwiniecia",
+              "nazwa": "Rozwinięcia dziesiętne nieskończone",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl6.ulamki.rozwiniecia"
+              ],
+              "wymagania": [
+                "M.IV-VI.IV.9",
+                "M.IV-VI.IV.10"
+              ]
+            },
+            {
+              "id": "kl6.wyrazenia-arytmetyczne",
+              "nazwa": "Wyrażenia arytmetyczne z liczbami wymiernymi",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl6.ulamki.wyrazenia-arytmetyczne"
+              ],
+              "wymagania": [
+                "M.IV-VI.V.6",
+                "M.IV-VI.V.7"
+              ]
+            },
+            {
+              "id": "kl7.liczby-wymierne",
+              "nazwa": "Liczby wymierne dodatnie i ujemne",
+              "rodzaj": "rozszerzenie",
+              "generatory": [
+                "kl7.wymierne.liczby-wymierne"
+              ],
+              "wymagania": []
+            },
+            {
+              "id": "kl7.zbiory-na-osi",
+              "nazwa": "Zbiory liczb na osi liczbowej",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.wymierne.zbiory-na-osi"
+              ],
+              "wymagania": [
+                "M.VII-VIII.X.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "potegi",
+          "nazwa": "Potęgi",
+          "zagadnienia": [
+            {
+              "id": "kl4.potegi",
+              "nazwa": "Kwadraty i sześciany",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl4.liczby.potegi"
+              ],
+              "wymagania": [
+                "M.IV-VI.II.8"
+              ]
+            },
+            {
+              "id": "kl6.potegi-ulamkow",
+              "nazwa": "Kwadraty i sześciany ułamków",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl6.ulamki.potegi-ulamkow"
+              ],
+              "wymagania": [
+                "M.IV-VI.V.5"
+              ]
+            },
+            {
+              "id": "kl7.potega-zapis",
+              "nazwa": "Zapis iloczynu w postaci potęgi",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.potegi.potega-zapis"
+              ],
+              "wymagania": [
+                "M.VII-VIII.I.1"
+              ]
+            },
+            {
+              "id": "kl7.potegi-dzialania",
+              "nazwa": "Mnożenie i dzielenie potęg",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.potegi.potegi-dzialania"
+              ],
+              "wymagania": [
+                "M.VII-VIII.I.2",
+                "M.VII-VIII.I.3"
+              ]
+            },
+            {
+              "id": "kl7.potega-potegi",
+              "nazwa": "Potęgowanie potęgi",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.potegi.potega-potegi"
+              ],
+              "wymagania": [
+                "M.VII-VIII.I.4"
+              ]
+            },
+            {
+              "id": "kl7.notacja-wykladnicza",
+              "nazwa": "Notacja wykładnicza",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.potegi.notacja-wykladnicza"
+              ],
+              "wymagania": [
+                "M.VII-VIII.I.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pierwiastki",
+          "nazwa": "Pierwiastki",
+          "zagadnienia": [
+            {
+              "id": "kl7.pierwiastki-obliczanie",
+              "nazwa": "Obliczanie pierwiastków",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.pierwiastki.pierwiastki-obliczanie"
+              ],
+              "wymagania": [
+                "M.VII-VIII.II.1"
+              ]
+            },
+            {
+              "id": "kl7.pierwiastki-szacowanie",
+              "nazwa": "Szacowanie i porównywanie pierwiastków",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.pierwiastki.pierwiastki-szacowanie"
+              ],
+              "wymagania": [
+                "M.VII-VIII.II.2",
+                "M.VII-VIII.II.3"
+              ]
+            },
+            {
+              "id": "kl7.pierwiastki-dzialania",
+              "nazwa": "Działania na pierwiastkach",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.pierwiastki.pierwiastki-dzialania"
+              ],
+              "wymagania": [
+                "M.VII-VIII.II.4",
+                "M.VII-VIII.II.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "procenty",
+          "nazwa": "Procenty",
+          "zagadnienia": [
+            {
+              "id": "kl6.procent-jako-czesc",
+              "nazwa": "Procent jako część całości",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl6.procenty.procent-jako-czesc",
+                "kl7.procenty.jaki-procent"
+              ],
+              "wymagania": [
+                "M.IV-VI.XII.1",
+                "M.VII-VIII.V.1",
+                "M.VII-VIII.V.3"
+              ]
+            },
+            {
+              "id": "kl6.procent-wielkosci",
+              "nazwa": "Obliczanie 50%, 20% i 10% wielkości",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl6.procenty.procent-wielkosci"
+              ],
+              "wymagania": [
+                "M.IV-VI.XII.2",
+                "M.VII-VIII.V.2"
+              ]
+            },
+            {
+              "id": "kl6.inne-procenty",
+              "nazwa": "Inne procenty, obniżki i podwyżki",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl6.procenty.inne-procenty",
+                "kl7.procenty.procent-i-liczba",
+                "kl7.procenty.zmiany-procentowe"
+              ],
+              "wymagania": [
+                "M.VII-VIII.V.2",
+                "M.VII-VIII.V.3",
+                "M.VII-VIII.V.4",
+                "M.VII-VIII.V.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "algebra",
+          "nazwa": "Algebra",
+          "zagadnienia": [
+            {
+              "id": "kl6.wzory",
+              "nazwa": "Wzory z oznaczeniami literowymi",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl6.algebra.wzory",
+                "kl7.algebra.wartosci-wyrazen"
+              ],
+              "wymagania": [
+                "M.IV-VI.VI.1",
+                "M.VII-VIII.III.2"
+              ]
+            },
+            {
+              "id": "kl6.wyrazenia-algebraiczne",
+              "nazwa": "Zapisywanie wyrażeń algebraicznych",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl6.algebra.wyrazenia-algebraiczne",
+                "kl7.algebra.jednomiany",
+                "kl7.algebra.sumy-algebraiczne"
+              ],
+              "wymagania": [
+                "M.IV-VI.VI.2",
+                "M.VII-VIII.III.1",
+                "M.VII-VIII.III.3",
+                "M.VII-VIII.IV.1",
+                "M.VII-VIII.IV.2",
+                "M.VII-VIII.IV.3"
+              ]
+            },
+            {
+              "id": "kl7.rozwiazanie-wyrazeniami",
+              "nazwa": "Rozwiązania zadań zapisane wyrażeniami",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.algebra.rozwiazanie-wyrazeniami"
+              ],
+              "wymagania": [
+                "M.VII-VIII.III.4"
+              ]
+            },
+            {
+              "id": "kl7.mnozenie-dwumianow",
+              "nazwa": "Mnożenie dwumianów",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.algebra.mnozenie-dwumianow"
+              ],
+              "wymagania": [
+                "M.VII-VIII.IV.4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rownania",
+          "nazwa": "Równania",
+          "zagadnienia": [
+            {
+              "id": "kl6.rownania",
+              "nazwa": "Proste równania",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl6.algebra.rownania",
+                "kl7.rownania.rownania-liniowe",
+                "kl7.rownania.rownania-tekstowe"
+              ],
+              "wymagania": [
+                "M.IV-VI.VI.3",
+                "M.VII-VIII.VI.1",
+                "M.VII-VIII.VI.2",
+                "M.VII-VIII.VI.3",
+                "M.VII-VIII.VI.4"
+              ]
+            },
+            {
+              "id": "kl7.przeksztalcanie-wzorow",
+              "nazwa": "Przekształcanie wzorów",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.rownania.przeksztalcanie-wzorow"
+              ],
+              "wymagania": [
+                "M.VII-VIII.VI.5"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "proporcje",
+          "nazwa": "Proporcjonalność",
+          "zagadnienia": [
+            {
+              "id": "kl6.proporcjonalnosc",
+              "nazwa": "Proporcjonalność i podział w danym stosunku",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl6.proporcje.proporcjonalnosc",
+                "kl7.proporcje.zaleznosci-i-podzial"
+              ],
+              "wymagania": [
+                "M.VII-VIII.VII.2",
+                "M.VII-VIII.VII.3"
+              ],
+              "typyRozszerzajace": {
+                "opis": "proporcjonalność odwrotna (rozszerzenie dydaktyczne, poza podstawą klas VII–VIII)",
+                "typy": [
+                  "odwrotnie"
+                ]
+              }
+            },
+            {
+              "id": "kl4.skala",
+              "nazwa": "Skala",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl4.miary.skala"
+              ],
+              "wymagania": [
+                "M.IV-VI.XII.8"
+              ]
+            },
+            {
+              "id": "kl6.droga-predkosc-czas",
+              "nazwa": "Droga, prędkość i czas",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl6.proporcje.droga-predkosc-czas"
+              ],
+              "wymagania": [
+                "M.IV-VI.XII.9"
+              ]
+            },
+            {
+              "id": "kl7.wielkosci-proporcjonalne",
+              "nazwa": "Wielkości wprost proporcjonalne",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.proporcje.wielkosci-proporcjonalne"
+              ],
+              "wymagania": [
+                "M.VII-VIII.VII.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "figury",
+          "nazwa": "Geometria płaska",
+          "zagadnienia": [
+            {
+              "id": "kl5.katy-przylegle",
+              "nazwa": "Kąty wierzchołkowe i przyległe",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl5.figury.katy-przylegle"
+              ],
+              "wymagania": [
+                "M.IV-VI.VIII.6",
+                "M.IV-VI.XI.1",
+                "M.VII-VIII.VIII.1"
+              ]
+            },
+            {
+              "id": "kl4.proste",
+              "nazwa": "Proste równoległe i prostopadłe",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl4.figury.proste"
+              ],
+              "wymagania": [
+                "M.IV-VI.VII.2",
+                "M.VII-VIII.VIII.2"
+              ]
+            },
+            {
+              "id": "kl5.trojkaty",
+              "nazwa": "Rodzaje i budowa trójkątów",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl5.figury.trojkaty"
+              ],
+              "wymagania": [
+                "M.IV-VI.IX.1",
+                "M.IV-VI.IX.2",
+                "M.VII-VIII.VIII.5"
+              ]
+            },
+            {
+              "id": "kl5.katy-trojkata",
+              "nazwa": "Suma kątów trójkąta",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl5.figury.katy-trojkata"
+              ],
+              "wymagania": [
+                "M.IV-VI.IX.3",
+                "M.IV-VI.IX.8",
+                "M.IV-VI.XI.1",
+                "M.VII-VIII.VIII.6"
+              ]
+            },
+            {
+              "id": "kl5.czworokaty",
+              "nazwa": "Czworokąty i ich własności",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl5.figury.czworokaty"
+              ],
+              "wymagania": [
+                "M.IV-VI.IX.4",
+                "M.IV-VI.IX.5"
+              ]
+            },
+            {
+              "id": "kl7.katy-przy-prostych",
+              "nazwa": "Kąty przy prostych równoległych",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.figury.katy-przy-prostych"
+              ],
+              "wymagania": [
+                "M.VII-VIII.VIII.3"
+              ]
+            },
+            {
+              "id": "kl7.przystawanie",
+              "nazwa": "Cechy przystawania trójkątów",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.figury.przystawanie"
+              ],
+              "wymagania": [
+                "M.VII-VIII.VIII.4"
+              ]
+            },
+            {
+              "id": "kl7.pitagoras",
+              "nazwa": "Twierdzenie Pitagorasa",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.figury.pitagoras"
+              ],
+              "wymagania": [
+                "M.VII-VIII.VIII.7"
+              ]
+            },
+            {
+              "id": "kl7.wielokaty-foremne",
+              "nazwa": "Wielokąty foremne",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.figury.wielokaty-foremne"
+              ],
+              "wymagania": [
+                "M.VII-VIII.IX.1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pola-uklad",
+          "nazwa": "Pola figur i układ współrzędnych",
+          "zagadnienia": [
+            {
+              "id": "kl4.pole-prostokata",
+              "nazwa": "Pole prostokąta",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl4.figury.pole-prostokata"
+              ],
+              "wymagania": [
+                "M.IV-VI.XI.3",
+                "M.VII-VIII.IX.2"
+              ]
+            },
+            {
+              "id": "kl5.pole-rownolegloboku",
+              "nazwa": "Pole równoległoboku i rombu",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl5.pola.pole-rownolegloboku"
+              ],
+              "wymagania": [
+                "M.IV-VI.XI.3",
+                "M.VII-VIII.IX.2"
+              ]
+            },
+            {
+              "id": "kl5.pole-trojkata",
+              "nazwa": "Pole trójkąta",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl5.pola.pole-trojkata"
+              ],
+              "wymagania": [
+                "M.IV-VI.XI.3",
+                "M.VII-VIII.IX.2"
+              ]
+            },
+            {
+              "id": "kl5.pole-trapezu",
+              "nazwa": "Pole trapezu",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl5.pola.pole-trapezu"
+              ],
+              "wymagania": [
+                "M.IV-VI.XI.3",
+                "M.VII-VIII.IX.2"
+              ]
+            },
+            {
+              "id": "kl5.jednostki-pola",
+              "nazwa": "Jednostki pola",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl5.pola.jednostki-pola"
+              ],
+              "wymagania": [
+                "M.IV-VI.XI.4"
+              ]
+            },
+            {
+              "id": "kl6.pola-zlozone",
+              "nazwa": "Pola wielokątów złożonych",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl6.pola-bryly.pola-zlozone"
+              ],
+              "wymagania": [
+                "M.IV-VI.XI.5"
+              ]
+            },
+            {
+              "id": "kl7.uklad-punkty",
+              "nazwa": "Punkty w układzie współrzędnych",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.uklad.punkty"
+              ],
+              "wymagania": [
+                "M.VII-VIII.X.2"
+              ],
+              "wymaganiaPlanowane": [
+                "M.VII-VIII.X.3"
+              ]
+            },
+            {
+              "id": "kl7.uklad-odcinki",
+              "nazwa": "Odcinki w układzie współrzędnych",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.uklad.odcinki",
+                "kl7.uklad.pola"
+              ],
+              "wymagania": [
+                "M.VII-VIII.X.4",
+                "M.VII-VIII.X.5",
+                "M.VII-VIII.X.6",
+                "M.VII-VIII.IX.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "statystyka",
+          "nazwa": "Statystyka i dane",
+          "zagadnienia": [
+            {
+              "id": "kl4.tabela",
+              "nazwa": "Odczytywanie danych",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl4.dane.tabela"
+              ],
+              "wymagania": [
+                "M.IV-VI.XIII.2",
+                "M.VII-VIII.XIII.1"
+              ]
+            },
+            {
+              "id": "kl5.diagramy",
+              "nazwa": "Diagramy obrazkowe",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl5.dane.diagramy"
+              ],
+              "wymagania": [
+                "M.IV-VI.XIII.2",
+                "M.VII-VIII.XIII.1"
+              ]
+            },
+            {
+              "id": "kl6.wykresy",
+              "nazwa": "Diagramy i wykresy",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl6.dane.wykresy",
+                "kl7.statystyka.analiza-danych"
+              ],
+              "wymagania": [
+                "M.IV-VI.XIII.2",
+                "M.VII-VIII.XIII.1",
+                "M.VII-VIII.XIII.3"
+              ]
+            },
+            {
+              "id": "kl6.zbieranie-danych",
+              "nazwa": "Gromadzenie i porządkowanie danych",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl6.dane.zbieranie-danych"
+              ],
+              "wymagania": [
+                "M.IV-VI.XIII.1"
+              ]
+            },
+            {
+              "id": "kl7.srednia-tabela",
+              "nazwa": "Średnia arytmetyczna z tabeli",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.statystyka.srednia-tabela"
+              ],
+              "poziomy": [
+                3
+              ],
+              "wymagania": [
+                "M.VII-VIII.XIII.3"
+              ]
+            },
+            {
+              "id": "kl7.srednia-cennik",
+              "nazwa": "Średnia cena",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.statystyka.srednia-cennik"
+              ],
+              "poziomy": [
+                2,
+                3
+              ],
+              "wymagania": [
+                "M.VII-VIII.XIII.3"
+              ]
+            },
+            {
+              "id": "kl7.tworzenie-diagramow",
+              "nazwa": "Tworzenie diagramów i wykresów",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl7.statystyka.tworzenie-diagramow"
+              ],
+              "wymagania": [
+                "M.VII-VIII.XIII.2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "praktyczne",
+          "nazwa": "Zadania praktyczne",
+          "zagadnienia": [
+            {
+              "id": "kl4.cennik",
+              "nazwa": "Cennik i koszt zakupów",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl4.dane.cennik"
+              ],
+              "wymagania": [
+                "M.IV-VI.XIV.5"
+              ]
+            },
+            {
+              "id": "kl4.zakupy",
+              "nazwa": "Zakupy",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl4.liczby.zakupy"
+              ],
+              "wymagania": [
+                "M.IV-VI.XIV.5"
+              ]
+            },
+            {
+              "id": "kl4.oszczedzanie",
+              "nazwa": "Oszczędzanie",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl4.miary.oszczedzanie"
+              ],
+              "wymagania": [
+                "M.IV-VI.XIV.5"
+              ]
+            },
+            {
+              "id": "kl4.dlugosc",
+              "nazwa": "Jednostki długości",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl4.miary.dlugosc"
+              ],
+              "wymagania": [
+                "M.IV-VI.XII.6"
+              ]
+            },
+            {
+              "id": "kl4.masa",
+              "nazwa": "Jednostki masy",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl4.miary.masa"
+              ],
+              "wymagania": [
+                "M.IV-VI.XII.7"
+              ]
+            },
+            {
+              "id": "kl4.zegar",
+              "nazwa": "Obliczenia zegarowe",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl4.miary.zegar"
+              ],
+              "wymagania": [
+                "M.IV-VI.XII.3"
+              ]
+            },
+            {
+              "id": "kl4.kalendarz",
+              "nazwa": "Obliczenia kalendarzowe",
+              "rodzaj": "utrwalające",
+              "generatory": [
+                "kl4.miary.kalendarz"
+              ],
+              "wymagania": [
+                "M.IV-VI.XII.4"
+              ]
+            },
+            {
+              "id": "kl6.zadania-wieloetapowe",
+              "nazwa": "Zadania wieloetapowe",
+              "rodzaj": "obowiązkowe",
+              "generatory": [
+                "kl6.praktyczne.zadania-wieloetapowe",
+                "kl7.praktyczne.zadania-praktyczne"
+              ],
+              "wymagania": [
+                "M.IV-VI.XIV.1",
+                "M.IV-VI.XIV.2",
+                "M.IV-VI.XIV.3",
+                "M.IV-VI.XIV.4",
+                "M.IV-VI.XIV.5",
+                "M.IV-VI.XIV.6",
+                "M.VII-VIII.V.5",
+                "M.VII-VIII.VI.4"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "pokrycie": "pełne – zagadnienia sprawdzają treść wymagania w formie ABCD w zakresie klas ujętych w programie; częściowe – tylko jego fragment (pole \"pomija\"); brak – żadne zagadnienie nie sprawdza wymagania.",
@@ -2398,7 +3252,7 @@
         "publikator": "Dz.U. 2017 poz. 356 ze zm. (Dz.U. 2024 poz. 996)",
         "zalacznik": "nr 2, matematyka, klasy IV–VI",
         "url": "https://eli.gov.pl/api/acts/DU/2024/996/text/O/D20240996.pdf",
-        "okresStosowania": "w roku 2026/2027 w klasach V i VI (Dz.U. 2026 poz. 378, § 4 ust. 1–2)"
+        "okresStosowania": "w roku 2026/2027 w klasach V–VIII (Dz.U. 2026 poz. 378, § 4 ust. 2 pkt 1)"
       },
       "wymagania": {
         "M.IV-VI.I.1": {
@@ -2845,6 +3699,346 @@
         },
         "M.IV-VI.XIV.7": {
           "opis": "układanie zadań i łamigłówek",
+          "pokrycie": "brak"
+        }
+      },
+      "zrodloVII_VIII": {
+        "publikator": "Dz.U. 2017 poz. 356 ze zm. (Dz.U. 2024 poz. 996)",
+        "zalacznik": "nr 2, matematyka, klasy VII i VIII",
+        "url": "https://eli.gov.pl/api/acts/DU/2024/996/text/O/D20240996.pdf",
+        "uwaga": "Wymagania są wspólne dla klas VII i VIII; pole \"klasa\" to przypisanie dydaktyczne. Dział XV może być realizowany po egzaminie ósmoklasisty."
+      },
+      "wymaganiaVII_VIII": {
+        "M.VII-VIII.I.1": {
+          "opis": "iloczyn jednakowych czynników jako potęga",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.I.2": {
+          "opis": "mnożenie i dzielenie potęg",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.I.3": {
+          "opis": "mnożenie potęg o różnych podstawach i jednakowych wykładnikach",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.I.4": {
+          "opis": "potęgowanie potęgi",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.I.5": {
+          "opis": "notacja wykładnicza",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.II.1": {
+          "opis": "pierwiastki kwadratowe i sześcienne z kwadratów i sześcianów liczb wymiernych",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.II.2": {
+          "opis": "szacowanie pierwiastków",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.II.3": {
+          "opis": "porównywanie wyrażeń z pierwiastkami z liczbą wymierną",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.II.4": {
+          "opis": "pierwiastek z iloczynu i ilorazu, wyłączanie i włączanie czynnika",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.II.5": {
+          "opis": "mnożenie i dzielenie pierwiastków",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.III.1": {
+          "opis": "wyniki działań jako wyrażenia algebraiczne",
+          "klasa": 7,
+          "pokrycie": "częściowe",
+          "pomija": "samodzielny zapis (tylko wybór z czterech odpowiedzi)"
+        },
+        "M.VII-VIII.III.2": {
+          "opis": "wartości liczbowe wyrażeń algebraicznych",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.III.3": {
+          "opis": "zależności z zadań jako wyrażenia algebraiczne",
+          "klasa": 7,
+          "pokrycie": "częściowe",
+          "pomija": "samodzielny zapis (tylko wybór z czterech odpowiedzi)"
+        },
+        "M.VII-VIII.III.4": {
+          "opis": "zapis rozwiązania zadania w postaci wyrażeń algebraicznych",
+          "klasa": 7,
+          "pokrycie": "częściowe",
+          "pomija": "samodzielny zapis (tylko wybór z czterech odpowiedzi)"
+        },
+        "M.VII-VIII.IV.1": {
+          "opis": "porządkowanie i dodawanie jednomianów podobnych",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.IV.2": {
+          "opis": "dodawanie i odejmowanie sum algebraicznych",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.IV.3": {
+          "opis": "mnożenie sum algebraicznych przez jednomian",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.IV.4": {
+          "opis": "mnożenie dwumianu przez dwumian",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.V.1": {
+          "opis": "część wielkości jako procent",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.V.2": {
+          "opis": "procent danej liczby",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.V.3": {
+          "opis": "jaki procent liczby b stanowi liczba a",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.V.4": {
+          "opis": "liczba na podstawie jej procentu",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.V.5": {
+          "opis": "obliczenia procentowe w praktyce, także dwukrotne zmiany",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.VI.1": {
+          "opis": "sprawdzanie, czy liczba jest rozwiązaniem równania",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.VI.2": {
+          "opis": "równania pierwszego stopnia metodą równań równoważnych",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.VI.3": {
+          "opis": "równania sprowadzalne do pierwszego stopnia",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.VI.4": {
+          "opis": "zadania tekstowe rozwiązywane równaniami",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.VI.5": {
+          "opis": "przekształcanie wzorów",
+          "klasa": 7,
+          "pokrycie": "częściowe",
+          "pomija": "samodzielne przekształcanie (tylko wybór z czterech odpowiedzi) i wzory wymagające pierwiastkowania"
+        },
+        "M.VII-VIII.VII.1": {
+          "opis": "przykłady wielkości wprost proporcjonalnych",
+          "klasa": 7,
+          "pokrycie": "częściowe",
+          "pomija": "samodzielne podawanie przykładów (tylko rozpoznawanie)"
+        },
+        "M.VII-VIII.VII.2": {
+          "opis": "wartość wielkości wprost proporcjonalnej",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.VII.3": {
+          "opis": "podział proporcjonalny",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.VIII.1": {
+          "opis": "kąty wierzchołkowe i przyległe",
+          "klasa": 7,
+          "pokrycie": "częściowe",
+          "pomija": "kąty na rysunku"
+        },
+        "M.VII-VIII.VIII.2": {
+          "opis": "położenie prostych, równoległość i prostopadłość",
+          "klasa": 7,
+          "pokrycie": "częściowe",
+          "pomija": "przedstawianie prostych na rysunku"
+        },
+        "M.VII-VIII.VIII.3": {
+          "opis": "kąty odpowiadające i naprzemianległe",
+          "klasa": 7,
+          "pokrycie": "częściowe",
+          "pomija": "kąty na rysunku (tylko opis słowny)"
+        },
+        "M.VII-VIII.VIII.4": {
+          "opis": "cechy przystawania trójkątów",
+          "klasa": 7,
+          "pokrycie": "częściowe",
+          "pomija": "trójkąty na rysunku i samodzielne uzasadnianie (tylko wybór z czterech odpowiedzi)"
+        },
+        "M.VII-VIII.VIII.5": {
+          "opis": "nierówność trójkąta",
+          "klasa": 7,
+          "pokrycie": "częściowe",
+          "pomija": "przypadek równości i zastosowania poza budową trójkąta"
+        },
+        "M.VII-VIII.VIII.6": {
+          "opis": "suma kątów trójkąta i trójkąty równoramienne",
+          "klasa": 7,
+          "pokrycie": "częściowe",
+          "pomija": "obliczenia na rysunku"
+        },
+        "M.VII-VIII.VIII.7": {
+          "opis": "twierdzenie Pitagorasa",
+          "klasa": 7,
+          "pokrycie": "częściowe",
+          "pomija": "figury na rysunku i samodzielny zapis rozwiązania"
+        },
+        "M.VII-VIII.VIII.8": {
+          "opis": "dowody geometryczne",
+          "klasa": 8,
+          "pokrycie": "brak"
+        },
+        "M.VII-VIII.IX.1": {
+          "opis": "wielokąt foremny",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.IX.2": {
+          "opis": "wzory na pola trójkątów i czworokątów, także do wyznaczania długości",
+          "klasa": 7,
+          "pokrycie": "częściowe",
+          "pomija": "figury na rysunku i złożone zadania na wyznaczanie odcinków"
+        },
+        "M.VII-VIII.X.1": {
+          "opis": "zbiory liczb na osi liczbowej",
+          "klasa": 7,
+          "pokrycie": "częściowe",
+          "pomija": "samodzielne zaznaczanie zbioru na osi liczbowej (tylko opis słowny)"
+        },
+        "M.VII-VIII.X.2": {
+          "opis": "odczytywanie współrzędnych punktów kratowych",
+          "klasa": 7,
+          "pokrycie": "częściowe",
+          "pomija": "odczytywanie punktów z rysunku (tylko opis słowny)"
+        },
+        "M.VII-VIII.X.3": {
+          "opis": "zaznaczanie punktów w układzie współrzędnych",
+          "klasa": 7,
+          "pokrycie": "brak"
+        },
+        "M.VII-VIII.X.4": {
+          "opis": "środek i koniec odcinka",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.X.5": {
+          "opis": "długość odcinka w układzie współrzędnych",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.X.6": {
+          "opis": "punkty kratowe na prostej",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.XI.1": {
+          "opis": "rozpoznawanie graniastosłupów i ostrosłupów",
+          "klasa": 8,
+          "pokrycie": "brak"
+        },
+        "M.VII-VIII.XI.2": {
+          "opis": "objętość i pole powierzchni graniastosłupów",
+          "klasa": 8,
+          "pokrycie": "brak"
+        },
+        "M.VII-VIII.XI.3": {
+          "opis": "objętość i pole powierzchni ostrosłupów",
+          "klasa": 8,
+          "pokrycie": "brak"
+        },
+        "M.VII-VIII.XII.1": {
+          "opis": "zliczanie obiektów o danej własności",
+          "klasa": 8,
+          "pokrycie": "brak"
+        },
+        "M.VII-VIII.XII.2": {
+          "opis": "doświadczenia losowe i prawdopodobieństwo",
+          "klasa": 8,
+          "pokrycie": "brak"
+        },
+        "M.VII-VIII.XIII.1": {
+          "opis": "interpretowanie tabel, diagramów i wykresów",
+          "klasa": 7,
+          "pokrycie": "częściowe",
+          "pomija": "diagramy kołowe na rysunku i wykresy w układzie współrzędnych"
+        },
+        "M.VII-VIII.XIII.2": {
+          "opis": "tworzenie diagramów i wykresów",
+          "klasa": 7,
+          "pokrycie": "częściowe",
+          "pomija": "samodzielne rysowanie diagramów i wykresów (tylko dobór wysokości, skali, kątów i punktów)"
+        },
+        "M.VII-VIII.XIII.3": {
+          "opis": "średnia arytmetyczna",
+          "klasa": 7,
+          "pokrycie": "pełne"
+        },
+        "M.VII-VIII.XIV.1": {
+          "opis": "długość okręgu",
+          "klasa": 8,
+          "pokrycie": "brak"
+        },
+        "M.VII-VIII.XIV.2": {
+          "opis": "promień i średnica z długości okręgu",
+          "klasa": 8,
+          "pokrycie": "brak"
+        },
+        "M.VII-VIII.XIV.3": {
+          "opis": "pole koła",
+          "klasa": 8,
+          "pokrycie": "brak"
+        },
+        "M.VII-VIII.XIV.4": {
+          "opis": "promień i średnica z pola koła",
+          "klasa": 8,
+          "pokrycie": "brak"
+        },
+        "M.VII-VIII.XV.1": {
+          "opis": "symetralna odcinka i dwusieczna kąta",
+          "klasa": 8,
+          "pokrycie": "brak"
+        },
+        "M.VII-VIII.XV.2": {
+          "opis": "własności symetralnej i dwusiecznej",
+          "klasa": 8,
+          "pokrycie": "brak"
+        },
+        "M.VII-VIII.XV.3": {
+          "opis": "figury osiowosymetryczne",
+          "klasa": 8,
+          "pokrycie": "brak"
+        },
+        "M.VII-VIII.XV.4": {
+          "opis": "figury środkowosymetryczne",
+          "klasa": 8,
           "pokrycie": "brak"
         }
       }

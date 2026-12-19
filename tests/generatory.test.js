@@ -7,7 +7,7 @@ import { readFileSync } from 'node:fs';
 import { utworzLosowanie } from '../public/js/rdzen/losowanie.js';
 import { utworzPytanie, dobierzPytania } from '../public/js/rdzen/silnik.js';
 import { GENERATORY, generatoryZProgramu } from '../public/js/generatory/rejestr.js';
-import { SREDNIE_KLASY_V } from '../public/js/generatory/dane.js';
+import { SREDNIE_KLASY_VII } from '../public/js/generatory/dane.js';
 import { przygotujQuiz } from '../public/js/aplikacja/logika.js';
 
 const program = JSON.parse(readFileSync(new URL('../public/data/program.json', import.meta.url), 'utf8'));
@@ -503,7 +503,7 @@ for (const g of KLASA_IV) {
 
 test('program.json: struktura, wymagania i mapowanie 1:1 na rejestr', () => {
   assert.equal(program.wersjaPodstawy, 'pp2026');
-  assert.deepEqual(program.klasy.map((k) => [k.klasa, k.podzial]), [[4, 'dydaktyczny'], [5, 'dydaktyczny'], [6, 'dydaktyczny']]);
+  assert.deepEqual(program.klasy.map((k) => [k.klasa, k.podzial]), [[4, 'dydaktyczny'], [5, 'dydaktyczny'], [6, 'dydaktyczny'], [7, 'dydaktyczny']]);
   const zagadnienia = program.klasy[0].dzialy.flatMap((d) => d.zagadnienia.map((z) => ({ ...z, dzial: d.id })));
   assert.equal(new Set(zagadnienia.map((z) => z.id)).size, zagadnienia.length);
   const uzyte = new Set();
@@ -533,7 +533,7 @@ test('program.json: klasa V ma własną podstawę i zgodne przypisania do rejest
   assert.equal(new Set(zagadnienia.map((z) => z.id)).size, zagadnienia.length);
   const { wymagania } = program.podstawy.pp2017;
   // Rejestr pp2017 i pokrycie są wspólne dla klas V i VI.
-  const obuKlas = program.klasy.slice(1).flatMap((k) => k.dzialy.flatMap((d) => d.zagadnienia));
+  const obuKlas = program.klasy.slice(1, 3).flatMap((k) => k.dzialy.flatMap((d) => d.zagadnienia));
   assert.deepEqual(Object.keys(wymagania).sort(), [...new Set(obuKlas.flatMap((z) => [...z.wymagania, ...(z.wymaganiaPlanowane ?? [])]))].sort());
   for (const [id, w] of Object.entries(wymagania)) {
     assert.ok(w.opis && (w.pokrycie === 'częściowe' ? w.pomija : ['pełne', 'brak'].includes(w.pokrycie) && !w.pomija), id);
@@ -560,13 +560,14 @@ test('klasa V: każde podłączone zagadnienie daje pytanie na każdym swoim poz
   }
 });
 
-test('średnie: poza programem i rejestrem klas IV i V, kod zachowany', () => {
-  assert.deepEqual(SREDNIE_KLASY_V.map((x) => x.id), ['kl5.dane.srednia-tabela', 'kl5.dane.srednia-cennik']);
-  assert.doesNotMatch(JSON.stringify(program.klasy), /srednia/);
-  for (const klasa of [4, 5]) {
+test('średnie: tylko w klasie VII, poza klasami IV–VI', () => {
+  const ids = ['kl7.statystyka.srednia-tabela', 'kl7.statystyka.srednia-cennik'];
+  assert.deepEqual(SREDNIE_KLASY_VII.map((x) => x.id), ids);
+  assert.doesNotMatch(JSON.stringify(program.klasy.filter((k) => k.klasa < 7)), /srednia/);
+  for (const klasa of [4, 5, 6]) {
     assert.ok(generatoryZProgramu(program, { klasa }).generatory.every((x) => !x.id.includes('srednia') && x.dostepny !== false));
   }
-  assert.ok(GENERATORY.every((x) => !x.id.includes('srednia')));
+  assert.deepEqual(GENERATORY.filter((x) => x.id.includes('srednia')).map((x) => x.id), ids);
 });
 
 test('klasa V: liczba zagadnień podłączonych i planowanych', () => {
@@ -605,7 +606,7 @@ test('obsługa braków: nieznany dział, nieznana klasa, brak generatora', () =>
   assert.ok(a.kompletny);
   assert.deepEqual(a.braki.dzialy, [{ dzial: 'brak', zaplanowane: 5, uzyskane: 0 }]);
 
-  const b = dobierzPytania({ ...generatoryZProgramu(program, { klasa: 7 }), liczba: 5, poziom: 1, los: utworzLosowanie(1) });
+  const b = dobierzPytania({ ...generatoryZProgramu(program, { klasa: 8 }), liczba: 5, poziom: 1, los: utworzLosowanie(1) });
   assert.deepEqual([b.pytania.length, b.braki.brakujace], [0, 5]);
 
   const zepsuty = structuredClone(program);
@@ -623,7 +624,7 @@ function* zadania(nazwa, poziom, ile = 3000) {
 }
 const dobra = (p) => p.odpowiedzi[p.indeksPoprawnej];
 const bledne = (p) => p.odpowiedzi.filter((_, i) => i !== p.indeksPoprawnej);
-const KONTROLA = () => GENERATORY.flatMap((x) => [1, 2, 3].map((p) => [x.id.split('.')[2], p]));
+const KONTROLA = () => GENERATORY.flatMap((x) => (x.poziomy ?? [1, 2, 3]).map((p) => [x.id.split('.')[2], p]));
 
 test('K1: boki wielokąta zawsze spełniają nierówność wielokąta', () => {
   for (const p of zadania('obwod', 2)) {
@@ -725,7 +726,9 @@ test('język: bez "0 min", form urzędowych i błędnej odmiany', () => {
 // zdania z niewiadomą (literą przy znaku działania); sprawdzają je testy klasy VI.
 // W klasach IV i V litera "a" jest tylko spójnikiem albo oznaczeniem, więc nie wyłącza kontroli.
 const NIEWIADOMA = /(?<!\p{L})[abxyn](?!\p{L})[\s)²]*[·:+−=²]|[·:+−=][\s(]*(?<!\p{L})[abxyn](?!\p{L})/u;
-const pominZdanie = (id, zdanie) => /\d\/\d|reszta|°|≈/.test(zdanie) || (id.startsWith('kl6.') && NIEWIADOMA.test(zdanie));
+// Potęgi, pierwiastki, liczby ujemne i wyrażenia z literami z klasy VII sprawdzają
+// własnymi parserami klasa7-q10b.test.js i klasa7-q10c.test.js.
+const pominZdanie = (id, zdanie) => /^kl7\.(?!statystyka)/.test(id) || /\d\/\d|reszta|°|≈/.test(zdanie) || (id.startsWith('kl6.') && NIEWIADOMA.test(zdanie));
 
 test('omówienia: filtr nie pomija spójnika „a” w klasach IV i V', () => {
   const zdanie = 'a 20% to dwa razy tyle: 2 · 10 = 25';
@@ -970,9 +973,9 @@ test('Dane: średnia nie występuje w klasie IV', () => {
   assert.ok(generatoryZProgramu(program, { klasa: 4 }).generatory.every((x) => x.id.startsWith('kl4.')));
 });
 
-test('klasa V: średnie z tabeli i cennika, poziomy, matematyka i klucze', () => {
-  assert.deepEqual(SREDNIE_KLASY_V.map((x) => [x.id, x.poziomy]), [['kl5.dane.srednia-tabela', [3]], ['kl5.dane.srednia-cennik', [2, 3]]]);
-  for (const gen of SREDNIE_KLASY_V) {
+test('klasa VII: średnie z tabeli i cennika, poziomy, matematyka i klucze', () => {
+  assert.deepEqual(SREDNIE_KLASY_VII.map((x) => [x.id, x.poziomy]), [['kl7.statystyka.srednia-tabela', [3]], ['kl7.statystyka.srednia-cennik', [2, 3]]]);
+  for (const gen of SREDNIE_KLASY_VII) {
     const sprawdz = gen.id.endsWith('tabela') ? tabelaDanych : cennikDanych;
     for (const poziom of gen.poziomy) {
       const odpowiedzi = new Map();
