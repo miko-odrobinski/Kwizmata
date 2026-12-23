@@ -254,7 +254,7 @@ test('determinizm: kolejność wejścia i powtórzenia nie zmieniają bajtów wy
 
 test('dane Encyklopedii: struktura katalogu, hasła klasy IV (Q12e), indeks i mapa aktualne', () => {
   const korzen = new URL('../public/data/encyklopedia/', import.meta.url);
-  assert.deepEqual(readdirSync(korzen).sort(), ['format-matematyczny.json', 'hasla', 'indeks.json', 'mapa.json']);
+  assert.deepEqual(readdirSync(korzen).sort(), ['format-matematyczny.json', 'hasla', 'indeks.json', 'mapa.json', 'plan.json']);
   assert.deepEqual(wczytajPliki().map((p) => p.plik), ['bryly.json', 'dane.json', 'geometria.json', 'liczby.json', 'miary.json', 'potegi-pierwiastki.json', 'praktyczne.json', 'proporcje.json', 'ulamki.json']);
   const { bledy, indeks, mapa } = zbuduj({ program });
   assert.deepEqual(bledy, []);

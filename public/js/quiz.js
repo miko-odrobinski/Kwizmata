@@ -6,11 +6,13 @@ import {
   LICZBY_PYTAN, dzialyDoWyboru, przygotujQuiz, utworzSesje, formatCzasu, formatProcentu, naTex, zlaczJednostki, podzielTex,
 } from './aplikacja/logika.js';
 import { utworzWyjscie, utworzStraznika } from './aplikacja/wyjscie.js';
+import { linkiZagadnienia } from './encyklopedia/powiazania.js';
 
 const LITERY = ['A', 'B', 'C', 'D'];
 const $ = (id) => document.getElementById(id);
 
 let program = null;
+let encyklopedia = null; // { mapa, indeks } – opcjonalne: bez nich quiz działa jak dotąd, tylko bez linków
 let pytania = [];
 let sesja = null;
 let zegar = null;
@@ -91,6 +93,21 @@ function pokazDzialy() {
       etykieta.append(input, element('span', '', d.nazwa));
       const szczegoly = element('details');
       szczegoly.append(element('summary', '', `Zagadnienia (${d.zagadnienia.length})`), element('p', '', d.zagadnienia.join(', ')));
+      // Linki do gotowych haseł Encyklopedii (tylko z mapy zagadnień; zagadnienie bez hasła nie ma linku).
+      const linki = encyklopedia ? d.zagadnieniaId.flatMap((id) => linkiZagadnienia(encyklopedia.mapa, encyklopedia.indeks, wybranaKlasa(), id)) : [];
+      const unikalne = linki.filter((l, i) => linki.findIndex((x) => x.id === l.id) === i); // pierwsze zagadnienie hasła
+      if (unikalne.length) {
+        const lista = element('ul', 'powiazania');
+        lista.setAttribute('aria-label', 'Hasła w Encyklopedii');
+        for (const l of unikalne) {
+          const a = element('a', 'powiazanie', `Encyklopedia: ${l.tytul}`);
+          a.href = l.href;
+          const li = element('li');
+          li.append(a);
+          lista.append(li);
+        }
+        szczegoly.append(lista);
+      }
       pole.append(etykieta, szczegoly);
       return pole;
     }),
@@ -340,6 +357,12 @@ async function uruchom() {
     program = await odpowiedz.json();
     pokazDzialy();
     $('generuj').disabled = false;
+    // Mapa i indeks Encyklopedii ładują się po programie; błąd nie psuje quizu.
+    try {
+      const [m, i] = await Promise.all(['mapa', 'indeks'].map((n) => fetch(`data/encyklopedia/${n}.json`).then((o) => { if (!o.ok) throw new Error(n); return o.json(); })));
+      encyklopedia = { mapa: m, indeks: i };
+      pokazDzialy();
+    } catch { encyklopedia = null; }
   } catch (blad) {
     console.error(blad);
     $('blad').textContent = 'Nie udało się wczytać programu. Odśwież stronę.';

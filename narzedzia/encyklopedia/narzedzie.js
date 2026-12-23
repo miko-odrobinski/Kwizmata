@@ -11,7 +11,7 @@ import { waliduj } from './walidator.js';
 import { zbudujIndeks, zbudujMape, serializuj } from './generator.js';
 import { porownaj } from './tekst.js';
 import { FORMAT_MATEMATYCZNY } from './schemat.js';
-import { zbudujKatalog, raportMarkdown } from './katalog.js';
+import { zbudujKatalog, raportMarkdown, planPubliczny } from './katalog.js';
 
 const KORZEN = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const DANE = join(KORZEN, 'public', 'data');
@@ -39,6 +39,7 @@ function komendaKatalog(komenda) {
     [join(KATALOG_DIR, 'katalog.json')]: serializuj(kat),
     [join(KATALOG_DIR, 'raport.json')]: serializuj(raport),
     [join(KATALOG_DIR, 'RAPORT.md')]: raportMarkdown(raport),
+    [join(DANE, 'encyklopedia', 'plan.json')]: serializuj(planPubliczny(kat)),
   };
   for (const [p, tresc] of Object.entries(pliki)) {
     if (komenda === 'katalog') writeFileSync(p, tresc);

@@ -107,3 +107,12 @@
 @media (min-width: 480px) {
   .enc-lista.enc-karty { grid-template-columns: 1fr 1fr; }
 }
+
+/* Q12f: przełącznik widoku klasy, oznaczenia i hasła w przygotowaniu */
+.enc-widoki { display: flex; gap: 8px; margin: 8px 0; }
+.enc-widoki .enc-przycisk { margin: 0; flex: 1 1 0; }
+.enc-widok-przycisk[aria-current='true'] { background: var(--zloto); color: var(--tlo); }
+.enc-uwaga { margin: 10px 0; padding: 10px 14px; border: 1px dashed var(--obrys); border-radius: 6px; color: var(--tekst-pomocniczy); overflow-wrap: anywhere; }
+.enc-w-przygotowaniu { list-style: none; margin: 0; padding: 0; }
+.enc-pozycja { padding: 10px 14px; border: 1px dashed var(--obrys); border-radius: 6px; margin: 6px 0; color: var(--tekst-pomocniczy); overflow-wrap: anywhere; }
+.enc-wiersz .enc-plakietki { flex-basis: 100%; }

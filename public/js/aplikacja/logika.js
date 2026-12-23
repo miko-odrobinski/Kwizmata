@@ -32,6 +32,9 @@ export function dzialyDoWyboru(program, poziom, klasa = KLASA) {
       zagadnienia: d.zagadnienia
         .filter((z) => (z.poziomy ?? POZIOMY).includes(poziom) && z.generatory.some((id) => ZAIMPLEMENTOWANE.has(id)))
         .map((z) => z.nazwa),
+      zagadnieniaId: d.zagadnienia
+        .filter((z) => (z.poziomy ?? POZIOMY).includes(poziom) && z.generatory.some((id) => ZAIMPLEMENTOWANE.has(id)))
+        .map((z) => z.id),
     }))
     .filter((d) => d.zagadnienia.length > 0);
 }

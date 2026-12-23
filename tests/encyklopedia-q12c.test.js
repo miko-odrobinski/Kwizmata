@@ -147,7 +147,7 @@ test('adres: odczyt, zapis i obieg stanu zachowują filtry', () => {
   const h = '#klasa=4&dzial=liczby&zag=kl4.porownywanie&rodzaj=obowiazkowe&temat=liczby&q=por%C3%B3wnywanie&tylko=1';
   const { stan, uwagi } = L.odczytajStan(h, modelDemo);
   assert.deepEqual(uwagi, []);
-  assert.deepEqual(stan, { klasa: 4, dzial: 'liczby', zag: 'kl4.porownywanie', haslo: null, rodzaj: 'obowiazkowe', temat: 'liczby', q: 'porównywanie', tylko: true });
+  assert.deepEqual(stan, { klasa: 4, dzial: 'liczby', zag: 'kl4.porownywanie', haslo: null, rodzaj: 'obowiazkowe', temat: 'liczby', q: 'porównywanie', tylko: true, widok: null });
   assert.equal(L.odczytajStan(L.doHasha(stan), modelDemo).stan.q, 'porównywanie');
   assert.deepEqual(L.odczytajStan(L.doHasha(stan), modelDemo).stan, stan);
   // Powrót z hasła: ten sam adres bez `haslo`, filtry zostają.
@@ -400,7 +400,7 @@ test('widok: odmiana liczebników i nazwy klas', () => {
 test('kod interfejsu nie używa innerHTML ani wykonywania kodu', () => {
   const katalog = sciezka('../public/js/encyklopedia/');
   const pliki = readdirSync(katalog).filter((n) => n.endsWith('.js'));
-  assert.deepEqual(pliki.sort(), ['dane.js', 'encyklopedia.js', 'logika.js', 'matematyka.js', 'widok.js']);
+  assert.deepEqual(pliki.sort(), ['dane.js', 'encyklopedia.js', 'logika.js', 'matematyka.js', 'powiazania.js', 'widok.js']);
   for (const p of pliki) {
     const kod = readFileSync(katalog + p, 'utf8').replace(/^\s*\/\/.*$/gm, '').replace(/\s\/\/ .*$/gm, ''); // bez komentarzy
     assert.doesNotMatch(kod, /innerHTML|outerHTML|insertAdjacentHTML|document\.write|\beval\s*\(|new Function|srcdoc/, p);
@@ -435,8 +435,8 @@ test('CSS: przyciski dotykowe ≥ 48 px, brak zewnętrznych importów i poziomeg
   assert.match(css, /\.enc-wzor \{[^}]*overflow-x:\s*auto/);
 });
 
-test('plik index.html, quiz.js i definicje.html pozostają bez zmian (brak podpięcia)', () => {
-  const lista = execFileSync('git', ['status', '--porcelain', '--', 'public/index.html', 'public/js/quiz.js', 'public/js/rdzen', 'public/quiz.html', 'public/definicje.html', 'index.html'], { cwd: sciezka('../'), encoding: 'utf8' });
+test('index.html, quiz.html i rdzeń quizu pozostają bez zmian (quiz.js i definicje.html podpięto w Q12f)', () => {
+  const lista = execFileSync('git', ['status', '--porcelain', '--', 'public/index.html', 'public/js/rdzen', 'public/quiz.html', 'index.html'], { cwd: sciezka('../'), encoding: 'utf8' });
   assert.equal(lista.trim(), '');
 });
 

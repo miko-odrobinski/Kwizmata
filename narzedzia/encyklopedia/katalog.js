@@ -182,6 +182,19 @@ export function zbudujKatalog(program, zrodlo = KATALOG) {
   return { bledy, katalog, raport };
 }
 
+// Publiczny plan haseł (public/data/encyklopedia/plan.json): tylko to, czego potrzebuje interfejs, by uczciwie oznaczać
+// hasła jeszcze niegotowe, wymagające grafiki lub z planowanymi wymaganiami. Powstaje z katalogu, więc nie rozjeżdża się z planem.
+export function planPubliczny(katalog) {
+  const hasla = {};
+  for (const h of katalog.hasla) {
+    hasla[h.id] = {
+      tytul: h.tytul, klasy: h.klasy, zagadnienia: h.zagadnienia, grafika: h.grafika ?? null,
+      planowane: h.planowane.map((p) => ({ zagadnienie: p.zagadnienie, klasy: p.klasy })),
+    };
+  }
+  return { wersja: katalog.wersja, hasla };
+}
+
 export function raportMarkdown(r) {
   const s = r.podsumowanie;
   const w = [];

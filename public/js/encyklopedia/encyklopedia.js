@@ -30,7 +30,7 @@ async function start() {
     korzen.appendChild(b);
     return;
   }
-  const model = zbudujModel(dane.program, dane.indeks, dane.mapa);
+  const model = zbudujModel(dane.program, dane.indeks, dane.mapa, dane.plan);
   const widok = utworzWidok({
     doc, model, renderer: utworzRenderer(dane.format), ladowarka: utworzLadowarkeHasel(pobierz), korzen, stanEl: $('enc-stan'),
   });

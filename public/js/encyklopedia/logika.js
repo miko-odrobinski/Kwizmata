@@ -34,7 +34,7 @@ export const tokeny = (tekst) => normalizuj(tekst).match(/[a-z0-9]+(?:[,.][0-9]+
 
 // Zwraca: { klasy: [{klasa, dzialy:[{id,nazwa,zagadnienia:[Zag]}]}], hasla: Map(id→wpis), zagadnienia: Map(id→nazwa) }
 // Zag: { id, nazwa, rodzaj ('obowiazkowe'|…), planowane, czescPlanowana, hasla:[id], tokeny:[…] }
-export function zbudujModel(program, indeks, mapa) {
+export function zbudujModel(program, indeks, mapa, plan = null) {
   const hasla = new Map((indeks?.hasla ?? []).map((h) => [h.id, {
     ...h,
     tagi: [...new Set([...tokeny(TEMATY[h.temat] ?? h.temat), ...tokeny(TYPY[h.typ] ?? h.typ)])],
@@ -61,7 +61,11 @@ export function zbudujModel(program, indeks, mapa) {
       }),
     })),
   }));
-  return { klasy, hasla, zagadnienia, liczbaHasel: hasla.size };
+  // Plan haseł (plan.json, Q12f): oznaczenia „w przygotowaniu”, grafiki i planowane wymagania. Opcjonalny.
+  const planHasel = new Map(Object.entries(plan?.hasla ?? {}));
+  const planPoZagadnieniu = new Map();
+  for (const [id, p] of planHasel) for (const z of p.zagadnienia) (planPoZagadnieniu.get(z) ?? planPoZagadnieniu.set(z, []).get(z)).push(id);
+  return { klasy, hasla, zagadnienia, liczbaHasel: hasla.size, plan: planHasel, planPoZagadnieniu };
 }
 
 export const znajdzKlase = (model, klasa) => model.klasy.find((k) => k.klasa === klasa) ?? null;
@@ -76,7 +80,7 @@ export function znajdzZagadnienie(model, klasa, id) {
 
 // ---------- stan w adresie ----------
 
-const PUSTY = Object.freeze({ klasa: null, dzial: null, zag: null, haslo: null, rodzaj: null, temat: null, q: '', tylko: false });
+const PUSTY = Object.freeze({ klasa: null, dzial: null, zag: null, haslo: null, rodzaj: null, temat: null, q: '', tylko: false, widok: null });
 export const pustyStan = () => ({ ...PUSTY });
 
 // Parsuje „#klasa=6&zag=…&haslo=…” do znormalizowanego stanu. Nieznane i niespójne wartości są odrzucane,
@@ -94,6 +98,7 @@ export function odczytajStan(hash, model) {
   if (temat && Object.prototype.hasOwnProperty.call(TEMATY, temat)) stan.temat = temat;
   stan.q = (p.get('q') ?? '').slice(0, 80);
   stan.tylko = p.get('tylko') === '1';
+  if (p.get('widok') === 'hasla' && stan.klasa) stan.widok = 'hasla';
   if (stan.klasa && p.get('dzial') && znajdzDzial(model, stan.klasa, p.get('dzial'))) stan.dzial = p.get('dzial');
   const zag = p.get('zag');
   if (zag) {
@@ -131,6 +136,7 @@ export function doHasha(stan, zmiany = {}) {
   if (s.temat) p.set('temat', s.temat);
   if (s.q && s.q.trim()) p.set('q', s.q.trim());
   if (s.tylko) p.set('tylko', '1');
+  if (s.widok && s.klasa && !s.haslo && !s.zag) p.set('widok', s.widok);
   const t = p.toString();
   return t ? `#${t}` : '#';
 }
@@ -199,6 +205,33 @@ export function dzialyKlasy(model, stan) {
     const mojeWiersze = w.filter((x) => x.dzial.id === d.id);
     return { id: d.id, nazwa: d.nazwa, zagadnien: mojeWiersze.length, hasel: new Set(mojeWiersze.flatMap((x) => x.hasla.map((h) => h.id))).size };
   }).filter((d) => d.zagadnien > 0);
+}
+
+// Hasła wybranej klasy po filtrach (widok „Hasła”): tylko hasła przypisane do klasy, każde raz, z tytułem klasowym,
+// posortowane po tytule (polskie znaki). Zagadnienia wielu klas nie dublują haseł wspólnych.
+export function haslaKlasy(model, stan) {
+  const widziane = new Map();
+  for (const w of wiersze(model, { ...stan, dzial: stan.dzial })) for (const h of w.hasla) if (!widziane.has(h.id)) widziane.set(h.id, h);
+  return [...widziane.values()]
+    .map((h) => ({ haslo: h, tytul: tytulHasla(h, stan.klasa) }))
+    .sort((a, b) => a.tytul.localeCompare(b.tytul, 'pl'));
+}
+
+// Hasła z planu przypisane do klasy, których treści dla tej klasy jeszcze nie ma w Encyklopedii (bez linków – nie ma dokąd).
+// Hasło gotowe tylko dla niższej klasy też trafia tu dla wyższych klas, żeby nie sugerować kompletności.
+export function haslaWPrzygotowaniu(model, klasa, temat = null) {
+  return [...model.plan]
+    .filter(([id, p]) => p.klasy.includes(klasa) && !model.hasla.get(id)?.klasy.includes(klasa) && (!temat || id.startsWith(`${temat}.`)))
+    .map(([id, p]) => ({ id, tytul: p.tytul }))
+    .sort((a, b) => a.tytul.localeCompare(b.tytul, 'pl'));
+}
+
+// Oznaczenia hasła dla klasy: grafika do dodania i planowane wymagania dotyczące tej klasy.
+export function oznaczeniaHasla(model, id, klasa) {
+  const p = model.plan.get(id);
+  if (!p) return { grafika: null, planowane: false, planowaneKlasy: [] };
+  const planowaneKlasy = [...new Set(p.planowane.flatMap((x) => x.klasy))].sort((a, b) => a - b);
+  return { grafika: p.grafika, planowane: planowaneKlasy.includes(klasa), planowaneKlasy };
 }
 
 // Liczba zagadnień i haseł każdej klasy (strona startowa).

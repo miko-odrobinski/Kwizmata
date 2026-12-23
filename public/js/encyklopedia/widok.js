@@ -4,7 +4,7 @@
 
 import {
   KLASY, TEMATY, TYPY, RODZAJE, doHasha, filtryAktywne, wiersze, dzialyKlasy, podsumowanieKlas,
-  znajdzKlase, znajdzDzial, znajdzZagadnienie, trescDlaKlasy, tytulHasla,
+  znajdzKlase, znajdzDzial, znajdzZagadnienie, trescDlaKlasy, tytulHasla, haslaKlasy, haslaWPrzygotowaniu, oznaczeniaHasla,
 } from './logika.js';
 
 const RZYMSKIE = { 4: 'IV', 5: 'V', 6: 'VI', 7: 'VII', 8: 'VIII' };
@@ -71,6 +71,63 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
 
   // ----- listy -----
 
+  // Przełącznik widoku klasy: „Działy” (program) albo „Hasła” (alfabetyczna lista haseł tej klasy).
+  function przelacznikWidoku(stan) {
+    const nav = el(doc, 'nav', { klasa: 'enc-widoki', atr: { 'aria-label': 'Widok klasy' } });
+    for (const [nazwa, widok] of [['Działy', null], ['Hasła', 'hasla']]) {
+      const a = link(stan, { widok, dzial: null, zag: null, haslo: null }, nazwa, { klasa: 'enc-przycisk enc-widok-przycisk' });
+      if ((stan.widok ?? null) === widok) a.setAttribute('aria-current', 'true');
+      nav.appendChild(a);
+    }
+    return nav;
+  }
+
+  function oznaczeniaListy(stan, id) {
+    const o = oznaczeniaHasla(model, id, stan.klasa);
+    const lista = el(doc, 'ul', { klasa: 'enc-plakietki', atr: { 'aria-label': 'Oznaczenia hasła' } });
+    const dodaj = (tekst) => lista.appendChild(el(doc, 'li', { klasa: 'enc-plakietka enc-r-planowane', tekst }));
+    if (o.grafika) dodaj('Grafika w przygotowaniu');
+    if (o.planowane) dodaj('Część planowana');
+    return o.grafika || o.planowane ? lista : null;
+  }
+
+  function listaHasel(stan) {
+    const wrap = el(doc, 'div');
+    const hasla = haslaKlasy(model, stan);
+    const wPrzyg = stan.dzial || stan.rodzaj || stan.tylko || stan.q.trim() ? [] : haslaWPrzygotowaniu(model, stan.klasa, stan.temat);
+    if (!hasla.length && !wPrzyg.length) {
+      wrap.appendChild(komunikat(wiadomoscPustaListy(stan) ?? 'Brak haseł dla wybranych filtrów.', { klasa: 'enc-pusto', rola: 'status' }));
+      if (filtryAktywne(stan)) wrap.appendChild(link(stan, { q: '', rodzaj: null, temat: null, tylko: false }, 'Wyczyść filtry', { klasa: 'enc-przycisk' }));
+      return wrap;
+    }
+    if (hasla.length) {
+      const ul = el(doc, 'ul', { klasa: 'enc-lista' });
+      for (const { haslo, tytul } of hasla) {
+        const a = link(stan, { widok: null, haslo: haslo.id, zag: null, dzial: null }, tytul, { klasa: 'enc-wiersz' });
+        a.appendChild(el(doc, 'small', { tekst: `${TYPY[haslo.typ] ?? haslo.typ} · ${TEMATY[haslo.temat] ?? haslo.temat}` }));
+        const oz = oznaczeniaListy(stan, haslo.id);
+        if (oz) a.appendChild(oz);
+        ul.appendChild(el(doc, 'li', {}, a));
+      }
+      wrap.appendChild(ul);
+    } else {
+      wrap.appendChild(komunikat('Dla tej klasy nie ma jeszcze gotowych haseł. Treść Encyklopedii jest w przygotowaniu.', { klasa: 'enc-info', rola: 'status' }));
+    }
+    if (wPrzyg.length) {
+      wrap.appendChild(el(doc, 'h3', { klasa: 'enc-grupa', tekst: `W przygotowaniu (${wPrzyg.length})` }));
+      wrap.appendChild(el(doc, 'p', { klasa: 'enc-meta', tekst: 'Te hasła są w planie, ale nie mają jeszcze treści.' }));
+      const ul = el(doc, 'ul', { klasa: 'enc-lista enc-w-przygotowaniu' });
+      for (const p of wPrzyg) {
+        const li = el(doc, 'li', { klasa: 'enc-pozycja', tekst: p.tytul });
+        const oz = oznaczeniaListy(stan, p.id);
+        if (oz) li.appendChild(oz);
+        ul.appendChild(li);
+      }
+      wrap.appendChild(ul);
+    }
+    return wrap;
+  }
+
   function kartyKlas(stan) {
     const ul = el(doc, 'ul', { klasa: 'enc-lista enc-karty' });
     for (const p of podsumowanieKlas(model)) {
@@ -125,7 +182,7 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
       const zmiany = { klasa: r.klasa, dzial: r.dzial.id, zag: r.zagadnienie.id, haslo: null };
       const a = link(stan, zmiany, r.zagadnienie.nazwa, { klasa: 'enc-wiersz' });
       a.appendChild(plakietki(r.zagadnienie));
-      a.appendChild(el(doc, 'small', { tekst: r.hasla.length ? opisLiczby.hasel(r.hasla.length) : 'Brak haseł' }));
+      a.appendChild(el(doc, 'small', { tekst: r.hasla.length ? opisLiczby.hasel(r.hasla.length) : (model.planPoZagadnieniu.has(r.zagadnienie.id) ? 'Hasło w przygotowaniu' : 'Brak haseł') }));
       const li = el(doc, 'li', {}, a);
       for (const h of r.hasla.slice(0, 5)) {
         li.appendChild(link(stan, { klasa: r.klasa, dzial: r.dzial.id, zag: r.zagadnienie.id, haslo: h.id }, tytulHasla(h, r.klasa), { klasa: 'enc-haslo-link' }));
@@ -145,9 +202,12 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
     const w = wiersze(model, { ...stan, dzial: null, zag: null, q: '', rodzaj: null, tylko: false }).find((x) => x.klasa === stan.klasa && x.zagadnienie.id === z.id);
     const hasla = w ? w.hasla : [];
     if (!hasla.length) {
+      const planowane = (model.planPoZagadnieniu.get(z.id) ?? []).map((id) => model.plan.get(id).tytul);
       wrap.appendChild(komunikat(z.planowane
         ? 'To zagadnienie jest dopiero planowane – hasła pojawią się później.'
-        : 'Dla tego zagadnienia nie ma jeszcze haseł. Treść Encyklopedii jest w przygotowaniu.', { klasa: 'enc-pusto', rola: 'status' }));
+        : (planowane.length
+          ? `Hasło „${planowane.join('”, „')}” jest w przygotowaniu – nie ma jeszcze treści.`
+          : 'Dla tego zagadnienia nie ma jeszcze haseł. Treść Encyklopedii jest w przygotowaniu.'), { klasa: 'enc-pusto', rola: 'status' }));
     } else {
       const ul = el(doc, 'ul', { klasa: 'enc-lista' });
       for (const h of hasla) {
@@ -176,6 +236,9 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
 
     const meta = el(doc, 'p', { klasa: 'enc-meta', tekst: `${TYPY[h.typ] ?? h.typ} · ${TEMATY[h.temat] ?? h.temat}` });
     wrap.appendChild(meta);
+    const oz = oznaczeniaHasla(model, h.id, stan.klasa);
+    if (oz.grafika) wrap.appendChild(el(doc, 'p', { klasa: 'enc-uwaga', tekst: `Grafika do tego hasła jest w przygotowaniu (planowane: ${oz.grafika}). Opis słowny nie zastępuje rysunku.`, atr: { role: 'note' } }));
+    if (oz.planowaneKlasy.length) wrap.appendChild(el(doc, 'p', { klasa: 'enc-uwaga', tekst: `Część wymagań powiązanych z tym hasłem (klasa ${oz.planowaneKlasy.map((k) => RZYMSKIE[k] ?? k).join(', ')}) jest dopiero planowana – to hasło nie omawia ich jeszcze.`, atr: { role: 'note' } }));
     if (Array.isArray(h.klasy) && h.klasy.length > 1) {
       const nav = el(doc, 'nav', { klasa: 'enc-klasy-hasla', atr: { 'aria-label': 'Wersja hasła dla klasy' } });
       for (const k of h.klasy) {
@@ -317,14 +380,22 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
         wezel.appendChild(naglowek(opis));
         wezel.appendChild(kartyKlas(stan));
         if (!model.liczbaHasel) wezel.appendChild(komunikat('Treść haseł jest w przygotowaniu. Na razie możesz przeglądać program nauczania.', { klasa: 'enc-info', rola: 'status' }));
+      } else if (stan.klasa && stan.widok === 'hasla') {
+        opis = `${nazwaKlasy(stan.klasa)} – hasła`;
+        wezel.appendChild(naglowek(opis));
+        wezel.appendChild(przelacznikWidoku(stan));
+        wezel.appendChild(el(doc, 'p', { klasa: 'enc-licznik', tekst: opisLiczby.hasel(haslaKlasy(model, stan).length) }));
+        wezel.appendChild(listaHasel(stan));
       } else if (stan.klasa && !stan.dzial && !aktywne) {
         opis = nazwaKlasy(stan.klasa);
         wezel.appendChild(naglowek(opis));
+        wezel.appendChild(przelacznikWidoku(stan));
         wezel.appendChild(kartyDzialow(stan));
       } else {
         const n = wiersze(model, stan).length;
         opis = dzial ? dzial.nazwa : (stan.klasa ? nazwaKlasy(stan.klasa) : 'Wyniki');
         wezel.appendChild(naglowek(opis));
+        if (stan.klasa) wezel.appendChild(przelacznikWidoku(stan));
         wezel.appendChild(el(doc, 'p', { klasa: 'enc-licznik', tekst: opisLiczby.zagadnien(n) }));
         wezel.appendChild(listaWierszy(stan));
       }

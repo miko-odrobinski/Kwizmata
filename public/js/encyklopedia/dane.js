@@ -16,10 +16,12 @@ export async function wczytajPodstawy(pobierz, baza = BAZA) {
     json(pobierz, `${baza}encyklopedia/mapa.json`),
     json(pobierz, `${baza}encyklopedia/format-matematyczny.json`),
   ]);
+  // Plan haseł jest dodatkiem (oznaczenia): jego brak nie blokuje Encyklopedii.
+  const plan = await json(pobierz, `${baza}encyklopedia/plan.json`).catch(() => null);
   if (!Array.isArray(program?.klasy) || !Array.isArray(indeks?.hasla) || !mapa?.zagadnienia || !format?.polecenia) {
     throw new Error('nieprawidłowy format danych Encyklopedii');
   }
-  return { program, indeks, mapa, format };
+  return { program, indeks, mapa, format, plan: plan?.hasla ? plan : null };
 }
 
 export const tematHasla = (id) => String(id).split('.')[0];
