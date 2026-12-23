@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; script-src 'self' 'sha256-b++U72awWSKxfm71BuNfNGwGZRaL0PrgBrcT0b2xGuM=' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; font-src 'self' https://cdn.jsdelivr.net" />
   <meta name="theme-color" content="#0B0B0F" />
   <title>Quizwanie – quiz</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
@@ -10,11 +11,14 @@
   <!-- MathJax do renderowania LaTeX (bez menu kontekstowego, by nie blokować dotyku) -->
   <script>window.MathJax = { options: { enableMenu: false } };</script>
   <script id="MathJax-script" async
-    src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js">
+    src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"
+    integrity="sha384-Wuix6BuhrWbjDBs24bXrjf4ZQ5aFeFWBuKkFekO2t8xFU0iNaLQfp2K6/1Nxveei"
+    crossorigin="anonymous">
   </script>
   <script type="module" src="js/quiz.js"></script>
 </head>
 <body>
+  <noscript><p>Quiz wymaga włączonego JavaScriptu.</p></noscript>
   <main class="quiz-container">
     <!-- Przycisk na górze -->
     <button type="button" class="do-menu">‹ Wróć do menu</button>

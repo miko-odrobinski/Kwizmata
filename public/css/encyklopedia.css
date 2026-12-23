@@ -62,7 +62,7 @@
 .enc-okruszki { margin: 14px 0 6px; }
 .enc-okruszki ol { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
 .enc-okruszki li { display: flex; align-items: center; }
-.enc-okruszki li:not(:last-child)::after { content: '›'; margin-left: 6px; color: var(--tekst-pomocniczy); }
+.enc-okruszki li:not(:first-child)::before { content: '›'; margin-right: 6px; color: var(--tekst-pomocniczy); } /* separator na początku kolejnego elementu: nie zostaje na końcu wiersza */
 .enc-okruszki a { border-color: var(--linia); font-weight: 400; }
 .enc-okruszki li > span { padding: 8px 4px; color: var(--tekst); font-weight: 700; overflow-wrap: anywhere; }
 

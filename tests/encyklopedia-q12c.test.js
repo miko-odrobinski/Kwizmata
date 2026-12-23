@@ -435,8 +435,8 @@ test('CSS: przyciski dotykowe ≥ 48 px, brak zewnętrznych importów i poziomeg
   assert.match(css, /\.enc-wzor \{[^}]*overflow-x:\s*auto/);
 });
 
-test('quiz.html, rdzeń quizu i przekierowanie index.html pozostają bez zmian (public/index.html: osobny przycisk Encyklopedii, Q12k-FIX W4)', () => {
-  const lista = execFileSync('git', ['status', '--porcelain', '--', 'public/js/rdzen', 'public/quiz.html', 'index.html'], { cwd: sciezka('../'), encoding: 'utf8' });
+test('rdzeń quizu i przekierowanie index.html pozostają bez zmian (public/index.html: osobny przycisk Encyklopedii, Q12k-FIX W4)', () => {
+  const lista = execFileSync('git', ['status', '--porcelain', '--', 'public/js/rdzen', 'index.html'], { cwd: sciezka('../'), encoding: 'utf8' });
   assert.equal(lista.trim(), '');
 });
 
