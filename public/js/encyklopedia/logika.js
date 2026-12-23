@@ -158,7 +158,7 @@ function pasuje(zap, slowaWpisu, frazyWpisu = []) {
 // Tytuł hasła dla klasy: wariant klasowy albo globalny.
 export const tytulHasla = (h, klasa) => h.tytulyKlasowe?.[klasa] ?? h.tytul;
 export const pasujeHaslo = (zap, h, klasa) => {
-  const kl = h.tytulyKlasowe?.[klasa] ? String(klasa) : null;
+  const kl = h.szukajKlasowe?.[klasa] ? String(klasa) : null;
   return pasuje(zap, [...(kl ? h.szukajKlasowe[kl] : h.szukaj), ...h.tagi], kl ? h.frazyKlasowe[kl] : h.frazy);
 };
 export const pasujeZagadnienie = (zap, z) => pasuje(zap, z.tokeny, [normalizuj(z.nazwa)]);

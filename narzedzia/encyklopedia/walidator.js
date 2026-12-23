@@ -167,6 +167,15 @@ export function walidujHaslo(h, ctx) {
     const l = lista(h.synonimy, 'synonimy');
     l?.forEach((x, i) => { if (!jestTekstem(x) || /[$<>]/.test(x)) e(`synonimy[${i}]`, 'synonim: niepusty tekst bez znaczników'); });
   }
+  if ('synonimyKlasowe' in h) {
+    if (!jestObiekt(h.synonimyKlasowe) || !Object.keys(h.synonimyKlasowe).length) e('synonimyKlasowe', 'oczekiwano niepustego obiektu {klasa: [synonimy]}');
+    else for (const [kl, l] of Object.entries(h.synonimyKlasowe)) {
+      if (klasyOk && !klasy.map(String).includes(kl)) e(`synonimyKlasowe.${kl}`, 'klasa spoza pola klasy hasła');
+      const lista2 = lista(l, `synonimyKlasowe.${kl}`, 1);
+      lista2?.forEach((x, i) => { if (!jestTekstem(x) || /[$<>]/.test(x)) e(`synonimyKlasowe.${kl}[${i}]`, 'synonim: niepusty tekst bez znaczników'); });
+      if (lista2 && Array.isArray(h.synonimy) && lista2.some((x) => h.synonimy.includes(x))) e(`synonimyKlasowe.${kl}`, 'synonim już jest na liście ogólnej – usuń go z klasowych');
+    }
+  }
   if ('streszczenie' in h) {
     if (!jestObiekt(h.streszczenie)) e('streszczenie', 'oczekiwano obiektu {klasa: tekst}');
     else for (const [kl, t] of Object.entries(h.streszczenie)) {

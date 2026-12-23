@@ -2,6 +2,256 @@
   "temat": "geometria",
   "hasla": [
     {
+      "id": "geometria.czworokaty",
+      "tytul": "Czworokąty i ich własności",
+      "temat": "geometria",
+      "typ": "zestawienie",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.czworokaty"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.IX.4",
+        "M.IV-VI.IX.5"
+      ],
+      "synonimy": [
+        "kwadrat",
+        "prostokąt",
+        "romb",
+        "równoległobok",
+        "trapez",
+        "osie symetrii",
+        "przekątne"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Czworokąt to wielokąt o czterech bokach, czterech wierzchołkach i czterech kątach. Odcinek łączący dwa przeciwległe wierzchołki to przekątna."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Prostokąt ma cztery kąty proste. Jego przeciwległe boki są równe i równoległe. Kwadrat to prostokąt o wszystkich bokach równych."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "definicja",
+          "tekst": "Romb ma cztery boki równe. Równoległobok ma dwie pary boków równoległych. Przeciwległe boki i przeciwległe kąty równoległoboku (a więc i rombu) są równe."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "definicja",
+          "tekst": "Trapez ma co najmniej jedną parę boków równoległych, które nazywamy podstawami. Pozostałe boki to ramiona."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "uwaga",
+          "tekst": "Czworokąty są powiązane: każdy kwadrat jest prostokątem, rombem i równoległobokiem, a każdy równoległobok jest trapezem. Odwrotnie nie zawsze: nie każdy prostokąt jest kwadratem."
+        },
+        {
+          "id": "b6",
+          "rodzaj": "tekst",
+          "tekst": "Oś symetrii dzieli figurę na dwie części, które po złożeniu się pokrywają. Kwadrat ma $4$ osie symetrii, prostokąt (niebędący kwadratem) i romb (niebędący kwadratem) – po $2$, równoległobok niebędący prostokątem ani rombem – żadnej. Osiami rombu są jego przekątne."
+        },
+        {
+          "id": "b7",
+          "rodzaj": "tekst",
+          "tekst": "Sumę kątów czworokąta obliczamy, dzieląc go przekątną na dwa trójkąty: $2\\cdot 180^{\\circ}=360^{\\circ}$."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "rodzina",
+          "plik": "geometria/rodzina-czworokatow.svg",
+          "opis": "Pięć czworokątów. Kwadrat ma cztery boki równe i cztery kąty proste. Prostokąt ma cztery kąty proste, a przeciwległe boki równe. Romb ma cztery boki równe. Równoległobok ma dwie pary boków równoległych i równych. Trapez ma co najmniej jedną parę boków równoległych, czyli podstawy.",
+          "podpis": "Kwadrat, prostokąt, romb, równoległobok i trapez. Kreski oznaczają boki równej długości, a kwadraciki – kąty proste."
+        },
+        {
+          "id": "osie",
+          "plik": "geometria/osie-symetrii-czworokatow.svg",
+          "opis": "Cztery czworokąty z zaznaczonymi przerywaną linią osiami symetrii. Kwadrat ma cztery osie: dwie przechodzące przez środki przeciwległych boków i dwie przekątne. Prostokąt, który nie jest kwadratem, ma dwie osie przechodzące przez środki przeciwległych boków. Romb ma dwie osie, którymi są jego przekątne. Równoległobok, który nie jest prostokątem ani rombem, nie ma osi symetrii.",
+          "podpis": "Osie symetrii kwadratu, prostokąta i rombu. Równoległobok nie ma osi symetrii."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Suma kątów czworokąta",
+          "zapis": "α+β+γ+δ=360^{\\circ}",
+          "opis": "$α$, $β$, $γ$, $δ$ to kąty czworokąta."
+        },
+        {
+          "id": "w2",
+          "nazwa": "Kąty przeciwległe równoległoboku i rombu",
+          "zapis": "α=γ,\\quad β=δ",
+          "opis": "Kąty leżące naprzeciw siebie są równe."
+        },
+        {
+          "id": "w3",
+          "nazwa": "Obwód rombu i kwadratu",
+          "zapis": "\\text{Ob}=4\\cdot a",
+          "opis": "$a$ to długość boku."
+        },
+        {
+          "id": "w4",
+          "nazwa": "Obwód prostokąta",
+          "zapis": "\\text{Ob}=2\\cdot(a+b)",
+          "opis": "$a$ i $b$ to długości sąsiednich boków."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Jak nazywa się czworokąt, który ma cztery boki równe po $5\\text{ cm}$ i cztery kąty proste?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Cztery kąty proste ma prostokąt."
+            },
+            {
+              "id": "s2",
+              "tekst": "Cztery równe boki ma romb. Obie cechy ma kwadrat."
+            }
+          ],
+          "odpowiedz": "To kwadrat."
+        },
+        {
+          "id": "p2",
+          "tresc": "Które z czworokątów: kwadrat, prostokąt, romb, równoległobok, mają dwie pary boków równoległych?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kwadrat, prostokąt i romb są szczególnymi równoległobokami."
+            },
+            {
+              "id": "s2",
+              "tekst": "Każdy z nich ma dwie pary boków równoległych."
+            }
+          ],
+          "odpowiedz": "Wszystkie cztery wymienione. Trapez w ogólnym przypadku ma tylko jedną parę boków równoległych."
+        },
+        {
+          "id": "p3",
+          "tresc": "Romb ma kąt o mierze $70^{\\circ}$. Oblicz miary pozostałych kątów.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąt przeciwległy ma też $70^{\\circ}$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Suma czterech kątów wynosi $360^{\\circ}$. Dwa pozostałe kąty są równe:",
+              "zapis": "(360^{\\circ}-2\\cdot 70^{\\circ}):2=220^{\\circ}:2=110^{\\circ}"
+            },
+            {
+              "id": "s3",
+              "tekst": "Kontrola: $70^{\\circ}+110^{\\circ}+70^{\\circ}+110^{\\circ}=360^{\\circ}$."
+            }
+          ],
+          "odpowiedz": "Kąty rombu mają $70^{\\circ}$, $110^{\\circ}$, $70^{\\circ}$, $110^{\\circ}$."
+        },
+        {
+          "id": "p4",
+          "tresc": "Trzy kąty czworokąta mają miary $85^{\\circ}$, $100^{\\circ}$ i $75^{\\circ}$. Oblicz czwarty kąt.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dodajemy trzy kąty.",
+              "zapis": "85^{\\circ}+100^{\\circ}+75^{\\circ}=260^{\\circ}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Odejmujemy od $360^{\\circ}$.",
+              "zapis": "360^{\\circ}-260^{\\circ}=100^{\\circ}"
+            }
+          ],
+          "odpowiedz": "Czwarty kąt ma $100^{\\circ}$."
+        },
+        {
+          "id": "p5",
+          "tresc": "Ile osi symetrii ma kwadrat, prostokąt niebędący kwadratem i romb niebędący kwadratem?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kwadrat: dwie osie przez środki boków i dwie przekątne – razem $4$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Prostokąt: dwie osie przez środki przeciwległych boków – $2$. Przekątne nie są jego osiami."
+            },
+            {
+              "id": "s3",
+              "tekst": "Romb: osie to dwie przekątne – $2$."
+            }
+          ],
+          "odpowiedz": "Kwadrat ma 4 osie, prostokąt 2 osie, romb 2 osie."
+        },
+        {
+          "id": "p6",
+          "tresc": "Oblicz obwód rombu o boku $6{,}5\\text{ cm}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Romb ma cztery boki równe.",
+              "zapis": "\\text{Ob}=4\\cdot 6{,}5=26\\text{ cm}"
+            }
+          ],
+          "odpowiedz": "Obwód rombu wynosi $26\\text{ cm}$."
+        },
+        {
+          "id": "p7",
+          "tresc": "Czy każdy kwadrat jest rombem?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Romb to czworokąt o czterech równych bokach."
+            },
+            {
+              "id": "s2",
+              "tekst": "Kwadrat ma cztery równe boki, więc spełnia tę definicję."
+            }
+          ],
+          "odpowiedz": "Tak, każdy kwadrat jest rombem (ale nie każdy romb jest kwadratem)."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uznanie, że kwadrat nie jest prostokątem.",
+          "poprawnie": "Kwadrat ma cztery kąty proste, więc spełnia definicję prostokąta. Jest prostokątem o równych bokach."
+        },
+        {
+          "id": "e2",
+          "blad": "Uznanie każdego czworokąta o równych bokach za kwadrat.",
+          "poprawnie": "Cztery równe boki ma też romb. Kwadrat musi mieć dodatkowo kąty proste."
+        },
+        {
+          "id": "e3",
+          "blad": "Przyjęcie, że trapez ma dwie pary boków równoległych.",
+          "poprawnie": "Trapez ma co najmniej jedną parę boków równoległych. Dwie pary ma równoległobok."
+        },
+        {
+          "id": "e4",
+          "blad": "Uznanie przekątnych prostokąta (niebędącego kwadratem) za osie symetrii.",
+          "poprawnie": "Osiami prostokąta są odcinki łączące środki przeciwległych boków. Jego przekątne nie są osiami symetrii."
+        },
+        {
+          "id": "e5",
+          "blad": "Przyjęcie, że każdy równoległobok ma osie symetrii.",
+          "poprawnie": "Równoległobok niebędący prostokątem ani rombem nie ma osi symetrii."
+        }
+      ],
+      "prerekwizyty": [
+        "geometria.wielokaty"
+      ],
+      "powiazane": [
+        "geometria.pola-wielokatow"
+      ]
+    },
+    {
       "id": "geometria.katy",
       "tytul": "Kąty: rodzaje, mierzenie i porównywanie",
       "tytulyKlasowe": {
@@ -10,13 +260,15 @@
       "temat": "geometria",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.katy"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.4.2"
+        "M.IV-VI.4.2",
+        "M.IV-VI.VIII.4"
       ],
       "synonimy": [
         "kąt ostry",
@@ -25,6 +277,9 @@
         "kąt półpełny",
         "kąt pełny"
       ],
+      "streszczenie": {
+        "5": "W klasie V kąty utrwalasz przy kątach przyległych i wierzchołkowych oraz w sumie kątów trójkąta."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -92,24 +347,259 @@
       ]
     },
     {
+      "id": "geometria.katy-przy-prostych",
+      "tytul": "Kąty wierzchołkowe, przyległe i przy prostych równoległych",
+      "tytulyKlasowe": {
+        "5": "Kąty wierzchołkowe i przyległe"
+      },
+      "temat": "geometria",
+      "typ": "twierdzenie",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.katy-przylegle"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.VIII.6"
+      ],
+      "synonimy": [
+        "kąty przyległe",
+        "kąty wierzchołkowe",
+        "kąty naprzeciwległe",
+        "suma kątów przyległych"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Kąty przyległe mają wspólny wierzchołek i jedno wspólne ramię, a ich pozostałe ramiona tworzą prostą. Suma miar kątów przyległych jest równa $180^{\\circ}$."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Kąty wierzchołkowe powstają, gdy przecinają się dwie proste. Mają wspólny wierzchołek, a ramiona jednego z nich są przedłużeniami ramion drugiego. Kąty wierzchołkowe mają równe miary."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Dwie przecinające się proste tworzą cztery kąty. Kąty leżące naprzeciw siebie są wierzchołkowe, a kąty leżące obok siebie – przyległe. Jeśli jeden kąt ma miarę $α$, to kąt wierzchołkowy do niego też ma miarę $α$, a każdy z dwóch pozostałych kątów ma miarę $180^{\\circ}-α$."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "uwaga",
+          "tekst": "Gdy dwie proste są prostopadłe, wszystkie cztery kąty są proste: każdy ma $90^{\\circ}$. Kąt przyległy do kąta prostego jest zawsze kątem prostym."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "wskazowka",
+          "tekst": "Narysuj szkic. Znane kąty zaznacz łukami, a szukany kąt literą. Zastanów się, czy szukany kąt leży naprzeciw znanego (wierzchołkowy), czy obok niego (przyległy)."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "przylegle",
+          "plik": "geometria/katy-przylegle.svg",
+          "opis": "Prosta i półprosta wychodząca z punktu leżącego na tej prostej tworzą dwa kąty przyległe: kąt α równy 60 stopni i kąt β równy 120 stopni. Razem tworzą kąt półpełny, więc ich suma wynosi 180 stopni.",
+          "podpis": "Kąty przyległe: $60^{\\circ}+120^{\\circ}=180^{\\circ}$."
+        },
+        {
+          "id": "wierzcholkowe",
+          "plik": "geometria/katy-wierzcholkowe.svg",
+          "opis": "Dwie przecinające się proste tworzą cztery kąty. Kąty leżące naprzeciw siebie, oznaczone α, mają równe miary. Pozostałe dwa kąty, oznaczone β, też mają równe miary. Kąty leżące obok siebie są przyległe, więc α plus β daje 180 stopni.",
+          "podpis": "Kąty wierzchołkowe są równe, a kąty przyległe dają razem $180^{\\circ}$."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Kąty przyległe",
+          "zapis": "α+β=180^{\\circ}",
+          "opis": "Kąty $α$ i $β$ są przyległe."
+        },
+        {
+          "id": "w2",
+          "nazwa": "Kąty wierzchołkowe",
+          "zapis": "α=γ",
+          "opis": "Kąty $α$ i $γ$ leżą naprzeciw siebie."
+        },
+        {
+          "id": "w3",
+          "nazwa": "Kąt przyległy do danego kąta",
+          "zapis": "β=180^{\\circ}-α",
+          "opis": "Odejmujemy miarę znanego kąta od $180^{\\circ}$."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Zaznacz na rysunku znany kąt i szukany kąt."
+        },
+        {
+          "id": "k2",
+          "tekst": "Sprawdź, jak leży szukany kąt: naprzeciw znanego (wierzchołkowy) czy obok niego (przyległy)."
+        },
+        {
+          "id": "k3",
+          "tekst": "Dla kąta wierzchołkowego przepisz miarę znanego kąta. Dla kąta przyległego odejmij miarę znanego kąta od $180^{\\circ}$."
+        },
+        {
+          "id": "k4",
+          "tekst": "Sprawdź wynik: dwa sąsiednie kąty mają dać razem $180^{\\circ}$, a wszystkie cztery kąty przy przecięciu prostych – $360^{\\circ}$."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Kąt $α$ ma miarę $65^{\\circ}$. Jaką miarę ma kąt $β$ przyległy do niego?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąty przyległe dają razem $180^{\\circ}$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Odejmujemy.",
+              "zapis": "β=180^{\\circ}-65^{\\circ}=115^{\\circ}"
+            }
+          ],
+          "odpowiedz": "Kąt przyległy ma miarę $115^{\\circ}$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Dwie proste przecinają się. Jeden z czterech kątów ma $38^{\\circ}$. Oblicz miary pozostałych kątów.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąt wierzchołkowy do niego też ma $38^{\\circ}$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Każdy z kątów przyległych ma:",
+              "zapis": "180^{\\circ}-38^{\\circ}=142^{\\circ}"
+            },
+            {
+              "id": "s3",
+              "tekst": "Kontrola: $38^{\\circ}+142^{\\circ}+38^{\\circ}+142^{\\circ}=360^{\\circ}$."
+            }
+          ],
+          "odpowiedz": "Pozostałe kąty mają $38^{\\circ}$, $142^{\\circ}$ i $142^{\\circ}$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Jaki kąt jest przyległy do kąta rozwartego o mierze $124^{\\circ}$? Jakiego rodzaju jest ten kąt?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Odejmujemy od $180^{\\circ}$.",
+              "zapis": "180^{\\circ}-124^{\\circ}=56^{\\circ}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Kąt $56^{\\circ}$ jest mniejszy od $90^{\\circ}$, więc jest ostry."
+            }
+          ],
+          "odpowiedz": "Kąt przyległy ma $56^{\\circ}$ i jest ostry."
+        },
+        {
+          "id": "p4",
+          "tresc": "Czy kąty o miarach $72^{\\circ}$ i $118^{\\circ}$ mogą być kątami przyległymi?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dodajemy miary.",
+              "zapis": "72^{\\circ}+118^{\\circ}=190^{\\circ}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Suma kątów przyległych musi wynosić $180^{\\circ}$, a tu jest $190^{\\circ}$."
+            }
+          ],
+          "odpowiedz": "Nie, ich suma nie jest równa $180^{\\circ}$."
+        },
+        {
+          "id": "p5",
+          "tresc": "Kąt $α$ ma miarę $47^{\\circ}$. Oblicz miarę kąta wierzchołkowego do kąta przyległego do $α$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąt przyległy do $α$ ma $180^{\\circ}-47^{\\circ}=133^{\\circ}$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Kąt wierzchołkowy do niego ma taką samą miarę."
+            }
+          ],
+          "odpowiedz": "Szukany kąt ma $133^{\\circ}$."
+        },
+        {
+          "id": "p6",
+          "tresc": "Suma miar dwóch kątów wierzchołkowych jest równa $100^{\\circ}$. Jaką miarę ma każdy z nich i jaką miarę ma kąt przyległy do któregoś z nich?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąty wierzchołkowe są równe, więc dzielimy sumę na dwie równe części.",
+              "zapis": "100^{\\circ}:2=50^{\\circ}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Kąt przyległy:",
+              "zapis": "180^{\\circ}-50^{\\circ}=130^{\\circ}"
+            }
+          ],
+          "odpowiedz": "Każdy z kątów wierzchołkowych ma $50^{\\circ}$, a kąt przyległy ma $130^{\\circ}$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Przyjęcie, że kąty wierzchołkowe dają razem $180^{\\circ}$.",
+          "poprawnie": "Kąty wierzchołkowe są równe. To kąty przyległe dają razem $180^{\\circ}$."
+        },
+        {
+          "id": "e2",
+          "blad": "Obliczanie kąta przyległego jako $90^{\\circ}-α$.",
+          "poprawnie": "Kąt przyległy to $180^{\\circ}-α$. Wartość $90^{\\circ}$ dotyczy kąta prostego, nie półpełnego."
+        },
+        {
+          "id": "e3",
+          "blad": "Uznanie każdych dwóch kątów przy przecięciu prostych za wierzchołkowe.",
+          "poprawnie": "Wierzchołkowe są tylko kąty leżące naprzeciw siebie. Kąty leżące obok siebie są przyległe."
+        },
+        {
+          "id": "e4",
+          "blad": "Przyjęcie, że kąty przyległe są zawsze równe.",
+          "poprawnie": "Kąty przyległe są równe tylko wtedy, gdy oba są proste ($90^{\\circ}+90^{\\circ}=180^{\\circ}$)."
+        }
+      ],
+      "prerekwizyty": [
+        "geometria.katy"
+      ]
+    },
+    {
       "id": "geometria.obwod",
       "tytul": "Obwód wielokąta",
       "temat": "geometria",
       "typ": "wzor",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.obwod"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.4.15"
+        "M.IV-VI.4.15",
+        "M.IV-VI.XI.2"
       ],
       "synonimy": [
         "obwód prostokąta",
         "obwód kwadratu",
         "obwód trójkąta"
       ],
+      "streszczenie": {
+        "5": "W klasie V obwód liczysz także dla trójkątów i czworokątów, obok ich pól."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -222,13 +712,15 @@
       "temat": "geometria",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.okrag"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.4.6"
+        "M.IV-VI.4.6",
+        "M.IV-VI.IX.6"
       ],
       "synonimy": [
         "okrąg",
@@ -237,6 +729,9 @@
         "średnica",
         "cyrkiel"
       ],
+      "streszczenie": {
+        "5": "W klasie V utrwalasz pojęcia środka, promienia i średnicy okręgu; treść jest taka jak w klasie IV."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -312,13 +807,18 @@
       "temat": "geometria",
       "typ": "wzor",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
-        "kl4.pole-prostokata"
+        "kl4.pole-prostokata",
+        "kl5.pole-rownolegloboku",
+        "kl5.pole-trapezu",
+        "kl5.pole-trojkata"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.4.14"
+        "M.IV-VI.4.14",
+        "M.IV-VI.XI.3"
       ],
       "synonimy": [
         "pole prostokąta",
@@ -341,6 +841,49 @@
           "id": "b3",
           "rodzaj": "uwaga",
           "tekst": "Obwód i pole to różne wielkości: obwód mierzy „drogę wokół” figury (jednostka długości), a pole – powierzchnię (jednostka kwadratowa). Boki muszą być w tej samej jednostce."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "definicja",
+          "tekst": "Wysokość równoległoboku, trójkąta lub trapezu to odcinek prostopadły do podstawy (albo do jej przedłużenia), który łączy ją z przeciwległym bokiem lub wierzchołkiem. Wysokość nie jest bokiem figury (poza prostokątem).",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "b5",
+          "rodzaj": "tekst",
+          "tekst": "Z równoległoboku można odciąć trójkąt i przyłożyć go z drugiej strony, otrzymując prostokąt o bokach $a$ i $h$. Dlatego pole równoległoboku to $a\\cdot h$. Romb jest równoległobokiem, więc też ma pole $a\\cdot h$. Można je obliczyć również z przekątnych $e$ i $f$: $\\frac{e\\cdot f}{2}$.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "b6",
+          "rodzaj": "tekst",
+          "tekst": "Dwa jednakowe trójkąty tworzą równoległobok, więc pole trójkąta to połowa $a\\cdot h$. Dwa jednakowe trapezy tworzą równoległobok o podstawie $a+b$ i wysokości $h$, więc pole trapezu to połowa $(a+b)\\cdot h$.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "b7",
+          "rodzaj": "uwaga",
+          "tekst": "W obliczeniach używaj wysokości opuszczonej na wybraną podstawę. Ta sama figura ma kilka par (podstawa, wysokość), a każda para daje to samo pole.",
+          "klasy": [
+            5
+          ]
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "wysokosci",
+          "plik": "geometria/wysokosci-figur.svg",
+          "opis": "Trzy figury z zaznaczoną podstawą a i wysokością h. W równoległoboku i w trójkącie wysokość to odcinek prostopadły do podstawy poprowadzony z przeciwległego boku lub wierzchołka. W trapezie z dwiema podstawami a i b wysokość h jest odcinkiem prostopadłym do obu podstaw. Wysokość zaznaczono przerywaną czerwoną linią z kwadracikiem kąta prostego.",
+          "podpis": "Podstawa $a$ i wysokość $h$ w równoległoboku, trójkącie i trapezie.",
+          "klasy": [
+            5
+          ]
         }
       ],
       "wzory": [
@@ -355,6 +898,42 @@
           "nazwa": "Pole kwadratu",
           "zapis": "P=a\\cdot a=a^2",
           "opis": "$a$ to długość boku."
+        },
+        {
+          "id": "w3",
+          "nazwa": "Pole równoległoboku",
+          "zapis": "P=a\\cdot h",
+          "opis": "$a$ – podstawa, $h$ – wysokość opuszczona na tę podstawę.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "w4",
+          "nazwa": "Pole trójkąta",
+          "zapis": "P=\\frac{a\\cdot h}{2}",
+          "opis": "$a$ – podstawa, $h$ – wysokość opuszczona na tę podstawę.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "w5",
+          "nazwa": "Pole trapezu",
+          "zapis": "P=\\frac{(a+b)\\cdot h}{2}",
+          "opis": "$a$ i $b$ – podstawy, $h$ – wysokość.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "w6",
+          "nazwa": "Pole rombu z przekątnych",
+          "zapis": "P=\\frac{e\\cdot f}{2}",
+          "opis": "$e$ i $f$ – długości przekątnych rombu.",
+          "klasy": [
+            5
+          ]
         }
       ],
       "przyklady": [
@@ -397,6 +976,125 @@
             }
           ],
           "odpowiedz": "Drugi bok ma $8\\text{ cm}$."
+        },
+        {
+          "id": "p4",
+          "tresc": "Oblicz pole równoległoboku o podstawie $12\\text{ cm}$ i wysokości $5\\text{ cm}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy podstawę przez wysokość.",
+              "zapis": "P=12\\cdot 5=60\\text{ cm}^2"
+            }
+          ],
+          "odpowiedz": "Pole wynosi $60\\text{ cm}^2$.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "p5",
+          "tresc": "Oblicz pole trójkąta o podstawie $10\\text{ cm}$ i wysokości $6\\text{ cm}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy i dzielimy przez $2$.",
+              "zapis": "P=\\frac{10\\cdot 6}{2}=\\frac{60}{2}=30\\text{ cm}^2"
+            }
+          ],
+          "odpowiedz": "Pole wynosi $30\\text{ cm}^2$.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "p6",
+          "tresc": "Oblicz pole trapezu o podstawach $9\\text{ cm}$ i $5\\text{ cm}$ oraz wysokości $4\\text{ cm}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dodajemy podstawy.",
+              "zapis": "9+5=14\\text{ cm}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Mnożymy przez wysokość i dzielimy przez $2$.",
+              "zapis": "P=\\frac{14\\cdot 4}{2}=\\frac{56}{2}=28\\text{ cm}^2"
+            }
+          ],
+          "odpowiedz": "Pole wynosi $28\\text{ cm}^2$.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "p7",
+          "tresc": "Przekątne rombu mają $8\\text{ cm}$ i $6\\text{ cm}$. Oblicz pole rombu.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy przekątne i dzielimy przez $2$.",
+              "zapis": "P=\\frac{8\\cdot 6}{2}=\\frac{48}{2}=24\\text{ cm}^2"
+            }
+          ],
+          "odpowiedz": "Pole wynosi $24\\text{ cm}^2$.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "p8",
+          "tresc": "Pole równoległoboku wynosi $84\\text{ cm}^2$, a wysokość $7\\text{ cm}$. Jaką długość ma podstawa, na którą opuszczono tę wysokość?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Z $a\\cdot h=84$ wynika, że podstawa to pole podzielone przez wysokość.",
+              "zapis": "a=84:7=12\\text{ cm}"
+            }
+          ],
+          "odpowiedz": "Podstawa ma $12\\text{ cm}$.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "p9",
+          "tresc": "Pole trójkąta wynosi $36\\text{ cm}^2$, a jego podstawa $9\\text{ cm}$. Oblicz wysokość opuszczoną na tę podstawę.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pole podwojone to $a\\cdot h$, więc $a\\cdot h=2\\cdot 36=72$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy przez podstawę.",
+              "zapis": "h=72:9=8\\text{ cm}"
+            }
+          ],
+          "odpowiedz": "Wysokość ma $8\\text{ cm}$.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "p10",
+          "tresc": "Równoległobok ma boki $10\\text{ cm}$ i $6\\text{ cm}$. Wysokość opuszczona na bok $10\\text{ cm}$ ma $4{,}5\\text{ cm}$. Oblicz pole i wysokość opuszczoną na bok $6\\text{ cm}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pole.",
+              "zapis": "P=10\\cdot 4{,}5=45\\text{ cm}^2"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dla podstawy $6\\text{ cm}$ pole jest to samo, więc wysokość to pole podzielone przez podstawę.",
+              "zapis": "h=45:6=7{,}5\\text{ cm}"
+            }
+          ],
+          "odpowiedz": "Pole wynosi $45\\text{ cm}^2$, a druga wysokość ma $7{,}5\\text{ cm}$.",
+          "klasy": [
+            5
+          ]
         }
       ],
       "typoweBledy": [
@@ -409,10 +1107,47 @@
           "id": "e2",
           "blad": "Podanie pola w centymetrach zamiast w centymetrach kwadratowych.",
           "poprawnie": "Pole zapisujemy w jednostkach kwadratowych: $40\\text{ cm}^2$."
+        },
+        {
+          "id": "e3",
+          "blad": "Obliczanie pola równoległoboku jako iloczynu dwóch sąsiednich boków, np. $10\\cdot 6$.",
+          "poprawnie": "Do wzoru wstawiamy podstawę i wysokość (prostopadłą do podstawy), a nie bok skośny: $10\\cdot 4{,}5$.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "e4",
+          "blad": "Pominięcie dzielenia przez $2$ w polu trójkąta lub trapezu.",
+          "poprawnie": "Pole trójkąta to $\\frac{a\\cdot h}{2}$, a trapezu $\\frac{(a+b)\\cdot h}{2}$.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "e5",
+          "blad": "Wstawienie do wzoru na pole trapezu tylko jednej podstawy.",
+          "poprawnie": "W trapezie dodajemy obie podstawy: $(a+b)$.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "e6",
+          "blad": "Mierzenie wysokości wzdłuż ramienia zamiast prostopadle do podstawy.",
+          "poprawnie": "Wysokość tworzy z podstawą kąt prosty. Ramię trapezu czy bok skośny równoległoboku zwykle nie jest wysokością.",
+          "klasy": [
+            5
+          ]
         }
       ],
       "prerekwizyty": [
         "geometria.obwod"
+      ],
+      "powiazane": [
+        "geometria.czworokaty",
+        "geometria.trojkaty",
+        "miary.jednostki-pola-objetosci"
       ]
     },
     {
@@ -421,13 +1156,15 @@
       "temat": "geometria",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.proste"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.4.3"
+        "M.IV-VI.4.3",
+        "M.IV-VI.VII.2"
       ],
       "synonimy": [
         "proste równoległe",
@@ -435,6 +1172,9 @@
         "odcinek",
         "prosta"
       ],
+      "streszczenie": {
+        "5": "W klasie V proste prostopadłe i równoległe wykorzystujesz przy wysokościach figur i bokach równoległych czworokątów."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -506,6 +1246,291 @@
           "blad": "Nazwanie równoległymi prostych, które są tylko „blisko siebie”.",
           "poprawnie": "Proste równoległe nigdy się nie przecinają i mają stałą odległość."
         }
+      ]
+    },
+    {
+      "id": "geometria.trojkaty",
+      "tytul": "Trójkąty: rodzaje, budowa i suma kątów",
+      "temat": "geometria",
+      "typ": "twierdzenie",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.trojkaty",
+        "kl5.katy-trojkata"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.IX.1",
+        "M.IV-VI.IX.2",
+        "M.IV-VI.IX.3"
+      ],
+      "synonimy": [
+        "trójkąt równoramienny",
+        "trójkąt równoboczny",
+        "trójkąt prostokątny",
+        "suma kątów trójkąta",
+        "nierówność trójkąta",
+        "wysokość trójkąta"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Trójkąt to wielokąt o trzech bokach, trzech wierzchołkach i trzech kątach. Wierzchołki oznaczamy wielkimi literami, np. $A$, $B$, $C$."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Według boków: trójkąt różnoboczny ma wszystkie boki różnej długości, równoramienny ma dwa boki równe (ramiona), a trzeci bok to podstawa, równoboczny ma wszystkie trzy boki równe."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "definicja",
+          "tekst": "Według kątów: trójkąt ostrokątny ma trzy kąty ostre, prostokątny ma jeden kąt prosty, rozwartokątny ma jeden kąt rozwarty. Trójkąt nie może mieć dwóch kątów prostych ani dwóch rozwartych."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Suma miar kątów w każdym trójkącie jest równa $180^{\\circ}$. Dlatego jeśli znamy dwa kąty, trzeci obliczamy, odejmując ich sumę od $180^{\\circ}$."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "definicja",
+          "tekst": "Z trzech odcinków można zbudować trójkąt wtedy, gdy najdłuższy z nich jest krótszy od sumy dwóch pozostałych. Gdy najdłuższy odcinek jest równy sumie pozostałych lub od niej dłuższy, trójkąt nie powstaje."
+        },
+        {
+          "id": "b6",
+          "rodzaj": "tekst",
+          "tekst": "Wysokość trójkąta to odcinek poprowadzony z wierzchołka prostopadle do przeciwległego boku (podstawy) albo do jego przedłużenia. W trójkącie rozwartokątnym niektóre wysokości leżą poza trójkątem. Wysokości używamy do obliczania pola."
+        },
+        {
+          "id": "b7",
+          "rodzaj": "wskazowka",
+          "tekst": "Aby sprawdzić, czy da się zbudować trójkąt, nie porównuj wszystkich par: wystarczy dodać dwa krótsze boki i porównać sumę z najdłuższym."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "rodzaje",
+          "plik": "geometria/rodzaje-trojkatow.svg",
+          "opis": "Sześć trójkątów. Górny rząd, według kątów: ostrokątny ma trzy kąty ostre, prostokątny ma jeden kąt prosty oznaczony kwadracikiem, rozwartokątny ma jeden kąt rozwarty oznaczony łukiem. Dolny rząd, według boków: różnoboczny ma boki różnej długości, równoramienny ma dwa boki równe oznaczone takimi samymi kreskami, równoboczny ma trzy boki równe.",
+          "podpis": "Rodzaje trójkątów według kątów i według boków. Takie same kreski oznaczają boki równej długości."
+        },
+        {
+          "id": "suma-katow",
+          "plik": "geometria/suma-katow-trojkata.svg",
+          "opis": "Trójkąt ABC z kątami 50 stopni przy wierzchołku A, 70 stopni przy wierzchołku B i 60 stopni przy wierzchołku C. Suma miar kątów trójkąta jest równa 180 stopni.",
+          "podpis": "Suma kątów trójkąta: $50^{\\circ}+70^{\\circ}+60^{\\circ}=180^{\\circ}$."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Suma kątów trójkąta",
+          "zapis": "α+β+γ=180^{\\circ}",
+          "opis": "$α$, $β$, $γ$ to miary kątów trójkąta."
+        },
+        {
+          "id": "w2",
+          "nazwa": "Warunek istnienia trójkąta",
+          "zapis": "a+b\\gt c",
+          "opis": "$c$ to najdłuższy z trzech odcinków, a $a$ i $b$ – pozostałe."
+        },
+        {
+          "id": "w3",
+          "nazwa": "Obwód trójkąta",
+          "zapis": "\\text{Ob}=a+b+c",
+          "opis": "Suma długości wszystkich boków."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Czy z trzech odcinków można zbudować trójkąt? Wskaż najdłuższy odcinek."
+        },
+        {
+          "id": "k2",
+          "tekst": "Dodaj długości dwóch pozostałych odcinków."
+        },
+        {
+          "id": "k3",
+          "tekst": "Porównaj sumę z najdłuższym odcinkiem. Trójkąt istnieje tylko wtedy, gdy suma jest większa."
+        },
+        {
+          "id": "k4",
+          "tekst": "Brakujący kąt trójkąta: dodaj dwa znane kąty."
+        },
+        {
+          "id": "k5",
+          "tekst": "Odejmij otrzymaną sumę od $180^{\\circ}$."
+        },
+        {
+          "id": "k6",
+          "tekst": "Określ rodzaj trójkąta według kątów: czy jest kąt prosty albo rozwarty."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Czy z odcinków o długościach $3\\text{ cm}$, $4\\text{ cm}$ i $6\\text{ cm}$ można zbudować trójkąt?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Najdłuższy odcinek ma $6\\text{ cm}$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Dodajemy dwa pozostałe.",
+              "zapis": "3+4=7"
+            },
+            {
+              "id": "s3",
+              "tekst": "Suma $7$ jest większa od $6$."
+            }
+          ],
+          "odpowiedz": "Tak, taki trójkąt można zbudować."
+        },
+        {
+          "id": "p2",
+          "tresc": "Czy z odcinków o długościach $2\\text{ cm}$, $5\\text{ cm}$ i $8\\text{ cm}$ można zbudować trójkąt?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Najdłuższy odcinek ma $8\\text{ cm}$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Dodajemy dwa pozostałe.",
+              "zapis": "2+5=7"
+            },
+            {
+              "id": "s3",
+              "tekst": "Suma $7$ jest mniejsza od $8$."
+            }
+          ],
+          "odpowiedz": "Nie, krótsze odcinki są za krótkie, by się połączyć."
+        },
+        {
+          "id": "p3",
+          "tresc": "Czy z odcinków o długościach $4\\text{ cm}$, $4\\text{ cm}$ i $8\\text{ cm}$ można zbudować trójkąt?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dodajemy dwa krótsze odcinki.",
+              "zapis": "4+4=8"
+            },
+            {
+              "id": "s2",
+              "tekst": "Suma jest równa najdłuższemu odcinkowi, a powinna być od niego większa. Odcinki ułożą się wzdłuż jednej prostej."
+            }
+          ],
+          "odpowiedz": "Nie, trójkąt nie powstaje."
+        },
+        {
+          "id": "p4",
+          "tresc": "Dwa kąty trójkąta mają $48^{\\circ}$ i $67^{\\circ}$. Oblicz trzeci kąt i określ rodzaj trójkąta.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dodajemy znane kąty.",
+              "zapis": "48^{\\circ}+67^{\\circ}=115^{\\circ}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Odejmujemy od $180^{\\circ}$.",
+              "zapis": "180^{\\circ}-115^{\\circ}=65^{\\circ}"
+            },
+            {
+              "id": "s3",
+              "tekst": "Wszystkie kąty ($48^{\\circ}$, $67^{\\circ}$, $65^{\\circ}$) są ostre."
+            }
+          ],
+          "odpowiedz": "Trzeci kąt ma $65^{\\circ}$, a trójkąt jest ostrokątny."
+        },
+        {
+          "id": "p5",
+          "tresc": "Dwa kąty trójkąta mają $35^{\\circ}$ i $55^{\\circ}$. Jakiego rodzaju jest ten trójkąt?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dodajemy znane kąty.",
+              "zapis": "35^{\\circ}+55^{\\circ}=90^{\\circ}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Trzeci kąt:",
+              "zapis": "180^{\\circ}-90^{\\circ}=90^{\\circ}"
+            }
+          ],
+          "odpowiedz": "Trójkąt ma kąt prosty, więc jest prostokątny."
+        },
+        {
+          "id": "p6",
+          "tresc": "Dwa kąty trójkąta mają $24^{\\circ}$ i $31^{\\circ}$. Oblicz trzeci kąt.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dodajemy znane kąty.",
+              "zapis": "24^{\\circ}+31^{\\circ}=55^{\\circ}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Odejmujemy od $180^{\\circ}$.",
+              "zapis": "180^{\\circ}-55^{\\circ}=125^{\\circ}"
+            }
+          ],
+          "odpowiedz": "Trzeci kąt ma $125^{\\circ}$ (kąt rozwarty), więc trójkąt jest rozwartokątny."
+        },
+        {
+          "id": "p7",
+          "tresc": "Trójkąt ma boki długości $7\\text{ cm}$, $7\\text{ cm}$ i $5\\text{ cm}$. Jakiego rodzaju jest ten trójkąt według boków? Oblicz jego obwód.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dwa boki są równe, więc trójkąt jest równoramienny (ramiona po $7\\text{ cm}$, podstawa $5\\text{ cm}$)."
+            },
+            {
+              "id": "s2",
+              "tekst": "Warunek istnienia: $7+5=12\\gt 7$, więc trójkąt istnieje."
+            },
+            {
+              "id": "s3",
+              "tekst": "Dodajemy boki.",
+              "zapis": "\\text{Ob}=7+7+5=19\\text{ cm}"
+            }
+          ],
+          "odpowiedz": "Trójkąt jest równoramienny, a jego obwód wynosi $19\\text{ cm}$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Porównywanie najdłuższego boku tylko z jednym z dwóch pozostałych boków.",
+          "poprawnie": "Dodaj oba krótsze boki i porównaj ich sumę z najdłuższym bokiem."
+        },
+        {
+          "id": "e2",
+          "blad": "Uznanie, że odcinki $4$, $4$ i $8$ tworzą trójkąt, bo suma jest równa najdłuższemu.",
+          "poprawnie": "Suma dwóch krótszych musi być większa od najdłuższego. Przy równości odcinki ułożą się w jednej linii."
+        },
+        {
+          "id": "e3",
+          "blad": "Przyjęcie, że suma kątów trójkąta wynosi $360^{\\circ}$ albo $90^{\\circ}$.",
+          "poprawnie": "Suma kątów każdego trójkąta wynosi $180^{\\circ}$."
+        },
+        {
+          "id": "e4",
+          "blad": "Uznanie trójkąta o kątach $90^{\\circ}$, $100^{\\circ}$ i $20^{\\circ}$ za możliwy.",
+          "poprawnie": "Dwa kąty $90^{\\circ}$ i $100^{\\circ}$ dają już $190^{\\circ}$, więcej niż $180^{\\circ}$. W trójkącie jest najwyżej jeden kąt prosty lub rozwarty."
+        }
+      ],
+      "prerekwizyty": [
+        "geometria.katy",
+        "geometria.wielokaty"
+      ],
+      "powiazane": [
+        "geometria.pola-wielokatow"
       ]
     },
     {

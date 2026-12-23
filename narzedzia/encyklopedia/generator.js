@@ -9,7 +9,8 @@ import { normalizuj, tokeny, unikalnePosortowane, porownaj } from './tekst.js';
 export function zbudujIndeks(hasla, program) {
   const zag = zagadnieniaProgramu(program);
   const wpisy = [...hasla].sort((a, b) => porownaj(a.id, b.id)).map((h) => {
-    const nazwy = [h.tytul, ...(h.synonimy ?? [])];
+    const dodatkowe = Object.values(h.synonimyKlasowe ?? {}).flat();
+    const nazwy = [h.tytul, ...(h.synonimy ?? []), ...dodatkowe]; // wyszukiwanie bez klasy widzi wszystkie synonimy
     const nazwyZagadnien = h.zagadnienia.map((z) => zag.get(z)?.nazwa ?? '');
     const wpis = {
       id: h.id,
@@ -23,13 +24,18 @@ export function zbudujIndeks(hasla, program) {
       szukaj: unikalnePosortowane([...nazwy, ...nazwyZagadnien].flatMap(tokeny)),
     };
     // Tytuły klasowe: wyszukiwanie w klasie używa jej tytułu zamiast globalnego (synonimy i zagadnienia bez zmian).
-    if (h.tytulyKlasowe) {
-      wpis.tytulyKlasowe = { ...h.tytulyKlasowe };
+    // Synonimy klasowe (synonimyKlasowe): synonim działa tylko w wymienionej klasie, więc takie hasło dostaje wpisy klasowe dla wszystkich swoich klas.
+    if (h.tytulyKlasowe || h.synonimyKlasowe) {
+      if (h.tytulyKlasowe) wpis.tytulyKlasowe = { ...h.tytulyKlasowe };
       wpis.frazyKlasowe = {}; wpis.szukajKlasowe = {};
-      for (const [kl, t] of Object.entries(h.tytulyKlasowe)) {
-        const n = [t, ...(h.synonimy ?? [])];
+      const klasyWpisow = h.synonimyKlasowe ? h.klasy.map(String) : Object.keys(h.tytulyKlasowe);
+      for (const kl of klasyWpisow) {
+        const t = h.tytulyKlasowe?.[kl] ?? h.tytul;
+        const n = [t, ...(h.synonimy ?? []), ...(h.synonimyKlasowe?.[kl] ?? [])];
         wpis.frazyKlasowe[kl] = unikalnePosortowane(n.map(normalizuj));
-        wpis.szukajKlasowe[kl] = unikalnePosortowane([...n, ...nazwyZagadnien].flatMap(tokeny));
+        // Wyszukiwanie w klasie używa tylko zagadnień obecnych w tej klasie (zagadnienia innych klas nie przeciekają).
+        const nazwyKlasy = h.zagadnienia.filter((z) => zag.get(z)?.klasy.has(Number(kl))).map((z) => zag.get(z).nazwa);
+        wpis.szukajKlasowe[kl] = unikalnePosortowane([...n, ...nazwyKlasy].flatMap(tokeny));
       }
     }
     return wpis;

@@ -7,19 +7,24 @@
       "temat": "potegi-pierwiastki",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.potegi"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.1.15"
+        "M.IV-VI.1.15",
+        "M.IV-VI.II.8"
       ],
       "synonimy": [
         "kwadrat liczby",
         "sześcian liczby",
         "potęga liczby naturalnej"
       ],
+      "streszczenie": {
+        "5": "W klasie V kwadraty i sześciany liczb pojawiają się w jednostkach pola i objętości."
+      },
       "bloki": [
         {
           "id": "b1",

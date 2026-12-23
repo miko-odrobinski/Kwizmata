@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" width="320" height="230" role="img">
+<title>Wybrane bryły</title>
+<desc>Sześć brył: prostopadłościan, graniastosłup trójkątny, ostrosłup czworokątny, walec, stożek i kula. Prostopadłościan, graniastosłup i ostrosłup mają płaskie ściany, a walec, stożek i kula mają powierzchnie zakrzywione.</desc>
+<polygon points="21,40 39,26 85,26 67,40" fill="#eef4fb" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="67,40 85,26 85,66 67,80" fill="#c3d6ee" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="21,40 67,40 67,80 21,80" fill="#dbe7f7" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="137,46 183,46 167,34" fill="#eef4fb" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="183,86 167,74 167,34 183,46" fill="#c3d6ee" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="137,46 183,46 183,86 137,86" fill="#dbe7f7" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="238,80 254,68 300,68" fill="none" stroke="#1f5fa8" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polyline points="254,68 269,26" fill="none" stroke="#1f5fa8" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polygon points="269,26 284,80 300,68" fill="#c3d6ee" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="269,26 238,80 284,80" fill="#dbe7f7" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<path d="M31 148 L31 188 A24 8 0 0 0 79 188 L79 148 Z" fill="#dbe7f7" stroke="#1f5fa8" stroke-width="2"/>
+<ellipse cx="55" cy="148" rx="24" ry="8" fill="#eef4fb" stroke="#1f5fa8" stroke-width="2"/>
+<path d="M132 188 A28 9 0 0 1 188 188" fill="none" stroke="#1f5fa8" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M160 132 L132 188 A28 9 0 0 0 188 188 Z" fill="#dbe7f7" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="265" cy="162" r="30" fill="#dbe7f7" stroke="#1f5fa8" stroke-width="2"/>
+<path d="M235 162 A30 9 0 0 1 295 162" fill="none" stroke="#1f5fa8" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M235 162 A30 9 0 0 0 295 162" fill="none" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="53" y="108" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">prostopadłościan</text>
+<text x="160" y="108" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">graniastosłup</text>
+<text x="269" y="108" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">ostrosłup</text>
+<text x="55" y="220" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">walec</text>
+<text x="160" y="220" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">stożek</text>
+<text x="265" y="220" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">kula</text>
+</svg>

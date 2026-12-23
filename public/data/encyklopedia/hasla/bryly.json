@@ -2,6 +2,250 @@
   "temat": "bryly",
   "hasla": [
     {
+      "id": "bryly.objetosc-prostopadloscianu",
+      "tytul": "Objętość prostopadłościanu",
+      "temat": "bryly",
+      "typ": "wzor",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.objetosc"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.XI.6"
+      ],
+      "synonimy": [
+        "objętość sześcianu",
+        "pole powierzchni prostopadłościanu",
+        "pole powierzchni sześcianu",
+        "pojemność akwarium"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Objętość bryły to liczba sześcianików jednostkowych, które ją wypełniają. Sześcian o krawędzi $1\\text{ cm}$ ma objętość $1\\text{ cm}^3$."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Prostopadłościan o wymiarach $a$, $b$, $c$ ma w jednej warstwie $a\\cdot b$ sześcianików, a warstw jest $c$. Dlatego jego objętość to $a\\cdot b\\cdot c$, czyli pole podstawy razy wysokość."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Pole powierzchni całkowitej prostopadłościanu to suma pól jego sześciu ścian. Ściany tworzą trzy pary jednakowych prostokątów, więc pole obliczamy jako $2\\cdot(a\\cdot b+a\\cdot c+b\\cdot c)$. Pole mierzymy w jednostkach kwadratowych, a objętość w sześciennych."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Sześcian to prostopadłościan o wszystkich krawędziach równych $a$. Jego objętość to $a\\cdot a\\cdot a=a^3$, a pole powierzchni – sześć kwadratów o boku $a$, czyli $6\\cdot a^2$."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "uwaga",
+          "tekst": "Przed obliczeniem zamień wymiary na tę samą jednostkę. Wynik zapisuj w jednostce sześciennej (objętość) albo kwadratowej (pole)."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "kostki",
+          "plik": "bryly/prostopadloscian-kostki.svg",
+          "opis": "Prostopadłościan o wymiarach 4 na 3 na 2 centymetry podzielony na sześcianiki o krawędzi 1 centymetr. Jedna warstwa ma 4 razy 3, czyli 12 sześcianików, a warstwy są dwie, więc wszystkich sześcianików jest 24.",
+          "podpis": "Prostopadłościan $4\\text{ cm}\\times 3\\text{ cm}\\times 2\\text{ cm}$: $4\\cdot 3\\cdot 2=24$ sześcianiki, czyli $24\\text{ cm}^3$."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Objętość prostopadłościanu",
+          "zapis": "V=a\\cdot b\\cdot c",
+          "opis": "$a$, $b$, $c$ – długości trzech krawędzi wychodzących z jednego wierzchołka."
+        },
+        {
+          "id": "w2",
+          "nazwa": "Objętość z pola podstawy",
+          "zapis": "V=P_p\\cdot H",
+          "opis": "$P_p$ – pole podstawy, $H$ – wysokość."
+        },
+        {
+          "id": "w3",
+          "nazwa": "Pole powierzchni prostopadłościanu",
+          "zapis": "P_c=2\\cdot(a\\cdot b+a\\cdot c+b\\cdot c)"
+        },
+        {
+          "id": "w4",
+          "nazwa": "Sześcian",
+          "zapis": "V=a\\cdot a\\cdot a,\\quad P_c=6\\cdot a\\cdot a",
+          "opis": "$a$ – długość krawędzi."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Oblicz objętość prostopadłościanu o wymiarach $6\\text{ cm}$, $4\\text{ cm}$ i $3\\text{ cm}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy trzy wymiary.",
+              "zapis": "V=6\\cdot 4\\cdot 3=24\\cdot 3=72\\text{ cm}^3"
+            }
+          ],
+          "odpowiedz": "Objętość wynosi $72\\text{ cm}^3$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Oblicz pole powierzchni prostopadłościanu o wymiarach $6\\text{ cm}$, $4\\text{ cm}$ i $3\\text{ cm}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pola trzech różnych ścian: $6\\cdot 4=24$, $6\\cdot 3=18$, $4\\cdot 3=12$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Dodajemy i podwajamy.",
+              "zapis": "P_c=2\\cdot(24+18+12)=2\\cdot 54=108\\text{ cm}^2"
+            }
+          ],
+          "odpowiedz": "Pole powierzchni wynosi $108\\text{ cm}^2$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Oblicz objętość i pole powierzchni sześcianu o krawędzi $5\\text{ cm}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Objętość.",
+              "zapis": "V=5\\cdot 5\\cdot 5=125\\text{ cm}^3"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pole powierzchni (sześć kwadratów).",
+              "zapis": "P_c=6\\cdot 25=150\\text{ cm}^2"
+            }
+          ],
+          "odpowiedz": "Objętość wynosi $125\\text{ cm}^3$, a pole powierzchni $150\\text{ cm}^2$."
+        },
+        {
+          "id": "p4",
+          "tresc": "Akwarium ma wymiary $50\\text{ cm}$, $30\\text{ cm}$ i $40\\text{ cm}$. Ile litrów wody się w nim zmieści?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obliczamy objętość.",
+              "zapis": "V=50\\cdot 30\\cdot 40=1500\\cdot 40=60\\,000\\text{ cm}^3"
+            },
+            {
+              "id": "s2",
+              "tekst": "Zamieniamy: $60\\,000\\text{ cm}^3=60\\text{ dm}^3$, a $1\\text{ dm}^3=1\\text{ l}$."
+            }
+          ],
+          "odpowiedz": "W akwarium zmieści się $60\\text{ l}$ wody."
+        },
+        {
+          "id": "p5",
+          "tresc": "Pole podstawy prostopadłościanu wynosi $24\\text{ cm}^2$, a jego objętość $120\\text{ cm}^3$. Jaka jest wysokość?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Ze wzoru $V=P_p\\cdot H$ wysokość to objętość podzielona przez pole podstawy.",
+              "zapis": "H=120:24=5\\text{ cm}"
+            }
+          ],
+          "odpowiedz": "Wysokość wynosi $5\\text{ cm}$."
+        },
+        {
+          "id": "p6",
+          "tresc": "Prostopadłościan ma wymiary $2\\text{ m}$, $50\\text{ cm}$ i $40\\text{ cm}$. Oblicz jego objętość w litrach.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zamieniamy wszystko na centymetry: $2\\text{ m}=200\\text{ cm}$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Obliczamy objętość.",
+              "zapis": "V=200\\cdot 50\\cdot 40=400\\,000\\text{ cm}^3"
+            },
+            {
+              "id": "s3",
+              "tekst": "$400\\,000\\text{ cm}^3=400\\text{ dm}^3=400\\text{ l}$."
+            }
+          ],
+          "odpowiedz": "Objętość wynosi $400\\text{ l}$."
+        },
+        {
+          "id": "p7",
+          "tresc": "Podstawa prostopadłościanu ma wymiary $6\\text{ cm}$ i $5\\text{ cm}$, a objętość bryły wynosi $90\\text{ cm}^3$. Jaka jest wysokość?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pole podstawy.",
+              "zapis": "P_p=6\\cdot 5=30\\text{ cm}^2"
+            },
+            {
+              "id": "s2",
+              "tekst": "Wysokość.",
+              "zapis": "H=90:30=3\\text{ cm}"
+            }
+          ],
+          "odpowiedz": "Wysokość wynosi $3\\text{ cm}$."
+        },
+        {
+          "id": "p8",
+          "tresc": "Ile sześcianów o krawędzi $2\\text{ cm}$ zmieści się w pudełku o wymiarach $10\\text{ cm}$, $6\\text{ cm}$ i $4\\text{ cm}$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wzdłuż każdego wymiaru mieszczą się: $10:2=5$, $6:2=3$ i $4:2=2$ sześciany."
+            },
+            {
+              "id": "s2",
+              "tekst": "Mnożymy.",
+              "zapis": "5\\cdot 3\\cdot 2=30"
+            }
+          ],
+          "odpowiedz": "W pudełku zmieści się $30$ sześcianów."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Dodawanie wymiarów zamiast mnożenia: $V=a+b+c$.",
+          "poprawnie": "Objętość to iloczyn trzech wymiarów: $V=a\\cdot b\\cdot c$."
+        },
+        {
+          "id": "e2",
+          "blad": "Mnożenie wymiarów podanych w różnych jednostkach, np. $2\\text{ m}\\cdot 50\\text{ cm}\\cdot 40\\text{ cm}$.",
+          "poprawnie": "Najpierw zamień wszystkie wymiary na tę samą jednostkę, np. $200\\text{ cm}\\cdot 50\\text{ cm}\\cdot 40\\text{ cm}$."
+        },
+        {
+          "id": "e3",
+          "blad": "Zapisanie objętości w $\\text{cm}^2$ albo pola powierzchni w $\\text{cm}^3$.",
+          "poprawnie": "Objętość podajemy w jednostkach sześciennych ($\\text{cm}^3$), a pole – w kwadratowych ($\\text{cm}^2$)."
+        },
+        {
+          "id": "e4",
+          "blad": "Obliczenie pola powierzchni jako sumy pól tylko trzech ścian.",
+          "poprawnie": "Prostopadłościan ma sześć ścian: pola trzech różnych ścian trzeba podwoić."
+        },
+        {
+          "id": "e5",
+          "blad": "Pomylenie objętości z polem powierzchni sześcianu.",
+          "poprawnie": "Dla krawędzi $a=5$: objętość to $5\\cdot 5\\cdot 5=125$, a pole powierzchni $6\\cdot 5\\cdot 5=150$ – to dwie różne wielkości."
+        }
+      ],
+      "prerekwizyty": [
+        "bryly.rozpoznawanie-bryl",
+        "geometria.pola-wielokatow",
+        "miary.jednostki-pola-objetosci"
+      ],
+      "powiazane": [
+        "miary.jednostki-pola-objetosci"
+      ]
+    },
+    {
       "id": "bryly.rozpoznawanie-bryl",
       "tytul": "Prostopadłościan i rozpoznawanie brył",
       "tytulyKlasowe": {
@@ -10,13 +254,18 @@
       "temat": "bryly",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
-        "kl4.prostopadloscian"
+        "kl4.prostopadloscian",
+        "kl5.rozpoznawanie-bryl"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.4.19"
+        "M.IV-VI.4.19",
+        "M.IV-VI.X.1",
+        "M.IV-VI.X.2",
+        "M.IV-VI.XI.6"
       ],
       "synonimy": [
         "prostopadłościan",
@@ -24,6 +273,15 @@
         "graniastosłup",
         "ściany, krawędzie, wierzchołki"
       ],
+      "synonimyKlasowe": {
+        "5": [
+          "ostrosłup",
+          "walec",
+          "stożek",
+          "kula",
+          "bryły obrotowe"
+        ]
+      },
       "bloki": [
         {
           "id": "b1",
@@ -39,6 +297,49 @@
           "id": "b3",
           "rodzaj": "definicja",
           "tekst": "Graniastosłup prosty ma dwie przystające podstawy będące wielokątami i prostokątne ściany boczne. Graniastosłup, którego podstawa ma $n$ boków, ma $2n$ wierzchołków, $3n$ krawędzi i $n+2$ ścian. Prostopadłościan jest graniastosłupem o podstawie prostokątnej."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "definicja",
+          "tekst": "Ostrosłup ma jedną podstawę (wielokąt) i ściany boczne będące trójkątami, które schodzą się w jednym wierzchołku. Ostrosłup, którego podstawa ma $n$ boków, ma $n+1$ ścian, $2n$ krawędzi i $n+1$ wierzchołków.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "b5",
+          "rodzaj": "definicja",
+          "tekst": "Walec, stożek i kula to bryły obrotowe: mają powierzchnie zakrzywione, więc nie są graniastosłupami ani ostrosłupami. Walec ma dwie podstawy w kształcie kół, stożek – jedną podstawę kołową i wierzchołek, a kula nie ma podstaw ani krawędzi.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "b6",
+          "rodzaj": "tekst",
+          "tekst": "Prostopadłościan to graniastosłup prosty, którego podstawą jest prostokąt. Sześcian to prostopadłościan, którego wszystkie krawędzie są równe, więc sześcian jest też graniastosłupem.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "b7",
+          "rodzaj": "wskazowka",
+          "tekst": "Rozpoznając bryłę, sprawdź: czy ściany są płaskie, ile jest podstaw i jaki kształt mają ściany boczne (prostokąty – graniastosłup, trójkąty – ostrosłup).",
+          "klasy": [
+            5
+          ]
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "bryly",
+          "plik": "bryly/bryly-rozne.svg",
+          "opis": "Sześć brył: prostopadłościan, graniastosłup trójkątny, ostrosłup czworokątny, walec, stożek i kula. Prostopadłościan, graniastosłup i ostrosłup mają płaskie ściany, a walec, stożek i kula mają powierzchnie zakrzywione.",
+          "podpis": "Wybrane bryły: trzy wielościany i trzy bryły obrotowe.",
+          "klasy": [
+            5
+          ]
         }
       ],
       "przyklady": [
@@ -72,6 +373,100 @@
             }
           ],
           "odpowiedz": "Suma długości krawędzi wynosi $36\\text{ cm}$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Podstawą graniastosłupa jest pięciokąt. Ile ma wierzchołków, krawędzi i ścian?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Podstawa ma $n=5$ boków."
+            },
+            {
+              "id": "s2",
+              "tekst": "Wierzchołki: $2\\cdot 5=10$. Krawędzie: $3\\cdot 5=15$. Ściany: $5+2=7$ (dwie podstawy i pięć ścian bocznych)."
+            }
+          ],
+          "odpowiedz": "$10$ wierzchołków, $15$ krawędzi i $7$ ścian.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "p4",
+          "tresc": "Podstawą ostrosłupa jest sześciokąt. Ile ma wierzchołków, krawędzi i ścian?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Podstawa ma $n=6$ boków."
+            },
+            {
+              "id": "s2",
+              "tekst": "Wierzchołki: $6+1=7$. Krawędzie: $2\\cdot 6=12$. Ściany: $6+1=7$ (sześciokąt i sześć trójkątów)."
+            }
+          ],
+          "odpowiedz": "$7$ wierzchołków, $12$ krawędzi i $7$ ścian.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "p5",
+          "tresc": "Nazwij bryły: kostka do gry, puszka konserwy, piłka, rożek lodowy, piramida egipska.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kostka do gry ma sześć jednakowych kwadratowych ścian."
+            },
+            {
+              "id": "s2",
+              "tekst": "Puszka ma dwie podstawy kołowe, rożek ma jedną podstawę kołową i wierzchołek, a piłka nie ma podstaw."
+            },
+            {
+              "id": "s3",
+              "tekst": "Piramida ma kwadratową podstawę i trójkątne ściany boczne."
+            }
+          ],
+          "odpowiedz": "Sześcian, walec, kula, stożek i ostrosłup.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "p6",
+          "tresc": "Czy sześcian jest graniastosłupem?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Sześcian ma dwie jednakowe podstawy będące kwadratami."
+            },
+            {
+              "id": "s2",
+              "tekst": "Jego ściany boczne są prostokątami (kwadratami), więc spełnia definicję graniastosłupa prostego."
+            }
+          ],
+          "odpowiedz": "Tak, sześcian jest graniastosłupem prostym (szczególnie prostopadłościanem).",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "p7",
+          "tresc": "Ostrosłup ma $9$ wierzchołków. Jaki wielokąt jest jego podstawą i ile ma krawędzi?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wierzchołków jest $n+1$, więc $n+1=9$, czyli $n=8$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Krawędzi jest $2n=2\\cdot 8=16$."
+            }
+          ],
+          "odpowiedz": "Podstawą jest ośmiokąt, a ostrosłup ma $16$ krawędzi.",
+          "klasy": [
+            5
+          ]
         }
       ],
       "typoweBledy": [
@@ -84,10 +479,210 @@
           "id": "e2",
           "blad": "Zaliczenie prostokąta do brył.",
           "poprawnie": "Prostokąt jest figurą płaską. Bryła ma trzy wymiary, np. długość, szerokość i wysokość."
+        },
+        {
+          "id": "e3",
+          "blad": "Przyjęcie, że ściany boczne ostrosłupa są prostokątami.",
+          "poprawnie": "Ściany boczne ostrosłupa są trójkątami. Prostokątne ściany boczne ma graniastosłup prosty.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "e4",
+          "blad": "Zaliczenie walca, stożka lub kuli do wielościanów (graniastosłupów albo ostrosłupów).",
+          "poprawnie": "Walec, stożek i kula mają powierzchnie zakrzywione. Graniastosłupy i ostrosłupy mają wyłącznie ściany płaskie.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "e5",
+          "blad": "Uznanie, że prostopadłościan nie jest graniastosłupem.",
+          "poprawnie": "Prostopadłościan jest graniastosłupem prostym o podstawie prostokątnej.",
+          "klasy": [
+            5
+          ]
         }
       ],
       "prerekwizyty": [
         "geometria.wielokaty"
+      ]
+    },
+    {
+      "id": "bryly.siatki",
+      "tytul": "Siatki brył",
+      "temat": "bryly",
+      "typ": "pojecie",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.siatki"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.X.3",
+        "M.IV-VI.X.4"
+      ],
+      "synonimy": [
+        "siatka prostopadłościanu",
+        "siatka sześcianu",
+        "siatka graniastosłupa",
+        "siatka ostrosłupa",
+        "rozkładanie bryły"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Siatka bryły to figura płaska, z której po złożeniu otrzymujemy powierzchnię bryły. Składa się ze wszystkich ścian bryły rozłożonych na płaszczyźnie i połączonych wzdłuż krawędzi."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Siatka prostopadłościanu składa się z $6$ prostokątów: trzech par jednakowych (przeciwległe ściany są takie same). Siatka sześcianu składa się z $6$ jednakowych kwadratów. Jedna bryła ma wiele różnych siatek – sześcian ma ich $11$."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Siatka graniastosłupa prostego to dwie podstawy (wielokąty) i tyle prostokątnych ścian bocznych, ile boków ma podstawa. Siatka ostrosłupa to jedna podstawa i tyle trójkątnych ścian bocznych, ile boków ma podstawa."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "definicja",
+          "tekst": "Aby narysować siatkę prostopadłościanu o wymiarach $a$, $b$, $c$: narysuj w jednym rzędzie cztery prostokąty o wysokości $c$ i szerokościach $a$, $b$, $a$, $b$. Potem dorysuj dwa prostokąty $a\\times b$ – jeden nad pierwszym prostokątem o szerokości $a$, drugi pod nim."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "wskazowka",
+          "tekst": "Aby sprawdzić, czy rysunek jest siatką: policz ściany, sprawdź, czy sklejane krawędzie mają równe długości, i wyobraź sobie zginanie – żadne dwie ściany nie mogą się nakładać."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "prostopadloscian",
+          "plik": "bryly/siatka-prostopadloscianu.svg",
+          "opis": "Siatka prostopadłościanu o wymiarach 4, 2 i 3 centymetry. W jednym rzędzie leżą cztery prostokąty: 4 na 3, 2 na 3, 4 na 3 i 2 na 3. Nad pierwszym i pod pierwszym prostokątem są dwa prostokąty 4 na 2. Razem jest sześć prostokątów, po dwa jednakowe.",
+          "podpis": "Siatka prostopadłościanu $4\\text{ cm}\\times 2\\text{ cm}\\times 3\\text{ cm}$."
+        },
+        {
+          "id": "graniastoslup-ostroslup",
+          "plik": "bryly/siatki-graniastoslupa-ostroslupa.svg",
+          "opis": "Po lewej siatka graniastosłupa prostego o podstawie trójkąta równobocznego: trzy prostokąty w rzędzie oraz dwa trójkąty przy górnej i dolnej krawędzi pierwszego prostokąta. Po prawej siatka ostrosłupa o podstawie kwadratu: kwadrat w środku i cztery trójkąty przy jego bokach.",
+          "podpis": "Siatki graniastosłupa trójkątnego i ostrosłupa czworokątnego."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Z jakich figur składa się siatka prostopadłościanu o wymiarach $5\\text{ cm}$, $3\\text{ cm}$ i $2\\text{ cm}$? Jakie jest pole tej siatki?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Siatka ma $6$ prostokątów: dwa $5\\times 3$, dwa $5\\times 2$ i dwa $3\\times 2$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Dodajemy pola wszystkich ścian.",
+              "zapis": "2\\cdot 15+2\\cdot 10+2\\cdot 6=30+20+12=62\\text{ cm}^2"
+            }
+          ],
+          "odpowiedz": "Siatka składa się z $6$ prostokątów i ma pole $62\\text{ cm}^2$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Ile i jakich ścian ma siatka graniastosłupa prostego, którego podstawą jest trójkąt?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Podstawy: $2$ trójkąty."
+            },
+            {
+              "id": "s2",
+              "tekst": "Ścian bocznych jest tyle, ile boków podstawy, czyli $3$ prostokąty."
+            }
+          ],
+          "odpowiedz": "Siatka ma $2$ trójkąty i $3$ prostokąty, razem $5$ ścian."
+        },
+        {
+          "id": "p3",
+          "tresc": "Ile ścian ma siatka ostrosłupa, którego podstawą jest sześciokąt?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Podstawa: $1$ sześciokąt."
+            },
+            {
+              "id": "s2",
+              "tekst": "Ściany boczne: $6$ trójkątów (tyle, ile boków podstawy)."
+            },
+            {
+              "id": "s3",
+              "tekst": "Dodajemy.",
+              "zapis": "1+6=7"
+            }
+          ],
+          "odpowiedz": "Siatka ma $7$ ścian: sześciokąt i $6$ trójkątów."
+        },
+        {
+          "id": "p4",
+          "tresc": "Narysuj siatkę prostopadłościanu o wymiarach $a=4\\text{ cm}$, $b=2\\text{ cm}$ i $c=3\\text{ cm}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Narysuj rząd czterech prostokątów o wysokości $3\\text{ cm}$ i szerokościach $4\\text{ cm}$, $2\\text{ cm}$, $4\\text{ cm}$, $2\\text{ cm}$. Cały rząd ma szerokość $12\\text{ cm}$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Nad pierwszym prostokątem (szerokość $4\\text{ cm}$) dorysuj prostokąt $4\\text{ cm}\\times 2\\text{ cm}$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Pod tym samym prostokątem dorysuj drugi prostokąt $4\\text{ cm}\\times 2\\text{ cm}$."
+            }
+          ],
+          "odpowiedz": "Powstaje siatka złożona z sześciu prostokątów (patrz rysunek)."
+        },
+        {
+          "id": "p5",
+          "tresc": "Czy sześć kwadratów ułożonych w jednym rzędzie jest siatką sześcianu?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Po zgięciu czterech kolejnych kwadratów powstaje „rurka”."
+            },
+            {
+              "id": "s2",
+              "tekst": "Piąty i szósty kwadrat nałożyłyby się na pierwszy i drugi, a ściany górna i dolna nie powstałyby."
+            }
+          ],
+          "odpowiedz": "Nie, to nie jest siatka sześcianu."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Narysowanie siatki prostopadłościanu z mniejszą liczbą ścian niż sześć.",
+          "poprawnie": "Prostopadłościan ma sześć ścian, więc jego siatka ma sześć prostokątów."
+        },
+        {
+          "id": "e2",
+          "blad": "Połączenie w siatce krawędzi o różnych długościach.",
+          "poprawnie": "Krawędzie, które mają się skleić, muszą mieć taką samą długość."
+        },
+        {
+          "id": "e3",
+          "blad": "Narysowanie w siatce ostrosłupa prostokątnych ścian bocznych.",
+          "poprawnie": "Ściany boczne ostrosłupa są trójkątami, a ściany boczne graniastosłupa prostego – prostokątami."
+        },
+        {
+          "id": "e4",
+          "blad": "Przyjęcie, że każda bryła ma tylko jedną siatkę.",
+          "poprawnie": "Ta sama bryła ma wiele różnych siatek, np. sześcian aż $11$."
+        }
+      ],
+      "prerekwizyty": [
+        "bryly.rozpoznawanie-bryl"
       ]
     }
   ]

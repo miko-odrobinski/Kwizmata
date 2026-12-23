@@ -5,24 +5,35 @@
       "id": "dane.odczytywanie-danych",
       "tytul": "Odczytywanie danych z tabel, diagramów i wykresów",
       "tytulyKlasowe": {
-        "4": "Odczytywanie danych z tekstu i tabel"
+        "4": "Odczytywanie danych z tekstu i tabel",
+        "5": "Odczytywanie danych z tabel i diagramów obrazkowych"
       },
       "temat": "dane",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
-        "kl4.tabela"
+        "kl4.tabela",
+        "kl5.diagramy"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.5.1"
+        "M.IV-VI.5.1",
+        "M.IV-VI.XIII.2"
       ],
       "synonimy": [
         "odczytywanie tabel",
         "tabela danych",
         "interpretacja danych"
       ],
+      "synonimyKlasowe": {
+        "5": [
+          "diagram obrazkowy",
+          "piktogram",
+          "legenda diagramu"
+        ]
+      },
       "bloki": [
         {
           "id": "b1",
@@ -33,6 +44,41 @@
           "id": "b2",
           "rodzaj": "tekst",
           "tekst": "Aby poprawnie odczytać tabelę, przeczytaj tytuł i nagłówki wierszy i kolumn, a także jednostki. Dopiero potem szukaj potrzebnej komórki i wykonuj obliczenia: „ile razem” to dodawanie, „o ile więcej” – odejmowanie."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "definicja",
+          "tekst": "Diagram obrazkowy (piktogram) przedstawia dane za pomocą obrazków lub symboli. Legenda mówi, ile oznacza jeden symbol, np. jeden krążek to $10$ książek. Połowa symbolu oznacza połowę tej liczby.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Aby odczytać wartość, policz symbole i pomnóż przez liczbę z legendy. Połówkę symbolu dodaj osobno. Np. $4$ krążki i pół krążka to $4\\cdot 10+5=45$ książek.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "b5",
+          "rodzaj": "wskazowka",
+          "tekst": "Zawsze zacznij od legendy: ten sam rysunek znaczy co innego, gdy jeden symbol oznacza $10$ elementów, a co innego, gdy oznacza $2$.",
+          "klasy": [
+            5
+          ]
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "piktogram",
+          "plik": "dane/diagram-obrazkowy.svg",
+          "opis": "Diagram obrazkowy. Jeden pełny krążek oznacza 10 książek, a pół krążka 5 książek. W poniedziałek 3 krążki, czyli 30 książek, we wtorek 4 i pół krążka, czyli 45 książek, w środę 2 krążki, czyli 20 książek, w czwartek 3 i pół krążka, czyli 35 książek, w piątek 5 krążków, czyli 50 książek.",
+          "podpis": "Diagram obrazkowy: $1$ krążek to $10$ książek, pół krążka to $5$ książek.",
+          "klasy": [
+            5
+          ]
         }
       ],
       "kroki": [
@@ -41,8 +87,22 @@
           "tekst": "Przeczytaj pytanie i ustal, jakiej informacji szukasz."
         },
         {
+          "id": "k5",
+          "tekst": "Przy diagramie obrazkowym przeczytaj legendę: ile oznacza jeden symbol i jego połowa.",
+          "klasy": [
+            5
+          ]
+        },
+        {
           "id": "k2",
           "tekst": "Znajdź w tabeli odpowiedni wiersz i kolumnę."
+        },
+        {
+          "id": "k6",
+          "tekst": "Policz symbole w wierszu, pomnóż przez wartość jednego symbolu i dodaj połówki.",
+          "klasy": [
+            5
+          ]
         },
         {
           "id": "k3",
@@ -85,6 +145,93 @@
             }
           ],
           "odpowiedz": "Najwięcej sprzedano w piątek, o $12$ bułek więcej niż w poniedziałek."
+        },
+        {
+          "id": "p3",
+          "tresc": "Na diagramie jeden krążek oznacza $10$ książek, a pół krążka $5$ książek. We wtorek narysowano $4$ krążki i pół krążka. Ile książek wypożyczono we wtorek?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pełne krążki.",
+              "zapis": "4\\cdot 10=40"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pół krążka.",
+              "zapis": "40+5=45"
+            }
+          ],
+          "odpowiedz": "We wtorek wypożyczono $45$ książek.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "p4",
+          "tresc": "W poniedziałek były $3$ krążki, a w piątek $5$ krążków (jeden krążek to $10$ książek). O ile więcej książek wypożyczono w piątek?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Poniedziałek: $3\\cdot 10=30$. Piątek: $5\\cdot 10=50$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Odejmujemy.",
+              "zapis": "50-30=20"
+            }
+          ],
+          "odpowiedz": "W piątek wypożyczono o $20$ książek więcej.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "p5",
+          "tresc": "Dane z diagramu: $30$, $45$, $20$, $35$ i $50$ książek. Ile książek wypożyczono w ciągu pięciu dni?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dodajemy wszystkie wartości.",
+              "zapis": "30+45+20+35+50=180"
+            }
+          ],
+          "odpowiedz": "W ciągu pięciu dni wypożyczono $180$ książek.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "p6",
+          "tresc": "W czwartek wypożyczono $35$ książek (jeden krążek to $10$ książek). Z ilu symboli składa się ten wiersz?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$35:10=3$ i reszta $5$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Reszta $5$ to połowa krążka."
+            }
+          ],
+          "odpowiedz": "Trzy pełne krążki i pół krążka.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "p7",
+          "tresc": "Gdyby jeden krążek oznaczał $20$ książek, ile krążków trzeba by narysować dla $50$ książek?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dzielimy liczbę książek przez wartość krążka.",
+              "zapis": "50:20=2{,}5"
+            }
+          ],
+          "odpowiedz": "Dwa i pół krążka.",
+          "klasy": [
+            5
+          ]
         }
       ],
       "typoweBledy": [
@@ -97,6 +244,30 @@
           "id": "e2",
           "blad": "Podanie sumy zamiast różnicy (albo odwrotnie).",
           "poprawnie": "„Ile razem” – dodajemy, „o ile więcej” – odejmujemy."
+        },
+        {
+          "id": "e3",
+          "blad": "Odczytanie liczby symboli jako liczby elementów, bez uwzględnienia legendy.",
+          "poprawnie": "Pomnóż liczbę symboli przez wartość jednego symbolu: $4{,}5$ krążka to $45$ książek, a nie $4{,}5$ książki.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "e4",
+          "blad": "Pominięcie połówki symbolu albo policzenie jej jak pełnego symbolu.",
+          "poprawnie": "Połowa symbolu oznacza połowę wartości jednego symbolu.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "e5",
+          "blad": "Porównywanie dwóch diagramów tylko po liczbie symboli, gdy mają różne legendy.",
+          "poprawnie": "Najpierw zamień liczbę symboli na liczbę elementów według legendy każdego diagramu.",
+          "klasy": [
+            5
+          ]
         }
       ]
     }

@@ -210,7 +210,7 @@
       "tytul": "Objętość prostopadłościanu",
       "temat": "bryly",
       "typ": "wzor",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         5,
         6,
@@ -357,7 +357,7 @@
       "tytul": "Siatki brył",
       "temat": "bryly",
       "typ": "pojecie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         5,
         6,
@@ -884,7 +884,7 @@
       "tytul": "Czworokąty i ich własności",
       "temat": "geometria",
       "typ": "zestawienie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         5,
         6,
@@ -1167,7 +1167,7 @@
       "tytul": "Kąty wierzchołkowe, przyległe i przy prostych równoległych",
       "temat": "geometria",
       "typ": "twierdzenie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         5,
         6,
@@ -1976,7 +1976,7 @@
       "tytul": "Trójkąty: rodzaje, budowa i suma kątów",
       "temat": "geometria",
       "typ": "twierdzenie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         5,
         6,
@@ -2912,7 +2912,7 @@
       "tytul": "Jednostki pola, objętości i pojemności",
       "temat": "miary",
       "typ": "zestawienie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         5,
         6,

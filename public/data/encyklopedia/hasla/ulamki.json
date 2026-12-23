@@ -691,19 +691,24 @@
       "temat": "ulamki",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.liczby-mieszane"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.1.20"
+        "M.IV-VI.1.20",
+        "M.IV-VI.IV.5"
       ],
       "synonimy": [
         "ułamek niewłaściwy",
         "ułamek właściwy",
         "liczba mieszana"
       ],
+      "streszczenie": {
+        "5": "W klasie V liczb mieszanych używasz w działaniach na ułamkach zwykłych."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -1030,17 +1035,22 @@
       "temat": "ulamki",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.porownywanie-ulamkow"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.1.26"
+        "M.IV-VI.1.26",
+        "M.IV-VI.IV.12"
       ],
       "synonimy": [
         "porównywanie ułamków"
       ],
+      "streszczenie": {
+        "5": "W klasie V porównujesz ułamki także przy sprowadzaniu do wspólnego mianownika."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -1364,7 +1374,8 @@
       "temat": "ulamki",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.czesc-calosci",
@@ -1372,13 +1383,18 @@
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.1.17",
-        "M.IV-VI.1.18"
+        "M.IV-VI.1.18",
+        "M.IV-VI.IV.1",
+        "M.IV-VI.IV.2"
       ],
       "synonimy": [
         "ułamek zwykły",
         "licznik i mianownik",
         "ułamek jako iloraz"
       ],
+      "streszczenie": {
+        "5": "W klasie V ułamek jako część całości i iloraz utrwalasz przed mnożeniem i dzieleniem ułamków."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -1691,7 +1707,8 @@
       "temat": "ulamki",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.porownywanie-dziesietnych",
@@ -1700,13 +1717,19 @@
       "wymaganiaPodstawy": [
         "M.IV-VI.1.22",
         "M.IV-VI.1.23",
-        "M.IV-VI.1.26"
+        "M.IV-VI.1.26",
+        "M.IV-VI.IV.12",
+        "M.IV-VI.IV.8",
+        "M.IV-VI.IV.9"
       ],
       "synonimy": [
         "ułamek dziesiętny",
         "zapis dziesiętny ułamka",
         "porównywanie ułamków dziesiętnych"
       ],
+      "streszczenie": {
+        "5": "W klasie V zapis i porównywanie ułamków dziesiętnych utrwalasz przed zaokrąglaniem i mnożeniem."
+      },
       "bloki": [
         {
           "id": "b1",

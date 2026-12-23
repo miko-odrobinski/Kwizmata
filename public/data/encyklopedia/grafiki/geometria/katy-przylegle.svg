@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 152" width="320" height="152" role="img">
+<title>Kąty przyległe</title>
+<desc>Prosta i półprosta wychodząca z punktu leżącego na tej prostej tworzą dwa kąty przyległe: kąt α równy 60 stopni i kąt β równy 120 stopni. Razem tworzą kąt półpełny, więc ich suma wynosi 180 stopni.</desc>
+<line x1="20" y1="112" x2="300" y2="112" stroke="#222222" stroke-width="2"/>
+<polygon points="306,112 296,107 296,117" fill="#222222"/>
+<polygon points="14,112 24,107 24,117" fill="#222222"/>
+<line x1="140" y1="112" x2="195" y2="16.7" stroke="#222222" stroke-width="2"/>
+<polygon points="195,16.7 183.1,21.7 196.6,29.6" fill="#222222"/>
+<path d="M170,112 A30 30 0 0 0 155,86" fill="none" stroke="#1f5fa8" stroke-width="2.5"/>
+<path d="M152,91.2 A24 24 0 0 0 116,112" fill="none" stroke="#b3261e" stroke-width="2.5"/>
+<text x="191.2" y="84.8" font-size="14" text-anchor="middle" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">α = 60°</text>
+<text x="107.1" y="63.4" font-size="14" text-anchor="middle" fill="#b3261e" font-weight="bold" font-family="Arial, Helvetica, sans-serif">β = 120°</text>
+<circle cx="140" cy="112" r="4" fill="#222222"/>
+<text x="160" y="142" font-size="15" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">α + β = 180°</text>
+</svg>

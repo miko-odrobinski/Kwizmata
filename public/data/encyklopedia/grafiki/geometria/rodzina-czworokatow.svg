@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 222" width="320" height="222" role="img">
+<title>Rodzina czworokątów</title>
+<desc>Pięć czworokątów. Kwadrat ma cztery boki równe i cztery kąty proste. Prostokąt ma cztery kąty proste, a przeciwległe boki równe. Romb ma cztery boki równe. Równoległobok ma dwie pary boków równoległych i równych. Trapez ma co najmniej jedną parę boków równoległych, czyli podstawy.</desc>
+<polygon points="26,24 86,24 86,84 26,84" fill="#dbe7f7" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<line x1="56" y1="19" x2="56" y2="29" stroke="#b3261e" stroke-width="2"/>
+<polyline points="33,24 33,31 26,31" fill="none" stroke="#222222" stroke-width="1.5"/>
+<line x1="91" y1="54" x2="81" y2="54" stroke="#b3261e" stroke-width="2"/>
+<polyline points="86,31 79,31 79,24" fill="none" stroke="#222222" stroke-width="1.5"/>
+<line x1="56" y1="89" x2="56" y2="79" stroke="#b3261e" stroke-width="2"/>
+<polyline points="79,84 79,77 86,77" fill="none" stroke="#222222" stroke-width="1.5"/>
+<line x1="21" y1="54" x2="31" y2="54" stroke="#b3261e" stroke-width="2"/>
+<polyline points="26,77 33,77 33,84" fill="none" stroke="#222222" stroke-width="1.5"/>
+<polygon points="116,34 204,34 204,84 116,84" fill="#dbe7f7" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<line x1="160" y1="29" x2="160" y2="39" stroke="#b3261e" stroke-width="2"/>
+<polyline points="123,34 123,41 116,41" fill="none" stroke="#222222" stroke-width="1.5"/>
+<line x1="209" y1="56.5" x2="199" y2="56.5" stroke="#b3261e" stroke-width="2"/><line x1="209" y1="61.5" x2="199" y2="61.5" stroke="#b3261e" stroke-width="2"/>
+<polyline points="204,41 197,41 197,34" fill="none" stroke="#222222" stroke-width="1.5"/>
+<line x1="160" y1="89" x2="160" y2="79" stroke="#b3261e" stroke-width="2"/>
+<polyline points="197,84 197,77 204,77" fill="none" stroke="#222222" stroke-width="1.5"/>
+<line x1="111" y1="61.5" x2="121" y2="61.5" stroke="#b3261e" stroke-width="2"/><line x1="111" y1="56.5" x2="121" y2="56.5" stroke="#b3261e" stroke-width="2"/>
+<polyline points="116,77 123,77 123,84" fill="none" stroke="#222222" stroke-width="1.5"/>
+<polygon points="265,20 301,54 265,88 229,54" fill="#dbe7f7" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<line x1="286.4" y1="33.4" x2="279.6" y2="40.6" stroke="#b3261e" stroke-width="2"/>
+<line x1="286.4" y1="74.6" x2="279.6" y2="67.4" stroke="#b3261e" stroke-width="2"/>
+<line x1="243.6" y1="74.6" x2="250.4" y2="67.4" stroke="#b3261e" stroke-width="2"/>
+<line x1="243.6" y1="33.4" x2="250.4" y2="40.6" stroke="#b3261e" stroke-width="2"/>
+<polygon points="30,190 95,190 125,136 60,136" fill="#dbe7f7" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<line x1="62.5" y1="185" x2="62.5" y2="195" stroke="#b3261e" stroke-width="2"/>
+<line x1="92.5" y1="141" x2="92.5" y2="131" stroke="#b3261e" stroke-width="2"/>
+<line x1="104.4" y1="162.8" x2="113.2" y2="167.6" stroke="#b3261e" stroke-width="2"/><line x1="106.8" y1="158.4" x2="115.6" y2="163.2" stroke="#b3261e" stroke-width="2"/>
+<line x1="50.6" y1="163.2" x2="41.8" y2="158.4" stroke="#b3261e" stroke-width="2"/><line x1="48.2" y1="167.6" x2="39.4" y2="162.8" stroke="#b3261e" stroke-width="2"/>
+<polygon points="118,190 205,190 196,136 150,136" fill="#dbe7f7" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<text x="56" y="108" font-size="13" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">kwadrat</text>
+<text x="160" y="108" font-size="13" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">prostokąt</text>
+<text x="265" y="108" font-size="13" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">romb</text>
+<text x="78" y="212" font-size="13" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">równoległobok</text>
+<text x="161" y="212" font-size="13" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">trapez</text>
+<text x="222" y="160" font-size="11" text-anchor="start" fill="#555555" font-family="Arial, Helvetica, sans-serif">kreski: boki równe</text>
+<text x="222" y="178" font-size="10" text-anchor="start" fill="#555555" font-family="Arial, Helvetica, sans-serif">kwadracik: kąt prosty</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 228" width="320" height="228" role="img">
+<title>Diagram obrazkowy: wypożyczone książki</title>
+<desc>Diagram obrazkowy. Jeden pełny krążek oznacza 10 książek, a pół krążka 5 książek. W poniedziałek 3 krążki, czyli 30 książek, we wtorek 4 i pół krążka, czyli 45 książek, w środę 2 krążki, czyli 20 książek, w czwartek 3 i pół krążka, czyli 35 książek, w piątek 5 krążków, czyli 50 książek.</desc>
+<text x="160" y="18" font-size="14" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Wypożyczone książki w tygodniu</text>
+<text x="10" y="49" font-size="13" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Pon</text>
+<circle cx="64" cy="44" r="11" fill="#1f5fa8"/>
+<circle cx="94" cy="44" r="11" fill="#1f5fa8"/>
+<circle cx="124" cy="44" r="11" fill="#1f5fa8"/>
+<text x="10" y="81" font-size="13" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Wt</text>
+<circle cx="64" cy="76" r="11" fill="#1f5fa8"/>
+<circle cx="94" cy="76" r="11" fill="#1f5fa8"/>
+<circle cx="124" cy="76" r="11" fill="#1f5fa8"/>
+<circle cx="154" cy="76" r="11" fill="#1f5fa8"/>
+<path d="M184 65 A11 11 0 0 0 184 87 Z" fill="#1f5fa8"/>
+<path d="M184 65 A11 11 0 0 1 184 87" fill="none" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="10" y="113" font-size="13" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Śr</text>
+<circle cx="64" cy="108" r="11" fill="#1f5fa8"/>
+<circle cx="94" cy="108" r="11" fill="#1f5fa8"/>
+<text x="10" y="145" font-size="13" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Czw</text>
+<circle cx="64" cy="140" r="11" fill="#1f5fa8"/>
+<circle cx="94" cy="140" r="11" fill="#1f5fa8"/>
+<circle cx="124" cy="140" r="11" fill="#1f5fa8"/>
+<path d="M154 129 A11 11 0 0 0 154 151 Z" fill="#1f5fa8"/>
+<path d="M154 129 A11 11 0 0 1 154 151" fill="none" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="10" y="177" font-size="13" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Pt</text>
+<circle cx="64" cy="172" r="11" fill="#1f5fa8"/>
+<circle cx="94" cy="172" r="11" fill="#1f5fa8"/>
+<circle cx="124" cy="172" r="11" fill="#1f5fa8"/>
+<circle cx="154" cy="172" r="11" fill="#1f5fa8"/>
+<circle cx="184" cy="172" r="11" fill="#1f5fa8"/>
+<line x1="8" y1="190" x2="312" y2="190" stroke="#999999" stroke-width="1"/>
+<circle cx="22" cy="208" r="11" fill="#1f5fa8"/>
+<text x="40" y="213" font-size="12" text-anchor="start" fill="#222222" font-family="Arial, Helvetica, sans-serif">= 10 książek</text>
+<path d="M168 197 A11 11 0 0 0 168 219 Z" fill="#1f5fa8"/>
+<path d="M168 197 A11 11 0 0 1 168 219" fill="none" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="188" y="213" font-size="12" text-anchor="start" fill="#222222" font-family="Arial, Helvetica, sans-serif">= 5 książek</text>
+</svg>

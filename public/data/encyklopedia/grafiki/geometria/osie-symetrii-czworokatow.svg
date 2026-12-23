@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 138" width="320" height="138" role="img">
+<title>Osie symetrii czworokątów</title>
+<desc>Cztery czworokąty z zaznaczonymi przerywaną linią osiami symetrii. Kwadrat ma cztery osie: dwie przechodzące przez środki przeciwległych boków i dwie przekątne. Prostokąt, który nie jest kwadratem, ma dwie osie przechodzące przez środki przeciwległych boków. Romb ma dwie osie, którymi są jego przekątne. Równoległobok, który nie jest prostokątem ani rombem, nie ma osi symetrii.</desc>
+<polygon points="12,24 68,24 68,80 12,80" fill="#dbe7f7" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<line x1="40" y1="14" x2="40" y2="90" stroke="#b3261e" stroke-width="1.8" stroke-dasharray="6 4"/>
+<line x1="2" y1="52" x2="78" y2="52" stroke="#b3261e" stroke-width="1.8" stroke-dasharray="6 4"/>
+<line x1="8" y1="20" x2="72" y2="84" stroke="#b3261e" stroke-width="1.8" stroke-dasharray="6 4"/>
+<line x1="72" y1="20" x2="8" y2="84" stroke="#b3261e" stroke-width="1.8" stroke-dasharray="6 4"/>
+<polygon points="88,32 152,32 152,72 88,72" fill="#dbe7f7" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<line x1="120" y1="22" x2="120" y2="82" stroke="#b3261e" stroke-width="1.8" stroke-dasharray="6 4"/>
+<line x1="80" y1="52" x2="160" y2="52" stroke="#b3261e" stroke-width="1.8" stroke-dasharray="6 4"/>
+<polygon points="200,20 234,52 200,84 166,52" fill="#dbe7f7" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<line x1="200" y1="12" x2="200" y2="92" stroke="#b3261e" stroke-width="1.8" stroke-dasharray="6 4"/>
+<line x1="156" y1="52" x2="244" y2="52" stroke="#b3261e" stroke-width="1.8" stroke-dasharray="6 4"/>
+<polygon points="252,78 296,78 316,30 272,30" fill="#dbe7f7" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<text x="40" y="112" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">kwadrat</text>
+<text x="40" y="128" font-size="12" text-anchor="middle" fill="#b3261e" font-weight="bold" font-family="Arial, Helvetica, sans-serif">4 osie</text>
+<text x="120" y="112" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">prostokąt</text>
+<text x="120" y="128" font-size="12" text-anchor="middle" fill="#b3261e" font-weight="bold" font-family="Arial, Helvetica, sans-serif">2 osie</text>
+<text x="200" y="112" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">romb</text>
+<text x="200" y="128" font-size="12" text-anchor="middle" fill="#b3261e" font-weight="bold" font-family="Arial, Helvetica, sans-serif">2 osie</text>
+<text x="279" y="112" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">równoległobok</text>
+<text x="279" y="128" font-size="12" text-anchor="middle" fill="#b3261e" font-weight="bold" font-family="Arial, Helvetica, sans-serif">brak osi</text>
+</svg>

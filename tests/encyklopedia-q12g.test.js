@@ -185,7 +185,7 @@ test('walidacja zbioru: waliduj() przekazuje czytnik, a dane rzeczywiste pozosta
   assert.deepEqual(rzeczywiste.bledy, []);
   assert.ok(rzeczywiste.hasla.length > 0);
   assert.deepEqual(rzeczywiste.hasla.filter((h) => 'grafiki' in h).map((h) => h.id).sort(),
-    ['calkowite.liczby-calkowite', 'calkowite.wartosc-bezwzgledna', 'liczby.os-liczbowa'], 'grafiki dodane w Q12g-G1');
+    ['bryly.objetosc-prostopadloscianu', 'bryly.rozpoznawanie-bryl', 'bryly.siatki', 'calkowite.liczby-calkowite', 'calkowite.wartosc-bezwzgledna', 'dane.odczytywanie-danych', 'geometria.czworokaty', 'geometria.katy-przy-prostych', 'geometria.pola-wielokatow', 'geometria.trojkaty', 'liczby.os-liczbowa'], 'grafiki dodane w Q12g-G1 i G4–G5');
   assert.ok(zagadnieniaProgramu(program).size && kodyWymagan(program).size);
 });
 

@@ -48,7 +48,7 @@ export const KATALOG = [
   ['miary.jednostki-dlugosci-masy', 'Jednostki długości i masy', 'zestawienie', ['kl4.dlugosc', 'kl4.masa'], { status: 'gotowe', pow: ['miary.wyrazenia-dwumianowane'] }],
   ['miary.wyrazenia-dwumianowane', 'Wyrażenia dwumianowane', 'metoda', ['kl4.dwumianowane'], { status: 'gotowe', pre: ['miary.jednostki-dlugosci-masy', 'liczby.dzialania-na-naturalnych'] }],
   ['miary.czas', 'Obliczenia zegarowe i kalendarzowe', 'metoda', ['kl4.zegar', 'kl4.kalendarz'], { status: 'gotowe', pre: ['miary.wyrazenia-dwumianowane'], grafika: 'tarcza zegara i fragment kalendarza' }],
-  ['miary.jednostki-pola-objetosci', 'Jednostki pola, objętości i pojemności', 'zestawienie', ['kl5.jednostki-pola', 'kl5.jednostki-objetosci'], { pre: ['miary.jednostki-dlugosci-masy'], pow: ['geometria.pola-wielokatow', 'bryly.objetosc-prostopadloscianu'] }],
+  ['miary.jednostki-pola-objetosci', 'Jednostki pola, objętości i pojemności', 'zestawienie', ['kl5.jednostki-pola', 'kl5.jednostki-objetosci'], { status: 'gotowe', pre: ['miary.jednostki-dlugosci-masy'], pow: ['geometria.pola-wielokatow', 'bryly.objetosc-prostopadloscianu'] }],
 
   // liczby całkowite
   ['calkowite.liczby-calkowite', 'Liczby całkowite i oś liczbowa', 'pojecie', ['kl5.liczby-ujemne', 'kl5.os-calkowite'], { status: 'gotowe', pre: ['liczby.os-liczbowa'], grafika: 'oś liczbowa i termometr z liczbami ujemnymi' }],
@@ -80,11 +80,11 @@ export const KATALOG = [
   // geometria
   ['geometria.proste-odcinki', 'Punkty, proste i odcinki', 'pojecie', ['kl4.proste', 'kl6.punkty-i-odcinki'], { status: 'gotowe', grafika: 'proste równoległe i prostopadłe, odcinki' }],
   ['geometria.katy', 'Kąty: rodzaje, mierzenie i porównywanie', 'pojecie', ['kl4.katy', 'kl6.mierzenie-katow'], { status: 'gotowe', pre: ['geometria.proste-odcinki'], grafika: 'kąty ostre, proste, rozwarte; kątomierz' }],
-  ['geometria.katy-przy-prostych', 'Kąty wierzchołkowe, przyległe i przy prostych równoległych', 'twierdzenie', ['kl5.katy-przylegle', 'kl7.katy-przy-prostych'], { pre: ['geometria.katy'], grafika: 'proste przecięte siecznymi z oznaczonymi kątami' }],
+  ['geometria.katy-przy-prostych', 'Kąty wierzchołkowe, przyległe i przy prostych równoległych', 'twierdzenie', ['kl5.katy-przylegle', 'kl7.katy-przy-prostych'], { status: 'gotowe', pre: ['geometria.katy'], grafika: 'proste przecięte siecznymi z oznaczonymi kątami' }],
   ['geometria.wielokaty', 'Wielokąty i wielokąty foremne', 'pojecie', ['kl4.wielokaty', 'kl7.wielokaty-foremne'], { status: 'gotowe', pre: ['geometria.katy'], grafika: 'przykłady wielokątów i wielokątów foremnych' }],
   ['geometria.obwod', 'Obwód wielokąta', 'wzor', ['kl4.obwod'], { status: 'gotowe', pre: ['geometria.wielokaty', 'miary.jednostki-dlugosci-masy'], grafika: 'wielokąty z oznaczonymi bokami' }],
-  ['geometria.trojkaty', 'Trójkąty: rodzaje, budowa i suma kątów', 'twierdzenie', ['kl5.trojkaty', 'kl5.katy-trojkata'], { pre: ['geometria.katy', 'geometria.wielokaty'], grafika: 'rodzaje trójkątów, wysokości, kąty trójkąta' }],
-  ['geometria.czworokaty', 'Czworokąty i ich własności', 'zestawienie', ['kl5.czworokaty'], { pre: ['geometria.wielokaty'], grafika: 'rodzina czworokątów (kwadrat, prostokąt, romb, równoległobok, trapez)' }],
+  ['geometria.trojkaty', 'Trójkąty: rodzaje, budowa i suma kątów', 'twierdzenie', ['kl5.trojkaty', 'kl5.katy-trojkata'], { status: 'gotowe', pre: ['geometria.katy', 'geometria.wielokaty'], grafika: 'rodzaje trójkątów, wysokości, kąty trójkąta' }],
+  ['geometria.czworokaty', 'Czworokąty i ich własności', 'zestawienie', ['kl5.czworokaty'], { status: 'gotowe', pre: ['geometria.wielokaty'], grafika: 'rodzina czworokątów (kwadrat, prostokąt, romb, równoległobok, trapez)' }],
   ['geometria.pola-wielokatow', 'Pola prostokąta, równoległoboku, trójkąta i trapezu', 'wzor', ['kl4.pole-prostokata', 'kl5.pole-rownolegloboku', 'kl5.pole-trojkata', 'kl5.pole-trapezu'], { status: 'gotowe', pre: ['geometria.obwod'], pow: ['geometria.trojkaty', 'geometria.czworokaty', 'miary.jednostki-pola-objetosci'], grafika: 'figury z zaznaczoną podstawą i wysokością' }],
   ['geometria.pola-figur-zlozonych', 'Pola wielokątów złożonych', 'metoda', ['kl6.pola-zlozone'], { pre: ['geometria.pola-wielokatow'], grafika: 'figury złożone z podziałem na części' }],
   ['geometria.przystawanie-trojkatow', 'Cechy przystawania trójkątów', 'twierdzenie', ['kl7.przystawanie'], { pre: ['geometria.trojkaty'], grafika: 'pary trójkątów przystających' }],
@@ -99,8 +99,8 @@ export const KATALOG = [
 
   // bryły
   ['bryly.rozpoznawanie-bryl', 'Prostopadłościan i rozpoznawanie brył', 'pojecie', ['kl4.prostopadloscian', 'kl5.rozpoznawanie-bryl'], { status: 'gotowe', pre: ['geometria.wielokaty'], grafika: 'bryły: prostopadłościan, graniastosłupy, ostrosłupy, walec, stożek, kula' }],
-  ['bryly.siatki', 'Siatki brył', 'pojecie', ['kl5.siatki', 'kl6.siatki'], { pre: ['bryly.rozpoznawanie-bryl'], grafika: 'siatki prostopadłościanu, graniastosłupów i ostrosłupów' }],
-  ['bryly.objetosc-prostopadloscianu', 'Objętość prostopadłościanu', 'wzor', ['kl5.objetosc'], { pre: ['bryly.rozpoznawanie-bryl', 'miary.jednostki-pola-objetosci', 'geometria.pola-wielokatow'], grafika: 'prostopadłościan z wymiarami i kostkami jednostkowymi' }],
+  ['bryly.siatki', 'Siatki brył', 'pojecie', ['kl5.siatki', 'kl6.siatki'], { status: 'gotowe', pre: ['bryly.rozpoznawanie-bryl'], grafika: 'siatki prostopadłościanu, graniastosłupów i ostrosłupów' }],
+  ['bryly.objetosc-prostopadloscianu', 'Objętość prostopadłościanu', 'wzor', ['kl5.objetosc'], { status: 'gotowe', pre: ['bryly.rozpoznawanie-bryl', 'miary.jednostki-pola-objetosci', 'geometria.pola-wielokatow'], grafika: 'prostopadłościan z wymiarami i kostkami jednostkowymi' }],
   ['bryly.graniastoslupy-ostroslupy', 'Objętość i pole powierzchni graniastosłupów i ostrosłupów', 'wzor', ['kl8.graniastoslupy', 'kl8.ostroslupy'], { pre: ['bryly.objetosc-prostopadloscianu', 'bryly.siatki'], grafika: 'graniastosłupy i ostrosłupy z wysokościami i siatkami' }],
 
   // układ współrzędnych

@@ -1,17 +1,53 @@
 {
   "wersja": 1,
-  "liczbaHasel": 37,
+  "liczbaHasel": 43,
   "hasla": [
+    {
+      "id": "bryly.objetosc-prostopadloscianu",
+      "tytul": "Objętość prostopadłościanu",
+      "temat": "bryly",
+      "typ": "wzor",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.objetosc"
+      ],
+      "synonimy": [
+        "objętość sześcianu",
+        "pole powierzchni prostopadłościanu",
+        "pole powierzchni sześcianu",
+        "pojemność akwarium"
+      ],
+      "frazy": [
+        "objetosc prostopadloscianu",
+        "objetosc szescianu",
+        "pojemnosc akwarium",
+        "pole powierzchni prostopadloscianu",
+        "pole powierzchni szescianu"
+      ],
+      "szukaj": [
+        "akwarium",
+        "objetosc",
+        "pojemnosc",
+        "pole",
+        "powierzchni",
+        "prostopadloscianu",
+        "szescianu"
+      ]
+    },
     {
       "id": "bryly.rozpoznawanie-bryl",
       "tytul": "Prostopadłościan i rozpoznawanie brył",
       "temat": "bryly",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
-        "kl4.prostopadloscian"
+        "kl4.prostopadloscian",
+        "kl5.rozpoznawanie-bryl"
       ],
       "synonimy": [
         "prostopadłościan",
@@ -20,21 +56,32 @@
         "ściany, krawędzie, wierzchołki"
       ],
       "frazy": [
+        "bryly obrotowe",
         "graniastoslup",
+        "kula",
+        "ostroslup",
         "prostopadloscian",
         "prostopadloscian i rozpoznawanie bryl",
         "sciany, krawedzie, wierzcholki",
-        "szescian"
+        "stozek",
+        "szescian",
+        "walec"
       ],
       "szukaj": [
         "bryl",
+        "bryly",
         "graniastoslup",
         "i",
         "krawedzie",
+        "kula",
+        "obrotowe",
+        "ostroslup",
         "prostopadloscian",
         "rozpoznawanie",
         "sciany",
+        "stozek",
         "szescian",
+        "walec",
         "wierzcholki"
       ],
       "tytulyKlasowe": {
@@ -47,6 +94,18 @@
           "prostopadloscian i graniastoslupy",
           "sciany, krawedzie, wierzcholki",
           "szescian"
+        ],
+        "5": [
+          "bryly obrotowe",
+          "graniastoslup",
+          "kula",
+          "ostroslup",
+          "prostopadloscian",
+          "prostopadloscian i rozpoznawanie bryl",
+          "sciany, krawedzie, wierzcholki",
+          "stozek",
+          "szescian",
+          "walec"
         ]
       },
       "szukajKlasowe": {
@@ -59,8 +118,63 @@
           "sciany",
           "szescian",
           "wierzcholki"
+        ],
+        "5": [
+          "bryl",
+          "bryly",
+          "graniastoslup",
+          "i",
+          "krawedzie",
+          "kula",
+          "obrotowe",
+          "ostroslup",
+          "prostopadloscian",
+          "rozpoznawanie",
+          "sciany",
+          "stozek",
+          "szescian",
+          "walec",
+          "wierzcholki"
         ]
       }
+    },
+    {
+      "id": "bryly.siatki",
+      "tytul": "Siatki brył",
+      "temat": "bryly",
+      "typ": "pojecie",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.siatki"
+      ],
+      "synonimy": [
+        "siatka prostopadłościanu",
+        "siatka sześcianu",
+        "siatka graniastosłupa",
+        "siatka ostrosłupa",
+        "rozkładanie bryły"
+      ],
+      "frazy": [
+        "rozkladanie bryly",
+        "siatka graniastoslupa",
+        "siatka ostroslupa",
+        "siatka prostopadloscianu",
+        "siatka szescianu",
+        "siatki bryl"
+      ],
+      "szukaj": [
+        "bryl",
+        "bryly",
+        "graniastoslupa",
+        "ostroslupa",
+        "prostopadloscianu",
+        "rozkladanie",
+        "siatka",
+        "siatki",
+        "szescianu"
+      ]
     },
     {
       "id": "calkowite.dzialania-calkowite",
@@ -189,10 +303,12 @@
       "temat": "dane",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
-        "kl4.tabela"
+        "kl4.tabela",
+        "kl5.diagramy"
       ],
       "synonimy": [
         "odczytywanie tabel",
@@ -200,30 +316,50 @@
         "interpretacja danych"
       ],
       "frazy": [
+        "diagram obrazkowy",
         "interpretacja danych",
+        "legenda diagramu",
         "odczytywanie danych z tabel, diagramow i wykresow",
         "odczytywanie tabel",
+        "piktogram",
         "tabela danych"
       ],
       "szukaj": [
         "danych",
+        "diagram",
         "diagramow",
+        "diagramu",
+        "diagramy",
         "i",
         "interpretacja",
+        "legenda",
+        "obrazkowe",
+        "obrazkowy",
         "odczytywanie",
+        "piktogram",
         "tabel",
         "tabela",
         "wykresow",
         "z"
       ],
       "tytulyKlasowe": {
-        "4": "Odczytywanie danych z tekstu i tabel"
+        "4": "Odczytywanie danych z tekstu i tabel",
+        "5": "Odczytywanie danych z tabel i diagramów obrazkowych"
       },
       "frazyKlasowe": {
         "4": [
           "interpretacja danych",
           "odczytywanie danych z tekstu i tabel",
           "odczytywanie tabel",
+          "tabela danych"
+        ],
+        "5": [
+          "diagram obrazkowy",
+          "interpretacja danych",
+          "legenda diagramu",
+          "odczytywanie danych z tabel i diagramow obrazkowych",
+          "odczytywanie tabel",
+          "piktogram",
           "tabela danych"
         ]
       },
@@ -237,8 +373,71 @@
           "tabela",
           "tekstu",
           "z"
+        ],
+        "5": [
+          "danych",
+          "diagram",
+          "diagramow",
+          "diagramu",
+          "diagramy",
+          "i",
+          "interpretacja",
+          "legenda",
+          "obrazkowe",
+          "obrazkowy",
+          "obrazkowych",
+          "odczytywanie",
+          "piktogram",
+          "tabel",
+          "tabela",
+          "z"
         ]
       }
+    },
+    {
+      "id": "geometria.czworokaty",
+      "tytul": "Czworokąty i ich własności",
+      "temat": "geometria",
+      "typ": "zestawienie",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.czworokaty"
+      ],
+      "synonimy": [
+        "kwadrat",
+        "prostokąt",
+        "romb",
+        "równoległobok",
+        "trapez",
+        "osie symetrii",
+        "przekątne"
+      ],
+      "frazy": [
+        "czworokaty i ich wlasnosci",
+        "kwadrat",
+        "osie symetrii",
+        "prostokat",
+        "przekatne",
+        "romb",
+        "rownoleglobok",
+        "trapez"
+      ],
+      "szukaj": [
+        "czworokaty",
+        "i",
+        "ich",
+        "kwadrat",
+        "osie",
+        "prostokat",
+        "przekatne",
+        "romb",
+        "rownoleglobok",
+        "symetrii",
+        "trapez",
+        "wlasnosci"
+      ]
     },
     {
       "id": "geometria.katy",
@@ -246,7 +445,8 @@
       "temat": "geometria",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.katy"
@@ -307,12 +507,75 @@
       }
     },
     {
+      "id": "geometria.katy-przy-prostych",
+      "tytul": "Kąty wierzchołkowe, przyległe i przy prostych równoległych",
+      "temat": "geometria",
+      "typ": "twierdzenie",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.katy-przylegle"
+      ],
+      "synonimy": [
+        "kąty przyległe",
+        "kąty wierzchołkowe",
+        "kąty naprzeciwległe",
+        "suma kątów przyległych"
+      ],
+      "frazy": [
+        "katy naprzeciwlegle",
+        "katy przylegle",
+        "katy wierzcholkowe",
+        "katy wierzcholkowe, przylegle i przy prostych rownoleglych",
+        "suma katow przyleglych"
+      ],
+      "szukaj": [
+        "i",
+        "katow",
+        "katy",
+        "naprzeciwlegle",
+        "prostych",
+        "przy",
+        "przylegle",
+        "przyleglych",
+        "rownoleglych",
+        "suma",
+        "wierzcholkowe"
+      ],
+      "tytulyKlasowe": {
+        "5": "Kąty wierzchołkowe i przyległe"
+      },
+      "frazyKlasowe": {
+        "5": [
+          "katy naprzeciwlegle",
+          "katy przylegle",
+          "katy wierzcholkowe",
+          "katy wierzcholkowe i przylegle",
+          "suma katow przyleglych"
+        ]
+      },
+      "szukajKlasowe": {
+        "5": [
+          "i",
+          "katow",
+          "katy",
+          "naprzeciwlegle",
+          "przylegle",
+          "przyleglych",
+          "suma",
+          "wierzcholkowe"
+        ]
+      }
+    },
+    {
       "id": "geometria.obwod",
       "tytul": "Obwód wielokąta",
       "temat": "geometria",
       "typ": "wzor",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.obwod"
@@ -342,7 +605,8 @@
       "temat": "geometria",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.okrag"
@@ -377,10 +641,14 @@
       "temat": "geometria",
       "typ": "wzor",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
-        "kl4.pole-prostokata"
+        "kl4.pole-prostokata",
+        "kl5.pole-rownolegloboku",
+        "kl5.pole-trapezu",
+        "kl5.pole-trojkata"
       ],
       "synonimy": [
         "pole prostokąta",
@@ -404,6 +672,7 @@
         "pola",
         "pole",
         "prostokata",
+        "rombu",
         "rownolegloboku",
         "trapezu",
         "trojkata"
@@ -439,7 +708,8 @@
       "temat": "geometria",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.proste"
@@ -466,6 +736,52 @@
         "prostopadle",
         "punkty",
         "rownolegle"
+      ]
+    },
+    {
+      "id": "geometria.trojkaty",
+      "tytul": "Trójkąty: rodzaje, budowa i suma kątów",
+      "temat": "geometria",
+      "typ": "twierdzenie",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.katy-trojkata",
+        "kl5.trojkaty"
+      ],
+      "synonimy": [
+        "trójkąt równoramienny",
+        "trójkąt równoboczny",
+        "trójkąt prostokątny",
+        "suma kątów trójkąta",
+        "nierówność trójkąta",
+        "wysokość trójkąta"
+      ],
+      "frazy": [
+        "nierownosc trojkata",
+        "suma katow trojkata",
+        "trojkat prostokatny",
+        "trojkat rownoboczny",
+        "trojkat rownoramienny",
+        "trojkaty: rodzaje, budowa i suma katow",
+        "wysokosc trojkata"
+      ],
+      "szukaj": [
+        "budowa",
+        "i",
+        "katow",
+        "nierownosc",
+        "prostokatny",
+        "rodzaje",
+        "rownoboczny",
+        "rownoramienny",
+        "suma",
+        "trojkat",
+        "trojkata",
+        "trojkatow",
+        "trojkaty",
+        "wysokosc"
       ]
     },
     {
@@ -539,7 +855,8 @@
       "temat": "liczby",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.dodawanie-odejmowanie",
@@ -577,7 +894,8 @@
       "temat": "liczby",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.dzielenie-z-reszta"
@@ -603,7 +921,8 @@
       "temat": "liczby",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.kolejnosc-dzialan"
@@ -697,7 +1016,8 @@
       "temat": "liczby",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.porownywanie",
@@ -777,7 +1097,8 @@
       "temat": "liczby",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.rzymskie"
@@ -812,7 +1133,8 @@
       "temat": "miary",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.kalendarz",
@@ -851,7 +1173,8 @@
       "temat": "miary",
       "typ": "zestawienie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.dlugosc",
@@ -884,12 +1207,65 @@
       ]
     },
     {
+      "id": "miary.jednostki-pola-objetosci",
+      "tytul": "Jednostki pola, objętości i pojemności",
+      "temat": "miary",
+      "typ": "zestawienie",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.jednostki-objetosci",
+        "kl5.jednostki-pola"
+      ],
+      "synonimy": [
+        "cm kwadratowe",
+        "metr kwadratowy",
+        "ar",
+        "hektar",
+        "cm sześcienne",
+        "litr",
+        "mililitr",
+        "zamiana jednostek pola"
+      ],
+      "frazy": [
+        "ar",
+        "cm kwadratowe",
+        "cm szescienne",
+        "hektar",
+        "jednostki pola, objetosci i pojemnosci",
+        "litr",
+        "metr kwadratowy",
+        "mililitr",
+        "zamiana jednostek pola"
+      ],
+      "szukaj": [
+        "ar",
+        "cm",
+        "hektar",
+        "i",
+        "jednostek",
+        "jednostki",
+        "kwadratowe",
+        "kwadratowy",
+        "litr",
+        "metr",
+        "mililitr",
+        "objetosci",
+        "pojemnosci",
+        "pola",
+        "szescienne",
+        "zamiana"
+      ]
+    },
+    {
       "id": "miary.wyrazenia-dwumianowane",
       "tytul": "Wyrażenia dwumianowane",
       "temat": "miary",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.dwumianowane"
@@ -1070,7 +1446,8 @@
       "temat": "potegi-pierwiastki",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.potegi"
@@ -1106,7 +1483,8 @@
       "temat": "praktyczne",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.oszczedzanie"
@@ -1136,7 +1514,8 @@
       "temat": "praktyczne",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.cennik",
@@ -1173,7 +1552,8 @@
       "temat": "proporcje",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.skala"
@@ -1269,7 +1649,6 @@
           "o",
           "odejmowanie",
           "rozne",
-          "roznych",
           "ulamkow"
         ]
       }
@@ -1334,7 +1713,6 @@
           "100",
           "1000",
           "dodawanie",
-          "dzielenie",
           "dziesietnych",
           "i",
           "mnozenie",
@@ -1350,7 +1728,8 @@
       "temat": "ulamki",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.liczby-mieszane"
@@ -1420,7 +1799,8 @@
       "temat": "ulamki",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.porownywanie-ulamkow"
@@ -1516,7 +1896,8 @@
       "temat": "ulamki",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.czesc-calosci",
@@ -1613,7 +1994,8 @@
       "temat": "ulamki",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.porownywanie-dziesietnych",

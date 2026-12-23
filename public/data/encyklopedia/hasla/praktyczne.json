@@ -7,19 +7,24 @@
       "temat": "praktyczne",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.oszczedzanie"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.2.13"
+        "M.IV-VI.2.13",
+        "M.IV-VI.XIV.5"
       ],
       "synonimy": [
         "oszczędności",
         "odkładanie pieniędzy",
         "budżet"
       ],
+      "streszczenie": {
+        "5": "W klasie V zadania o oszczędzaniu rozwiązujesz także na ułamkach dziesiętnych."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -108,7 +113,8 @@
       "temat": "praktyczne",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.cennik",
@@ -116,7 +122,8 @@
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.1.35",
-        "M.IV-VI.5.1"
+        "M.IV-VI.5.1",
+        "M.IV-VI.XIV.5"
       ],
       "synonimy": [
         "cena jednostkowa",
@@ -124,6 +131,9 @@
         "reszta",
         "cennik"
       ],
+      "streszczenie": {
+        "5": "W klasie V zadania o zakupach i cennikach rozwiązujesz także na ułamkach dziesiętnych."
+      },
       "bloki": [
         {
           "id": "b1",

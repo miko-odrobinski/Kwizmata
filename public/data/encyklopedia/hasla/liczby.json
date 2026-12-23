@@ -7,7 +7,8 @@
       "temat": "liczby",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.dodawanie-odejmowanie",
@@ -15,7 +16,9 @@
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.1.10",
-        "M.IV-VI.1.9"
+        "M.IV-VI.1.9",
+        "M.IV-VI.II.1",
+        "M.IV-VI.II.3"
       ],
       "synonimy": [
         "dodawanie pisemne",
@@ -23,6 +26,9 @@
         "mnożenie pisemne",
         "dzielenie pisemne"
       ],
+      "streszczenie": {
+        "5": "W klasie V działania na liczbach naturalnych utrwalasz, bo są podstawą ułamków i podzielności."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -157,18 +163,23 @@
       "temat": "liczby",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.dzielenie-z-reszta"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.1.13"
+        "M.IV-VI.1.13",
+        "M.IV-VI.II.15"
       ],
       "synonimy": [
         "reszta z dzielenia",
         "dzielenie z resztą"
       ],
+      "streszczenie": {
+        "5": "W klasie V dzielenie z resztą wykorzystujesz przy cechach podzielności i liczbach pierwszych."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -262,18 +273,23 @@
       "temat": "liczby",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.kolejnosc-dzialan"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.1.36"
+        "M.IV-VI.1.36",
+        "M.IV-VI.II.9"
       ],
       "synonimy": [
         "kolejność wykonywania działań",
         "nawiasy w działaniach"
       ],
+      "streszczenie": {
+        "5": "W klasie V kolejność działań obowiązuje także w działaniach na ułamkach i liczbach całkowitych."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -520,7 +536,8 @@
       "temat": "liczby",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.porownywanie",
@@ -528,13 +545,18 @@
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.1.1",
-        "M.IV-VI.1.14"
+        "M.IV-VI.1.14",
+        "M.IV-VI.I.3",
+        "M.IV-VI.II.5"
       ],
       "synonimy": [
         "porównywanie liczb naturalnych",
         "o ile więcej",
         "ile razy więcej"
       ],
+      "streszczenie": {
+        "5": "W klasie V porównywanie liczb utrwalasz m.in. na osi liczbowej i przy ułamkach."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -919,19 +941,24 @@
       "temat": "liczby",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.rzymskie"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.1.2"
+        "M.IV-VI.1.2",
+        "M.IV-VI.I.5"
       ],
       "synonimy": [
         "system dziesiątkowy",
         "cyfry rzymskie",
         "liczby rzymskie"
       ],
+      "streszczenie": {
+        "5": "W klasie V utrwalasz zapis rzymski liczb; treść jest taka jak w klasie IV."
+      },
       "bloki": [
         {
           "id": "b1",

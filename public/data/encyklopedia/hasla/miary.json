@@ -7,7 +7,8 @@
       "temat": "miary",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.kalendarz",
@@ -15,7 +16,9 @@
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.2.8",
-        "M.IV-VI.2.9"
+        "M.IV-VI.2.9",
+        "M.IV-VI.XII.3",
+        "M.IV-VI.XII.4"
       ],
       "synonimy": [
         "godziny i minuty",
@@ -23,6 +26,9 @@
         "zegar",
         "doba, tydzień, rok"
       ],
+      "streszczenie": {
+        "5": "W klasie V obliczenia zegarowe i kalendarzowe utrwalasz w zadaniach tekstowych."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -136,7 +142,8 @@
       "temat": "miary",
       "typ": "zestawienie",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.dlugosc",
@@ -144,7 +151,9 @@
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.2.2",
-        "M.IV-VI.2.7"
+        "M.IV-VI.2.7",
+        "M.IV-VI.XII.6",
+        "M.IV-VI.XII.7"
       ],
       "synonimy": [
         "jednostki długości",
@@ -153,6 +162,9 @@
         "metr",
         "kilogram"
       ],
+      "streszczenie": {
+        "5": "W klasie V zamiany jednostek długości przydają się przed obliczaniem pól i objętości."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -260,24 +272,255 @@
       ]
     },
     {
+      "id": "miary.jednostki-pola-objetosci",
+      "tytul": "Jednostki pola, objętości i pojemności",
+      "temat": "miary",
+      "typ": "zestawienie",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.jednostki-pola",
+        "kl5.jednostki-objetosci"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.XI.4",
+        "M.IV-VI.XI.7"
+      ],
+      "synonimy": [
+        "cm kwadratowe",
+        "metr kwadratowy",
+        "ar",
+        "hektar",
+        "cm sześcienne",
+        "litr",
+        "mililitr",
+        "zamiana jednostek pola"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Pole mierzymy w jednostkach kwadratowych: $\\text{mm}^2$, $\\text{cm}^2$, $\\text{dm}^2$, $\\text{m}^2$, $\\text{km}^2$. Do pól gruntów używamy też ara ($\\text{a}$) i hektara ($\\text{ha}$). Kwadrat o boku $1\\text{ cm}$ ma pole $1\\text{ cm}^2$."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Jednostki pola zamieniamy inaczej niż jednostki długości. Skoro $1\\text{ dm}=10\\text{ cm}$, to kwadrat o boku $1\\text{ dm}$ ma pole $10\\cdot 10=100\\text{ cm}^2$. Dlatego $1\\text{ dm}^2=100\\text{ cm}^2$."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "definicja",
+          "tekst": "Objętość mierzymy w jednostkach sześciennych: $\\text{mm}^3$, $\\text{cm}^3$, $\\text{dm}^3$, $\\text{m}^3$. Sześcian o krawędzi $1\\text{ cm}$ ma objętość $1\\text{ cm}^3$."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Sześcian o krawędzi $1\\text{ dm}$ ma krawędź $10\\text{ cm}$, więc jego objętość to $10\\cdot 10\\cdot 10=1000\\text{ cm}^3$. Dlatego $1\\text{ dm}^3=1000\\text{ cm}^3$."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "definicja",
+          "tekst": "Pojemność naczynia mierzymy w litrach ($\\text{l}$) i mililitrach ($\\text{ml}$). Litr to objętość sześcianu o krawędzi $1\\text{ dm}$, czyli $1\\text{ l}=1\\text{ dm}^3$, a $1\\text{ ml}=1\\text{ cm}^3$."
+        },
+        {
+          "id": "b6",
+          "rodzaj": "wskazowka",
+          "tekst": "Zamieniając jednostkę większą na mniejszą, mnożymy. Zamieniając mniejszą na większą, dzielimy. Przed obliczeniem pola lub objętości doprowadź wszystkie wymiary do tej samej jednostki."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Jednostki pola (małe)",
+          "zapis": "1\\text{ cm}^2=100\\text{ mm}^2,\\quad 1\\text{ dm}^2=100\\text{ cm}^2"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Metr kwadratowy",
+          "zapis": "1\\text{ m}^2=100\\text{ dm}^2=10\\,000\\text{ cm}^2"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Ar i hektar",
+          "zapis": "1\\text{ a}=100\\text{ m}^2,\\quad 1\\text{ ha}=100\\text{ a}=10\\,000\\text{ m}^2"
+        },
+        {
+          "id": "w4",
+          "nazwa": "Kilometr kwadratowy",
+          "zapis": "1\\text{ km}^2=100\\text{ ha}=1\\,000\\,000\\text{ m}^2"
+        },
+        {
+          "id": "w5",
+          "nazwa": "Jednostki objętości",
+          "zapis": "1\\text{ dm}^3=1000\\text{ cm}^3,\\quad 1\\text{ m}^3=1000\\text{ dm}^3"
+        },
+        {
+          "id": "w6",
+          "nazwa": "Litr i mililitr",
+          "zapis": "1\\text{ l}=1\\text{ dm}^3=1000\\text{ cm}^3=1000\\text{ ml}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zamień $3\\text{ m}^2$ na $\\text{dm}^2$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Metr kwadratowy to $100\\text{ dm}^2$, więc mnożymy przez $100$.",
+              "zapis": "3\\cdot 100=300\\text{ dm}^2"
+            }
+          ],
+          "odpowiedz": "$3\\text{ m}^2=300\\text{ dm}^2$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Zamień $4500\\text{ cm}^2$ na $\\text{dm}^2$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zamieniamy na większą jednostkę, więc dzielimy przez $100$.",
+              "zapis": "4500:100=45\\text{ dm}^2"
+            }
+          ],
+          "odpowiedz": "$4500\\text{ cm}^2=45\\text{ dm}^2$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Zamień $2{,}5\\text{ ha}$ na $\\text{m}^2$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Hektar to $10\\,000\\text{ m}^2$.",
+              "zapis": "2{,}5\\cdot 10\\,000=25\\,000\\text{ m}^2"
+            }
+          ],
+          "odpowiedz": "$2{,}5\\text{ ha}=25\\,000\\text{ m}^2$."
+        },
+        {
+          "id": "p4",
+          "tresc": "Zamień $7\\text{ dm}^3$ na $\\text{cm}^3$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Decymetr sześcienny to $1000\\text{ cm}^3$.",
+              "zapis": "7\\cdot 1000=7000\\text{ cm}^3"
+            }
+          ],
+          "odpowiedz": "$7\\text{ dm}^3=7000\\text{ cm}^3$."
+        },
+        {
+          "id": "p5",
+          "tresc": "Ile mililitrów to $3{,}2\\text{ l}$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Litr to $1000\\text{ ml}$.",
+              "zapis": "3{,}2\\cdot 1000=3200\\text{ ml}"
+            }
+          ],
+          "odpowiedz": "$3{,}2\\text{ l}=3200\\text{ ml}$."
+        },
+        {
+          "id": "p6",
+          "tresc": "Zbiornik ma pojemność $12\\text{ dm}^3$. Ile litrów wody się w nim zmieści?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Skoro $1\\text{ l}=1\\text{ dm}^3$, liczba litrów jest równa liczbie decymetrów sześciennych."
+            }
+          ],
+          "odpowiedz": "W zbiorniku zmieści się $12\\text{ l}$ wody."
+        },
+        {
+          "id": "p7",
+          "tresc": "Które pole jest większe: $0{,}5\\text{ m}^2$ czy $4800\\text{ cm}^2$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zamieniamy na $\\text{cm}^2$.",
+              "zapis": "0{,}5\\cdot 10\\,000=5000\\text{ cm}^2"
+            },
+            {
+              "id": "s2",
+              "tekst": "Porównujemy: $5000\\gt 4800$."
+            }
+          ],
+          "odpowiedz": "Większe jest pole $0{,}5\\text{ m}^2$."
+        },
+        {
+          "id": "p8",
+          "tresc": "Oblicz sumę $2\\text{ m}^2+50\\text{ dm}^2$ i podaj wynik w $\\text{dm}^2$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zamieniamy $2\\text{ m}^2$ na $\\text{dm}^2$.",
+              "zapis": "2\\cdot 100=200\\text{ dm}^2"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dodajemy.",
+              "zapis": "200+50=250\\text{ dm}^2"
+            }
+          ],
+          "odpowiedz": "Suma wynosi $250\\text{ dm}^2$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Zapisanie, że $1\\text{ m}^2=100\\text{ cm}^2$ (przeniesienie zamiany z jednostek długości).",
+          "poprawnie": "Skoro $1\\text{ m}=100\\text{ cm}$, to $1\\text{ m}^2=100\\cdot 100=10\\,000\\text{ cm}^2$."
+        },
+        {
+          "id": "e2",
+          "blad": "Zapisanie, że $1\\text{ dm}^3=100\\text{ cm}^3$.",
+          "poprawnie": "Sześcian o krawędzi $10\\text{ cm}$ ma objętość $10\\cdot 10\\cdot 10=1000\\text{ cm}^3$."
+        },
+        {
+          "id": "e3",
+          "blad": "Uznanie, że $1\\text{ l}=1\\text{ m}^3$.",
+          "poprawnie": "$1\\text{ l}=1\\text{ dm}^3$, a $1\\text{ m}^3=1000\\text{ l}$."
+        },
+        {
+          "id": "e4",
+          "blad": "Dodawanie wartości w różnych jednostkach bez zamiany, np. $2\\text{ m}^2+50\\text{ dm}^2=52$.",
+          "poprawnie": "Najpierw zamień na tę samą jednostkę: $200\\text{ dm}^2+50\\text{ dm}^2=250\\text{ dm}^2$."
+        }
+      ],
+      "prerekwizyty": [
+        "miary.jednostki-dlugosci-masy"
+      ],
+      "powiazane": [
+        "bryly.objetosc-prostopadloscianu",
+        "geometria.pola-wielokatow"
+      ]
+    },
+    {
       "id": "miary.wyrazenia-dwumianowane",
       "tytul": "Wyrażenia dwumianowane",
       "temat": "miary",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.dwumianowane"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.2.10"
+        "M.IV-VI.2.10",
+        "M.IV-VI.IV.6"
       ],
       "synonimy": [
         "liczby mianowane",
         "wyrażenie dwumianowane",
         "dwie jednostki"
       ],
+      "streszczenie": {
+        "5": "W klasie V wyrażenia dwumianowane utrwalasz razem z ułamkami dziesiętnymi."
+      },
       "bloki": [
         {
           "id": "b1",

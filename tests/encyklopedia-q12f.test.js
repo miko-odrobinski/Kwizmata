@@ -105,7 +105,7 @@ test('haslaKlasy: tylko hasła przypisane do klasy, bez duplikatów, z tytułem 
     for (const x of lista) { assert.ok(x.haslo.klasy.includes(k)); assert.equal(x.tytul, L.tytulHasla(x.haslo, k)); }
   }
   assert.equal(L.haslaKlasy(model, stan(4)).length, 28);
-  assert.equal(L.haslaKlasy(model, stan(5)).length, 13, 'klasa V: hasła Q12g-G1, G2, G3');
+  assert.equal(L.haslaKlasy(model, stan(5)).length, 42, 'klasa V: hasła Q12g-G1–G6 (całe pokrycie klasy V)');
   for (const k of [6, 7, 8]) assert.equal(L.haslaKlasy(model, stan(k)).length, 0, 'treści tylko dla klas IV–V');
   const bryly = L.haslaKlasy(model, stan(4)).find((x) => x.haslo.id === 'bryly.rozpoznawanie-bryl');
   assert.equal(bryly.tytul, 'Prostopadłościan i graniastosłupy');
@@ -162,11 +162,13 @@ test('widok klasy VI → Hasła: brak martwych linków, lista „W przygotowaniu
 
 test('widok działów i zagadnień: „Hasło w przygotowaniu” zamiast „Brak haseł”, tytuł z planu', async () => {
   const v = nowyWidok();
-  await v.pokaz('#klasa=5&dzial=liczby');
+  // Klasa V ma już hasła dla wszystkich zagadnień (Q12g-G6), więc „w przygotowaniu” sprawdzamy w klasie VI.
+  const dzialVI = L.znajdzKlase(model, 6).dzialy.find((d) => d.zagadnienia.some((x) => !x.hasla.length));
+  await v.pokaz(`#klasa=6&dzial=${dzialVI.id}`);
   assert.match(v.korzen.textContent, /Hasło w przygotowaniu/);
   assert.doesNotMatch(v.korzen.textContent, /Brak haseł/);
-  const z = L.znajdzKlase(model, 5).dzialy.flatMap((d) => d.zagadnienia).find((x) => !x.hasla.length && model.planPoZagadnieniu.has(x.id));
-  await v.pokaz(`#klasa=5&zag=${z.id}`);
+  const z = L.znajdzKlase(model, 6).dzialy.flatMap((d) => d.zagadnienia).find((x) => !x.hasla.length && model.planPoZagadnieniu.has(x.id));
+  await v.pokaz(`#klasa=6&zag=${z.id}`);
   const tytul = model.plan.get(model.planPoZagadnieniu.get(z.id)[0]).tytul;
   assert.ok(v.korzen.textContent.includes(`Hasło „${tytul}” jest w przygotowaniu`));
 });
@@ -179,8 +181,8 @@ test('każde zagadnienie bez gotowego hasła ma hasło w planie (żadne nie wisi
 
 test('strona hasła: grafika i planowane wymagania są opisane, hasło bez oznaczeń nie ma uwag', async () => {
   const v = nowyWidok();
-  const zGrafika = Object.entries(plan.hasla).find(([id, h]) => h.grafika && idyIndeksu.has(id));
-  await v.pokaz(`#haslo=${zGrafika[0]}&klasa=4`);
+  // Hasło klasy IV z wymaganą grafiką, której jeszcze nie ma (hasła G4–G5 mają już rysunki).
+  await v.pokaz('#haslo=miary.czas&klasa=4');
   assert.ok(v.korzen.textContent.includes('Grafika do tego hasła jest w przygotowaniu'));
   await v.pokaz('#haslo=geometria.katy&klasa=4');
   assert.match(v.korzen.textContent, /Część wymagań powiązanych z tym hasłem \(klasa VI\) jest dopiero planowana/);
@@ -197,7 +199,8 @@ test('linkiZagadnienia: tylko z mapy, tylko gotowe hasła, globalne id w #haslo,
   assert.equal(l[0].tytul, 'Prostopadłościan i graniastosłupy');
   assert.equal(l[0].href, 'encyklopedia.html#haslo=bryly.rozpoznawanie-bryl&klasa=4&zag=kl4.prostopadloscian');
   assert.equal(adresHasla('a.b', 5), 'encyklopedia.html#haslo=a.b&klasa=5');
-  assert.deepEqual(linkiZagadnienia(mapa, indeks, 5, 'kl4.prostopadloscian'), [], 'klasa bez przypisania');
+  assert.deepEqual(linkiZagadnienia(mapa, indeks, 5, 'kl4.prostopadloscian').map((x) => x.id), ['bryly.rozpoznawanie-bryl'], 'klasa V ma to hasło od G5');
+  assert.deepEqual(linkiZagadnienia(mapa, indeks, 6, 'kl4.prostopadloscian'), [], 'klasa bez przypisania');
   assert.deepEqual(linkiZagadnienia(mapa, indeks, 4, 'nie.ma'), []);
   assert.deepEqual(linkiZagadnienia(null, null, 4, 'kl4.cennik'), []);
   // hasło z mapy, którego nie ma w indeksie (jeszcze bez treści), nie daje linku

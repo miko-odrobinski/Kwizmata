@@ -12,7 +12,8 @@
 //   klasy              niepusta lista klas 4–8 (rosnąco, bez powtórzeń)
 //   zagadnienia        niepusta lista id zagadnień z program.json
 //   wymaganiaPodstawy  (opc.) kody wymagań z program.json, zawarte w powiązanych zagadnieniach
-//   synonimy           (opc.) alternatywne nazwy do wyszukiwania
+//   synonimy           (opc.) alternatywne nazwy do wyszukiwania (we wszystkich klasach hasła)
+//   synonimyKlasowe    (opc.) { "<klasa>": [synonimy] } – synonimy działające tylko w wyszukiwaniu w tej klasie (klasa z `klasy`)
 //   streszczenie       (opc.) { "<klasa>": tekst } – wariant krótkiego opisu dla klasy z `klasy`
 //   bloki              niepusta lista Blok
 //   wzory              (opc.) lista Wzor
@@ -76,6 +77,6 @@ export const LIMITY_GRAFIK = Object.freeze({ bajty: 102400, najwiecejNaHaslo: 8,
 
 export const POLA_HASLA = {
   wymagane: ['id', 'tytul', 'temat', 'typ', 'klasy', 'zagadnienia', 'bloki'],
-  opcjonalne: ['tytulyKlasowe', 'wymaganiaPodstawy', 'synonimy', 'streszczenie', 'wzory', 'kroki', 'przyklady',
+  opcjonalne: ['tytulyKlasowe', 'wymaganiaPodstawy', 'synonimy', 'synonimyKlasowe', 'streszczenie', 'wzory', 'kroki', 'przyklady',
     'typoweBledy', 'grafiki', 'prerekwizyty', 'powiazane'],
 };

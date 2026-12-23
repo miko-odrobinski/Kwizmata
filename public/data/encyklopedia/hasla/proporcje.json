@@ -7,13 +7,15 @@
       "temat": "proporcje",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.skala"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.2.11"
+        "M.IV-VI.2.11",
+        "M.IV-VI.XII.8"
       ],
       "synonimy": [
         "skala mapy",
@@ -21,6 +23,9 @@
         "powiększenie",
         "pomniejszenie"
       ],
+      "streszczenie": {
+        "5": "W klasie V skalę utrwalasz w zadaniach z planami i mapami."
+      },
       "bloki": [
         {
           "id": "b1",
