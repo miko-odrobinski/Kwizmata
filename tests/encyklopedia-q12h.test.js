@@ -68,7 +68,7 @@ test('Q12h: plan klasy VI – wszystkie hasła klasy VI z planu są gotowe, a no
   assert.deepEqual(gotowe.sort(), planVI.sort());
   assert.equal(planVI.length, 53);
   assert.deepEqual(wynik.hasla.filter((h) => h.klasy.length === 1 && h.klasy[0] === 6).map((h) => h.id).sort(), [...NOWE].sort());
-  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 64); // 54 hasła IV–VI + 10 nowych haseł klasy VII
+  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 72); // Q12j: 64 hasła IV–VII + 8 nowych haseł klasy VIII
 });
 
 test('Q12h: statusy w katalogu – „gotowe” dokładnie dla haseł z treścią, pozostałe „do-napisania”', () => {
@@ -79,7 +79,7 @@ test('Q12h: statusy w katalogu – „gotowe” dokładnie dla haseł z treści�
 test('Q12h: pliki publiczne (indeks, mapa, format) i plan są aktualne', () => {
   assert.equal(odczyt('../public/data/encyklopedia/indeks.json').toString('utf8'), serializuj(wynik.indeks));
   assert.equal(odczyt('../public/data/encyklopedia/mapa.json').toString('utf8'), serializuj(wynik.mapa));
-  assert.equal(wynik.indeks.liczbaHasel, 64); // Q12i: 54 hasła IV–VI + 10 nowych haseł klasy VII
+  assert.equal(wynik.indeks.liczbaHasel, 72); // Q12j: 64 hasła IV–VII + 8 nowych haseł klasy VIII
   assert.equal(Object.keys(plan.hasla).length, 72);
 });
 

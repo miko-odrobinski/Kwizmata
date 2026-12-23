@@ -8,13 +8,15 @@
       "typ": "wzor",
       "klasy": [
         5,
-        6
+        6,
+        8
       ],
       "zagadnienia": [
         "kl5.objetosc"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.XI.6"
+        "M.IV-VI.XI.6",
+        "M.VII-VIII.XI.2"
       ],
       "synonimy": [
         "objętość sześcianu",
@@ -22,8 +24,17 @@
         "pole powierzchni sześcianu",
         "pojemność akwarium"
       ],
+      "synonimyKlasowe": {
+        "8": [
+          "przekątna prostopadłościanu",
+          "brakujący wymiar prostopadłościanu",
+          "zmiana wymiarów bryły",
+          "prostopadłościan jako graniastosłup"
+        ]
+      },
       "streszczenie": {
-        "6": "W klasie VI objętość i pole powierzchni prostopadłościanu utrwalasz przy polach siatek i zadaniach wieloetapowych; treść jest taka jak w klasie V."
+        "6": "W klasie VI objętość i pole powierzchni prostopadłościanu utrwalasz przy polach siatek i zadaniach wieloetapowych; treść jest taka jak w klasie V.",
+        "8": "W klasie VIII obliczasz pole powierzchni prostopadłościanu i sześcianu, przekątną prostopadłościanu, brakujący wymiar z objętości lub pola oraz zmianę objętości i pola po zmianie wymiarów; prostopadłościan traktujesz jako graniastosłup prosty."
       },
       "bloki": [
         {
@@ -50,6 +61,38 @@
           "id": "b5",
           "rodzaj": "uwaga",
           "tekst": "Przed obliczeniem zamień wymiary na tę samą jednostkę. Wynik zapisuj w jednostce sześciennej (objętość) albo kwadratowej (pole)."
+        },
+        {
+          "id": "v8b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Pole powierzchni całkowitej prostopadłościanu o krawędziach $a$, $b$, $c$ to $P_c=2(ab+bc+ac)$, a sześcianu o krawędzi $a$ – $P_c=6a^2$. Objętość sześcianu to $V=a^3$."
+        },
+        {
+          "id": "v8b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Przekątna prostopadłościanu łączy dwa przeciwległe wierzchołki. Z twierdzenia Pitagorasa zastosowanego dwa razy: $d=\\sqrt{a^2+b^2+c^2}$. Dla $2\\times 3\\times 6$ jest $\\sqrt{4+9+36}=7$."
+        },
+        {
+          "id": "v8b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Brakujący wymiar wyznaczamy z równania: z objętości $c=\\frac{V}{ab}$, z pola powierzchni z równania $2(ab+bc+ac)=P_c$ (równanie z niewiadomą $c$)."
+        },
+        {
+          "id": "v8b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zmiana wymiarów: gdy wszystkie krawędzie powiększymy $k$ razy, pole powierzchni wzrośnie $k^2$ razy, a objętość $k^3$ razy. Dwa razy dłuższa krawędź sześcianu daje $4$ razy większe pole i $8$ razy większą objętość."
         }
       ],
       "wzory": [
@@ -203,14 +246,91 @@
             }
           ],
           "odpowiedz": "W pudełku zmieści się $30$ sześcianów."
-        }
-      ],
-      "grafiki": [
+        },
         {
-          "id": "kostki",
-          "plik": "bryly/prostopadloscian-kostki.svg",
-          "opis": "Prostopadłościan o wymiarach 4 na 3 na 2 centymetry podzielony na sześcianiki o krawędzi 1 centymetr. Jedna warstwa ma 4 razy 3, czyli 12 sześcianików, a warstwy są dwie, więc wszystkich sześcianików jest 24.",
-          "podpis": "Prostopadłościan $4\\text{ cm}\\times 3\\text{ cm}\\times 2\\text{ cm}$: $4\\cdot 3\\cdot 2=24$ sześcianiki, czyli $24\\text{ cm}^3$."
+          "id": "v8p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Oblicz objętość i pole powierzchni całkowitej prostopadłościanu o wymiarach $2\\text{ cm}\\times 3\\text{ cm}\\times 6\\text{ cm}$ oraz jego przekątną.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Objętość.",
+              "zapis": "V=2\\cdot 3\\cdot 6=36"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pole powierzchni.",
+              "zapis": "P_c=2(6+18+12)=72"
+            },
+            {
+              "id": "s3",
+              "tekst": "Przekątna.",
+              "zapis": "d=\\sqrt{4+9+36}=\\sqrt{49}=7"
+            }
+          ],
+          "odpowiedz": "$V=36\\text{ cm}^3$, $P_c=72\\text{ cm}^2$, $d=7$ cm."
+        },
+        {
+          "id": "v8p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Krawędź sześcianu ma $5$ cm. Oblicz objętość i pole powierzchni, a potem porównaj je z wartościami dla sześcianu o krawędzi $10$ cm.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dla $a=5$.",
+              "zapis": "V=125,\\quad P_c=6\\cdot 25=150"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dla $a=10$.",
+              "zapis": "V=1000,\\quad P_c=600"
+            }
+          ],
+          "odpowiedz": "Objętość wzrosła $8$ razy ($1000:125=8$), a pole $4$ razy ($600:150=4$)."
+        },
+        {
+          "id": "v8p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Prostopadłościan ma objętość $240\\text{ cm}^3$ i krawędzie podstawy $5$ cm i $6$ cm. Oblicz wysokość.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pole podstawy.",
+              "zapis": "5\\cdot 6=30"
+            },
+            {
+              "id": "s2",
+              "tekst": "Wysokość.",
+              "zapis": "240:30=8"
+            }
+          ],
+          "odpowiedz": "Wysokość ma $8$ cm."
+        },
+        {
+          "id": "v8p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Pole powierzchni całkowitej prostopadłościanu o krawędziach podstawy $3$ cm i $4$ cm wynosi $94\\text{ cm}^2$. Oblicz wysokość.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zapisujemy pole z niewiadomą wysokością $c$.",
+              "zapis": "2(3\\cdot 4+3c+4c)=94"
+            },
+            {
+              "id": "s2",
+              "tekst": "Upraszczamy i rozwiązujemy.",
+              "zapis": "24+14c=94\\ \\Rightarrow\\ c=5"
+            }
+          ],
+          "odpowiedz": "Wysokość ma $5$ cm."
         }
       ],
       "typoweBledy": [
@@ -238,6 +358,38 @@
           "id": "e5",
           "blad": "Pomylenie objętości z polem powierzchni sześcianu.",
           "poprawnie": "Dla krawędzi $a=5$: objętość to $5\\cdot 5\\cdot 5=125$, a pole powierzchni $6\\cdot 5\\cdot 5=150$ – to dwie różne wielkości."
+        },
+        {
+          "id": "v8e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Pole powierzchni prostopadłościanu jako $ab+bc+ac$.",
+          "poprawnie": "Sześć ścian tworzy trzy pary: $2(ab+bc+ac)$."
+        },
+        {
+          "id": "v8e2",
+          "klasy": [
+            8
+          ],
+          "blad": "„Dwa razy dłuższa krawędź sześcianu to dwa razy większa objętość.”",
+          "poprawnie": "Objętość rośnie $2^3=8$ razy, a pole $2^2=4$ razy."
+        },
+        {
+          "id": "v8e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Przekątna prostopadłościanu jako suma krawędzi: $d=2+3+6=11$.",
+          "poprawnie": "$d=\\sqrt{a^2+b^2+c^2}=\\sqrt{49}=7$."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "kostki",
+          "plik": "bryly/prostopadloscian-kostki.svg",
+          "opis": "Prostopadłościan o wymiarach 4 na 3 na 2 centymetry podzielony na sześcianiki o krawędzi 1 centymetr. Jedna warstwa ma 4 razy 3, czyli 12 sześcianików, a warstwy są dwie, więc wszystkich sześcianików jest 24.",
+          "podpis": "Prostopadłościan $4\\text{ cm}\\times 3\\text{ cm}\\times 2\\text{ cm}$: $4\\cdot 3\\cdot 2=24$ sześcianiki, czyli $24\\text{ cm}^3$."
         }
       ],
       "prerekwizyty": [
@@ -253,14 +405,16 @@
       "id": "bryly.rozpoznawanie-bryl",
       "tytul": "Prostopadłościan i rozpoznawanie brył",
       "tytulyKlasowe": {
-        "4": "Prostopadłościan i graniastosłupy"
+        "4": "Prostopadłościan i graniastosłupy",
+        "8": "Graniastosłupy i ostrosłupy: rodzaje i rozpoznawanie"
       },
       "temat": "bryly",
       "typ": "pojecie",
       "klasy": [
         4,
         5,
-        6
+        6,
+        8
       ],
       "zagadnienia": [
         "kl4.prostopadloscian",
@@ -271,7 +425,9 @@
         "M.IV-VI.X.1",
         "M.IV-VI.X.2",
         "M.IV-VI.X.5",
-        "M.IV-VI.XI.6"
+        "M.IV-VI.XI.6",
+        "M.VII-VIII.XI.1",
+        "M.VII-VIII.XI.2"
       ],
       "synonimy": [
         "prostopadłościan",
@@ -286,10 +442,19 @@
           "stożek",
           "kula",
           "bryły obrotowe"
+        ],
+        "8": [
+          "graniastosłup prosty",
+          "graniastosłup prawidłowy",
+          "ostrosłup prawidłowy",
+          "liczba ścian, krawędzi i wierzchołków",
+          "bryła prawidłowa",
+          "pole powierzchni prostopadłościanu"
         ]
       },
       "streszczenie": {
-        "6": "W klasie VI rozpoznawanie brył utrwalasz przy siatkach graniastosłupów i ostrosłupów; treść jest taka jak w klasach IV–V."
+        "6": "W klasie VI rozpoznawanie brył utrwalasz przy siatkach graniastosłupów i ostrosłupów; treść jest taka jak w klasach IV–V.",
+        "8": "W klasie VIII rozpoznajesz graniastosłupy proste i prawidłowe oraz ostrosłupy prawidłowe, liczysz ich ściany, krawędzie i wierzchołki i obliczasz objętość oraz pole powierzchni prostopadłościanu jako graniastosłupa prostego."
       },
       "bloki": [
         {
@@ -338,6 +503,38 @@
           "klasy": [
             5
           ]
+        },
+        {
+          "id": "v8b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Graniastosłup prosty ma krawędzie boczne prostopadłe do podstaw, a jego ściany boczne są prostokątami. Graniastosłup prawidłowy jest prosty i ma w podstawie wielokąt foremny. Każdy graniastosłup prawidłowy jest prosty, ale nie każdy prosty jest prawidłowy."
+        },
+        {
+          "id": "v8b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Ostrosłup prawidłowy ma w podstawie wielokąt foremny, a spodek wysokości leży w środku podstawy. Jego ściany boczne są przystającymi trójkątami równoramiennymi. Krawędzie boczne są równe, ale nie muszą być równe krawędziom podstawy."
+        },
+        {
+          "id": "v8b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Liczby elementów: graniastosłup o $n$-kątnej podstawie ma $n+2$ ściany, $3n$ krawędzi i $2n$ wierzchołków; ostrosłup o $n$-kątnej podstawie ma $n+1$ ścian, $2n$ krawędzi i $n+1$ wierzchołków. Dla graniastosłupa ośmiokątnego: $10$ ścian, $24$ krawędzie, $16$ wierzchołków."
+        },
+        {
+          "id": "v8b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Prostopadłościan jest graniastosłupem prostym o podstawie prostokątnej. Jego objętość to $V=abc$ (pole podstawy razy wysokość), a pole powierzchni całkowitej to $P_c=2(ab+bc+ac)$ – suma pól sześciu prostokątnych ścian, występujących parami."
         }
       ],
       "przyklady": [
@@ -465,17 +662,94 @@
           "klasy": [
             5
           ]
-        }
-      ],
-      "grafiki": [
+        },
         {
-          "id": "bryly",
-          "plik": "bryly/bryly-rozne.svg",
-          "opis": "Sześć brył: prostopadłościan, graniastosłup trójkątny, ostrosłup czworokątny, walec, stożek i kula. Prostopadłościan, graniastosłup i ostrosłup mają płaskie ściany, a walec, stożek i kula mają powierzchnie zakrzywione.",
-          "podpis": "Wybrane bryły: trzy wielościany i trzy bryły obrotowe.",
+          "id": "v8p1",
           "klasy": [
-            5
-          ]
+            8
+          ],
+          "tresc": "Ile ścian, krawędzi i wierzchołków ma graniastosłup ośmiokątny?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dla $n=8$.",
+              "zapis": "n+2=10,\\quad 3n=24,\\quad 2n=16"
+            }
+          ],
+          "odpowiedz": "Ma $10$ ścian, $24$ krawędzie i $16$ wierzchołków."
+        },
+        {
+          "id": "v8p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Ostrosłup ma $7$ ścian. Jaki wielokąt jest jego podstawą i ile ma krawędzi?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Ostrosłup o $n$-kątnej podstawie ma $n+1$ ścian.",
+              "zapis": "n+1=7\\ \\Rightarrow\\ n=6"
+            },
+            {
+              "id": "s2",
+              "tekst": "Krawędzi jest $2n$.",
+              "zapis": "2\\cdot 6=12"
+            }
+          ],
+          "odpowiedz": "Podstawą jest sześciokąt, a ostrosłup ma $12$ krawędzi."
+        },
+        {
+          "id": "v8p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Bryła ma $5$ ścian, $9$ krawędzi i $6$ wierzchołków. Jaka to bryła?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Sprawdzamy wzory dla graniastosłupa o $n=3$.",
+              "zapis": "n+2=5,\\quad 3n=9,\\quad 2n=6"
+            }
+          ],
+          "odpowiedz": "To graniastosłup trójkątny."
+        },
+        {
+          "id": "v8p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Podstawą graniastosłupa prostego jest romb (niebędący kwadratem). Czy ten graniastosłup jest prawidłowy?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Graniastosłup prawidłowy musi mieć w podstawie wielokąt foremny, czyli figurę o równych bokach i równych kątach."
+            },
+            {
+              "id": "s2",
+              "tekst": "Romb ma równe boki, ale kąty różne, więc nie jest wielokątem foremnym."
+            }
+          ],
+          "odpowiedz": "Jest prosty, ale nie jest prawidłowy."
+        },
+        {
+          "id": "v8p5",
+          "klasy": [
+            8
+          ],
+          "tresc": "Oblicz objętość i pole powierzchni całkowitej prostopadłościanu o krawędziach $3$ cm, $4$ cm i $5$ cm.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Objętość.",
+              "zapis": "V=3\\cdot 4\\cdot 5=60"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pole powierzchni.",
+              "zapis": "P_c=2(12+20+15)=94"
+            }
+          ],
+          "odpowiedz": "$V=60\\text{ cm}^3$, $P_c=94\\text{ cm}^2$."
         }
       ],
       "typoweBledy": [
@@ -512,6 +786,50 @@
           "klasy": [
             5
           ]
+        },
+        {
+          "id": "v8e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Ostrosłup n-kątny ma $n+2$ ściany.",
+          "poprawnie": "Ostrosłup ma $n$ ścian bocznych i podstawę, razem $n+1$; $n+2$ ściany ma graniastosłup."
+        },
+        {
+          "id": "v8e2",
+          "klasy": [
+            8
+          ],
+          "blad": "„Każdy graniastosłup prosty jest prawidłowy.”",
+          "poprawnie": "Prawidłowy wymaga wielokąta foremnego w podstawie; prosty graniastosłup o podstawie rombu czy prostokąta nie jest prawidłowy."
+        },
+        {
+          "id": "v8e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Pole powierzchni prostopadłościanu jako $ab+bc+ac$.",
+          "poprawnie": "Każda para ścian występuje dwa razy: $2(ab+bc+ac)$."
+        },
+        {
+          "id": "v8e4",
+          "klasy": [
+            8
+          ],
+          "blad": "Przekonanie, że ostrosłup prawidłowy ma wszystkie krawędzie równe.",
+          "poprawnie": "Równe są krawędzie podstawy między sobą i krawędzie boczne między sobą; te dwa rodzaje mogą się różnić."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "bryly",
+          "plik": "bryly/bryly-rozne.svg",
+          "opis": "Sześć brył: prostopadłościan, graniastosłup trójkątny, ostrosłup czworokątny, walec, stożek i kula. Prostopadłościan, graniastosłup i ostrosłup mają płaskie ściany, a walec, stożek i kula mają powierzchnie zakrzywione.",
+          "podpis": "Wybrane bryły: trzy wielościany i trzy bryły obrotowe.",
+          "klasy": [
+            5,
+            8
+          ]
         }
       ],
       "prerekwizyty": [
@@ -525,7 +843,8 @@
       "typ": "pojecie",
       "klasy": [
         5,
-        6
+        6,
+        8
       ],
       "zagadnienia": [
         "kl5.siatki",
@@ -549,6 +868,9 @@
           "czy rysunek jest siatką",
           "siatki sześcianu"
         ]
+      },
+      "streszczenie": {
+        "8": "W klasie VIII siatki brył służą do obliczania pól powierzchni graniastosłupów i ostrosłupów: pole powierzchni całkowitej to pole siatki. Zasady rysowania i rozpoznawania siatek są takie jak w klasach V–VI."
       },
       "bloki": [
         {
@@ -579,7 +901,8 @@
         {
           "id": "b6",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "W klasie VI rysujesz siatki prostopadłościanów na papierze w kratkę, rozpoznajesz siatki graniastosłupów i ostrosłupów oraz liczysz pola siatek. Pole powierzchni bryły jest równe polu jej siatki."
@@ -587,7 +910,8 @@
         {
           "id": "b7",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Rysowanie siatki prostopadłościanu o wymiarach $a$, $b$, $c$: w jednym rzędzie rysujemy cztery prostokąty o wysokości $c$ i szerokościach $a$, $b$, $a$, $b$ (to ściany boczne), a przy górnym i dolnym brzegu jednego prostokąta o szerokości $a$ dorysowujemy dwa prostokąty $a\\times b$ (podstawy). Pole siatki to $2(ab+ac+bc)$. Siatek jednej bryły jest wiele."
@@ -595,7 +919,8 @@
         {
           "id": "b8",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Siatki sześcianu (sześć jednakowych kwadratów) muszą mieć takie ułożenie, aby po złożeniu żadne dwie ściany się nie nakładały. Rząd sześciu kwadratów oraz prostokąt dwa na trzy nie są siatkami sześcianu; krzyż (rząd czterech kwadratów z jednym kwadratem nad i jednym pod) oraz „schodki” są siatkami."
@@ -603,7 +928,8 @@
         {
           "id": "b9",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Które bryły powstają z siatki, rozpoznajemy po podstawach i ścianach bocznych: dwie takie same podstawy ($n$-kąty) i $n$ prostokątów to graniastosłup prosty o $n$ ścianach bocznych; jedna podstawa ($n$-kąt) i $n$ trójkątów to ostrosłup. Sklejane krawędzie siatki muszą mieć jednakowe długości."
@@ -698,7 +1024,8 @@
         {
           "id": "p6",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Narysuj siatkę prostopadłościanu o wymiarach $a=4$ cm, $b=2$ cm, $c=3$ cm i oblicz jej pole.",
           "kroki": [
@@ -721,7 +1048,8 @@
         {
           "id": "p7",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Siatka składa się z dwóch sześciokątów foremnych i sześciu prostokątów. Jaką bryłę można z niej zbudować i ile ma ścian?",
           "kroki": [
@@ -736,7 +1064,8 @@
         {
           "id": "p8",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Siatka składa się z ośmiokąta i ośmiu trójkątów. Jaka to bryła i ile ma ścian?",
           "kroki": [
@@ -751,7 +1080,8 @@
         {
           "id": "p9",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Które z układów sześciu kwadratów na rysunku są siatkami sześcianu: krzyż, schodki, sześć w jednym rzędzie, prostokąt dwa na trzy?",
           "kroki": [
@@ -769,7 +1099,8 @@
         {
           "id": "p10",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Pas boczny siatki prostopadłościanu ma wysokość $3$ cm i długość $24$ cm. Jeden bok podstawy ma $7$ cm. Jaki jest drugi bok podstawy?",
           "kroki": [
@@ -785,38 +1116,6 @@
             }
           ],
           "odpowiedz": "Drugi bok podstawy ma $5$ cm."
-        }
-      ],
-      "grafiki": [
-        {
-          "id": "prostopadloscian",
-          "plik": "bryly/siatka-prostopadloscianu.svg",
-          "opis": "Siatka prostopadłościanu o wymiarach 4, 2 i 3 centymetry. W jednym rzędzie leżą cztery prostokąty: 4 na 3, 2 na 3, 4 na 3 i 2 na 3. Nad pierwszym i pod pierwszym prostokątem są dwa prostokąty 4 na 2. Razem jest sześć prostokątów, po dwa jednakowe.",
-          "podpis": "Siatka prostopadłościanu $4\\text{ cm}\\times 2\\text{ cm}\\times 3\\text{ cm}$."
-        },
-        {
-          "id": "graniastoslup-ostroslup",
-          "plik": "bryly/siatki-graniastoslupa-ostroslupa.svg",
-          "opis": "Po lewej siatka graniastosłupa prostego o podstawie trójkąta równobocznego: trzy prostokąty w rzędzie oraz dwa trójkąty przy górnej i dolnej krawędzi pierwszego prostokąta. Po prawej siatka ostrosłupa o podstawie kwadratu: kwadrat w środku i cztery trójkąty przy jego bokach.",
-          "podpis": "Siatki graniastosłupa trójkątnego i ostrosłupa czworokątnego."
-        },
-        {
-          "id": "rysowanie",
-          "plik": "bryly/siatka-prostopadloscianu-wymiary.svg",
-          "opis": "Siatka prostopadłościanu o wymiarach 4, 2 i 3 centymetry. W środkowym rzędzie cztery prostokąty o wysokości 3 i szerokościach 4, 2, 4, 2. Nad pierwszym i pod pierwszym prostokątem szerokości 4 doklejono po prostokącie 4 na 2. Siatka ma sześć ścian, a jej pole to 2 razy 8 plus 12 plus 6, czyli 52 centymetry kwadratowe.",
-          "podpis": "Siatka prostopadłościanu $4\\times 2\\times 3$ cm: pole $2\\cdot(8+12+6)=52\\text{ cm}^2$.",
-          "klasy": [
-            6
-          ]
-        },
-        {
-          "id": "tak-nie",
-          "plik": "bryly/siatki-szescianu-tak-nie.svg",
-          "opis": "Cztery układy sześciu kwadratów. Dwa pierwsze to poprawne siatki sześcianu: krzyż z rzędem czterech kwadratów oraz schodki z trzech par kwadratów. Dwa kolejne nie są siatkami: sześć kwadratów w jednym rzędzie oraz blok dwa na trzy, bo po złożeniu niektóre ściany by się nakładały.",
-          "podpis": "Dwa układy są siatkami sześcianu (krzyż, schodki), a dwa nie są (rząd sześciu kwadratów, blok $2\\times 3$).",
-          "klasy": [
-            6
-          ]
         }
       ],
       "typoweBledy": [
@@ -843,7 +1142,8 @@
         {
           "id": "e5",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Sklejanie w siatce krawędzi o różnych długościach.",
           "poprawnie": "Krawędzie, które mają się zetknąć po złożeniu, muszą mieć jednakową długość."
@@ -851,7 +1151,8 @@
         {
           "id": "e6",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Narysowanie w siatce ostrosłupa prostokątnych ścian bocznych albo innej liczby trójkątów niż boków podstawy.",
           "poprawnie": "Ściany boczne ostrosłupa są trójkątami, a ich liczba jest równa liczbie boków podstawy."
@@ -859,7 +1160,8 @@
         {
           "id": "e7",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Uznanie, że sześć kwadratów w jednym rzędzie to siatka sześcianu.",
           "poprawnie": "Po złożeniu pierwszy i piąty kwadrat nałożyłyby się. To nie jest siatka."
@@ -867,14 +1169,505 @@
         {
           "id": "e8",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Liczenie pola siatki prostopadłościanu jako sumy trzech różnych ścian.",
           "poprawnie": "Prostopadłościan ma sześć ścian: trzy pary jednakowych. Pole to $2(ab+ac+bc)$."
         }
       ],
+      "grafiki": [
+        {
+          "id": "prostopadloscian",
+          "plik": "bryly/siatka-prostopadloscianu.svg",
+          "opis": "Siatka prostopadłościanu o wymiarach 4, 2 i 3 centymetry. W jednym rzędzie leżą cztery prostokąty: 4 na 3, 2 na 3, 4 na 3 i 2 na 3. Nad pierwszym i pod pierwszym prostokątem są dwa prostokąty 4 na 2. Razem jest sześć prostokątów, po dwa jednakowe.",
+          "podpis": "Siatka prostopadłościanu $4\\text{ cm}\\times 2\\text{ cm}\\times 3\\text{ cm}$."
+        },
+        {
+          "id": "graniastoslup-ostroslup",
+          "plik": "bryly/siatki-graniastoslupa-ostroslupa.svg",
+          "opis": "Po lewej siatka graniastosłupa prostego o podstawie trójkąta równobocznego: trzy prostokąty w rzędzie oraz dwa trójkąty przy górnej i dolnej krawędzi pierwszego prostokąta. Po prawej siatka ostrosłupa o podstawie kwadratu: kwadrat w środku i cztery trójkąty przy jego bokach.",
+          "podpis": "Siatki graniastosłupa trójkątnego i ostrosłupa czworokątnego."
+        },
+        {
+          "id": "rysowanie",
+          "plik": "bryly/siatka-prostopadloscianu-wymiary.svg",
+          "opis": "Siatka prostopadłościanu o wymiarach 4, 2 i 3 centymetry. W środkowym rzędzie cztery prostokąty o wysokości 3 i szerokościach 4, 2, 4, 2. Nad pierwszym i pod pierwszym prostokątem szerokości 4 doklejono po prostokącie 4 na 2. Siatka ma sześć ścian, a jej pole to 2 razy 8 plus 12 plus 6, czyli 52 centymetry kwadratowe.",
+          "podpis": "Siatka prostopadłościanu $4\\times 2\\times 3$ cm: pole $2\\cdot(8+12+6)=52\\text{ cm}^2$.",
+          "klasy": [
+            6,
+            8
+          ]
+        },
+        {
+          "id": "tak-nie",
+          "plik": "bryly/siatki-szescianu-tak-nie.svg",
+          "opis": "Cztery układy sześciu kwadratów. Dwa pierwsze to poprawne siatki sześcianu: krzyż z rzędem czterech kwadratów oraz schodki z trzech par kwadratów. Dwa kolejne nie są siatkami: sześć kwadratów w jednym rzędzie oraz blok dwa na trzy, bo po złożeniu niektóre ściany by się nakładały.",
+          "podpis": "Dwa układy są siatkami sześcianu (krzyż, schodki), a dwa nie są (rząd sześciu kwadratów, blok $2\\times 3$).",
+          "klasy": [
+            6,
+            8
+          ]
+        }
+      ],
       "prerekwizyty": [
         "bryly.rozpoznawanie-bryl"
+      ]
+    },
+    {
+      "id": "bryly.graniastoslupy-ostroslupy",
+      "tytul": "Objętość i pole powierzchni graniastosłupów i ostrosłupów",
+      "temat": "bryly",
+      "typ": "wzor",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "kl8.graniastoslupy",
+        "kl8.ostroslupy"
+      ],
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.XI.2",
+        "M.VII-VIII.XI.3"
+      ],
+      "synonimy": [
+        "graniastosłup prosty",
+        "graniastosłup prawidłowy",
+        "ostrosłup prawidłowy",
+        "objętość graniastosłupa",
+        "objętość ostrosłupa",
+        "pole powierzchni całkowitej",
+        "pole powierzchni bocznej",
+        "wysokość ściany bocznej",
+        "krawędź boczna",
+        "pole podstawy razy wysokość"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Graniastosłup ma dwie równoległe, przystające podstawy (wielokąty) i ściany boczne będące równoległobokami. W graniastosłupie prostym ściany boczne są prostokątami, a krawędzie boczne są prostopadłe do podstaw – ich długość to wysokość $H$. Graniastosłup prawidłowy jest prosty i ma w podstawie wielokąt foremny."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Ostrosłup ma jedną podstawę (wielokąt) i ściany boczne będące trójkątami o wspólnym wierzchołku. Ostrosłup prawidłowy ma w podstawie wielokąt foremny, a spodek wysokości leży w środku podstawy; wtedy wszystkie ściany boczne są przystającymi trójkątami równoramiennymi."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Objętość graniastosłupa to pole podstawy razy wysokość: $V=P_p\\cdot H$. Pole powierzchni całkowitej to dwie podstawy i ściany boczne: $P_c=2P_p+P_b$. W graniastosłupie prostym $P_b=O_p\\cdot H$, gdzie $O_p$ to obwód podstawy."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Objętość ostrosłupa to jedna trzecia iloczynu pola podstawy i wysokości: $V=\\frac{1}{3}P_p\\cdot H$. Pole powierzchni całkowitej to podstawa i ściany boczne: $P_c=P_p+P_b$. W ostrosłupie prawidłowym o $n$-kątnej podstawie $P_b=n\\cdot\\frac{a\\cdot h}{2}$, gdzie $a$ to krawędź podstawy, a $h$ – wysokość ściany bocznej."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "W ostrosłupie prawidłowym czworokątnym o krawędzi podstawy $a$ występują trzy ważne odcinki: wysokość ostrosłupa $H$, wysokość ściany bocznej $h$ i krawędź boczna $b$. Z twierdzenia Pitagorasa: $h^2=H^2+\\left(\\frac{a}{2}\\right)^2$ oraz $b^2=h^2+\\left(\\frac{a}{2}\\right)^2$."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Pole podstawy zależy od jej kształtu: kwadrat $a^2$, prostokąt $ab$, romb $\\frac{ef}{2}$ (przekątne), trapez $\\frac{(a+b)h}{2}$, trójkąt $\\frac{ah}{2}$, trójkąt równoboczny $\\frac{a^2\\sqrt{3}}{4}$, sześciokąt foremny $6\\cdot\\frac{a^2\\sqrt{3}}{4}$. Gdy trójkąt w podstawie jest prostokątny, bok obliczamy z twierdzenia Pitagorasa."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Liczby elementów brył: graniastosłup o $n$-kątnej podstawie ma $2n$ wierzchołków, $3n$ krawędzi i $n+2$ ścian; ostrosłup o $n$-kątnej podstawie ma $n+1$ wierzchołków, $2n$ krawędzi i $n+1$ ścian."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Jednostki: pole mierzymy w $\\text{cm}^2$, objętość w $\\text{cm}^3$. Zależność przy pojemności: $1\\text{ dm}^3=1\\text{ l}$ oraz $1\\text{ l}=1000\\text{ cm}^3$. Gdy do akwarium wlano $V$ litrów wody, to poziom wody obliczamy z równania $V=P_p\\cdot h_{w}$."
+        },
+        {
+          "id": "b9",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Nie myl wysokości ostrosłupa $H$ (prostopadłej do podstawy) z wysokością ściany bocznej $h$. Pole ściany bocznej to $\\frac{ah}{2}$, a nie $\\frac{aH}{2}$."
+        },
+        {
+          "id": "b10",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Pole powierzchni bryły to pole jej siatki. Rysując siatkę, nie pominiesz żadnej ściany i policzysz właściwą liczbę podstaw: dwie dla graniastosłupa, jedną dla ostrosłupa."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Objętość graniastosłupa",
+          "zapis": "V=P_p\\cdot H",
+          "opis": "$P_p$ – pole podstawy, $H$ – wysokość."
+        },
+        {
+          "id": "w2",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Pole powierzchni całkowitej graniastosłupa",
+          "zapis": "P_c=2P_p+P_b"
+        },
+        {
+          "id": "w3",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Pole boczne graniastosłupa prostego",
+          "zapis": "P_b=O_p\\cdot H",
+          "opis": "$O_p$ – obwód podstawy."
+        },
+        {
+          "id": "w4",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Objętość ostrosłupa",
+          "zapis": "V=\\frac{1}{3}P_p\\cdot H"
+        },
+        {
+          "id": "w5",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Pole powierzchni całkowitej ostrosłupa",
+          "zapis": "P_c=P_p+P_b"
+        },
+        {
+          "id": "w6",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Pole boczne ostrosłupa prawidłowego",
+          "zapis": "P_b=n\\cdot\\frac{a\\cdot h}{2}",
+          "opis": "$n$ – liczba boków podstawy, $h$ – wysokość ściany bocznej."
+        },
+        {
+          "id": "w7",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Ostrosłup prawidłowy czworokątny",
+          "zapis": "h^2=H^2+\\left(\\frac{a}{2}\\right)^2"
+        },
+        {
+          "id": "w8",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Pole trójkąta równobocznego",
+          "zapis": "P=\\frac{a^2\\sqrt{3}}{4}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Podstawą graniastosłupa prostego jest prostokąt o bokach $3$ cm i $5$ cm, a wysokość ma $8$ cm. Oblicz objętość i pole powierzchni całkowitej.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pole i obwód podstawy.",
+              "zapis": "P_p=3\\cdot 5=15,\\quad O_p=2(3+5)=16"
+            },
+            {
+              "id": "s2",
+              "tekst": "Objętość.",
+              "zapis": "V=15\\cdot 8=120"
+            },
+            {
+              "id": "s3",
+              "tekst": "Pole boczne i całkowite.",
+              "zapis": "P_b=16\\cdot 8=128,\\quad P_c=2\\cdot 15+128=158"
+            }
+          ],
+          "odpowiedz": "$V=120\\text{ cm}^3$, $P_c=158\\text{ cm}^2$."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Graniastosłup prawidłowy trójkątny ma krawędź podstawy $4$ cm i wysokość $10$ cm. Oblicz jego objętość i pole powierzchni całkowitej.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pole podstawy (trójkąt równoboczny).",
+              "zapis": "P_p=\\frac{4^2\\sqrt{3}}{4}=4\\sqrt{3}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Objętość.",
+              "zapis": "V=4\\sqrt{3}\\cdot 10=40\\sqrt{3}"
+            },
+            {
+              "id": "s3",
+              "tekst": "Pole boczne: trzy prostokąty $4\\times 10$.",
+              "zapis": "P_b=3\\cdot 4\\cdot 10=120"
+            },
+            {
+              "id": "s4",
+              "tekst": "Pole całkowite.",
+              "zapis": "P_c=2\\cdot 4\\sqrt{3}+120=8\\sqrt{3}+120"
+            }
+          ],
+          "odpowiedz": "$V=40\\sqrt{3}\\text{ cm}^3$, $P_c=(120+8\\sqrt{3})\\text{ cm}^2$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Podstawą graniastosłupa prostego jest trójkąt prostokątny o przyprostokątnych $3$ cm i $4$ cm, a wysokość graniastosłupa ma $6$ cm. Oblicz objętość i pole powierzchni całkowitej.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Przeciwprostokątna z twierdzenia Pitagorasa.",
+              "zapis": "\\sqrt{3^2+4^2}=5"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pole podstawy i objętość.",
+              "zapis": "P_p=\\frac{3\\cdot 4}{2}=6,\\quad V=6\\cdot 6=36"
+            },
+            {
+              "id": "s3",
+              "tekst": "Pole boczne (obwód podstawy $3+4+5=12$) i całkowite.",
+              "zapis": "P_b=12\\cdot 6=72,\\quad P_c=2\\cdot 6+72=84"
+            }
+          ],
+          "odpowiedz": "$V=36\\text{ cm}^3$, $P_c=84\\text{ cm}^2$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Ostrosłup prawidłowy czworokątny ma krawędź podstawy $6$ cm i wysokość $4$ cm. Oblicz objętość i pole powierzchni całkowitej.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Objętość.",
+              "zapis": "V=\\frac{1}{3}\\cdot 6^2\\cdot 4=48"
+            },
+            {
+              "id": "s2",
+              "tekst": "Wysokość ściany bocznej z twierdzenia Pitagorasa.",
+              "zapis": "h=\\sqrt{4^2+3^2}=5"
+            },
+            {
+              "id": "s3",
+              "tekst": "Pole boczne: cztery trójkąty.",
+              "zapis": "P_b=4\\cdot\\frac{6\\cdot 5}{2}=60"
+            },
+            {
+              "id": "s4",
+              "tekst": "Pole całkowite.",
+              "zapis": "P_c=36+60=96"
+            }
+          ],
+          "odpowiedz": "$V=48\\text{ cm}^3$, $P_c=96\\text{ cm}^2$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            8
+          ],
+          "tresc": "Ostrosłup prawidłowy czworokątny ma krawędź podstawy $10$ cm i wysokość ściany bocznej $13$ cm. Oblicz jego objętość.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wysokość ostrosłupa z trójkąta prostokątnego o bokach $H$, $\\frac{a}{2}=5$ i $h=13$.",
+              "zapis": "H=\\sqrt{13^2-5^2}=\\sqrt{144}=12"
+            },
+            {
+              "id": "s2",
+              "tekst": "Objętość.",
+              "zapis": "V=\\frac{1}{3}\\cdot 100\\cdot 12=400"
+            }
+          ],
+          "odpowiedz": "$V=400\\text{ cm}^3$."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            8
+          ],
+          "tresc": "Objętość graniastosłupa wynosi $90\\text{ cm}^3$, a pole jego podstawy $15\\text{ cm}^2$. Objętość ostrosłupa to $60\\text{ cm}^3$, a pole podstawy $30\\text{ cm}^2$. Oblicz wysokości obu brył.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Graniastosłup: $V=P_p\\cdot H$.",
+              "zapis": "H=\\frac{90}{15}=6"
+            },
+            {
+              "id": "s2",
+              "tekst": "Ostrosłup: $V=\\frac{1}{3}P_p\\cdot H$, więc $H=\\frac{3V}{P_p}$.",
+              "zapis": "H=\\frac{3\\cdot 60}{30}=6"
+            }
+          ],
+          "odpowiedz": "Obie wysokości wynoszą $6$ cm."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            8
+          ],
+          "tresc": "Akwarium ma kształt prostopadłościanu o wymiarach $60\\text{ cm}\\times 30\\text{ cm}\\times 40\\text{ cm}$. Ile litrów wody mieści się w nim po brzegi?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Objętość w centymetrach sześciennych.",
+              "zapis": "V=60\\cdot 30\\cdot 40=72\\,000"
+            },
+            {
+              "id": "s2",
+              "tekst": "Zamiana na litry ($1000\\text{ cm}^3=1\\text{ l}$).",
+              "zapis": "72\\,000:1000=72"
+            }
+          ],
+          "odpowiedz": "Akwarium mieści $72$ litry."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            8
+          ],
+          "tresc": "W akwarium o dnie $50\\text{ cm}\\times 40\\text{ cm}$ jest $30$ litrów wody. Jak wysoko sięga woda?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$30\\text{ l}=30\\,000\\text{ cm}^3$, pole dna to $50\\cdot 40=2000\\text{ cm}^2$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Wysokość wody.",
+              "zapis": "h=\\frac{30\\,000}{2000}=15"
+            }
+          ],
+          "odpowiedz": "Woda sięga $15$ cm."
+        },
+        {
+          "id": "p9",
+          "klasy": [
+            8
+          ],
+          "tresc": "Ostrosłup trójkątny ma w podstawie trójkąt prostokątny o przyprostokątnych $6$ i $8$ oraz wysokość $9$. Oblicz objętość.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pole podstawy.",
+              "zapis": "P_p=\\frac{6\\cdot 8}{2}=24"
+            },
+            {
+              "id": "s2",
+              "tekst": "Objętość.",
+              "zapis": "V=\\frac{1}{3}\\cdot 24\\cdot 9=72"
+            }
+          ],
+          "odpowiedz": "$V=72$ (jednostek sześciennych)."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Pominięcie $\\frac{1}{3}$ w objętości ostrosłupa: $V=P_p\\cdot H$.",
+          "poprawnie": "Objętość ostrosłupa to $\\frac{1}{3}P_p\\cdot H$."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Pole ściany bocznej ostrosłupa liczone z wysokością bryły: $\\frac{a\\cdot H}{2}$.",
+          "poprawnie": "Trójkąt ściany bocznej ma wysokość $h$ – wysokość ściany bocznej, nie ostrosłupa: $\\frac{a\\cdot h}{2}$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Pole całkowite graniastosłupa jako $P_p+P_b$ (jedna podstawa).",
+          "poprawnie": "Graniastosłup ma dwie podstawy: $P_c=2P_p+P_b$."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            8
+          ],
+          "blad": "Pole całkowite ostrosłupa jako $2P_p+P_b$.",
+          "poprawnie": "Ostrosłup ma jedną podstawę: $P_c=P_p+P_b$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            8
+          ],
+          "blad": "Zamiana jednostek: $1\\text{ l}=1\\text{ cm}^3$.",
+          "poprawnie": "$1\\text{ l}=1\\text{ dm}^3=1000\\text{ cm}^3$."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            8
+          ],
+          "blad": "Odległość środka podstawy od krawędzi w ostrosłupie czworokątnym równa $a$.",
+          "poprawnie": "Do krawędzi jest $\\frac{a}{2}$ (połowa boku podstawy): $h^2=H^2+\\left(\\frac{a}{2}\\right)^2$."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "klasy": [
+            8
+          ],
+          "plik": "bryly/graniastoslup-ostroslup.svg",
+          "opis": "Dwie bryły. Po lewej graniastosłup prosty o podstawie trójkąta z zaznaczoną wysokością H, równą długości krawędzi bocznej. Po prawej ostrosłup prawidłowy czworokątny z wysokością ostrosłupa H opuszczoną na środek podstawy oraz z wysokością ściany bocznej h poprowadzoną do środka krawędzi podstawy.",
+          "podpis": "Graniastosłup prosty z wysokością $H$ oraz ostrosłup prawidłowy z wysokością $H$ i wysokością ściany bocznej $h$."
+        }
+      ],
+      "prerekwizyty": [
+        "bryly.objetosc-prostopadloscianu",
+        "bryly.siatki"
       ]
     }
   ]

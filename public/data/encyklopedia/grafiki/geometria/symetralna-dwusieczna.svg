@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" width="320" height="210" role="img">
+<title>Symetralna odcinka i dwusieczna kąta</title>
+<desc>Dwa rysunki. Po lewej odcinek AB i jego symetralna, prostopadła do odcinka w jego środku M; punkt P na symetralnej jest tak samo oddalony od końców A i B. Po prawej kąt o wierzchołku O z dwusieczną; punkt P na dwusiecznej ma równe odległości od obu ramion kąta.</desc>
+<line x1="18" y1="128" x2="142" y2="128" stroke="#222222" stroke-width="2.5"/>
+<line x1="80" y1="28" x2="80" y2="190" stroke="#1f5fa8" stroke-width="2.5"/>
+<polyline points="89,128 89,119 80,119" fill="none" stroke="#222222" stroke-width="1.5"/>
+<line x1="80" y1="58" x2="18" y2="128" stroke="#2e7d32" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="80" y1="58" x2="142" y2="128" stroke="#2e7d32" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="46" y1="88" x2="52" y2="98" stroke="#2e7d32" stroke-width="1.5"/>
+<line x1="108" y1="88" x2="114" y2="98" stroke="#2e7d32" stroke-width="1.5"/>
+<circle cx="18" cy="128" r="3.5" fill="#222222" stroke="#222222" stroke-width="1"/>
+<circle cx="142" cy="128" r="3.5" fill="#222222" stroke="#222222" stroke-width="1"/>
+<circle cx="80" cy="128" r="3.5" fill="#222222" stroke="#222222" stroke-width="1"/>
+<circle cx="80" cy="58" r="3.5" fill="#1f5fa8" stroke="#1f5fa8" stroke-width="1"/>
+<text x="16" y="146" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">A</text>
+<text x="144" y="146" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">B</text>
+<text x="92" y="144" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">M</text>
+<text x="90" y="54" font-size="13" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">P</text>
+<text x="86" y="38" font-size="11" text-anchor="start" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">symetralna</text>
+<text x="80" y="204" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">|PA| = |PB|</text>
+<line x1="180" y1="160" x2="308" y2="160" stroke="#222222" stroke-width="2.5"/>
+<line x1="180" y1="160" x2="244" y2="49.15" stroke="#222222" stroke-width="2.5"/>
+<line x1="180" y1="160" x2="296.05" y2="93" stroke="#1f5fa8" stroke-width="2.5"/>
+<line x1="256.21" y1="116" x2="256.21" y2="160" stroke="#2e7d32" stroke-width="2" stroke-dasharray="5 3"/>
+<line x1="256.21" y1="116" x2="218.11" y2="94" stroke="#2e7d32" stroke-width="2" stroke-dasharray="5 3"/>
+<polyline points="256.21,152 248.21,152 248.21,160" fill="none" stroke="#222222" stroke-width="1.5"/>
+<polyline points="214.11,100.93 221.03,104.93 225.03,98" fill="none" stroke="#222222" stroke-width="1.5"/>
+<path d="M218,160 A38 38 0 0 0 212.91,141" fill="none" stroke="#222222" stroke-width="1.5"/>
+<path d="M219.84,137 A46 46 0 0 0 203,120.16" fill="none" stroke="#222222" stroke-width="1.5"/>
+<circle cx="180" cy="160" r="3.5" fill="#222222" stroke="#222222" stroke-width="1"/>
+<circle cx="256.21" cy="116" r="3.5" fill="#1f5fa8" stroke="#1f5fa8" stroke-width="1"/>
+<text x="170" y="176" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">O</text>
+<text x="232" y="152" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">α</text>
+<text x="217.01" y="123.99" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">α</text>
+<text x="264.21" y="112" font-size="13" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">P</text>
+<text x="292.05" y="85" font-size="11" text-anchor="end" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">dwusieczna</text>
+<text x="232" y="204" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">równe odległości od ramion</text>
+</svg>

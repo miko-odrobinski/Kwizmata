@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" width="320" height="190" role="img">
+<title>Osie symetrii i środek symetrii figur</title>
+<desc>Trzy figury. Kwadrat z narysowanymi czterema osiami symetrii: dwiema przekątnymi i dwiema prostymi przez środki boków. Trójkąt równoramienny z jedną osią symetrii. Równoległobok z zaznaczonym środkiem symetrii S, w którym przecinają się przekątne, bez osi symetrii.</desc>
+<polygon points="22,28 98,28 98,104 22,104" fill="#e8f1fb" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<line x1="60" y1="18" x2="60" y2="114" stroke="#b3261e" stroke-width="1.5" stroke-dasharray="5 3"/>
+<line x1="12" y1="66" x2="108" y2="66" stroke="#b3261e" stroke-width="1.5" stroke-dasharray="5 3"/>
+<line x1="14" y1="20" x2="106" y2="112" stroke="#b3261e" stroke-width="1.5" stroke-dasharray="5 3"/>
+<line x1="106" y1="20" x2="14" y2="112" stroke="#b3261e" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="60" y="134" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">kwadrat</text>
+<text x="60" y="150" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">4 osie symetrii</text>
+<polygon points="160,28 118,104 202,104" fill="#e9f5ea" stroke="#2e7d32" stroke-width="2" stroke-linejoin="round"/>
+<line x1="160" y1="18" x2="160" y2="114" stroke="#b3261e" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="160" y="134" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">trójkąt</text>
+<text x="160" y="150" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">równoramienny: 1 oś</text>
+<polygon points="220,28 286,28 300,104 234,104" fill="#fbe9e7" stroke="#c25e00" stroke-width="2" stroke-linejoin="round"/>
+<line x1="220" y1="28" x2="300" y2="104" stroke="#767676" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="286" y1="28" x2="234" y2="104" stroke="#767676" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="260" cy="66" r="4" fill="#b3261e" stroke="#b3261e" stroke-width="1"/>
+<text x="270" y="62" font-size="13" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Arial, Helvetica, sans-serif">S</text>
+<text x="262" y="134" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">równoległobok</text>
+<text x="262" y="150" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">środek symetrii S</text>
+<text x="160" y="178" font-size="11" text-anchor="middle" fill="#767676" font-family="Arial, Helvetica, sans-serif">czerwona linia – oś symetrii, S – środek symetrii</text>
+</svg>

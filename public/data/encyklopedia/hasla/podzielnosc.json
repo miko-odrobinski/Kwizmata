@@ -8,7 +8,8 @@
       "typ": "twierdzenie",
       "klasy": [
         5,
-        6
+        6,
+        8
       ],
       "zagadnienia": [
         "kl5.cechy-podzielnosci"
@@ -29,7 +30,8 @@
         "dzielenie bez reszty"
       ],
       "streszczenie": {
-        "6": "W klasie VI cech podzielności używasz przy skracaniu ułamków, rozkładzie na czynniki i liczeniu wielokrotności w zbiorach; treść jest taka jak w klasie V."
+        "6": "W klasie VI cech podzielności używasz przy skracaniu ułamków, rozkładzie na czynniki i liczeniu wielokrotności w zbiorach; treść jest taka jak w klasie V.",
+        "8": "W klasie VIII cechy podzielności utrwalasz przy skracaniu ułamków, rozkładzie na czynniki i w zadaniach z liczbami naturalnymi; treść jest taka jak w klasach V–VI."
       },
       "bloki": [
         {
@@ -277,7 +279,8 @@
       "typ": "metoda",
       "klasy": [
         5,
-        6
+        6,
+        8
       ],
       "zagadnienia": [
         "kl5.liczby-pierwsze",
@@ -297,7 +300,8 @@
         "dzielniki liczby"
       ],
       "streszczenie": {
-        "6": "W klasie VI rozkład na czynniki pierwsze utrwalasz przy NWD i NWW oraz ocenie rozwinięć dziesiętnych; treść jest taka jak w klasie V."
+        "6": "W klasie VI rozkład na czynniki pierwsze utrwalasz przy NWD i NWW oraz ocenie rozwinięć dziesiętnych; treść jest taka jak w klasie V.",
+        "8": "W klasie VIII liczby pierwsze i rozkład na czynniki pierwsze utrwalasz przy pierwiastkach, potęgach i skracaniu ułamków; treść jest taka jak w klasach V–VI."
       },
       "bloki": [
         {
@@ -522,7 +526,8 @@
       "typ": "metoda",
       "klasy": [
         5,
-        6
+        6,
+        8
       ],
       "zagadnienia": [
         "kl5.nwd-nww"
@@ -542,7 +547,8 @@
         "NWW"
       ],
       "streszczenie": {
-        "6": "W klasie VI NWD i NWW utrwalasz przy skracaniu ułamków i wspólnych mianownikach; treść jest taka jak w klasie V."
+        "6": "W klasie VI NWD i NWW utrwalasz przy skracaniu ułamków i wspólnych mianownikach; treść jest taka jak w klasie V.",
+        "8": "W klasie VIII NWD i NWW utrwalasz przy wspólnym mianowniku, wyłączaniu wspólnego czynnika i w zadaniach praktycznych; treść jest taka jak w klasach V–VI."
       },
       "bloki": [
         {

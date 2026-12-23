@@ -8,7 +8,8 @@
       "typ": "metoda",
       "klasy": [
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl6.rownania"
@@ -40,14 +41,28 @@
           "zadania tekstowe z równaniem",
           "sprawdzanie liczby w równaniu",
           "równanie sprzeczne"
+        ],
+        "8": [
+          "równanie z ułamkami",
+          "równanie z liczbami dziesiętnymi",
+          "równanie z parametrem",
+          "równanie sprzeczne",
+          "równanie tożsamościowe",
+          "zadanie o spotkaniu",
+          "zadanie o pościgu",
+          "zadanie o mieszance"
         ]
+      },
+      "streszczenie": {
+        "8": "W klasie VIII rozwiązujesz równania z ułamkami, liczbami dziesiętnymi i parametrem, rozpoznajesz równania sprzeczne i tożsamościowe oraz układasz równania do zadań o biletach, spotkaniu, pościgu i mieszance."
       },
       "bloki": [
         {
           "id": "b1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Równanie to równość, w której występuje niewiadoma (litera), np. $x+7=15$. Rozwiązać równanie to znaleźć liczbę, która po wstawieniu w miejsce niewiadomej daje równość prawdziwą. Ta liczba jest rozwiązaniem równania."
@@ -56,7 +71,8 @@
           "id": "b2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Proste równania rozwiązujemy działaniami odwrotnymi: z $x+a=b$ mamy $x=b-a$; z $x-a=b$ mamy $x=b+a$; z $a\\cdot x=b$ mamy $x=b:a$; z $x:a=b$ mamy $x=b\\cdot a$. Gdy niewiadoma jest odjemnikiem lub dzielnikiem, też liczymy działaniem odwrotnym: z $a-x=b$ mamy $x=a-b$, a z $a:x=b$ mamy $x=a:b$."
@@ -65,7 +81,8 @@
           "id": "b3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Równania z dwoma działaniami rozwiązujemy, cofając działania w odwrotnej kolejności, od ostatniego: w $2x+3=11$ ostatnie było dodawanie, więc najpierw odejmujemy $3$: $2x=8$, a potem dzielimy: $x=4$. W równaniu z nawiasem $3(x+2)=21$ ostatnie było mnożenie, więc najpierw dzielimy: $x+2=7$, a potem odejmujemy: $x=5$. W równaniu z wyrazami podobnymi, np. $3x+2x=20$, najpierw je łączymy: $5x=20$, więc $x=4$."
@@ -74,7 +91,8 @@
           "id": "b4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Równanie jest jak waga w równowadze: lewa i prawa strona mają taką samą wartość. Jeśli z obu stron odejmiemy tę samą liczbę (albo obie strony podzielimy przez tę samą liczbę różną od zera), równowaga zostaje zachowana. Dlatego z $x+7=15$ po odjęciu $7$ z obu stron mamy $x=8$."
@@ -83,7 +101,8 @@
           "id": "b5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Sprawdzenie rozwiązania: wstawiamy otrzymaną liczbę w miejsce niewiadomej i obliczamy osobno lewą i prawą stronę. Jeśli obie są równe ($L=P$), liczba jest rozwiązaniem. Sprawdzenie wykonujemy zawsze, gdy jest czas."
@@ -92,7 +111,8 @@
           "id": "b6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zadania tekstowe rozwiązujemy w czterech krokach: oznaczamy szukaną liczbę literą, układamy równanie zgodnie z treścią, rozwiązujemy je i sprawdzamy wynik w treści zadania. Np. „Pomyślałem liczbę, pomnożyłem ją przez $4$ i odjąłem $6$. Otrzymałem $22$” to równanie $4x-6=22$."
@@ -108,7 +128,8 @@
         {
           "id": "b8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Równanie pierwszego stopnia z jedną niewiadomą to równanie, które po uporządkowaniu ma postać $ax+b=c$, gdzie $a\\ne 0$. Liczba jest rozwiązaniem równania, gdy po wstawieniu jej w miejsce niewiadomej lewa i prawa strona mają tę samą wartość. Czy $3$ spełnia $2x-1=9$? $2\\cdot 3-1=5\\ne 9$, więc nie."
@@ -116,7 +137,8 @@
         {
           "id": "b9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Równania równoważne mają te same rozwiązania. Otrzymujemy je, wykonując to samo działanie po obu stronach: dodając lub odejmując to samo wyrażenie, mnożąc lub dzieląc przez tę samą liczbę różną od zera. Gdy niewiadoma jest po obu stronach, zbieramy wyrazy z niewiadomą po jednej stronie, a liczby po drugiej: $5x-3=2x+9$, więc $5x-2x=9+3$, $3x=12$, $x=4$."
@@ -124,7 +146,8 @@
         {
           "id": "b10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Nawiasy i ułamki: najpierw opuszczamy nawiasy (z uwzględnieniem znaku), potem upraszczamy każdą stronę, a dopiero potem rozwiązujemy. $2(x-3)=x+4$ daje $2x-6=x+4$, więc $x=10$. Przy ułamkach mnożymy obie strony przez wspólny mianownik: $\\frac{x}{2}+\\frac{x}{3}=5$ po pomnożeniu przez $6$ daje $3x+2x=30$, czyli $x=6$."
@@ -132,7 +155,8 @@
         {
           "id": "b11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Równania sprowadzalne do pierwszego stopnia: po opuszczeniu nawiasów i redukcji wyrazów podobnych wyrazy z $x^2$ po obu stronach mogą się znieść. $(x+2)(x+3)=x^2+7$ daje $x^2+5x+6=x^2+7$, więc $5x=1$ i $x=\\frac{1}{5}$. Jeśli po redukcji powstaje $0=5$, równanie nie ma rozwiązań, a jeśli $0=0$, spełnia je każda liczba."
@@ -140,7 +164,8 @@
         {
           "id": "b12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zadania tekstowe: oznacz niewiadomą, zapisz równanie zgodne z treścią, rozwiąż, sprawdź wynik w treści i zapisz odpowiedź. Typowe sytuacje: suma kolejnych liczb ($x$, $x+1$, $x+2$), obwód z jednym bokiem o stałą dłuższym ($2x+2(x+5)$), monety o różnych nominałach, wiek, rabat."
@@ -148,10 +173,51 @@
         {
           "id": "b13",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Przenosząc wyraz na drugą stronę, tak naprawdę dodajemy lub odejmujemy go po obu stronach, więc wyraz zmienia znak. Obie strony dzielimy przez współczynnik przy $x$ w całości, a nie tylko jeden wyraz."
+        },
+        {
+          "id": "v8b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Równania z ułamkami i liczbami dziesiętnymi: mnożymy obie strony przez wspólny mianownik (albo przez $10$, $100$), aby pozbyć się ułamków. Dla $\\frac{x+2}{3}-\\frac{x-1}{4}=2$ mnożymy przez $12$: $4(x+2)-3(x-1)=24$, czyli $x+11=24$."
+        },
+        {
+          "id": "v8b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Równanie z parametrem: aby sprawdzić, dla jakiej wartości parametru $m$ dana liczba jest rozwiązaniem, wstawiamy ją w miejsce $x$ i rozwiązujemy otrzymane równanie względem $m$."
+        },
+        {
+          "id": "v8b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Liczba rozwiązań: po uproszczeniu równanie $ax=b$ ma jedno rozwiązanie, gdy $a\\ne 0$. Jeśli po uproszczeniu otrzymamy fałszywą równość (np. $6=5$), równanie jest sprzeczne i nie ma rozwiązań. Jeśli otrzymamy prawdziwą równość (np. $0=0$), równanie jest tożsamościowe i spełnia je każda liczba."
+        },
+        {
+          "id": "v8b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zadania o ruchu: przy spotkaniu odległość równa jest sumie dróg, $v_1t+v_2t=s$; przy pościgu drogi są równe, a pościgowy jedzie krócej: $v_2t=v_1(t+d)$, gdzie $d$ to czas opóźnienia startu."
+        },
+        {
+          "id": "v8b5",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zadania o mieszance i biletach: wartość całości to suma wartości części. Jeśli ulgowych biletów jest $x$, a wszystkich $n$, to normalnych jest $n-x$, a utarg to $b\\cdot x+a\\cdot(n-x)$."
         }
       ],
       "kroki": [
@@ -159,7 +225,8 @@
           "id": "k1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Ustal niewiadomą i zapisz równanie (z treści lub z polecenia)."
         },
@@ -167,7 +234,8 @@
           "id": "k2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Rozłóż równanie na działania: co zrobiono z niewiadomą po kolei."
         },
@@ -175,7 +243,8 @@
           "id": "k3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Cofaj działania w odwrotnej kolejności, wykonując działania odwrotne po obu stronach."
         },
@@ -183,7 +252,8 @@
           "id": "k4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Zapisz wartość niewiadomej."
         },
@@ -191,7 +261,8 @@
           "id": "k5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Sprawdź: wstaw wynik i porównaj lewą i prawą stronę. W zadaniu tekstowym sprawdź też sens odpowiedzi."
         }
@@ -201,7 +272,8 @@
           "id": "p1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Rozwiąż równanie $x+7=15$.",
           "kroki": [
@@ -221,7 +293,8 @@
           "id": "p2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Rozwiąż równanie $x-9=14$.",
           "kroki": [
@@ -241,7 +314,8 @@
           "id": "p3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Rozwiąż równania: a) $4x=36$, b) $x:5=6$.",
           "kroki": [
@@ -262,7 +336,8 @@
           "id": "p4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Rozwiąż równanie $3x+5=26$.",
           "kroki": [
@@ -287,7 +362,8 @@
           "id": "p5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Rozwiąż równanie $2(x+3)=18$.",
           "kroki": [
@@ -312,7 +388,8 @@
           "id": "p6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Rozwiąż równanie $5x+3x=40$.",
           "kroki": [
@@ -333,7 +410,8 @@
           "id": "p7",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Która z liczb $3$, $5$, $8$ jest rozwiązaniem równania $2x-1=9$?",
           "kroki": [
@@ -356,7 +434,8 @@
           "id": "p8",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Pomyślałem liczbę, pomnożyłem ją przez $4$ i odjąłem $6$. Otrzymałem $22$. Jaką liczbę pomyślałem?",
           "kroki": [
@@ -385,7 +464,8 @@
         {
           "id": "p9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Rozwiąż równanie $5x-3=2x+9$.",
           "kroki": [
@@ -409,7 +489,8 @@
         {
           "id": "p10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Rozwiąż równanie $2(x-3)=x+4$.",
           "kroki": [
@@ -434,7 +515,8 @@
         {
           "id": "p11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Rozwiąż równanie $\\frac{x}{2}+\\frac{x}{3}=5$.",
           "kroki": [
@@ -454,7 +536,8 @@
         {
           "id": "p12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Rozwiąż równanie $3(2x-1)-4=5x+2$.",
           "kroki": [
@@ -478,7 +561,8 @@
         {
           "id": "p13",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Które z liczb $-1$, $0$, $3$ spełniają równanie $x^2-2x=3$?",
           "kroki": [
@@ -493,7 +577,8 @@
         {
           "id": "p14",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Suma trzech kolejnych liczb całkowitych wynosi $48$. Jakie to liczby?",
           "kroki": [
@@ -513,7 +598,8 @@
         {
           "id": "p15",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Obwód prostokąta wynosi $46$ cm, a jeden bok jest o $5$ cm dłuższy od drugiego. Oblicz boki.",
           "kroki": [
@@ -533,7 +619,8 @@
         {
           "id": "p16",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "W skarbonce jest $8$ monet o nominałach $2$ zł i $5$ zł o łącznej wartości $28$ zł. Ile jest monet $5$-złotowych?",
           "kroki": [
@@ -549,6 +636,151 @@
             }
           ],
           "odpowiedz": "Monet pięciozłotowych jest $4$ (i $4$ dwuzłotowe)."
+        },
+        {
+          "id": "v8p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Rozwiąż równanie $\\frac{x+2}{3}-\\frac{x-1}{4}=2$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy obie strony przez $12$.",
+              "zapis": "4(x+2)-3(x-1)=24"
+            },
+            {
+              "id": "s2",
+              "tekst": "Opuszczamy nawiasy (minus zmienia znaki).",
+              "zapis": "4x+8-3x+3=24\\ \\Rightarrow\\ x+11=24"
+            },
+            {
+              "id": "s3",
+              "tekst": "Sprawdzenie: $\\frac{15}{3}-\\frac{12}{4}=5-3=2$.",
+              "zapis": "x=13"
+            }
+          ],
+          "odpowiedz": "$x=13$."
+        },
+        {
+          "id": "v8p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Rozwiąż równanie $0{,}3x+1{,}2=0{,}5x-0{,}4$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy obie strony przez $10$.",
+              "zapis": "3x+12=5x-4"
+            },
+            {
+              "id": "s2",
+              "tekst": "Niewiadome na jedną stronę.",
+              "zapis": "16=2x\\ \\Rightarrow\\ x=8"
+            }
+          ],
+          "odpowiedz": "$x=8$."
+        },
+        {
+          "id": "v8p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Dla jakiej wartości $m$ liczba $3$ jest rozwiązaniem równania $2(x-m)+1=9$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Podstawiamy $x=3$.",
+              "zapis": "2(3-m)+1=9"
+            },
+            {
+              "id": "s2",
+              "tekst": "Rozwiązujemy względem $m$.",
+              "zapis": "2(3-m)=8\\ \\Rightarrow\\ 3-m=4\\ \\Rightarrow\\ m=-1"
+            }
+          ],
+          "odpowiedz": "$m=-1$ (sprawdzenie: $2\\cdot 4+1=9$)."
+        },
+        {
+          "id": "v8p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Ile rozwiązań ma równanie $2(x+3)=2x+5$, a ile $3(x-1)=3x-3$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pierwsze po uproszczeniu.",
+              "zapis": "2x+6=2x+5\\ \\Rightarrow\\ 6=5"
+            },
+            {
+              "id": "s2",
+              "tekst": "Drugie po uproszczeniu.",
+              "zapis": "3x-3=3x-3\\ \\Rightarrow\\ 0=0"
+            }
+          ],
+          "odpowiedz": "Pierwsze jest sprzeczne (brak rozwiązań), drugie tożsamościowe (każda liczba jest rozwiązaniem)."
+        },
+        {
+          "id": "v8p5",
+          "klasy": [
+            8
+          ],
+          "tresc": "Z dwóch miejscowości odległych o $90$ km wyjechali jednocześnie naprzeciw siebie rowerzyści: jeden z prędkością $12$ km/h, drugi $18$ km/h. Po ilu godzinach się spotkają?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Razem przejadą całą odległość.",
+              "zapis": "12t+18t=90"
+            },
+            {
+              "id": "s2",
+              "tekst": "Rozwiązujemy.",
+              "zapis": "30t=90\\ \\Rightarrow\\ t=3"
+            }
+          ],
+          "odpowiedz": "Spotkają się po $3$ godzinach."
+        },
+        {
+          "id": "v8p6",
+          "klasy": [
+            8
+          ],
+          "tresc": "Turysta wyruszył z prędkością $5$ km/h. Po $2$ h tą samą trasą ruszył za nim rowerzysta z prędkością $15$ km/h. Po ilu godzinach od swojego startu dogoni turystę?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Rowerzysta jedzie $t$ h, turysta $t+2$ h; drogi są równe.",
+              "zapis": "15t=5(t+2)"
+            },
+            {
+              "id": "s2",
+              "tekst": "Rozwiązujemy.",
+              "zapis": "10t=10\\ \\Rightarrow\\ t=1"
+            }
+          ],
+          "odpowiedz": "Rowerzysta dogoni turystę po $1$ godzinie."
+        },
+        {
+          "id": "v8p7",
+          "klasy": [
+            8
+          ],
+          "tresc": "Sprzedano $40$ biletów: normalnych po $12$ zł i ulgowych po $8$ zł, razem za $400$ zł. Ile było biletów ulgowych?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Niech $x$ to liczba biletów ulgowych; normalnych jest $40-x$.",
+              "zapis": "8x+12(40-x)=400"
+            },
+            {
+              "id": "s2",
+              "tekst": "Rozwiązujemy.",
+              "zapis": "480-4x=400\\ \\Rightarrow\\ x=20"
+            }
+          ],
+          "odpowiedz": "Sprzedano $20$ biletów ulgowych (i $20$ normalnych)."
         }
       ],
       "typoweBledy": [
@@ -556,7 +788,8 @@
           "id": "e1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Użycie tego samego działania zamiast odwrotnego: z $x+7=15$ otrzymano $x=15+7=22$.",
           "poprawnie": "Dodawanie cofamy odejmowaniem: $x=15-7=8$."
@@ -565,7 +798,8 @@
           "id": "e2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Odjęcie zamiast dzielenia: z $4x=36$ otrzymano $x=36-4=32$.",
           "poprawnie": "Zapis $4x$ to mnożenie, więc cofamy je dzieleniem: $x=36:4=9$."
@@ -574,7 +808,8 @@
           "id": "e3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Zła kolejność przy dwóch działaniach: w $3x+5=26$ najpierw podzielono $26$ przez $3$.",
           "poprawnie": "Najpierw cofamy ostatnie działanie, czyli dodawanie $5$: $3x=21$, potem dzielimy: $x=7$."
@@ -583,7 +818,8 @@
           "id": "e4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Odwrotne dzielenie: z $x:5=6$ otrzymano $x=6:5$.",
           "poprawnie": "Dzielenie przez $5$ cofamy mnożeniem przez $5$: $x=6\\cdot 5=30$."
@@ -592,7 +828,8 @@
           "id": "e5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Mnożenie tylko pierwszego składnika nawiasu: $2(x+3)=18$ zapisano jako $2x+3=18$.",
           "poprawnie": "Albo mnożymy każdy składnik ($2x+6=18$), albo dzielimy $18$ przez $2$: $x+3=9$. W obu przypadkach $x=6$."
@@ -601,7 +838,8 @@
           "id": "e6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Brak sprawdzenia: uznanie $x=8$ za rozwiązanie $2x-1=9$.",
           "poprawnie": "Po podstawieniu $2\\cdot 8-1=15$, a nie $9$. Rozwiązaniem jest $x=5$."
@@ -609,7 +847,8 @@
         {
           "id": "e7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Przeniesienie wyrazu bez zmiany znaku: z $5x-3=2x+9$ otrzymano $5x+2x=9-3$.",
           "poprawnie": "Wyraz $2x$ przenosimy ze zmianą znaku: $5x-2x=9+3$."
@@ -617,7 +856,8 @@
         {
           "id": "e8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Opuszczenie nawiasu bez pomnożenia drugiego wyrazu: $2(x-3)=2x-3$.",
           "poprawnie": "Mnożymy każdy wyraz: $2x-6$."
@@ -625,7 +865,8 @@
         {
           "id": "e9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Podzielenie tylko jednego wyrazu przez współczynnik: z $3x+6=12$ otrzymano $x+6=4$.",
           "poprawnie": "Dzielimy całą stronę przez $3$: $x+2=4$."
@@ -633,7 +874,8 @@
         {
           "id": "e10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Pomnożenie przez wspólny mianownik tylko jednej strony: w $\\frac{x}{2}+\\frac{x}{3}=5$ otrzymano $3x+2x=5$.",
           "poprawnie": "Mnożymy obie strony przez $6$: $3x+2x=30$."
@@ -641,14 +883,52 @@
         {
           "id": "e11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Brak sprawdzenia i odpowiedzi w zadaniu tekstowym: podano tylko $x=9$.",
           "poprawnie": "Sprawdzamy w treści i zapisujemy odpowiedź słowami, np. „boki mają $9$ cm i $14$ cm”."
+        },
+        {
+          "id": "v8e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Mnożenie przez wspólny mianownik tylko jednej strony równania lub jednego składnika.",
+          "poprawnie": "Przez $12$ mnożymy każdy składnik obu stron: $4(x+2)-3(x-1)=24$."
+        },
+        {
+          "id": "v8e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Zgubienie minusa przed drugim ułamkiem: $4(x+2)-3(x-1)=4x+8-3x-3$.",
+          "poprawnie": "Minus zmienia oba wyrazy w nawiasie: $-3(x-1)=-3x+3$."
+        },
+        {
+          "id": "v8e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Uznanie równania $0\\cdot x=5$ za mające rozwiązanie $x=0$.",
+          "poprawnie": "Nie ma liczby, dla której $0\\cdot x=5$, więc równanie jest sprzeczne."
+        },
+        {
+          "id": "v8e4",
+          "klasy": [
+            8
+          ],
+          "blad": "Pościg liczony jak spotkanie: $15t+5t=\\ldots$.",
+          "poprawnie": "Przy pościgu drogi są równe, a nie sumują się: $15t=5(t+2)$."
+        },
+        {
+          "id": "v8e5",
+          "klasy": [
+            8
+          ],
+          "blad": "Zadanie tekstowe bez odpowiedzi: zapisano tylko $x=20$.",
+          "poprawnie": "Napisz słownie, co oznacza wynik: „Sprzedano $20$ biletów ulgowych”."
         }
-      ],
-      "prerekwizyty": [
-        "algebra.wyrazenia-algebraiczne"
       ],
       "grafiki": [
         {
@@ -658,9 +938,13 @@
           "podpis": "Równanie $x+7=15$ jako waga w równowadze; po zdjęciu $7$ z obu szal $x=8$.",
           "klasy": [
             6,
-            7
+            7,
+            8
           ]
         }
+      ],
+      "prerekwizyty": [
+        "algebra.wyrazenia-algebraiczne"
       ]
     },
     {
@@ -669,7 +953,8 @@
       "temat": "rownania",
       "typ": "metoda",
       "klasy": [
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl7.przeksztalcanie-wzorow"
@@ -684,11 +969,23 @@
         "wzór z literami przekształcenie",
         "wyznacz ze wzoru"
       ],
+      "synonimyKlasowe": {
+        "8": [
+          "przekształcanie wzoru na pole trapezu",
+          "wzór na temperaturę",
+          "wzory wieloetapowe",
+          "wzór z nawiasem"
+        ]
+      },
+      "streszczenie": {
+        "8": "W klasie VIII przekształcasz wzory wieloetapowo (z ułamkiem, nawiasem i kilkoma działaniami), wyznaczasz wskazaną wielkość i obliczasz jej wartość po podstawieniu danych."
+      },
       "bloki": [
         {
           "id": "b1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Przekształcić wzór to zapisać go tak, aby wskazana wielkość stała sama po jednej stronie znaku równości. Np. ze wzoru $P=a\\cdot b$ wyznaczamy $a$: $a=\\frac{P}{b}$ (dla $b\\ne 0$). Litery traktujemy jak liczby, a przekształcenia wykonujemy jak w równaniach."
@@ -696,7 +993,8 @@
         {
           "id": "b2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zasada: to samo działanie wykonujemy po obu stronach równości. Wolno dodać do obu stron tę samą wielkość, odjąć ją, pomnożyć obie strony albo podzielić je przez tę samą wielkość różną od zera. Wzór pozostaje wtedy równoważny."
@@ -704,7 +1002,8 @@
         {
           "id": "b3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Kolejność: najpierw przesuwamy wyrazy dodawane i odejmowane, a potem pozbywamy się mnożenia i dzielenia. Ze wzoru $L=2a+2b$ wyznaczamy $a$: odejmujemy $2b$, więc $L-2b=2a$, a potem dzielimy przez $2$: $a=\\frac{L-2b}{2}$."
@@ -712,7 +1011,8 @@
         {
           "id": "b4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Gdy szukana wielkość stoi w mianowniku albo w ułamku, mnożymy obie strony przez mianownik. Ze wzoru $v=\\frac{s}{t}$ otrzymujemy $v\\cdot t=s$, więc $s=v\\cdot t$, a po podzieleniu przez $v$ mamy $t=\\frac{s}{v}$."
@@ -720,7 +1020,8 @@
         {
           "id": "b5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Gdy szukana litera występuje w kilku wyrazach, zbieramy je po jednej stronie i wyłączamy przed nawias albo dzielimy przez całe wyrażenie. Ze wzoru $P=\\frac{(a+b)\\cdot h}{2}$ mamy $2P=(a+b)\\cdot h$, więc $h=\\frac{2P}{a+b}$. Dzielimy przez cały nawias, a nie przez jego część."
@@ -728,7 +1029,8 @@
         {
           "id": "b6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Po przekształceniu wzoru możemy podstawić dane liczbowe. Dla $P=\\frac{a\\cdot h}{2}$ otrzymujemy $h=\\frac{2P}{a}$. Gdy $P=24\\text{ cm}^2$ i $a=8\\text{ cm}$, to $h=\\frac{2\\cdot 24}{8}=6\\text{ cm}$."
@@ -736,7 +1038,8 @@
         {
           "id": "b7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Dzielimy przez całą stronę, a nie przez jeden wyraz. Z równości $L-2b=2a$ nie wolno zapisać $a=L-b$, bo przy dzieleniu przez $2$ dzielimy każdy składnik lewej strony: $a=\\frac{L-2b}{2}=\\frac{L}{2}-b$."
@@ -744,52 +1047,83 @@
         {
           "id": "b8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "wskazowka",
           "tekst": "Sprawdź przekształcenie na liczbach. Dla $L=2a+2b$ przyjmij $a=3$, $b=4$, wtedy $L=14$. Wzór $a=\\frac{L-2b}{2}$ daje $\\frac{14-8}{2}=3$, czyli zgadza się."
+        },
+        {
+          "id": "v8b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Wzory wieloetapowe przekształcamy krok po kroku, tak jak równania, wykonując to samo działanie po obu stronach. Z $P=\\frac{(a+b)h}{2}$: mnożymy przez $2$, dzielimy przez $h$ i odejmujemy $a$, więc $b=\\frac{2P}{h}-a$."
+        },
+        {
+          "id": "v8b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Wzór z mianownikiem, np. $V=\\frac{1}{3}P_pH$: mnożymy przez $3$ i dzielimy przez $P_p$, więc $H=\\frac{3V}{P_p}$. Zakładamy, że $P_p\\ne 0$, bo przez zero nie dzielimy."
+        },
+        {
+          "id": "v8b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Obliczanie z wzoru możemy zacząć od podstawienia danych albo od przekształcenia wzoru. Gdy trzeba obliczyć wielkość kilka razy dla różnych danych, wygodniej najpierw wyznaczyć ją ze wzoru."
         }
       ],
       "kroki": [
         {
           "id": "k1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Zaznacz literę, którą chcesz wyznaczyć, i zobacz, jakie działania są z nią wykonane (w jakiej kolejności)."
         },
         {
           "id": "k2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Zacznij od dodawania i odejmowania: dodaj albo odejmij tę samą wielkość po obu stronach."
         },
         {
           "id": "k3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Pozbądź się mnożenia i dzielenia: pomnóż albo podziel obie strony przez tę samą wielkość różną od zera."
         },
         {
           "id": "k4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Zapisz wzór tak, aby szukana litera stała sama po jednej stronie."
         },
         {
           "id": "k5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Jeśli są dane liczbowe, podstaw je do przekształconego wzoru i oblicz wynik (z jednostką)."
         },
         {
           "id": "k6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Sprawdź na prostych liczbach, czy wzór przed i po przekształceniu daje ten sam wynik."
         }
@@ -798,7 +1132,8 @@
         {
           "id": "p1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Ze wzoru $P=a\\cdot b$ na pole prostokąta wyznacz $a$.",
           "kroki": [
@@ -813,7 +1148,8 @@
         {
           "id": "p2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Ze wzoru $s=v\\cdot t$ wyznacz $t$ i oblicz je dla $s=180\\text{ km}$, $v=60\\frac{\\text{km}}{\\text{h}}$.",
           "kroki": [
@@ -833,7 +1169,8 @@
         {
           "id": "p3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Ze wzoru $L=2a+2b$ na obwód prostokąta wyznacz $a$.",
           "kroki": [
@@ -853,7 +1190,8 @@
         {
           "id": "p4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Ze wzoru $P=\\frac{a\\cdot h}{2}$ na pole trójkąta wyznacz $h$ i oblicz je dla $P=30\\text{ cm}^2$, $a=12\\text{ cm}$.",
           "kroki": [
@@ -878,7 +1216,8 @@
         {
           "id": "p5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Ze wzoru $y=ax+b$ wyznacz $x$.",
           "kroki": [
@@ -898,7 +1237,8 @@
         {
           "id": "p6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Ze wzoru $P=\\frac{(a+b)\\cdot h}{2}$ na pole trapezu wyznacz $h$.",
           "kroki": [
@@ -918,7 +1258,8 @@
         {
           "id": "p7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Ze wzoru $S=\\frac{a+b+c}{3}$ na średnią arytmetyczną wyznacz $c$.",
           "kroki": [
@@ -934,13 +1275,99 @@
             }
           ],
           "odpowiedz": "$c=3S-a-b$."
+        },
+        {
+          "id": "v8p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Ze wzoru $P=\\frac{(a+b)h}{2}$ wyznacz $b$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy obie strony przez $2$.",
+              "zapis": "2P=(a+b)h"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy przez $h$ ($h\\ne 0$).",
+              "zapis": "\\frac{2P}{h}=a+b"
+            },
+            {
+              "id": "s3",
+              "tekst": "Odejmujemy $a$.",
+              "zapis": "b=\\frac{2P}{h}-a"
+            }
+          ],
+          "odpowiedz": "$b=\\frac{2P}{h}-a$."
+        },
+        {
+          "id": "v8p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Ze wzoru $V=\\frac{1}{3}P_pH$ wyznacz $H$ i oblicz jej wartość dla $V=60$ i $P_p=30$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy przez $3$, dzielimy przez $P_p$.",
+              "zapis": "H=\\frac{3V}{P_p}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Podstawiamy.",
+              "zapis": "H=\\frac{3\\cdot 60}{30}=6"
+            }
+          ],
+          "odpowiedz": "$H=\\frac{3V}{P_p}$, a dla danych $H=6$."
+        },
+        {
+          "id": "v8p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Temperaturę w skali Fahrenheita obliczamy ze wzoru $F=\\frac{9}{5}C+32$. Wyznacz $C$ i oblicz $C$ dla $F=86$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Odejmujemy $32$ i mnożymy przez $\\frac{5}{9}$.",
+              "zapis": "C=\\frac{5}{9}(F-32)"
+            },
+            {
+              "id": "s2",
+              "tekst": "Podstawiamy.",
+              "zapis": "C=\\frac{5}{9}\\cdot 54=30"
+            }
+          ],
+          "odpowiedz": "$C=\\frac{5}{9}(F-32)$, a dla $F=86$ jest $C=30$."
+        },
+        {
+          "id": "v8p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Ze wzoru $O=2(a+b)$ wyznacz $b$ i oblicz je dla $O=30$ i $a=7$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dzielimy przez $2$ i odejmujemy $a$.",
+              "zapis": "b=\\frac{O}{2}-a"
+            },
+            {
+              "id": "s2",
+              "tekst": "Podstawiamy.",
+              "zapis": "b=15-7=8"
+            }
+          ],
+          "odpowiedz": "$b=\\frac{O}{2}-a$, a dla danych $b=8$."
         }
       ],
       "typoweBledy": [
         {
           "id": "e1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Wykonanie innego działania po jednej stronie: z $P=a\\cdot b$ otrzymano $a=P-b$.",
           "poprawnie": "Mnożenie cofamy dzieleniem po obu stronach: $a=\\frac{P}{b}$."
@@ -948,7 +1375,8 @@
         {
           "id": "e2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Podzielenie tylko jednego wyrazu: z $L-2b=2a$ otrzymano $a=L-b$.",
           "poprawnie": "Dzielimy całą lewą stronę: $a=\\frac{L-2b}{2}$."
@@ -956,7 +1384,8 @@
         {
           "id": "e3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Złe przeniesienie wyrazu: z $y=ax+b$ otrzymano $x=\\frac{y+b}{a}$.",
           "poprawnie": "Wyraz $b$ jest dodany, więc odejmujemy go od obu stron: $x=\\frac{y-b}{a}$."
@@ -964,7 +1393,8 @@
         {
           "id": "e4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Zapis odwrócony: z $v=\\frac{s}{t}$ otrzymano $t=\\frac{v}{s}$.",
           "poprawnie": "$v\\cdot t=s$, więc $t=\\frac{s}{v}$."
@@ -972,7 +1402,8 @@
         {
           "id": "e5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Dzielenie przez jeden składnik sumy: z $2P=(a+b)h$ otrzymano $h=\\frac{2P}{a}+b$.",
           "poprawnie": "Dzielimy przez cały nawias: $h=\\frac{2P}{a+b}$."
@@ -980,10 +1411,35 @@
         {
           "id": "e6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Pominięcie dzielenia przez $2$ w trójkącie: z $P=\\frac{ah}{2}$ otrzymano $h=\\frac{P}{a}$.",
           "poprawnie": "Najpierw mnożymy przez $2$: $h=\\frac{2P}{a}$."
+        },
+        {
+          "id": "v8e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Przeniesienie bez zmiany znaku: z $2P=(a+b)h$ otrzymano $b=\\frac{2P}{h}+a$.",
+          "poprawnie": "Od obu stron odejmujemy $a$: $b=\\frac{2P}{h}-a$."
+        },
+        {
+          "id": "v8e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Podzielenie tylko jednego składnika: $b=2P-\\frac{a}{h}$.",
+          "poprawnie": "Dzielimy całą stronę: $\\frac{2P}{h}$, i dopiero potem odejmujemy $a$."
+        },
+        {
+          "id": "v8e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Zapomnienie o mnożeniu przez $2$: z $P=\\frac{(a+b)h}{2}$ wyznaczono $a+b=\\frac{P}{h}$.",
+          "poprawnie": "Najpierw $2P=(a+b)h$, więc $a+b=\\frac{2P}{h}$."
         }
       ],
       "prerekwizyty": [

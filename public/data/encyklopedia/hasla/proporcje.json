@@ -10,7 +10,8 @@
         4,
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl4.skala"
@@ -28,7 +29,8 @@
       "streszczenie": {
         "5": "W klasie V skalę utrwalasz w zadaniach z planami i mapami.",
         "6": "W klasie VI skalę utrwalasz w zadaniach z długościami i w zadaniach wieloetapowych; treść jest taka jak w klasach IV–V.",
-        "7": "W klasie VII skalę utrwalasz przy proporcjach, podobnych rysunkach i zadaniach z mapą i planem; treść jest taka jak w klasie V i VI."
+        "7": "W klasie VII skalę utrwalasz przy proporcjach, podobnych rysunkach i zadaniach z mapą i planem; treść jest taka jak w klasie V i VI.",
+        "8": "W klasie VIII skalę stosujesz w zadaniach praktycznych z mapami i planami oraz w zadaniach egzaminacyjnych; treść jest taka jak w klasach IV–VII."
       },
       "bloki": [
         {
@@ -119,7 +121,8 @@
       "typ": "metoda",
       "klasy": [
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl6.proporcjonalnosc",
@@ -151,6 +154,9 @@
           "wspólnicy zysk"
         ]
       },
+      "streszczenie": {
+        "8": "W klasie VIII proporcjonalność i podział w danym stosunku utrwalasz w zadaniach egzaminacyjnych, przy skali i przy procentach; treść jest taka jak w klasach VI–VII."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -164,7 +170,8 @@
           "id": "b2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Stosunek dwóch liczb $a$ i $b$ ($b\\ne 0$) zapisujemy $a:b$ i czytamy „$a$ do $b$”. Mówi, ile razy jedna wielkość mieści się w drugiej. Stosunek skracamy i rozszerzamy jak ułamek: $12:18=2:3$. Kolejność ma znaczenie: $2:3$ to nie to samo co $3:2$."
@@ -173,7 +180,8 @@
           "id": "b3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Stosunek wielkości w różnych jednostkach zapisujemy po zamianie na tę samą jednostkę: $30\\text{ cm}$ do $1\\text{ m}$ to $30:100=3:10$, a nie $30:1$."
@@ -182,7 +190,8 @@
           "id": "b4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Podział w danym stosunku $a:b$: dodajemy części ($a+b$), dzielimy całość przez tę sumę, aby otrzymać jedną część, i mnożymy przez $a$ oraz przez $b$. Np. $40$ zł w stosunku $3:5$: $3+5=8$ części, jedna część to $40:8=5$ zł, więc części mają $15$ zł i $25$ zł."
@@ -191,7 +200,8 @@
           "id": "b5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zależność wprost proporcjonalna: gdy jedna wielkość rośnie kilka razy, druga rośnie tyle samo razy. Liczymy „na jedną sztukę”: jeśli $4$ zeszyty kosztują $14$ zł, to $1$ zeszyt kosztuje $14:4=3{,}5$ zł, a $10$ zeszytów $10\\cdot 3{,}5=35$ zł."
@@ -200,7 +210,8 @@
           "id": "b6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zależność odwrotnie proporcjonalna: gdy jedna wielkość rośnie kilka razy, druga maleje tyle samo razy; stały jest iloczyn. Jeśli $3$ malarzy maluje pokój przez $8$ dni, to praca to $3\\cdot 8=24$ „dni jednego malarza”, więc $6$ malarzy zrobi to w $24:6=4$ dni."
@@ -209,7 +220,8 @@
           "id": "b7",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Nie każda zależność jest proporcjonalna. Dziecko, które w wieku $2$ lat ma $90$ cm, w wieku $4$ lat nie ma $180$ cm. Proporcjonalność zakładamy tylko wtedy, gdy wynika to z treści (te same przedmioty po tej samej cenie, ten sam rodzaj pracy)."
@@ -217,7 +229,8 @@
         {
           "id": "b8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Dwie wielkości są wprost proporcjonalne, gdy iloraz ich wartości jest stały: $\\frac{y}{x}=k$, czyli $y=k\\cdot x$. Liczbę $k$ nazywamy współczynnikiem proporcjonalności. Gdy jedna wielkość rośnie $n$ razy, druga też rośnie $n$ razy. Np. cena $y$ zł za $x$ kg jabłek po $4$ zł za kilogram: $y=4x$."
@@ -225,7 +238,8 @@
         {
           "id": "b9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Rozpoznawanie w tabeli: obliczamy iloraz $y:x$ dla każdej pary. Jeśli wszystkie ilorazy są równe, wielkości są wprost proporcjonalne. Dla $x=2,5,8$ i $y=6,15,24$ iloraz wynosi $3$, więc $y=3x$. Dla $x=1,2,3,4$ i $y=2,5,8,11$ ilorazy $2$; $2{,}5$; $2\\frac{2}{3}$; $2{,}75$ nie są równe – wzrost $y$ o stałą wartość nie oznacza proporcjonalności."
@@ -233,7 +247,8 @@
         {
           "id": "b10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Przykłady wprost proporcjonalne: koszt zakupu przy stałej cenie jednostkowej, droga przy stałej prędkości, masa drutu i jego długość. Nieproporcjonalne: wzrost dziecka w zależności od wieku, opłata z abonamentem ($20$ zł i $1$ zł za minutę – bez rozmów też płacimy). Odwrotnie proporcjonalne: liczba pracowników i czas wykonania pracy."
@@ -241,7 +256,8 @@
         {
           "id": "b11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Brakująca wartość: wyznacz współczynnik $k=\\frac{y}{x}$ albo wartość dla jednej jednostki i pomnóż. Samochód zużywa $6$ l na $100$ km: $k=0{,}06$ l/km, więc na $350$ km potrzeba $350\\cdot 0{,}06=21$ l. Drut o długości $5$ m waży $30$ dag; $1$ m waży $6$ dag, więc $8$ m waży $48$ dag."
@@ -249,7 +265,8 @@
         {
           "id": "b12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Podział proporcjonalny: całość dzielimy w takim stosunku, w jakim są wkłady, czas pracy lub inne wielkości. Wspólnicy wpłacili $2000$ zł i $3000$ zł, więc zysk $1200$ zł dzielimy w stosunku $2:3$: jedna część to $1200:5=240$ zł, a wspólnicy dostają $480$ zł i $720$ zł. Podobnie mieszanka $24$ kg w stosunku $3:5$ to $9$ kg i $15$ kg."
@@ -257,7 +274,8 @@
         {
           "id": "b13",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Stały iloraz, a nie stała różnica, decyduje o proporcjonalności. Jeśli cena rośnie o $2$ zł przy każdej kolejnej sztuce, ale pierwsza sztuka kosztuje $5$ zł, to ceny $5, 7, 9$ nie są wprost proporcjonalne do liczby sztuk."
@@ -268,7 +286,8 @@
           "id": "k1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Ustal, czy zależność jest wprost czy odwrotnie proporcjonalna (czy po zwiększeniu jednej wielkości druga rośnie, czy maleje)."
         },
@@ -276,7 +295,8 @@
           "id": "k2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Przy proporcjonalności prostej oblicz wartość dla jednej sztuki; przy odwrotnej oblicz stały iloczyn."
         },
@@ -284,7 +304,8 @@
           "id": "k3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Przy podziale w stosunku dodaj części, oblicz jedną część i pomnóż."
         },
@@ -292,7 +313,8 @@
           "id": "k4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Sprawdź sensowność (np. suma części ma dać całość) i zapisz odpowiedź z jednostką."
         }
@@ -302,7 +324,8 @@
           "id": "p1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "W klubie jest $12$ dziewczynek i $18$ chłopców. Jaki jest stosunek liczby dziewczynek do liczby chłopców?",
           "kroki": [
@@ -323,7 +346,8 @@
           "id": "p2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Jaki jest stosunek długości $30\\text{ cm}$ do $1\\text{ m}$?",
           "kroki": [
@@ -344,7 +368,8 @@
           "id": "p3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Wstążkę o długości $40$ cm pocięto na dwie części w stosunku $3:5$. Jakie długości mają części?",
           "kroki": [
@@ -374,7 +399,8 @@
           "id": "p4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Napój przygotowano z soku i wody w stosunku $1:4$. Ile wody trzeba dodać do $150$ ml soku?",
           "kroki": [
@@ -390,7 +416,8 @@
           "id": "p5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "$4$ zeszyty kosztują $14$ zł. Ile kosztuje $10$ takich zeszytów?",
           "kroki": [
@@ -411,7 +438,8 @@
           "id": "p6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "$3$ malarzy maluje pokój przez $8$ dni. W ile dni pomaluje go $6$ malarzy, pracujących tak samo?",
           "kroki": [
@@ -432,7 +460,8 @@
           "id": "p7",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Dwie liczby są w stosunku $2:7$, a większa jest o $15$ większa od mniejszej. Jakie to liczby?",
           "kroki": [
@@ -461,7 +490,8 @@
         {
           "id": "p8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Czy wielkości z tabeli ($x=2,5,8$ oraz $y=6,15,24$) są wprost proporcjonalne? Jeśli tak, zapisz wzór.",
           "kroki": [
@@ -476,7 +506,8 @@
         {
           "id": "p9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Czy wielkości z tabeli ($x=1,2,3,4$ oraz $y=2,5,8,11$) są wprost proporcjonalne?",
           "kroki": [
@@ -491,7 +522,8 @@
         {
           "id": "p10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Samochód zużywa $6$ l paliwa na $100$ km. Ile paliwa zużyje na $350$ km?",
           "kroki": [
@@ -511,7 +543,8 @@
         {
           "id": "p11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Drut o długości $5$ m waży $30$ dag. Ile waży $8$ m takiego drutu?",
           "kroki": [
@@ -531,7 +564,8 @@
         {
           "id": "p12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Wspólnicy wpłacili $2000$ zł i $3000$ zł. Zysk $1200$ zł podzielono proporcjonalnie do wkładów. Ile dostał każdy?",
           "kroki": [
@@ -551,7 +585,8 @@
         {
           "id": "p13",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Mieszankę o masie $24$ kg sporządzono z dwóch składników w stosunku $3:5$. Ile kilogramów jest każdego składnika?",
           "kroki": [
@@ -570,7 +605,8 @@
         {
           "id": "p14",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Wielkości $x$ i $y$ są wprost proporcjonalne. Dla $x=2$ jest $y=7$. Który wzór je opisuje i ile wynosi $y$ dla $x=6$?",
           "kroki": [
@@ -593,7 +629,8 @@
           "id": "e1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Zamiana kolejności w stosunku: dziewczynek $12$, chłopców $18$, więc stosunek dziewczynek do chłopców to $3:2$.",
           "poprawnie": "Kolejność liczb jest taka, jak w pytaniu: dziewczynki do chłopców to $12:18=2:3$."
@@ -602,7 +639,8 @@
           "id": "e2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Stosunek bez zamiany jednostek: $30\\text{ cm}$ do $1\\text{ m}$ to $30:1$.",
           "poprawnie": "Zamieniamy na tę samą jednostkę: $30:100=3:10$."
@@ -611,7 +649,8 @@
           "id": "e3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Dzielenie całości przez każdą z części osobno: $40$ zł w stosunku $3:5$ to $40:3$ i $40:5$.",
           "poprawnie": "Najpierw sumujemy części: $3+5=8$, potem $40:8=5$ zł i części $15$ zł oraz $25$ zł."
@@ -620,7 +659,8 @@
           "id": "e4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Stosowanie proporcjonalności prostej do zależności odwrotnej: $6$ malarzy, czyli dwa razy więcej, potrzebuje $16$ dni.",
           "poprawnie": "Więcej malarzy skraca czas: $24:6=4$ dni."
@@ -629,7 +669,8 @@
           "id": "e5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Założenie, że każda zależność jest proporcjonalna: wzrost $90$ cm w wieku $2$ lat daje $180$ cm w wieku $4$ lat.",
           "poprawnie": "Wzrost nie rośnie proporcjonalnie do wieku. Proporcjonalność trzeba uzasadnić treścią zadania."
@@ -637,7 +678,8 @@
         {
           "id": "e6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Uznanie tabeli ze stałą różnicą za proporcjonalną: $y=2,5,8,11$ dla $x=1,2,3,4$.",
           "poprawnie": "Ilorazy $y:x$ nie są równe, więc to nie jest wprost proporcjonalność."
@@ -645,7 +687,8 @@
         {
           "id": "e7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Pomylenie współczynnika: dla $x=2$, $y=7$ przyjęto $k=2\\cdot 7=14$.",
           "poprawnie": "$k=\\frac{y}{x}=\\frac{7}{2}=3{,}5$."
@@ -653,7 +696,8 @@
         {
           "id": "e8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Podział zysku po równo mimo różnych wkładów.",
           "poprawnie": "Zysk dzielimy w stosunku wkładów: $2:3$, czyli $480$ zł i $720$ zł."
@@ -661,7 +705,8 @@
         {
           "id": "e9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Zamiana ilorazu: dla $x=2$, $y=7$ zapisano $k=2:7$ i $y=\\frac{2}{7}x$.",
           "poprawnie": "$k=y:x$, więc $y=3{,}5x$."
@@ -669,14 +714,12 @@
         {
           "id": "e10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Traktowanie opłaty z abonamentem jak wielkości proporcjonalnej do czasu rozmów.",
           "poprawnie": "Opłata stała nie rośnie razem z czasem, więc iloraz nie jest stały."
         }
-      ],
-      "prerekwizyty": [
-        "ulamki.ulamek-liczby"
       ],
       "grafiki": [
         {
@@ -686,9 +729,13 @@
           "podpis": "Podział $40$ zł w stosunku $3:5$: osiem części po $5$ zł, czyli $15$ zł i $25$ zł.",
           "klasy": [
             6,
-            7
+            7,
+            8
           ]
         }
+      ],
+      "prerekwizyty": [
+        "ulamki.ulamek-liczby"
       ]
     },
     {
@@ -698,7 +745,8 @@
       "typ": "wzor",
       "klasy": [
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl6.droga-predkosc-czas"
@@ -718,14 +766,16 @@
         "obliczanie czasu"
       ],
       "streszczenie": {
-        "7": "W klasie VII zależność drogi, prędkości i czasu utrwalasz przy wielkościach wprost proporcjonalnych i przekształcaniu wzorów."
+        "7": "W klasie VII zależność drogi, prędkości i czasu utrwalasz przy wielkościach wprost proporcjonalnych i przekształcaniu wzorów.",
+        "8": "W klasie VIII wzór $s=v\\cdot t$ stosujesz w zadaniach tekstowych z równaniami (spotkanie, pościg) i w zadaniach egzaminacyjnych; treść jest taka jak w klasach VI–VII."
       },
       "bloki": [
         {
           "id": "b1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Prędkość mówi, jaką drogę ciało przebywa w jednostce czasu. Prędkość $60\\text{ km/h}$ oznacza, że w każdej godzinie ciało przebywa $60$ km. Zależność między drogą $s$, prędkością $v$ i czasem $t$ jest prosta, o ile ciało porusza się ze stałą prędkością."
@@ -734,7 +784,8 @@
           "id": "b2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Wzór na drogę to $s=v\\cdot t$. Z niego otrzymujemy prędkość $v=s:t$ oraz czas $t=s:v$. Jednostki muszą do siebie pasować: kilometry z godzinami dają $\\text{km/h}$, metry z sekundami dają $\\text{m/s}$."
@@ -743,7 +794,8 @@
           "id": "b3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Czas w minutach zamieniamy na godziny ułamkiem: $30\\text{ min}=\\frac{1}{2}\\text{ h}$, $15\\text{ min}=\\frac{1}{4}\\text{ h}$, $45\\text{ min}=\\frac{3}{4}\\text{ h}$, $20\\text{ min}=\\frac{1}{3}\\text{ h}$, $10\\text{ min}=\\frac{1}{6}\\text{ h}$. Czas $2\\text{ h }30\\text{ min}$ to $2\\frac{1}{2}\\text{ h}$, czyli $2{,}5\\text{ h}$ (a nie $2{,}30\\text{ h}$)."
@@ -752,7 +804,8 @@
           "id": "b4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zamiana jednostek prędkości: $1\\text{ m/s}=3{,}6\\text{ km/h}$, bo w ciągu godziny ($3600$ s) ciało przebywa $3600$ m, czyli $3{,}6$ km. Dlatego $10\\text{ m/s}=36\\text{ km/h}$, a $72\\text{ km/h}=72:3{,}6=20\\text{ m/s}$. Możesz też liczyć drogę w metrach i dzielić przez $3600$ s."
@@ -761,7 +814,8 @@
           "id": "b5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Godzinę przyjazdu znajdujemy, dodając czas jazdy do godziny odjazdu (np. $8\\!:\\!45$ i $2\\text{ h }30\\text{ min}$ dają $11\\!:\\!15$). Postój wlicza się do całkowitego czasu podróży, ale nie do czasu jazdy."
@@ -770,7 +824,8 @@
           "id": "b6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Gdy dwa obiekty jadą naprzeciw siebie, odległość między nimi maleje z prędkością równą sumie ich prędkości $v_1+v_2$. Czas do spotkania to odległość podzielona przez tę sumę."
@@ -779,7 +834,8 @@
           "id": "b7",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "wskazowka",
           "tekst": "Schemat postępowania: wypisz dane z jednostkami, ujednolić jednostki (minuty na godziny), wybierz wzór ($s=v\\cdot t$, $v=s:t$ albo $t=s:v$), oblicz i sprawdź sens wyniku (czy prędkość samochodu nie wyszła $3\\text{ km/h}$)."
@@ -790,7 +846,8 @@
           "id": "w1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "nazwa": "Droga",
           "zapis": "s=v\\cdot t",
@@ -800,7 +857,8 @@
           "id": "w2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "nazwa": "Prędkość",
           "zapis": "v=\\frac{s}{t}",
@@ -810,7 +868,8 @@
           "id": "w3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "nazwa": "Czas",
           "zapis": "t=\\frac{s}{v}",
@@ -820,7 +879,8 @@
           "id": "w4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "nazwa": "Zamiana jednostek prędkości",
           "zapis": "1\\text{ m/s}=3{,}6\\text{ km/h}",
@@ -832,7 +892,8 @@
           "id": "p1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Rowerzysta jedzie z prędkością $15\\text{ km/h}$ przez $3$ godziny. Jaką drogę pokona?",
           "kroki": [
@@ -848,7 +909,8 @@
           "id": "p2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Pociąg pokonał $240$ km w $3$ godziny. Z jaką średnią prędkością jechał?",
           "kroki": [
@@ -864,7 +926,8 @@
           "id": "p3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Samochód jedzie z prędkością $90\\text{ km/h}$. Ile czasu potrzebuje na trasę $270$ km?",
           "kroki": [
@@ -880,7 +943,8 @@
           "id": "p4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Chłopiec idzie z prędkością $4\\text{ km/h}$ przez $45$ minut. Jaką drogę przejdzie?",
           "kroki": [
@@ -901,7 +965,8 @@
           "id": "p5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Biegacz przebiegł $8$ km w $40$ minut. Z jaką prędkością biegł (w km/h)?",
           "kroki": [
@@ -922,7 +987,8 @@
           "id": "p6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Zamień $10\\text{ m/s}$ na km/h oraz $72\\text{ km/h}$ na m/s.",
           "kroki": [
@@ -943,7 +1009,8 @@
           "id": "p7",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Pociąg odjechał o $8\\!:\\!45$ i jechał $2$ godziny $30$ minut z prędkością $80\\text{ km/h}$. O której przyjechał i jaką drogę pokonał?",
           "kroki": [
@@ -964,7 +1031,8 @@
           "id": "p8",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Dwaj rowerzyści wyjeżdżają naprzeciw siebie z miejscowości odległych o $60$ km, jadąc z prędkościami $14\\text{ km/h}$ i $16\\text{ km/h}$. Po ilu godzinach się spotkają?",
           "kroki": [
@@ -987,7 +1055,8 @@
           "id": "e1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Wpisanie minut jako godzin: $45$ minut przy $4\\text{ km/h}$ daje $4\\cdot 45=180$ km.",
           "poprawnie": "Najpierw zamieniamy: $45\\text{ min}=\\frac{3}{4}\\text{ h}$, więc $s=4\\cdot\\frac{3}{4}=3$ km."
@@ -996,7 +1065,8 @@
           "id": "e2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Użycie niewłaściwego wzoru: droga to prędkość podzielona przez czas, $s=v:t$.",
           "poprawnie": "Droga to prędkość razy czas: $s=v\\cdot t$. Dzielimy, gdy szukamy prędkości lub czasu."
@@ -1005,7 +1075,8 @@
           "id": "e3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Mieszanie jednostek: $90$ km w $30$ minut daje $v=90:30=3\\text{ km/h}$.",
           "poprawnie": "$30\\text{ min}=\\frac{1}{2}\\text{ h}$, więc $v=90:\\frac{1}{2}=180\\text{ km/h}$."
@@ -1014,7 +1085,8 @@
           "id": "e4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Pominięcie przeliczenia: $10\\text{ m/s}=10\\text{ km/h}$.",
           "poprawnie": "$1\\text{ m/s}=3{,}6\\text{ km/h}$, więc $10\\text{ m/s}=36\\text{ km/h}$."
@@ -1023,7 +1095,8 @@
           "id": "e5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Odejmowanie prędkości przy jeździe naprzeciw siebie: odległość $60$ km, prędkości $14$ i $16$, więc czas to $60:2=30$ h.",
           "poprawnie": "Jadąc naprzeciw siebie, zbliżają się z prędkością $14+16=30\\text{ km/h}$, więc $t=60:30=2$ h."
@@ -1032,15 +1105,12 @@
           "id": "e6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Zapis $2\\text{ h }30\\text{ min}$ jako $2{,}30\\text{ h}$.",
           "poprawnie": "$30$ minut to pół godziny: $2\\text{ h }30\\text{ min}=2{,}5\\text{ h}$."
         }
-      ],
-      "prerekwizyty": [
-        "miary.czas",
-        "proporcje.proporcjonalnosc"
       ],
       "grafiki": [
         {
@@ -1050,9 +1120,14 @@
           "podpis": "Przy $v=60\\text{ km/h}$ po $1$, $2$ i $3$ godzinach rowerzysta pokonuje $60$, $120$ i $180$ km.",
           "klasy": [
             6,
-            7
+            7,
+            8
           ]
         }
+      ],
+      "prerekwizyty": [
+        "miary.czas",
+        "proporcje.proporcjonalnosc"
       ]
     }
   ]

@@ -10,7 +10,8 @@
         4,
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl4.oszczedzanie"
@@ -27,7 +28,8 @@
       "streszczenie": {
         "5": "W klasie V zadania o oszczędzaniu rozwiązujesz także na ułamkach dziesiętnych.",
         "6": "W klasie VI oszczędzanie utrwalasz w zadaniach wieloetapowych, także z ułamkami i procentami; treść jest taka jak w klasach IV–V.",
-        "7": "W klasie VII oszczędzanie utrwalasz przy procentach, lokatach i zadaniach wieloetapowych; treść jest taka jak w klasie V i VI."
+        "7": "W klasie VII oszczędzanie utrwalasz przy procentach, lokatach i zadaniach wieloetapowych; treść jest taka jak w klasie V i VI.",
+        "8": "W klasie VIII oszczędzanie utrwalasz w zadaniach z procentami, lokatami i równaniami; treść jest taka jak w klasach IV–VII."
       },
       "bloki": [
         {
@@ -120,7 +122,8 @@
         4,
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl4.cennik",
@@ -140,7 +143,8 @@
       "streszczenie": {
         "5": "W klasie V zadania o zakupach i cennikach rozwiązujesz także na ułamkach dziesiętnych.",
         "6": "W klasie VI zakupy i cenniki utrwalasz w zadaniach wieloetapowych i przy obniżkach; treść jest taka jak w klasach IV–V.",
-        "7": "W klasie VII zakupy i cenniki utrwalasz przy rabatach procentowych, średniej cenie i zadaniach wieloetapowych; treść jest taka jak w klasie V i VI."
+        "7": "W klasie VII zakupy i cenniki utrwalasz przy rabatach procentowych, średniej cenie i zadaniach wieloetapowych; treść jest taka jak w klasie V i VI.",
+        "8": "W klasie VIII zakupy i cenniki wracają w zadaniach egzaminacyjnych z procentami, średnią i równaniami; treść jest taka jak w klasach IV–VII."
       },
       "bloki": [
         {
@@ -270,10 +274,12 @@
       "typ": "metoda",
       "klasy": [
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
-        "kl6.zadania-wieloetapowe"
+        "kl6.zadania-wieloetapowe",
+        "kl8.zadania-otwarte"
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.XIV.1",
@@ -283,6 +289,7 @@
         "M.IV-VI.XIV.5",
         "M.IV-VI.XIV.6",
         "M.IV-VI.XIV.7",
+        "M.VII-VIII.III.4",
         "M.VII-VIII.V.5",
         "M.VII-VIII.VI.4"
       ],
@@ -305,14 +312,28 @@
           "zadania praktyczne klasy 7",
           "kolejne obniżki",
           "układanie równania do zadania"
+        ],
+        "8": [
+          "zadanie otwarte",
+          "pełny zapis rozwiązania",
+          "zadanie egzaminacyjne",
+          "egzamin ósmoklasisty",
+          "wybór metody",
+          "zadanie z rabatem",
+          "zadanie ze ścieżką wokół działki",
+          "punktacja zadania otwartego"
         ]
+      },
+      "streszczenie": {
+        "8": "W klasie VIII rozwiązujesz zadania egzaminacyjne i otwarte z pełnym zapisem rozwiązania: wybierasz metodę, planujesz kroki, zapisujesz rachunki z jednostkami i odpowiedź słowną, a na koniec sprawdzasz sensowność wyniku."
       },
       "bloki": [
         {
           "id": "b1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Zadanie wieloetapowe to zadanie, w którym odpowiedź wymaga kilku obliczeń: wynik jednego działania jest daną do następnego. Rozwiązanie dzielimy na etapy i zapisujemy je po kolei."
@@ -321,7 +342,8 @@
           "id": "b2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Plan rozwiązania: (1) przeczytaj zadanie ze zrozumieniem i podkreśl liczby oraz pytanie; (2) wypisz dane i to, czego szukasz – nie wszystkie dane muszą być potrzebne; (3) wykonaj czynności pomocnicze: rysunek, schemat, tabelę; (4) ułóż plan, zadając sobie pytania pomocnicze („co mogę obliczyć z tych danych?”); (5) wykonaj obliczenia, zapisując je z jednostkami; (6) sprawdź wynik i napisz odpowiedź zdaniem."
@@ -330,7 +352,8 @@
           "id": "b3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zależności w treści: słowa „o $15$ zł więcej”, „dwa razy tyle”, „reszta”, „razem” mówią, jakie działanie wykonać. Ustal, co jest całością, a co częścią, i które wielkości są od siebie zależne. Nadmiarowe dane (informacje niepotrzebne do odpowiedzi) pomijamy."
@@ -339,7 +362,8 @@
           "id": "b4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Sprawdzanie wyniku: oceń, czy wynik ma sens (cena nie może być ujemna, liczba osób musi być całkowita), oszacuj wynik, wykonaj działanie odwrotne albo sprawdź wynik w treści zadania. Gdy oceniasz cudze rozwiązanie, sprawdzaj kolejno każdy etap: czy odpowiada na pytanie pomocnicze, czy dane zostały przepisane poprawnie, czy działanie i jednostka są właściwe."
@@ -348,7 +372,8 @@
           "id": "b5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "W zadaniach z geometrią liczymy pole podłogi lub ścian i na tej podstawie liczbę płytek, litrów farby albo rolek tapety. Gdy pytamy o liczbę opakowań, wynik zaokrąglamy w górę do całości."
@@ -357,7 +382,8 @@
           "id": "b6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Układanie zadań: aby ułożyć zadanie do działania, np. $3\\cdot 12+5$, wybierz sytuację (zakupy), nadaj liczbom znaczenie (trzy zeszyty po $12$ zł i długopis za $5$ zł), sformułuj pytanie („ile zapłacono?”) i sprawdź, że zadanie ma jedno sensowne rozwiązanie. Do łamigłówek należą np. kwadraty magiczne, w których sumy w każdym wierszu, kolumnie i na przekątnych są równe."
@@ -366,7 +392,8 @@
           "id": "b7",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Nie zaczynaj od działania, tylko od pytania. Zadanie „$3$ zeszyty po $4$ zł i długopis za $5$ zł; ile reszty z $20$ zł?” wymaga najpierw obliczenia kosztu, a dopiero potem reszty. Odpowiedź musi zawierać jednostkę i odpowiadać na pytanie z treści."
@@ -374,7 +401,8 @@
         {
           "id": "b8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "W klasie VII w jednym zadaniu łączymy kilka działów: procenty (rabaty, podwyżki), wyrażenia algebraiczne i równania (oznaczamy niewiadomą literą i układamy równanie), geometrię (pola, obwody, twierdzenie Pitagorasa) oraz dane (średnia arytmetyczna). Plan rozwiązania pozostaje ten sam, ale w kroku „zapisz zależności” dochodzi wybór: obliczyć kolejno czy ułożyć równanie."
@@ -382,7 +410,8 @@
         {
           "id": "b9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zadania z procentami wieloetapowymi: kolejne obniżki obliczamy po kolei, bo każda dotyczy nowej ceny. Obniżki $25\\%$ i $10\\%$ nie dają $35\\%$, tylko $0{,}75\\cdot 0{,}9=0{,}675$ ceny, czyli łącznie $32{,}5\\%$ obniżki. Gdy pytają „o ile procent łącznie”, porównujemy cenę końcową z początkową."
@@ -390,7 +419,8 @@
         {
           "id": "b10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zadania z równaniem: oznacz najmniejszą (lub podaną) wielkość przez $x$, pozostałe wyraź przez $x$ zgodnie z treścią, zapisz równanie z danej sumy, iloczynu lub różnicy, rozwiąż, a potem policz wszystkie szukane wielkości i sprawdź je w treści zadania."
@@ -398,7 +428,8 @@
         {
           "id": "b11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zadania ze średnią: średnia z $n$ liczb to ich suma podzielona przez $n$. Aby po dodaniu kolejnego wyniku uzyskać żądaną średnią, oblicz potrzebną sumę ($\\text{średnia}\\cdot\\text{liczba wyników}$), odejmij sumę dotychczasową i otrzymasz brakujący wynik."
@@ -406,10 +437,59 @@
         {
           "id": "b12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zadania z twierdzeniem Pitagorasa: rysunek, na którym wskażesz trójkąt prostokątny (drabina oparta o ścianę, przekątna prostokąta, wysokość trójkąta równoramiennego), pozwala policzyć brakujący bok z $a^2+b^2=c^2$, gdzie $c$ jest przeciwprostokątną."
+        },
+        {
+          "id": "v8b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Zadanie otwarte wymaga samodzielnego zapisu rozwiązania: oznaczeń, obliczeń z jednostkami i odpowiedzi słownej. Na egzaminie ocenia się nie tylko wynik, ale i poprawność metody, więc każdy etap trzeba zapisać."
+        },
+        {
+          "id": "v8b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Plan rozwiązania: (1) przeczytaj zadanie i zaznacz dane i szukane; (2) zrób rysunek lub tabelę; (3) zaplanuj kroki, czyli co obliczyć najpierw; (4) zapisz rachunki z jednostkami; (5) sprawdź, czy wynik ma sens; (6) napisz odpowiedź zdaniem."
+        },
+        {
+          "id": "v8b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Wybór metody: zadania o cenach i procentach – mnożniki zmian; o ruchu – wzór $s=v\\cdot t$ lub równanie; o niewiadomej liczbie – równanie; o kole – wzory z $\\pi$ podane w treści ($\\pi\\approx 3{,}14$); o trójkącie prostokątnym – twierdzenie Pitagorasa; o prawdopodobieństwie – liczba wyników sprzyjających do liczby wszystkich."
+        },
+        {
+          "id": "v8b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Typowe sytuacje egzaminacyjne: ścieżka wokół prostokątnej działki (pole ścieżki to różnica pól dwóch prostokątów), rabat po rabacie, akwarium lub basen (objętość i litry), stół okrągły (pole koła), dwie oferty (porównanie przez równanie lub tabelę) i lokata."
+        },
+        {
+          "id": "v8b5",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Sprawdzanie: cena po obniżce jest mniejsza od początkowej, pole i objętość są dodatnie, długość boku trójkąta mniejsza od sumy dwóch pozostałych, a jednostki zgadzają się z pytaniem (zł, cm², litry)."
+        },
+        {
+          "id": "v8b6",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Samo „$58$” bez zapisu rozwiązania może nie dać pełnej liczby punktów. Błąd rachunkowy przy poprawnej metodzie kosztuje mniej niż zła metoda – dlatego zawsze pokazuj tok rozumowania."
         }
       ],
       "kroki": [
@@ -417,7 +497,8 @@
           "id": "k1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Przeczytaj zadanie i ustal, o co pytają."
         },
@@ -425,7 +506,8 @@
           "id": "k2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Wypisz dane, oznacz te potrzebne i pomiń niepotrzebne."
         },
@@ -433,7 +515,8 @@
           "id": "k3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Wykonaj rysunek, schemat lub tabelę, jeśli to pomaga."
         },
@@ -441,7 +524,8 @@
           "id": "k4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Ułóż plan: jakie pytania pomocnicze prowadzą do odpowiedzi?"
         },
@@ -449,7 +533,8 @@
           "id": "k5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Wykonaj obliczenia etap po etapie, zapisując jednostki."
         },
@@ -457,7 +542,8 @@
           "id": "k6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Sprawdź wynik (szacowanie, działanie odwrotne, sens) i napisz odpowiedź zdaniem."
         }
@@ -467,7 +553,8 @@
           "id": "p1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Ola kupiła $3$ zeszyty po $4$ zł i długopis za $5$ zł, a zapłaciła banknotem $20$ zł. Ile reszty dostała?",
           "kroki": [
@@ -493,7 +580,8 @@
           "id": "p2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Pokój ma kształt prostokąta $5\\text{ m}\\times 4\\text{ m}$. Podłogę pokryto panelami po $20$ zł za $1\\text{ m}^2$, a do kupna dochodzi listwa za $30$ zł. Ile zapłacono razem?",
           "kroki": [
@@ -519,7 +607,8 @@
           "id": "p3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "W klasie jest $28$ uczniów. $\\frac{3}{7}$ z nich jeździ do szkoły rowerem, a połowa pozostałych idzie pieszo. Ilu uczniów idzie pieszo?",
           "kroki": [
@@ -545,7 +634,8 @@
           "id": "p4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Pani Anna ma $200$ zł. Wydała $50\\%$ tej kwoty na książki, a $10\\%$ tego, co jej zostało, na zakładki. Ile pieniędzy zostało?",
           "kroki": [
@@ -571,7 +661,8 @@
           "id": "p5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Czy w tym zadaniu są dane niepotrzebne? „Rowerzysta jechał $2$ godziny z prędkością $15\\text{ km/h}$, a potem odpoczywał $30$ minut. Jaką drogę przejechał?”",
           "kroki": [
@@ -591,7 +682,8 @@
           "id": "p6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Uczeń rozwiązał zadanie: „Kupiono $4$ długopisy po $3$ zł i zeszyt za $6$ zł. Ile reszty z $20$ zł?” i zapisał: $4\\cdot 3=12$, $12-6=6$, $20-6=14$. Gdzie jest błąd?",
           "kroki": [
@@ -616,7 +708,8 @@
           "id": "p7",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Ułóż zadanie tekstowe do działania $3\\cdot 12+5$.",
           "kroki": [
@@ -635,7 +728,8 @@
           "id": "p8",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Uzupełnij kwadrat magiczny $3\\times 3$ z liczb od $1$ do $9$, jeśli w środku stoi $5$, a w pierwszym wierszu są liczby $2$, $7$, $6$. Sumy w wierszach, kolumnach i na przekątnych mają być równe.",
           "kroki": [
@@ -658,7 +752,8 @@
         {
           "id": "p9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Kurtka kosztuje $240$ zł. Najpierw obniżono jej cenę o $25\\%$, a potem nową cenę obniżono o $10\\%$. Jaka jest cena końcowa i o ile procent łącznie spadła cena?",
           "kroki": [
@@ -683,7 +778,8 @@
         {
           "id": "p10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Ania, Bartek i Celina mają razem $175$ zł. Bartek ma o $15$ zł więcej niż Ania, a Celina dwa razy tyle co Ania. Ile pieniędzy ma każde z nich?",
           "kroki": [
@@ -713,7 +809,8 @@
         {
           "id": "p11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Drabina o długości $2{,}5\\text{ m}$ jest oparta o ścianę, a jej dolny koniec stoi $1{,}5\\text{ m}$ od ściany. Na jakiej wysokości drabina dotyka ściany?",
           "kroki": [
@@ -733,7 +830,8 @@
         {
           "id": "p12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Z czterech sprawdzianów Ola dostała oceny $3$, $5$, $4$, $4$. Jaką ocenę musi dostać z piątego, aby średnia wyniosła $4{,}2$?",
           "kroki": [
@@ -754,6 +852,144 @@
             }
           ],
           "odpowiedz": "Ola musi dostać ocenę $5$."
+        },
+        {
+          "id": "v8p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Działka ma kształt prostokąta o wymiarach $20\\text{ m}\\times 12\\text{ m}$. Wokół działki (na zewnątrz) wykonano ścieżkę o szerokości $1$ m. Oblicz pole ścieżki.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wymiary figury razem ze ścieżką.",
+              "zapis": "22\\text{ m}\\times 14\\text{ m}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pole większego i mniejszego prostokąta.",
+              "zapis": "22\\cdot 14=308,\\quad 20\\cdot 12=240"
+            },
+            {
+              "id": "s3",
+              "tekst": "Pole ścieżki to różnica.",
+              "zapis": "308-240=68"
+            }
+          ],
+          "odpowiedz": "Ścieżka ma pole $68\\text{ m}^2$."
+        },
+        {
+          "id": "v8p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Kurtka kosztowała $240$ zł. Obniżono cenę o $25\\%$, a następnie nową cenę obniżono jeszcze o $10\\%$. Ile kosztuje po obu obniżkach?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Po pierwszej obniżce.",
+              "zapis": "240\\cdot 0{,}75=180"
+            },
+            {
+              "id": "s2",
+              "tekst": "Po drugiej obniżce (od nowej ceny).",
+              "zapis": "180\\cdot 0{,}9=162"
+            }
+          ],
+          "odpowiedz": "Kurtka kosztuje $162$ zł."
+        },
+        {
+          "id": "v8p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Blat okrągłego stołu ma średnicę $120$ cm. Oblicz jego pole. Przyjmij $\\pi\\approx 3{,}14$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Promień.",
+              "zapis": "r=120:2=60"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pole.",
+              "zapis": "P=3{,}14\\cdot 60^2=3{,}14\\cdot 3600=11\\,304"
+            }
+          ],
+          "odpowiedz": "Pole blatu to około $11\\,304\\text{ cm}^2$."
+        },
+        {
+          "id": "v8p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Oferta A: abonament $30$ zł plus $0{,}20$ zł za minutę. Oferta B: $50$ zł bez opłat za minuty. Po ilu minutach oferty kosztują tyle samo i która jest tańsza dla dłuższych rozmów?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zapisujemy równanie kosztów dla $m$ minut.",
+              "zapis": "30+0{,}2m=50"
+            },
+            {
+              "id": "s2",
+              "tekst": "Rozwiązujemy.",
+              "zapis": "0{,}2m=20\\ \\Rightarrow\\ m=100"
+            },
+            {
+              "id": "s3",
+              "tekst": "Dla $m\\gt 100$ oferta A kosztuje więcej niż $50$ zł."
+            }
+          ],
+          "odpowiedz": "Po $100$ minutach koszty są równe; dla dłuższych rozmów tańsza jest oferta B."
+        },
+        {
+          "id": "v8p5",
+          "klasy": [
+            8
+          ],
+          "tresc": "Basen ma wymiary $25\\text{ m}\\times 10\\text{ m}\\times 2\\text{ m}$. Napełniono go wodą do $80\\%$ wysokości. Ile litrów wody jest w basenie?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wysokość wody.",
+              "zapis": "2\\cdot 0{,}8=1{,}6"
+            },
+            {
+              "id": "s2",
+              "tekst": "Objętość w metrach sześciennych.",
+              "zapis": "25\\cdot 10\\cdot 1{,}6=400"
+            },
+            {
+              "id": "s3",
+              "tekst": "$1\\text{ m}^3=1000\\text{ l}$.",
+              "zapis": "400\\cdot 1000=400\\,000"
+            }
+          ],
+          "odpowiedz": "W basenie jest $400\\,000$ litrów wody."
+        },
+        {
+          "id": "v8p6",
+          "klasy": [
+            8
+          ],
+          "tresc": "Ania ma o $20$ zł więcej niż Basia, a razem mają $130$ zł. Ile pieniędzy ma Ania?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Niech $x$ to kwota Basi, wtedy Ania ma $x+20$.",
+              "zapis": "x+(x+20)=130"
+            },
+            {
+              "id": "s2",
+              "tekst": "Rozwiązujemy.",
+              "zapis": "2x=110\\ \\Rightarrow\\ x=55"
+            },
+            {
+              "id": "s3",
+              "tekst": "Ania ma $55+20$."
+            }
+          ],
+          "odpowiedz": "Ania ma $75$ zł."
         }
       ],
       "typoweBledy": [
@@ -761,7 +997,8 @@
           "id": "e1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Rozwiązywanie od razu jednym działaniem bez planu: $3\\cdot 4+5-20$ w zadaniu o reszcie.",
           "poprawnie": "Najpierw ustal pytania pomocnicze: koszt zakupów, potem reszta ($20-17=3$ zł). Wynik ujemny sygnalizuje błąd w planie."
@@ -770,7 +1007,8 @@
           "id": "e2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Użycie wszystkich danych z treści, także niepotrzebnych: do drogi rowerzysty dodano czas odpoczynku.",
           "poprawnie": "Droga zależy od prędkości i czasu jazdy. Dane o odpoczynku pomijamy."
@@ -779,7 +1017,8 @@
           "id": "e3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Przeniesienie wyniku z błędną jednostką: koszt paneli $400$ zamiast $400$ zł lub pole zapisane w metrach.",
           "poprawnie": "Każdy wynik zapisujemy z jednostką ($400$ zł, $20\\text{ m}^2$) i sprawdzamy, czy pasuje do pytania."
@@ -788,7 +1027,8 @@
           "id": "e4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Brak sprawdzenia sensu: wynik „$3{,}5$ ucznia”.",
           "poprawnie": "Liczba osób jest całkowita. Wynik ułamkowy oznacza błąd w obliczeniach albo w planie."
@@ -797,7 +1037,8 @@
           "id": "e5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Zaokrąglenie liczby opakowań w dół: $43$ m² podłogi i płytki po $0{,}25\\text{ m}^2$ dają $172{,}4$, więc kupujemy $172$ płytki.",
           "poprawnie": "Przy liczbie sztuk, które trzeba kupić, zaokrąglamy w górę: $173$ płytki."
@@ -806,7 +1047,8 @@
           "id": "e6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Ułożone zadanie do działania, które nie ma sensownej odpowiedzi (np. $-3$ zeszyty).",
           "poprawnie": "Zadanie ma opisywać realną sytuację, a wynik musi być sensowny i jednoznaczny."
@@ -814,7 +1056,8 @@
         {
           "id": "e7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Dodanie kolejnych obniżek: $25\\%$ i $10\\%$ dają obniżkę o $35\\%$.",
           "poprawnie": "Każda obniżka dotyczy nowej ceny: $0{,}75\\cdot 0{,}9=0{,}675$, czyli łącznie $32{,}5\\%$."
@@ -822,7 +1065,8 @@
         {
           "id": "e8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Ułożenie równania bez oznaczenia, co oznacza niewiadoma, i podanie samego $x$ jako odpowiedzi.",
           "poprawnie": "Zapisz, co oznacza $x$, policz wszystkie szukane wielkości i podaj odpowiedź słowami."
@@ -830,10 +1074,51 @@
         {
           "id": "e9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Użycie twierdzenia Pitagorasa w trójkącie, który nie jest prostokątny.",
           "poprawnie": "Wzór $a^2+b^2=c^2$ dotyczy tylko trójkąta prostokątnego, a $c$ jest przeciwprostokątną."
+        },
+        {
+          "id": "v8e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Brak odpowiedzi słownej: na końcu rozwiązania stoi tylko liczba $162$.",
+          "poprawnie": "Dopisz zdanie: „Kurtka po obu obniżkach kosztuje $162$ zł”."
+        },
+        {
+          "id": "v8e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Dodanie procentów dwóch obniżek: $25\\%+10\\%=35\\%$, więc $240\\cdot 0{,}65=156$.",
+          "poprawnie": "Druga obniżka dotyczy nowej ceny: $240\\cdot 0{,}75\\cdot 0{,}9=162$."
+        },
+        {
+          "id": "v8e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Zła jednostka: pole blatu podane w centymetrach.",
+          "poprawnie": "Pole mierzymy w centymetrach kwadratowych: $\\text{cm}^2$."
+        },
+        {
+          "id": "v8e4",
+          "klasy": [
+            8
+          ],
+          "blad": "Ścieżka wokół działki o szerokości $1$ m jako dwa dodatkowe metry tylko do jednego wymiaru: $(20+1)\\cdot 12$.",
+          "poprawnie": "Ścieżka dookoła zwiększa oba wymiary o $2\\cdot 1$ m: $22\\cdot 14$."
+        },
+        {
+          "id": "v8e5",
+          "klasy": [
+            8
+          ],
+          "blad": "Pominięcie przeliczenia jednostek: $400\\text{ m}^3=400$ litrów.",
+          "poprawnie": "$1\\text{ m}^3=1000\\text{ l}$, więc $400\\,000$ litrów."
         }
       ],
       "prerekwizyty": [

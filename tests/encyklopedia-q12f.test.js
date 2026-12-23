@@ -51,12 +51,12 @@ const idZHrefu = (h) => new URLSearchParams(h.replace(/^[^#]*#/, '')).get('haslo
 
 // ---------- plan haseł i mapowanie ----------
 
-test('plan.json jest aktualny względem katalogu Q12d i zawiera 72 hasła (32 z grafiką, 2 z planowanymi wymaganiami klas VII–VIII)', () => {
+test('plan.json jest aktualny względem katalogu Q12d i zawiera 72 hasła (32 z grafiką, bez planowanych wymagań – Q12j zakończyło klasę VIII)', () => {
   assert.equal(tekst('../public/data/encyklopedia/plan.json'), serializuj(planPubliczny(katalog)));
   const p = Object.values(plan.hasla);
   assert.equal(p.length, 72);
   assert.equal(p.filter((h) => h.grafika).length, 32);
-  assert.equal(p.filter((h) => h.planowane.length).length, 2);
+  assert.equal(p.filter((h) => h.planowane.length).length, 0);
 });
 
 test('mapowanie: każde z 129 zagadnień należy do hasła z planu, relacje wiele-do-jednego zachowane', () => {
@@ -108,7 +108,7 @@ test('haslaKlasy: tylko hasła przypisane do klasy, bez duplikatów, z tytułem 
   assert.equal(L.haslaKlasy(model, stan(5)).length, 42, 'klasa V: hasła Q12g-G1–G6 (całe pokrycie klasy V)');
   assert.equal(L.haslaKlasy(model, stan(6)).length, 53, 'klasa VI: hasła Q12h (pełne pokrycie klasy VI)');
   assert.equal(L.haslaKlasy(model, stan(7)).length, 42, 'klasa VII: hasła Q12i (pełne pokrycie klasy VII)');
-  assert.equal(L.haslaKlasy(model, stan(8)).length, 0, 'klasa VIII: treści jeszcze nie ma');
+  assert.equal(L.haslaKlasy(model, stan(8)).length, 63, 'klasa VIII: hasła Q12j (pełne pokrycie klasy VIII)');
   const bryly = L.haslaKlasy(model, stan(4)).find((x) => x.haslo.id === 'bryly.rozpoznawanie-bryl');
   assert.equal(bryly.tytul, 'Prostopadłościan i graniastosłupy');
   assert.notEqual(bryly.tytul, bryly.haslo.tytul);
@@ -148,31 +148,28 @@ test('widok klasy IV → Hasła: tytuły klasowe, linki tylko do istniejących h
   assert.ok(hrefy(v.korzen).some((h) => h.includes('widok=hasla')), 'przełącznik widoku');
 });
 
-test('widok klasy VIII → Hasła: brak martwych linków, lista „W przygotowaniu” z oznaczeniami, bez pustych elementów', async () => {
+test('widok klasy VIII → Hasła: 63 hasła bez martwych linków, bez listy „W przygotowaniu”, bez pustych elementów', async () => {
   const v = nowyWidok();
   await v.pokaz('#klasa=8&widok=hasla');
   const t = v.korzen.textContent;
-  assert.match(t, /W przygotowaniu \(\d+\)/);
-  assert.match(t, /Dla tej klasy nie ma jeszcze gotowych haseł/);
-  assert.match(t, /Część planowana/);
-  assert.match(t, /Grafika w przygotowaniu/);
-  assert.equal(hrefy(v.korzen).map(idZHrefu).filter(Boolean).length, 0);
+  assert.match(t, /Klasa VIII – hasła/);
+  assert.doesNotMatch(t, /W przygotowaniu \(\d+\)/);
+  assert.doesNotMatch(t, /Dla tej klasy nie ma jeszcze gotowych haseł/);
+  const idy = hrefy(v.korzen).map(idZHrefu).filter(Boolean);
+  assert.equal(idy.length, 63);
+  for (const id of idy) assert.ok(idyIndeksu.has(id), id);
+  assert.equal(L.haslaWPrzygotowaniu(model, 8).length, 0);
   const pozycje = v.korzen.wszystkie((n) => n.className === 'enc-pozycja');
-  assert.equal(pozycje.length, L.haslaWPrzygotowaniu(model, 8).length);
   assert.ok(pozycje.every((p) => p.textContent.trim().length > 3));
 });
 
-test('widok działów i zagadnień: „Hasło w przygotowaniu” zamiast „Brak haseł”, tytuł z planu', async () => {
+test('widok działów i zagadnień: po Q12j żadne zagadnienie żadnej klasy nie ma statusu „Hasło w przygotowaniu”', async () => {
   const v = nowyWidok();
-  // Klasy V–VII mają już hasła dla wszystkich zagadnień (Q12g-G6, Q12h, Q12i), więc „w przygotowaniu” sprawdzamy w klasie VIII.
-  const dzialVI = L.znajdzKlase(model, 8).dzialy.find((d) => d.zagadnienia.some((x) => !x.hasla.length));
-  await v.pokaz(`#klasa=8&dzial=${dzialVI.id}`);
-  assert.match(v.korzen.textContent, /Hasło w przygotowaniu/);
+  for (const k of model.klasy) for (const d of k.dzialy) for (const z of d.zagadnienia) assert.ok(z.hasla.length, z.id);
+  const dzial = L.znajdzKlase(model, 8).dzialy[0];
+  await v.pokaz(`#klasa=8&dzial=${dzial.id}`);
+  assert.doesNotMatch(v.korzen.textContent, /Hasło w przygotowaniu/);
   assert.doesNotMatch(v.korzen.textContent, /Brak haseł/);
-  const z = L.znajdzKlase(model, 8).dzialy.flatMap((d) => d.zagadnienia).find((x) => !x.hasla.length && model.planPoZagadnieniu.has(x.id));
-  await v.pokaz(`#klasa=8&zag=${z.id}`);
-  const tytul = model.plan.get(model.planPoZagadnieniu.get(z.id)[0]).tytul;
-  assert.ok(v.korzen.textContent.includes(`Hasło „${tytul}” jest w przygotowaniu`));
 });
 
 test('każde zagadnienie bez gotowego hasła ma hasło w planie (żadne nie wisi bez oznaczenia)', () => {
@@ -190,7 +187,7 @@ test('strona hasła: grafika i planowane wymagania są opisane, hasło bez oznac
   await v.pokaz('#haslo=geometria.katy&klasa=6');
   assert.doesNotMatch(v.korzen.textContent, /dopiero planowana/);
   await v.pokaz('#haslo=geometria.proste-odcinki&klasa=4');
-  assert.match(v.korzen.textContent, /\(klasa VIII\) jest dopiero planowana/);
+  assert.doesNotMatch(v.korzen.textContent, /dopiero planowana/); // Q12j: klasa VIII ma już treść
   const czyste = [...idyIndeksu].find((id) => !plan.hasla[id].grafika && !plan.hasla[id].planowane.length);
   await v.pokaz(`#haslo=${czyste}&klasa=4`);
   assert.equal(v.korzen.wszystkie((n) => n.className === 'enc-uwaga').length, 0);

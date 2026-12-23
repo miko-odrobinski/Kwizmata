@@ -9,7 +9,8 @@
       "klasy": [
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl5.czworokaty"
@@ -27,9 +28,21 @@
         "osie symetrii",
         "przekątne"
       ],
+      "synonimyKlasowe": {
+        "8": [
+          "własności przekątnych",
+          "dwusieczna kąta równoległoboku",
+          "kąty równoległoboku",
+          "przekątne rombu",
+          "kąty trapezu równoramiennego",
+          "prawdziwe i fałszywe zdania o czworokątach",
+          "kontrprzykład"
+        ]
+      },
       "streszczenie": {
         "6": "W klasie VI czworokąty utrwalasz przy polach figur złożonych i rysowaniu prostych równoległych i prostopadłych; treść jest taka jak w klasie V.",
-        "7": "W klasie VII własności czworokątów utrwalasz przy kątach przy prostych równoległych, polach figur i przekątnych w układzie współrzędnych; treść jest taka jak w klasie V."
+        "7": "W klasie VII własności czworokątów utrwalasz przy kątach przy prostych równoległych, polach figur i przekątnych w układzie współrzędnych; treść jest taka jak w klasie V.",
+        "8": "W klasie VIII wykorzystujesz własności przekątnych czworokątów, kąty w równoległoboku, rombie i trapezie równoramiennym oraz dwusieczną kąta równoległoboku, a także rozstrzygasz prawdziwość zdań o czworokątach kontrprzykładem."
       },
       "bloki": [
         {
@@ -66,6 +79,38 @@
           "id": "b7",
           "rodzaj": "tekst",
           "tekst": "Sumę kątów czworokąta obliczamy, dzieląc go przekątną na dwa trójkąty: $2\\cdot 180^{\\circ}=360^{\\circ}$."
+        },
+        {
+          "id": "v8b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Przekątne czworokątów: w równoległoboku dzielą się na połowy; w prostokącie są równe i dzielą się na połowy; w rombie są prostopadłe, dzielą się na połowy i dzielą kąty rombu na połowy; w kwadracie mają wszystkie te własności; w trapezie równoramiennym są równe."
+        },
+        {
+          "id": "v8b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Kąty w równoległoboku: przeciwległe są równe, a sąsiednie dają razem $180^\\circ$. W trapezie równoramiennym kąty przy tej samej podstawie są równe, a kąty przy ramieniu dają razem $180^\\circ$."
+        },
+        {
+          "id": "v8b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Dwusieczna kąta równoległoboku odcina trójkąt równoramienny: gdy dwusieczna kąta $A$ w równoległoboku $ABCD$ przecina bok $CD$ w punkcie $E$, to $|DE|=|AD|$ (kąty $DAE$, $EAB$ i $AED$ są równe, bo $AB\\parallel CD$)."
+        },
+        {
+          "id": "v8b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Aby obalić zdanie ogólne o czworokątach, wystarczy kontrprzykład. „Każdy czworokąt o równych przekątnych jest prostokątem” jest fałszem: trapez równoramienny ma równe przekątne i nie jest prostokątem."
         }
       ],
       "wzory": [
@@ -207,6 +252,115 @@
             }
           ],
           "odpowiedz": "Tak, każdy kwadrat jest rombem (ale nie każdy romb jest kwadratem)."
+        },
+        {
+          "id": "v8p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "W równoległoboku jeden z kątów ma $65^\\circ$. Oblicz pozostałe kąty.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąt przeciwległy jest równy.",
+              "zapis": "65^\\circ"
+            },
+            {
+              "id": "s2",
+              "tekst": "Kąty sąsiednie dopełniają do $180^\\circ$.",
+              "zapis": "180^\\circ-65^\\circ=115^\\circ"
+            }
+          ],
+          "odpowiedz": "Kąty mają $65^\\circ$, $115^\\circ$, $65^\\circ$, $115^\\circ$."
+        },
+        {
+          "id": "v8p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Romb ma przekątne $12$ cm i $16$ cm. Oblicz jego bok i pole.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Przekątne dzielą się na połowy pod kątem prostym: trójkąt prostokątny o przyprostokątnych $6$ i $8$.",
+              "zapis": "a=\\sqrt{36+64}=10"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pole z przekątnych.",
+              "zapis": "\\frac{12\\cdot 16}{2}=96"
+            }
+          ],
+          "odpowiedz": "Bok ma $10$ cm, pole $96\\text{ cm}^2$."
+        },
+        {
+          "id": "v8p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Równoległobok $ABCD$ ma boki $|AB|=10$ i $|AD|=6$. Dwusieczna kąta $A$ przecina bok $CD$ w punkcie $E$. Oblicz $|EC|$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Trójkąt $ADE$ jest równoramienny.",
+              "zapis": "|DE|=|AD|=6"
+            },
+            {
+              "id": "s2",
+              "tekst": "Bok $CD$ ma $10$.",
+              "zapis": "|EC|=10-6=4"
+            }
+          ],
+          "odpowiedz": "$|EC|=4$."
+        },
+        {
+          "id": "v8p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "W trapezie równoramiennym kąt przy dłuższej podstawie ma $70^\\circ$. Oblicz kąty przy krótszej podstawie.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąty przy ramieniu dają razem $180^\\circ$.",
+              "zapis": "180^\\circ-70^\\circ=110^\\circ"
+            }
+          ],
+          "odpowiedz": "Kąty przy krótszej podstawie mają po $110^\\circ$."
+        },
+        {
+          "id": "v8p5",
+          "klasy": [
+            8
+          ],
+          "tresc": "Przekątna prostokąta ma $13$ cm, a jeden bok $5$ cm. Oblicz drugi bok i pole.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Twierdzenie Pitagorasa.",
+              "zapis": "b=\\sqrt{13^2-5^2}=\\sqrt{144}=12"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pole.",
+              "zapis": "5\\cdot 12=60"
+            }
+          ],
+          "odpowiedz": "Drugi bok ma $12$ cm, a pole $60\\text{ cm}^2$."
+        },
+        {
+          "id": "v8p6",
+          "klasy": [
+            8
+          ],
+          "tresc": "Czy zdanie „Każdy czworokąt o prostopadłych przekątnych jest rombem” jest prawdziwe?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Szukamy kontrprzykładu: deltoid o prostopadłych przekątnych, którego sąsiednie boki mają różne długości."
+            }
+          ],
+          "odpowiedz": "Zdanie jest fałszywe – deltoid niebędący rombem jest kontrprzykładem."
         }
       ],
       "typoweBledy": [
@@ -234,13 +388,39 @@
           "id": "e5",
           "blad": "Przyjęcie, że każdy równoległobok ma osie symetrii.",
           "poprawnie": "Równoległobok niebędący prostokątem ani rombem nie ma osi symetrii."
+        },
+        {
+          "id": "v8e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Sąsiednie kąty równoległoboku równe: „kąty $65^\\circ$, $65^\\circ$, $115^\\circ$, $115^\\circ$ po kolei”.",
+          "poprawnie": "Równe są kąty przeciwległe; sąsiednie dają razem $180^\\circ$: $65^\\circ$, $115^\\circ$, $65^\\circ$, $115^\\circ$."
+        },
+        {
+          "id": "v8e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Przekątne rombu uznane za równe.",
+          "poprawnie": "Równe przekątne ma prostokąt; w rombie są prostopadłe i różnej długości (poza kwadratem)."
+        },
+        {
+          "id": "v8e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Przy dwusiecznej: $|DE|=|DC|$.",
+          "poprawnie": "Trójkąt $ADE$ jest równoramienny: $|DE|=|AD|$, a nie $|DC|$."
+        },
+        {
+          "id": "v8e4",
+          "klasy": [
+            8
+          ],
+          "blad": "Przekątne trapezu dzielą się na połowy.",
+          "poprawnie": "To własność równoległoboku; w trapezie, który nie jest równoległobokiem, nie dzielą się na połowy."
         }
-      ],
-      "prerekwizyty": [
-        "geometria.wielokaty"
-      ],
-      "powiazane": [
-        "geometria.pola-wielokatow"
       ],
       "grafiki": [
         {
@@ -255,6 +435,12 @@
           "opis": "Cztery czworokąty z zaznaczonymi przerywaną linią osiami symetrii. Kwadrat ma cztery osie: dwie przechodzące przez środki przeciwległych boków i dwie przekątne. Prostokąt, który nie jest kwadratem, ma dwie osie przechodzące przez środki przeciwległych boków. Romb ma dwie osie, którymi są jego przekątne. Równoległobok, który nie jest prostokątem ani rombem, nie ma osi symetrii.",
           "podpis": "Osie symetrii kwadratu, prostokąta i rombu. Równoległobok nie ma osi symetrii."
         }
+      ],
+      "prerekwizyty": [
+        "geometria.wielokaty"
+      ],
+      "powiazane": [
+        "geometria.pola-wielokatow"
       ]
     },
     {
@@ -269,7 +455,8 @@
       "klasy": [
         4,
         5,
-        6
+        6,
+        8
       ],
       "zagadnienia": [
         "kl4.katy",
@@ -301,7 +488,8 @@
         ]
       },
       "streszczenie": {
-        "5": "W klasie V kąty utrwalasz przy kątach przyległych i wierzchołkowych oraz w sumie kątów trójkąta."
+        "5": "W klasie V kąty utrwalasz przy kątach przyległych i wierzchołkowych oraz w sumie kątów trójkąta.",
+        "8": "W klasie VIII rodzaje i miary kątów utrwalasz przy kątach w trójkątach, czworokątach, wielokątach foremnych i w okręgu; zasady są takie jak w klasach IV–VI."
       },
       "bloki": [
         {
@@ -322,7 +510,8 @@
         {
           "id": "b4",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Miarę kąta podajemy w stopniach ($^\\circ$) i mierzymy kątomierzem. Kąt pełny ma $360^\\circ$, półpełny $180^\\circ$, a prosty $90^\\circ$. Jeden stopień to $\\frac{1}{360}$ kąta pełnego. Kąty o równych miarach są równe niezależnie od długości narysowanych ramion."
@@ -330,7 +519,8 @@
         {
           "id": "b5",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Mierzenie kąta: umieść środek kątomierza w wierzchołku kąta, ustaw podstawę kątomierza wzdłuż jednego ramienia tak, aby ramię przechodziło przez $0^\\circ$, i odczytaj miarę w miejscu, w którym przechodzi drugie ramię. Odczytuj z tej podziałki, na której zero leży na ramieniu. Sprawdź wynik rodzajem kąta: kąt ostry ma miarę mniejszą od $90^\\circ$."
@@ -338,7 +528,8 @@
         {
           "id": "b6",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Rysowanie kąta o danej mierze, np. $70^\\circ$: narysuj ramię z wierzchołka, przyłóż kątomierz środkiem do wierzchołka, a zero do ramienia, zaznacz punkt przy kresce $70^\\circ$ (na właściwej podziałce) i poprowadź drugie ramię z wierzchołka przez zaznaczony punkt."
@@ -346,7 +537,8 @@
         {
           "id": "b7",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Kąty porównujemy po miarach: większa miara oznacza większy kąt. Gdy dwie miary są powiązane („kąt $β$ jest o $25^\\circ$ większy od $α$”), stosujemy dodawanie lub odejmowanie. Na tarczy zegara godzina oznacza $\\frac{360^\\circ}{12}=30^\\circ$, więc o $4\\!:\\!00$ wskazówki tworzą kąt $4\\cdot 30^\\circ=120^\\circ$."
@@ -387,7 +579,8 @@
         {
           "id": "p3",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Wierzchołek kąta leży w środku kątomierza, jedno ramię biegnie przez $0^\\circ$, a drugie przechodzi przez kreskę $50^\\circ$ na tej samej podziałce. Jaką miarę ma kąt i jakiego jest rodzaju?",
           "kroki": [
@@ -407,7 +600,8 @@
         {
           "id": "p4",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Opisz, jak narysować kąt o mierze $70^\\circ$.",
           "kroki": [
@@ -429,7 +623,8 @@
         {
           "id": "p5",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Uporządkuj kąty $α=48^\\circ$, $β=120^\\circ$, $γ=84^\\circ$ od najmniejszego do największego i podaj ich rodzaje.",
           "kroki": [
@@ -448,7 +643,8 @@
         {
           "id": "p6",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Jaki kąt tworzą wskazówki zegara o godzinie $5\\!:\\!00$ i o $3\\!:\\!00$?",
           "kroki": [
@@ -468,7 +664,8 @@
         {
           "id": "p7",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Kąt $α$ ma $40^\\circ$, a kąt $β$ jest o $25^\\circ$ większy. Jaką miarę ma $β$?",
           "kroki": [
@@ -495,7 +692,8 @@
         {
           "id": "e3",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Odczyt z niewłaściwej podziałki: kąt ostry odczytany jako $130^\\circ$ zamiast $50^\\circ$.",
           "poprawnie": "Odczytuj podziałkę, na której ramię przechodzi przez $0^\\circ$. Kąt ostry nie może mieć $130^\\circ$."
@@ -503,7 +701,8 @@
         {
           "id": "e4",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Środek kątomierza poza wierzchołkiem albo ramię nieprzechodzące przez zero.",
           "poprawnie": "Środek kątomierza kładziemy dokładnie w wierzchołku, a jedno ramię ustawiamy wzdłuż zera."
@@ -511,7 +710,8 @@
         {
           "id": "e5",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Porównanie kątów po długości narysowanych ramion.",
           "poprawnie": "O wielkości kąta decyduje miara (rozwarcie ramion), a nie ich długość."
@@ -519,7 +719,8 @@
         {
           "id": "e6",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Pomylenie kątów: kąt półpełny ma $90^\\circ$.",
           "poprawnie": "Kąt prosty ma $90^\\circ$, półpełny $180^\\circ$, pełny $360^\\circ$."
@@ -527,14 +728,12 @@
         {
           "id": "e7",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Zaznaczanie kąta od złego zera przy rysowaniu: $70^\\circ$ odmierzone od $180^\\circ$.",
           "poprawnie": "Zero przykładamy do ramienia, od którego odmierzasz, i odczytujemy z tej samej podziałki."
         }
-      ],
-      "prerekwizyty": [
-        "geometria.proste-odcinki"
       ],
       "grafiki": [
         {
@@ -543,9 +742,13 @@
           "opis": "Kątomierz w kształcie półkola z podziałką od 0 do 180 stopni. Jego środek leży w wierzchołku kąta, a jedno ramię kąta biegnie wzdłuż poziomej podstawy kątomierza przez zero. Drugie ramię przechodzi przez kreskę 50 stopni, więc miara zaznaczonego kąta wynosi 50 stopni i jest to kąt ostry.",
           "podpis": "Mierzenie kąta kątomierzem: środek w wierzchołku, ramię na $0^\\circ$, odczyt $50^\\circ$.",
           "klasy": [
-            6
+            6,
+            8
           ]
         }
+      ],
+      "prerekwizyty": [
+        "geometria.proste-odcinki"
       ]
     },
     {
@@ -560,7 +763,8 @@
       "klasy": [
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl5.katy-przylegle",
@@ -590,7 +794,8 @@
         ]
       },
       "streszczenie": {
-        "6": "W klasie VI kąty przyległe i wierzchołkowe utrwalasz przy mierzeniu i obliczaniu miar kątów; treść jest taka jak w klasie V."
+        "6": "W klasie VI kąty przyległe i wierzchołkowe utrwalasz przy mierzeniu i obliczaniu miar kątów; treść jest taka jak w klasie V.",
+        "8": "W klasie VIII kąty wierzchołkowe, przyległe i przy prostych równoległych stosujesz w dowodach geometrycznych oraz przy kątach w trójkątach i w okręgu; treść jest taka jak w klasie VII."
       },
       "bloki": [
         {
@@ -621,7 +826,8 @@
         {
           "id": "b6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Sieczna to prosta, która przecina dwie inne proste. Dwie proste i sieczna tworzą osiem kątów. Gdy proste są równoległe, pary kątów ułożonych w tych samych miejscach mają ściśle określone miary."
@@ -629,7 +835,8 @@
         {
           "id": "b7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Kąty odpowiadające leżą po tej samej stronie siecznej i po tej samej stronie każdej z prostych (np. oba nad prostymi i po prawej stronie siecznej). Kąty naprzemianległe wewnętrzne leżą między prostymi, po przeciwnych stronach siecznej. Kąty jednostronne wewnętrzne leżą między prostymi, po tej samej stronie siecznej. Dla prostych równoległych kąty odpowiadające są równe, kąty naprzemianległe są równe, a kąty jednostronne dają razem $180^\\circ$."
@@ -637,7 +844,8 @@
         {
           "id": "b8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zależność działa w obie strony: jeśli sieczna tworzy z dwiema prostymi kąty odpowiadające równe albo kąty naprzemianległe równe albo kąty jednostronne o sumie $180^\\circ$, to te proste są równoległe. W ten sposób sprawdzamy równoległość na podstawie miar kątów."
@@ -645,7 +853,8 @@
         {
           "id": "b9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Pozostałe kąty znajdujemy, łącząc trzy reguły: kąty wierzchołkowe są równe, kąty przyległe dają razem $180^\\circ$, a przy prostych równoległych kąty odpowiadające i naprzemianległe są równe. Jeden znany kąt wyznacza wszystkie osiem: cztery z nich mają miarę $α$, a cztery pozostałe $180^\\circ-α$."
@@ -653,7 +862,8 @@
         {
           "id": "b10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "W figurach: w równoległoboku kąty przy tym samym boku sumują się do $180^\\circ$, a w trapezie kąty przy tym samym ramieniu też dają $180^\\circ$ (bo podstawy są równoległe, a ramię jest sieczną). Prosta równoległa do podstawy trójkąta, poprowadzona przez przeciwległy wierzchołek, pokazuje, że suma kątów trójkąta wynosi $180^\\circ$."
@@ -661,7 +871,8 @@
         {
           "id": "b11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Własności kątów odpowiadających, naprzemianległych i jednostronnych obowiązują tylko dla prostych równoległych. Gdy proste nie są równoległe, kąty te mają różne miary i na tym polega sposób sprawdzania równoległości."
@@ -689,7 +900,8 @@
         {
           "id": "w4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Kąty odpowiadające (proste równoległe)",
           "zapis": "α=β"
@@ -697,7 +909,8 @@
         {
           "id": "w5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Kąty naprzemianległe (proste równoległe)",
           "zapis": "α=γ"
@@ -705,7 +918,8 @@
         {
           "id": "w6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Kąty jednostronne (proste równoległe)",
           "zapis": "α+δ=180^\\circ"
@@ -731,28 +945,32 @@
         {
           "id": "k5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Sprawdź, czy proste są równoległe i wskaż sieczną – tylko wtedy wolno korzystać z równości kątów."
         },
         {
           "id": "k6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Nazwij parę kątów: odpowiadające (równe), naprzemianległe (równe) albo jednostronne (suma $180^\\circ$)."
         },
         {
           "id": "k7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Ułóż równanie albo odejmij od $180^\\circ$ i oblicz szukaną miarę."
         },
         {
           "id": "k8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Sprawdź wynik: kąty ostre mają mniej niż $90^\\circ$, rozwarte więcej, a suma kątów przyległych wynosi $180^\\circ$."
         }
@@ -861,7 +1079,8 @@
         {
           "id": "p7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Proste $a\\parallel b$ przecięto sieczną. Jeden z kątów ma $65^\\circ$. Podaj miary wszystkich ośmiu kątów.",
           "kroki": [
@@ -876,7 +1095,8 @@
         {
           "id": "p8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Proste $a\\parallel b$ przecięte sieczną. Kąt przy prostej $a$ ma $48^\\circ$. Ile ma kąt odpowiadający przy prostej $b$ i ile kąt jednostronny?",
           "kroki": [
@@ -896,7 +1116,8 @@
         {
           "id": "p9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Dla prostych równoległych kąty odpowiadające mają miary $(2x+10)^\\circ$ i $(3x-20)^\\circ$. Oblicz $x$ i miarę tych kątów.",
           "kroki": [
@@ -921,7 +1142,8 @@
         {
           "id": "p10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Kąty jednostronne przy prostych równoległych mają miary $(x+40)^\\circ$ i $(2x+20)^\\circ$. Oblicz je.",
           "kroki": [
@@ -946,7 +1168,8 @@
         {
           "id": "p11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Sieczna tworzy z prostymi $k$ i $l$ kąty odpowiadające $72^\\circ$ i $75^\\circ$. Czy $k\\parallel l$?",
           "kroki": [
@@ -960,7 +1183,8 @@
         {
           "id": "p12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "W trapezie o podstawach równoległych kąt przy jednym z końców ramienia ma $70^\\circ$. Ile ma kąt przy drugim końcu tego ramienia?",
           "kroki": [
@@ -975,7 +1199,8 @@
         {
           "id": "p13",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "W równoległoboku jeden kąt ma $54^\\circ$. Podaj miary pozostałych kątów.",
           "kroki": [
@@ -1016,7 +1241,8 @@
         {
           "id": "e5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Stosowanie równości kątów odpowiadających do prostych, o których nie wiadomo, że są równoległe.",
           "poprawnie": "Najpierw sprawdź lub wykorzystaj równoległość prostych, dopiero wtedy kąty odpowiadające i naprzemianległe są równe."
@@ -1024,7 +1250,8 @@
         {
           "id": "e6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Uznanie kątów jednostronnych za równe.",
           "poprawnie": "Kąty jednostronne mają razem $180^\\circ$, więc równe są tylko wtedy, gdy oba mają $90^\\circ$."
@@ -1032,7 +1259,8 @@
         {
           "id": "e7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Pomylenie kątów naprzemianległych z jednostronnymi: z kąta $65^\\circ$ obliczono $115^\\circ$ dla kąta naprzemianległego.",
           "poprawnie": "Kąt naprzemianległy jest równy $65^\\circ$; $115^\\circ$ ma kąt jednostronny."
@@ -1040,14 +1268,12 @@
         {
           "id": "e8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Podanie, że w trapezie kąty przy jednej podstawie sumują się do $180^\\circ$.",
           "poprawnie": "Kąty przy tym samym ramieniu sumują się do $180^\\circ$; przy jednej podstawie nie ma takiej zależności."
         }
-      ],
-      "prerekwizyty": [
-        "geometria.katy"
       ],
       "grafiki": [
         {
@@ -1065,12 +1291,16 @@
         {
           "id": "proste-rownolegle-katy",
           "klasy": [
-            7
+            7,
+            8
           ],
           "plik": "geometria/proste-rownolegle-katy.svg",
           "opis": "Dwie poziome proste równoległe a i b przecięte ukośną sieczną c. Przy prostej a zaznaczono kąt alfa po prawej stronie siecznej pod prostą. Przy prostej b zaznaczono trzy kąty: beta po lewej stronie siecznej nad prostą, gamma po prawej stronie pod prostą oraz delta po prawej stronie nad prostą. Alfa i beta są naprzemianległe, alfa i gamma są odpowiadające, a alfa z deltą dają razem 180 stopni.",
           "podpis": "Proste $a\\parallel b$ i sieczna $c$: kąty naprzemianległe i odpowiadające są równe, jednostronne dają $180^\\circ$."
         }
+      ],
+      "prerekwizyty": [
+        "geometria.katy"
       ]
     },
     {
@@ -1081,7 +1311,8 @@
       "klasy": [
         4,
         5,
-        6
+        6,
+        8
       ],
       "zagadnienia": [
         "kl4.obwod"
@@ -1097,7 +1328,8 @@
       ],
       "streszczenie": {
         "5": "W klasie V obwód liczysz także dla trójkątów i czworokątów, obok ich pól.",
-        "6": "W klasie VI obwody wielokątów utrwalasz przy wzorach z literami, polach figur złożonych i zadaniach praktycznych; treść jest taka jak w klasach IV–V."
+        "6": "W klasie VI obwody wielokątów utrwalasz przy wzorach z literami, polach figur złożonych i zadaniach praktycznych; treść jest taka jak w klasach IV–V.",
+        "8": "W klasie VIII obwód wielokąta utrwalasz przy obliczaniu obwodów figur z twierdzeniem Pitagorasa, przy podstawach graniastosłupów i w zadaniach z kołem; wzory są takie jak w klasach IV–VI."
       },
       "bloki": [
         {
@@ -1216,7 +1448,8 @@
       "klasy": [
         4,
         5,
-        6
+        6,
+        8
       ],
       "zagadnienia": [
         "kl4.okrag",
@@ -1245,7 +1478,8 @@
         ]
       },
       "streszczenie": {
-        "5": "W klasie V utrwalasz pojęcia środka, promienia i średnicy okręgu; treść jest taka jak w klasie IV."
+        "5": "W klasie V utrwalasz pojęcia środka, promienia i średnicy okręgu; treść jest taka jak w klasie IV.",
+        "8": "W klasie VIII koło i okrąg są punktem wyjścia do długości okręgu, pola koła, łuku, wycinka i pierścienia (hasło „Długość okręgu i pole koła”) oraz do kątów w okręgu i stycznej; nazwy elementów są takie jak w klasach IV–VI."
       },
       "bloki": [
         {
@@ -1266,7 +1500,8 @@
         {
           "id": "b4",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Cięciwa to odcinek łączący dwa punkty okręgu. Średnica to cięciwa przechodząca przez środek okręgu; jest najdłuższą cięciwą i ma długość $d=2r$. Łuk to część okręgu zawarta między dwoma jego punktami."
@@ -1274,7 +1509,8 @@
         {
           "id": "b5",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Rysowanie: okrąg o promieniu $r$ rysujemy cyrklem, ustawiając rozstaw cyrkla na $r$ (nie na średnicę). Promień rysujemy jako odcinek od środka do punktu okręgu i mierzymy linijką ($r$). Średnicę rysujemy jako odcinek przez środek, łączący dwa punkty okręgu; jej długość to $2r$. Cięciwę rysujemy jako odcinek łączący dowolne dwa punkty okręgu, który nie musi przechodzić przez środek."
@@ -1282,7 +1518,8 @@
         {
           "id": "b6",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Własności: wszystkie promienie jednego okręgu mają tę samą długość; każda cięciwa jest nie dłuższa od średnicy; cięciwa równa średnicy musi przechodzić przez środek. Punkt $A$ leży na okręgu o środku $O$ i promieniu $r$, gdy $OA=r$, wewnątrz koła, gdy $OA\\lt r$, a na zewnątrz, gdy $OA\\gt r$."
@@ -1323,7 +1560,8 @@
         {
           "id": "p3",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Narysuj okrąg o promieniu $3$ cm, jego średnicę $AB$ i cięciwę $CD$, która nie przechodzi przez środek. Jaką długość ma średnica $AB$?",
           "kroki": [
@@ -1346,7 +1584,8 @@
         {
           "id": "p4",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "W okręgu o promieniu $5$ cm narysowano cięciwę długości $12$ cm. Czy to możliwe? A cięciwa długości $9$ cm?",
           "kroki": [
@@ -1365,7 +1604,8 @@
         {
           "id": "p5",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Okrąg ma promień $4$ cm i środek $O$. Gdzie leżą punkty $A$, $B$, $C$, jeśli $OA=3{,}5$ cm, $OB=4$ cm i $OC=5$ cm?",
           "kroki": [
@@ -1383,7 +1623,8 @@
         {
           "id": "p6",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Chcesz narysować okrąg o średnicy $9$ cm. Jaki rozstaw cyrkla ustawisz?",
           "kroki": [
@@ -1410,7 +1651,8 @@
         {
           "id": "e3",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Uznanie każdej cięciwy za średnicę.",
           "poprawnie": "Średnica to tylko ta cięciwa, która przechodzi przez środek okręgu."
@@ -1418,7 +1660,8 @@
         {
           "id": "e4",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Ustawienie rozstawu cyrkla na długość średnicy.",
           "poprawnie": "Rozstaw cyrkla jest równy promieniowi, czyli połowie średnicy."
@@ -1426,7 +1669,8 @@
         {
           "id": "e5",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Cięciwa dłuższa od średnicy: w okręgu o promieniu $5$ cm cięciwa $12$ cm.",
           "poprawnie": "Żadna cięciwa nie jest dłuższa od średnicy ($10$ cm)."
@@ -1434,14 +1678,12 @@
         {
           "id": "e6",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Narysowanie promienia z punktu wewnątrz koła do okręgu (zamiast ze środka).",
           "poprawnie": "Promień łączy środek okręgu z punktem okręgu."
         }
-      ],
-      "prerekwizyty": [
-        "geometria.proste-odcinki"
       ],
       "grafiki": [
         {
@@ -1450,9 +1692,13 @@
           "opis": "Okrąg o środku O. Niebieski odcinek od środka do punktu okręgu to promień r. Zielony odcinek przez środek, łączący dwa punkty okręgu, to średnica d równa dwóm promieniom. Pomarańczowy odcinek AB łączący dwa punkty okręgu, ale niebiegnący przez środek, to cięciwa. Czerwona część okręgu to łuk.",
           "podpis": "Okrąg o środku $O$: promień $r$, średnica $d=2r$, cięciwa $AB$ i łuk.",
           "klasy": [
-            6
+            6,
+            8
           ]
         }
+      ],
+      "prerekwizyty": [
+        "geometria.proste-odcinki"
       ]
     },
     {
@@ -1467,7 +1713,8 @@
         4,
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl4.pole-prostokata",
@@ -1497,7 +1744,8 @@
         ]
       },
       "streszczenie": {
-        "6": "W klasie VI wzory na pola prostokąta, równoległoboku, trójkąta i trapezu stosujesz do figur złożonych; treść jest taka jak w klasie V."
+        "6": "W klasie VI wzory na pola prostokąta, równoległoboku, trójkąta i trapezu stosujesz do figur złożonych; treść jest taka jak w klasie V.",
+        "8": "W klasie VIII wzory na pola wielokątów stosujesz w zadaniach z twierdzeniem Pitagorasa, w układzie współrzędnych oraz do pól podstaw i ścian brył; wzory są takie jak w klasach IV–VII."
       },
       "bloki": [
         {
@@ -1521,7 +1769,8 @@
           "tekst": "Wysokość równoległoboku, trójkąta lub trapezu to odcinek prostopadły do podstawy (albo do jej przedłużenia), który łączy ją z przeciwległym bokiem lub wierzchołkiem. Wysokość nie jest bokiem figury (poza prostokątem).",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -1530,7 +1779,8 @@
           "tekst": "Z równoległoboku można odciąć trójkąt i przyłożyć go z drugiej strony, otrzymując prostokąt o bokach $a$ i $h$. Dlatego pole równoległoboku to $a\\cdot h$. Romb jest równoległobokiem, więc też ma pole $a\\cdot h$. Można je obliczyć również z przekątnych $e$ i $f$: $\\frac{e\\cdot f}{2}$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -1539,7 +1789,8 @@
           "tekst": "Dwa jednakowe trójkąty tworzą równoległobok, więc pole trójkąta to połowa $a\\cdot h$. Dwa jednakowe trapezy tworzą równoległobok o podstawie $a+b$ i wysokości $h$, więc pole trapezu to połowa $(a+b)\\cdot h$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -1548,13 +1799,15 @@
           "tekst": "W obliczeniach używaj wysokości opuszczonej na wybraną podstawę. Ta sama figura ma kilka par (podstawa, wysokość), a każda para daje to samo pole.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
           "id": "b8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "W klasie VII wzory na pola stosujemy także „od końca”, aby wyznaczyć długość boku, podstawy lub wysokości. Z wzoru $P=\\frac{a\\cdot h}{2}$ otrzymujemy $a=\\frac{2P}{h}$ oraz $h=\\frac{2P}{a}$; z $P=a\\cdot h$ mamy $a=\\frac{P}{h}$ i $h=\\frac{P}{a}$; z $P=\\frac{(a+b)\\cdot h}{2}$ mamy $a+b=\\frac{2P}{h}$. Dopiero potem odejmujemy znaną podstawę, aby znaleźć drugą."
@@ -1562,7 +1815,8 @@
         {
           "id": "b9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Gdy w zadaniu występuje niewiadoma, zapisujemy pole wyrażeniem i układamy równanie. Trapez o wysokości $6\\text{ cm}$ i podstawach $x$ oraz $x+4$, o polu $60\\text{ cm}^2$: $\\frac{(x+x+4)\\cdot 6}{2}=60$, więc $2x+4=20$ i $x=8$."
@@ -1570,7 +1824,8 @@
         {
           "id": "b10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "W trójkącie prostokątnym jako podstawę i wysokość możemy przyjąć przyprostokątne, więc pole to połowa ich iloczynu. To samo pole można zapisać z przeciwprostokątną $c$ i wysokością $h$ opuszczoną na nią: $\\frac{a\\cdot b}{2}=\\frac{c\\cdot h}{2}$, czyli $h=\\frac{a\\cdot b}{c}$. Dla przyprostokątnych $6$ i $8$ przeciwprostokątna wynosi $10$, a wysokość $h=\\frac{48}{10}=4{,}8$."
@@ -1578,7 +1833,8 @@
         {
           "id": "b11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Ten sam równoległobok ma dwie wysokości: opuszczone na dwa różne boki. Iloczyn boku i opuszczonej na niego wysokości jest równy polu, więc dłuższy bok ma krótszą wysokość. Gdy znamy jedną parę, drugą wyznaczamy z równości pól."
@@ -1586,7 +1842,8 @@
         {
           "id": "b12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Do wzoru wstawiamy wysokość, czyli odległość prostopadłą, a nie długość ramienia czy drugiego boku. Boki wyrażamy w tej samej jednostce, a pole zapisujemy w jednostkach kwadratowych."
@@ -1612,7 +1869,8 @@
           "opis": "$a$ – podstawa, $h$ – wysokość opuszczona na tę podstawę.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -1622,7 +1880,8 @@
           "opis": "$a$ – podstawa, $h$ – wysokość opuszczona na tę podstawę.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -1632,7 +1891,8 @@
           "opis": "$a$ i $b$ – podstawy, $h$ – wysokość.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -1642,13 +1902,15 @@
           "opis": "$e$ i $f$ – długości przekątnych rombu.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
           "id": "w7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Podstawa trójkąta z pola i wysokości",
           "zapis": "a=\\frac{2P}{h}"
@@ -1656,7 +1918,8 @@
         {
           "id": "w8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Wysokość równoległoboku z pola i podstawy",
           "zapis": "h=\\frac{P}{a}"
@@ -1664,7 +1927,8 @@
         {
           "id": "w9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Suma podstaw trapezu z pola i wysokości",
           "zapis": "a+b=\\frac{2P}{h}"
@@ -1724,7 +1988,8 @@
           "odpowiedz": "Pole wynosi $60\\text{ cm}^2$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -1740,7 +2005,8 @@
           "odpowiedz": "Pole wynosi $30\\text{ cm}^2$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -1761,7 +2027,8 @@
           "odpowiedz": "Pole wynosi $28\\text{ cm}^2$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -1777,7 +2044,8 @@
           "odpowiedz": "Pole wynosi $24\\text{ cm}^2$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -1793,7 +2061,8 @@
           "odpowiedz": "Podstawa ma $12\\text{ cm}$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -1813,7 +2082,8 @@
           "odpowiedz": "Wysokość ma $8\\text{ cm}$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -1834,13 +2104,15 @@
           "odpowiedz": "Pole wynosi $45\\text{ cm}^2$, a druga wysokość ma $7{,}5\\text{ cm}$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
           "id": "p11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Pole trójkąta wynosi $36\\text{ cm}^2$, a wysokość $8\\text{ cm}$. Jaką długość ma podstawa, na którą opuszczono tę wysokość?",
           "kroki": [
@@ -1860,7 +2132,8 @@
         {
           "id": "p12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Pole trapezu wynosi $60\\text{ cm}^2$, wysokość $6\\text{ cm}$, a jedna podstawa $8\\text{ cm}$. Oblicz drugą podstawę.",
           "kroki": [
@@ -1880,7 +2153,8 @@
         {
           "id": "p13",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Trapez o wysokości $6\\text{ cm}$ ma podstawy $x$ i $x+4$ oraz pole $60\\text{ cm}^2$. Oblicz $x$.",
           "kroki": [
@@ -1905,7 +2179,8 @@
         {
           "id": "p14",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Przekątne rombu mają długości $10\\text{ cm}$ i $x$, a pole rombu wynosi $35\\text{ cm}^2$. Oblicz $x$.",
           "kroki": [
@@ -1925,7 +2200,8 @@
         {
           "id": "p15",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Przyprostokątne trójkąta prostokątnego mają $6\\text{ cm}$ i $8\\text{ cm}$, a przeciwprostokątna $10\\text{ cm}$. Oblicz pole i wysokość opuszczoną na przeciwprostokątną.",
           "kroki": [
@@ -1945,7 +2221,8 @@
         {
           "id": "p16",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Równoległobok ma boki $10\\text{ cm}$ i $6\\text{ cm}$, a wysokość opuszczona na bok $10\\text{ cm}$ ma $4{,}5\\text{ cm}$. Jaka jest wysokość opuszczona na bok $6\\text{ cm}$?",
           "kroki": [
@@ -1980,7 +2257,8 @@
           "poprawnie": "Do wzoru wstawiamy podstawę i wysokość (prostopadłą do podstawy), a nie bok skośny: $10\\cdot 4{,}5$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -1989,7 +2267,8 @@
           "poprawnie": "Pole trójkąta to $\\frac{a\\cdot h}{2}$, a trapezu $\\frac{(a+b)\\cdot h}{2}$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -1998,7 +2277,8 @@
           "poprawnie": "W trapezie dodajemy obie podstawy: $(a+b)$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -2007,13 +2287,15 @@
           "poprawnie": "Wysokość tworzy z podstawą kąt prosty. Ramię trapezu czy bok skośny równoległoboku zwykle nie jest wysokością.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
           "id": "e7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Wyznaczanie podstawy trójkąta przez dzielenie pola przez wysokość: $a=\\frac{36}{8}=4{,}5$.",
           "poprawnie": "Ze wzoru $P=\\frac{a\\cdot h}{2}$ mamy $a=\\frac{2P}{h}=\\frac{72}{8}=9$."
@@ -2021,7 +2303,8 @@
         {
           "id": "e8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Wyznaczanie podstawy trapezu o polu $60$ i wysokości $6$ z pominięciem dzielenia przez $h$: druga podstawa $2\\cdot 60-8=112$.",
           "poprawnie": "Najpierw $a+b=\\frac{2P}{h}=\\frac{120}{6}=20$, potem $b=20-8=12$."
@@ -2029,7 +2312,8 @@
         {
           "id": "e9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Uznanie, że każdy równoległobok ma jedną wysokość.",
           "poprawnie": "Równoległobok ma dwie różne wysokości (na dwa różne boki), ale iloczyny bok$\\cdot$wysokość są równe."
@@ -2037,19 +2321,12 @@
         {
           "id": "e10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Wstawienie do wzoru na pole trójkąta prostokątnego przeciwprostokątnej jako wysokości razem z przyprostokątną.",
           "poprawnie": "Para podstawa–wysokość musi być prostopadła: przyprostokątne $a,b$ albo $c$ i $h$."
         }
-      ],
-      "prerekwizyty": [
-        "geometria.obwod"
-      ],
-      "powiazane": [
-        "geometria.czworokaty",
-        "geometria.trojkaty",
-        "miary.jednostki-pola-objetosci"
       ],
       "grafiki": [
         {
@@ -2059,9 +2336,18 @@
           "podpis": "Podstawa $a$ i wysokość $h$ w równoległoboku, trójkącie i trapezie.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         }
+      ],
+      "prerekwizyty": [
+        "geometria.obwod"
+      ],
+      "powiazane": [
+        "geometria.czworokaty",
+        "geometria.trojkaty",
+        "miary.jednostki-pola-objetosci"
       ]
     },
     {
@@ -2076,7 +2362,8 @@
         4,
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl4.proste",
@@ -2117,7 +2404,8 @@
         ]
       },
       "streszczenie": {
-        "5": "W klasie V proste prostopadłe i równoległe wykorzystujesz przy wysokościach figur i bokach równoległych czworokątów."
+        "5": "W klasie V proste prostopadłe i równoległe wykorzystujesz przy wysokościach figur i bokach równoległych czworokątów.",
+        "8": "W klasie VIII proste równoległe i prostopadłe oraz długości odcinków wykorzystujesz w symetrii, przy symetralnej i dwusiecznej oraz w układzie współrzędnych; treść jest taka jak w klasach IV–VII."
       },
       "bloki": [
         {
@@ -2144,7 +2432,8 @@
           "id": "b5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Prosta nie ma początku ani końca. Półprosta ma początek i biegnie bez końca w jedną stronę (półprosta $AB$ zaczyna się w $A$ i przechodzi przez $B$). Odcinek $AB$ ma początek $A$ i koniec $B$, więc można zmierzyć jego długość. Dwa punkty wyznaczają jedną prostą, jeden odcinek i dwie różne półproste: $AB$ i $BA$."
@@ -2169,7 +2458,8 @@
           "id": "b8",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Odległość punktu od prostej to długość odcinka prostopadłego poprowadzonego z tego punktu do prostej. Jest to najkrótsza ze wszystkich dróg z punktu do prostej. Proste równoległe są wszędzie tak samo od siebie oddalone, a ich odległość to długość odcinka prostopadłego do obu."
@@ -2185,7 +2475,8 @@
         {
           "id": "b10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Dwie proste na płaszczyźnie mogą leżeć na trzy sposoby: mogą się pokrywać (to jedna prosta), przecinać się w jednym punkcie albo być równoległe, czyli nie mieć punktów wspólnych. Proste prostopadłe to szczególny przypadek prostych przecinających się: przecinają się pod kątem prostym."
@@ -2193,7 +2484,8 @@
         {
           "id": "b11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Sprawdzanie na rysunku: aby ocenić, czy proste są równoległe, mierzymy ich odległość w kilku miejscach – dla prostych równoległych jest wszędzie taka sama. Aby sprawdzić prostopadłość, przykładamy ekierkę do punktu przecięcia i patrzymy, czy kąt ma $90^\\circ$. Proste, które po przedłużeniu się przetną, nie są równoległe, nawet jeśli odcinki na rysunku się nie stykają."
@@ -2201,7 +2493,8 @@
         {
           "id": "b12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Dwie własności ułatwiają rozumowanie: jeśli $k\\perp m$ i $l\\perp m$, to $k\\parallel l$ (dwie proste prostopadłe do tej samej prostej są równoległe); jeśli $k\\parallel l$ i $m\\perp k$, to $m\\perp l$ (prosta prostopadła do jednej z dwóch prostych równoległych jest prostopadła do drugiej). Jeśli $k\\parallel l$ i $l\\parallel m$, to $k\\parallel m$."
@@ -2209,7 +2502,8 @@
         {
           "id": "b13",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "W figurach: w prostokącie przeciwległe boki są równoległe, a sąsiednie prostopadłe. W rombie przeciwległe boki są równoległe, a przekątne prostopadłe. W trapezie równoległe są tylko dwa boki (podstawy), a w równoległoboku dwie pary boków. Odcinki leżące na prostych równoległych (prostopadłych) nazywamy odcinkami równoległymi (prostopadłymi)."
@@ -2217,7 +2511,8 @@
         {
           "id": "b14",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "„Nie przecinają się na rysunku” nie znaczy „równoległe”: na rysunku widzimy tylko fragmenty. Dwie proste nierównoległe zawsze mają punkt przecięcia, choć może on leżeć poza kartką."
@@ -2361,7 +2656,8 @@
         {
           "id": "p8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Proste $k$ i $l$ są prostopadłe do prostej $m$. Jakie jest położenie $k$ i $l$?",
           "kroki": [
@@ -2376,7 +2672,8 @@
         {
           "id": "p9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Proste $k\\parallel l$ i prosta $m\\perp k$. Jak położona jest prosta $m$ względem $l$?",
           "kroki": [
@@ -2391,7 +2688,8 @@
         {
           "id": "p10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Które boki prostokąta $ABCD$ są równoległe, a które prostopadłe do boku $AB$?",
           "kroki": [
@@ -2410,7 +2708,8 @@
         {
           "id": "p11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Dane są cztery proste $a,b,c,d$, przy czym $a\\parallel b$, $b\\parallel c$ i $d\\perp a$. Jakie jest położenie prostej $d$ względem $c$?",
           "kroki": [
@@ -2429,7 +2728,8 @@
         {
           "id": "p12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Czy proste narysowane tak, że odcinki na kartce się nie stykają, muszą być równoległe?",
           "kroki": [
@@ -2495,7 +2795,8 @@
         {
           "id": "e8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Uznanie dwóch prostych za równoległe, bo odcinki na rysunku się nie stykają.",
           "poprawnie": "Odległość między prostymi równoległymi jest stała; proste nierównoległe przecinają się, być może poza rysunkiem."
@@ -2503,7 +2804,8 @@
         {
           "id": "e9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Utożsamienie prostopadłości z przecinaniem się pod dowolnym kątem.",
           "poprawnie": "Proste prostopadłe przecinają się pod kątem prostym ($90^\\circ$); proste przecinające się inaczej nie są prostopadłe."
@@ -2511,7 +2813,8 @@
         {
           "id": "e10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Twierdzenie, że dwie proste prostopadłe do trzeciej są prostopadłe do siebie.",
           "poprawnie": "Dwie proste prostopadłe do tej samej prostej są równoległe."
@@ -2519,7 +2822,8 @@
         {
           "id": "e11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Uznanie przekątnych prostokąta za prostopadłe.",
           "poprawnie": "Przekątne prostopadłe ma romb (w tym kwadrat); w prostokącie niebędącym kwadratem przekątne przecinają się pod innym kątem."
@@ -2533,7 +2837,8 @@
           "podpis": "Punkt, prosta, półprosta $AB$ i odcinek $AB$.",
           "klasy": [
             6,
-            7
+            7,
+            8
           ]
         },
         {
@@ -2543,13 +2848,15 @@
           "podpis": "Odległość punktu $P$ od prostej $k$ to długość odcinka prostopadłego $PF$; prosta $l$ jest równoległa do $k$.",
           "klasy": [
             6,
-            7
+            7,
+            8
           ]
         },
         {
           "id": "polozenie-prostych",
           "klasy": [
-            7
+            7,
+            8
           ],
           "plik": "geometria/polozenie-prostych.svg",
           "opis": "Trzy pary prostych. Po lewej dwie poziome proste równoległe a i b, które nigdy się nie przecinają. W środku dwie proste prostopadłe, przecinające się pod kątem prostym oznaczonym małym kwadracikiem. Po prawej dwie proste przecinające się pod kątem innym niż prosty. Pod rysunkiem zasada, że prosta prostopadła do jednej z dwóch prostych równoległych jest prostopadła także do drugiej.",
@@ -2565,7 +2872,8 @@
       "klasy": [
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl5.trojkaty",
@@ -2588,9 +2896,20 @@
         "nierówność trójkąta",
         "wysokość trójkąta"
       ],
+      "synonimyKlasowe": {
+        "8": [
+          "kąt zewnętrzny trójkąta",
+          "zakres trzeciego boku",
+          "środkowa przeciwprostokątnej",
+          "wysokość na przeciwprostokątną",
+          "obwód trójkąta równoramiennego",
+          "kąt przy wierzchołku trójkąta równoramiennego"
+        ]
+      },
       "streszczenie": {
         "6": "W klasie VI trójkąty utrwalasz przy polach figur złożonych i mierzeniu kątów; treść jest taka jak w klasie V.",
-        "7": "W klasie VII trójkąty utrwalasz przy twierdzeniu Pitagorasa, cechach przystawania i wyznaczaniu długości z pola; treść jest taka jak w klasie V."
+        "7": "W klasie VII trójkąty utrwalasz przy twierdzeniu Pitagorasa, cechach przystawania i wyznaczaniu długości z pola; treść jest taka jak w klasie V.",
+        "8": "W klasie VIII wykorzystujesz kąt zewnętrzny trójkąta, zakres długości trzeciego boku, własności trójkąta równoramiennego oraz środkową i wysokość poprowadzone do przeciwprostokątnej."
       },
       "bloki": [
         {
@@ -2627,6 +2946,38 @@
           "id": "b7",
           "rodzaj": "wskazowka",
           "tekst": "Aby sprawdzić, czy da się zbudować trójkąt, nie porównuj wszystkich par: wystarczy dodać dwa krótsze boki i porównać sumę z najdłuższym."
+        },
+        {
+          "id": "v8b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Kąt zewnętrzny trójkąta to kąt przyległy do kąta wewnętrznego (powstaje przez przedłużenie jednego z boków). Jest równy sumie dwóch kątów wewnętrznych do niego nieprzyległych. Dla kątów $48^\\circ$ i $67^\\circ$ kąt zewnętrzny przy trzecim wierzchołku ma $115^\\circ$."
+        },
+        {
+          "id": "v8b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zakres trzeciego boku: jeśli dwa boki trójkąta mają długości $a$ i $b$, to trzeci bok $x$ spełnia $|a-b|\\lt x\\lt a+b$. Dla $5$ i $9$: $4\\lt x\\lt 14$. Końce przedziału nie należą do niego, bo trójkąt zdegenerowałby się do odcinka."
+        },
+        {
+          "id": "v8b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "W trójkącie równoramiennym o kącie przy wierzchołku $γ$ kąty przy podstawie mają po $\\frac{180^\\circ-γ}{2}$. Odwrotnie, gdy kąt przy podstawie to $β$, kąt przy wierzchołku to $180^\\circ-2β$. Obwód to podstawa plus dwa ramiona."
+        },
+        {
+          "id": "v8b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "W trójkącie prostokątnym środkowa poprowadzona do przeciwprostokątnej ma długość równą połowie przeciwprostokątnej, a wysokość opuszczona na przeciwprostokątną ma długość $h=\\frac{a\\cdot b}{c}$ (z równości pól $\\frac{ab}{2}=\\frac{ch}{2}$)."
         }
       ],
       "wzory": [
@@ -2806,6 +3157,109 @@
             }
           ],
           "odpowiedz": "Trójkąt jest równoramienny, a jego obwód wynosi $19\\text{ cm}$."
+        },
+        {
+          "id": "v8p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Kąty wewnętrzne trójkąta przy wierzchołkach $A$ i $B$ mają $48^\\circ$ i $67^\\circ$. Ile stopni ma kąt zewnętrzny przy wierzchołku $C$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąt zewnętrzny jest sumą dwóch nieprzyległych kątów wewnętrznych.",
+              "zapis": "48^\\circ+67^\\circ=115^\\circ"
+            },
+            {
+              "id": "s2",
+              "tekst": "Sprawdzenie: kąt $C$ ma $180^\\circ-115^\\circ=65^\\circ$, a przyległy do niego $180^\\circ-65^\\circ=115^\\circ$."
+            }
+          ],
+          "odpowiedz": "Kąt zewnętrzny ma $115^\\circ$."
+        },
+        {
+          "id": "v8p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "W trójkącie równoramiennym kąt przy wierzchołku ma $40^\\circ$. Oblicz kąty przy podstawie.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Suma kątów przy podstawie to $180^\\circ-40^\\circ=140^\\circ$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Kąty przy podstawie są równe.",
+              "zapis": "140^\\circ:2=70^\\circ"
+            }
+          ],
+          "odpowiedz": "Każdy kąt przy podstawie ma $70^\\circ$."
+        },
+        {
+          "id": "v8p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Dwa boki trójkąta mają $5$ cm i $9$ cm. W jakim zakresie może zawierać się długość trzeciego boku i ile jest możliwych długości całkowitych?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zakres.",
+              "zapis": "9-5\\lt x\\lt 9+5\\ \\Rightarrow\\ 4\\lt x\\lt 14"
+            },
+            {
+              "id": "s2",
+              "tekst": "Liczby całkowite od $5$ do $13$.",
+              "zapis": "13-5+1=9"
+            }
+          ],
+          "odpowiedz": "$4\\lt x\\lt 14$; całkowitych długości jest $9$."
+        },
+        {
+          "id": "v8p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Trójkąt prostokątny ma przyprostokątne $6$ cm i $8$ cm. Oblicz przeciwprostokątną, długość środkowej do niej poprowadzonej i wysokość opuszczoną na przeciwprostokątną.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Przeciwprostokątna z twierdzenia Pitagorasa.",
+              "zapis": "c=\\sqrt{36+64}=10"
+            },
+            {
+              "id": "s2",
+              "tekst": "Środkowa to połowa przeciwprostokątnej.",
+              "zapis": "10:2=5"
+            },
+            {
+              "id": "s3",
+              "tekst": "Wysokość z równości pól.",
+              "zapis": "h=\\frac{6\\cdot 8}{10}=4{,}8"
+            }
+          ],
+          "odpowiedz": "$c=10$ cm, środkowa $5$ cm, wysokość $4{,}8$ cm."
+        },
+        {
+          "id": "v8p5",
+          "klasy": [
+            8
+          ],
+          "tresc": "Obwód trójkąta równoramiennego wynosi $30$ cm, a jego podstawa ma $8$ cm. Oblicz długość ramienia.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dwa ramiona to obwód bez podstawy.",
+              "zapis": "30-8=22"
+            },
+            {
+              "id": "s2",
+              "tekst": "Ramiona są równe.",
+              "zapis": "22:2=11"
+            }
+          ],
+          "odpowiedz": "Ramię ma $11$ cm."
         }
       ],
       "typoweBledy": [
@@ -2828,14 +3282,39 @@
           "id": "e4",
           "blad": "Uznanie trójkąta o kątach $90^{\\circ}$, $100^{\\circ}$ i $20^{\\circ}$ za możliwy.",
           "poprawnie": "Dwa kąty $90^{\\circ}$ i $100^{\\circ}$ dają już $190^{\\circ}$, więcej niż $180^{\\circ}$. W trójkącie jest najwyżej jeden kąt prosty lub rozwarty."
+        },
+        {
+          "id": "v8e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Utożsamienie kąta zewnętrznego z kątem wewnętrznym przyległym: „kąt zewnętrzny to $65^\\circ$”.",
+          "poprawnie": "Kąt zewnętrzny uzupełnia kąt wewnętrzny do $180^\\circ$ i jest równy sumie dwóch pozostałych kątów wewnętrznych."
+        },
+        {
+          "id": "v8e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Z odcinków $3$, $4$, $8$ „można zbudować trójkąt”.",
+          "poprawnie": "$3+4\\lt 8$, więc nie można; suma dwóch krótszych boków musi być większa od najdłuższego."
+        },
+        {
+          "id": "v8e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Wysokość na przeciwprostokątną równa jednej z przyprostokątnych.",
+          "poprawnie": "Wysokość $h=\\frac{ab}{c}$ jest krótsza od obu przyprostokątnych: $4{,}8$ cm."
+        },
+        {
+          "id": "v8e4",
+          "klasy": [
+            8
+          ],
+          "blad": "Środkowa przeciwprostokątnej równa przeciwprostokątnej.",
+          "poprawnie": "Środkowa ma połowę długości przeciwprostokątnej."
         }
-      ],
-      "prerekwizyty": [
-        "geometria.katy",
-        "geometria.wielokaty"
-      ],
-      "powiazane": [
-        "geometria.pola-wielokatow"
       ],
       "grafiki": [
         {
@@ -2850,6 +3329,13 @@
           "opis": "Trójkąt ABC z kątami 50 stopni przy wierzchołku A, 70 stopni przy wierzchołku B i 60 stopni przy wierzchołku C. Suma miar kątów trójkąta jest równa 180 stopni.",
           "podpis": "Suma kątów trójkąta: $50^{\\circ}+70^{\\circ}+60^{\\circ}=180^{\\circ}$."
         }
+      ],
+      "prerekwizyty": [
+        "geometria.katy",
+        "geometria.wielokaty"
+      ],
+      "powiazane": [
+        "geometria.pola-wielokatow"
       ]
     },
     {
@@ -2862,7 +3348,8 @@
       "typ": "pojecie",
       "klasy": [
         4,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl4.wielokaty",
@@ -2892,6 +3379,9 @@
           "ośmiokąt"
         ]
       },
+      "streszczenie": {
+        "8": "W klasie VIII wielokąty i wielokąty foremne wiążesz z symetrią (osie i środki symetrii), okręgiem opisanym i podstawami brył prawidłowych; treść jest taka jak w klasie VII."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -2916,7 +3406,8 @@
         {
           "id": "b5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Wielokąt foremny to wielokąt, który ma wszystkie boki równej długości i wszystkie kąty równej miary. Trójkąt równoboczny i kwadrat są wielokątami foremnymi. Romb ma równe boki, ale różne kąty, a prostokąt ma równe kąty, ale różne boki, więc żaden z nich nie jest foremny (poza kwadratem)."
@@ -2924,7 +3415,8 @@
         {
           "id": "b6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Suma kątów wewnętrznych dowolnego $n$-kąta wypukłego wynosi $(n-2)\\cdot 180^\\circ$. Wynika to z podziału przekątnymi poprowadzonymi z jednego wierzchołka na $n-2$ trójkątów, z których każdy ma sumę kątów $180^\\circ$. Czworokąt: $2\\cdot 180^\\circ=360^\\circ$; pięciokąt: $3\\cdot 180^\\circ=540^\\circ$; sześciokąt: $4\\cdot 180^\\circ=720^\\circ$."
@@ -2932,7 +3424,8 @@
         {
           "id": "b7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Kąt wewnętrzny wielokąta foremnego o $n$ bokach to suma kątów podzielona przez $n$: $\\frac{(n-2)\\cdot 180^\\circ}{n}$. Dla $n=3$ jest to $60^\\circ$, dla $n=4$ – $90^\\circ$, dla $n=5$ – $108^\\circ$, dla $n=6$ – $120^\\circ$, dla $n=8$ – $135^\\circ$, dla $n=10$ – $144^\\circ$, dla $n=12$ – $150^\\circ$."
@@ -2940,7 +3433,8 @@
         {
           "id": "b8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Obwód wielokąta foremnego o boku $a$ to $n\\cdot a$, np. sześciokąt foremny o boku $5\\text{ cm}$ ma obwód $30\\text{ cm}$. Z jednego wierzchołka $n$-kąta wychodzi $n-3$ przekątnych, a wszystkich przekątnych jest $\\frac{n(n-3)}{2}$: pięciokąt ma $5$, sześciokąt $9$, ośmiokąt $20$ przekątnych."
@@ -2948,7 +3442,8 @@
         {
           "id": "b9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Wielokąt foremny o $n$ bokach ma $n$ osi symetrii: $3$ dla trójkąta równobocznego, $4$ dla kwadratu, $5$ dla pięciokąta foremnego, $6$ dla sześciokąta foremnego. Osie przechodzą przez środek wielokąta; w figurach o parzystej liczbie boków prowadzą przez przeciwległe wierzchołki albo przez środki przeciwległych boków."
@@ -2956,7 +3451,8 @@
         {
           "id": "b10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Sześciokąt foremny o boku $a$ składa się z sześciu trójkątów równobocznych o boku $a$, których wspólny wierzchołek jest środkiem sześciokąta. Dlatego jego najdłuższa przekątna ma długość $2a$ (dwa boki trójkątów), a obwód wynosi $6a$."
@@ -2964,7 +3460,8 @@
         {
           "id": "b11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "wskazowka",
           "tekst": "Aby znaleźć liczbę boków wielokąta z miary kąta albo sumy kątów, ułóż równanie: $(n-2)\\cdot 180^\\circ=\\text{suma}$ albo $\\frac{(n-2)\\cdot 180^\\circ}{n}=\\text{kąt}$."
@@ -3000,7 +3497,8 @@
         {
           "id": "p3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Oblicz sumę kątów wewnętrznych ośmiokąta wypukłego.",
           "kroki": [
@@ -3015,7 +3513,8 @@
         {
           "id": "p4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Oblicz miarę kąta wewnętrznego pięciokąta foremnego.",
           "kroki": [
@@ -3035,7 +3534,8 @@
         {
           "id": "p5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Suma kątów wewnętrznych pewnego wielokąta wynosi $1080^\\circ$. Ile boków ma ten wielokąt?",
           "kroki": [
@@ -3055,7 +3555,8 @@
         {
           "id": "p6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Kąt wewnętrzny wielokąta foremnego ma $140^\\circ$. Ile ma boków?",
           "kroki": [
@@ -3080,7 +3581,8 @@
         {
           "id": "p7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Oblicz obwód sześciokąta foremnego o boku $7\\text{ cm}$ i podaj liczbę jego przekątnych.",
           "kroki": [
@@ -3100,7 +3602,8 @@
         {
           "id": "p8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Ile przekątnych ma ośmiokąt i ile wychodzi z jednego wierzchołka?",
           "kroki": [
@@ -3120,7 +3623,8 @@
         {
           "id": "p9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Ile osi symetrii ma kwadrat, a ile sześciokąt foremny?",
           "kroki": [
@@ -3134,7 +3638,8 @@
         {
           "id": "p10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Obwód sześciokąta foremnego wynosi $48\\text{ cm}$. Jaką długość ma jego najdłuższa przekątna?",
           "kroki": [
@@ -3166,7 +3671,8 @@
         {
           "id": "e3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Uznanie rombu za wielokąt foremny, bo ma równe boki.",
           "poprawnie": "Wielokąt foremny ma równe boki i równe kąty. Romb z różnymi kątami nie jest foremny."
@@ -3174,7 +3680,8 @@
         {
           "id": "e4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Użycie wzoru na sumę kątów w postaci $n\\cdot 180^\\circ$.",
           "poprawnie": "Suma kątów $n$-kąta to $(n-2)\\cdot 180^\\circ$; dla $n=5$ jest $540^\\circ$, a nie $900^\\circ$."
@@ -3182,7 +3689,8 @@
         {
           "id": "e5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Podanie kąta wewnętrznego sześciokąta foremnego jako $720^\\circ$.",
           "poprawnie": "$720^\\circ$ to suma kątów; jeden kąt ma $720^\\circ:6=120^\\circ$."
@@ -3190,7 +3698,8 @@
         {
           "id": "e6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Liczenie przekątnych ośmiokąta jako $8\\cdot 5=40$.",
           "poprawnie": "Każdą przekątną policzono dwa razy; jest ich $\\frac{8\\cdot 5}{2}=20$."
@@ -3198,25 +3707,27 @@
         {
           "id": "e7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Przyjęcie, że z wierzchołka $n$-kąta wychodzi $n-1$ przekątnych.",
           "poprawnie": "Przekątna nie łączy wierzchołka z sąsiednimi i z nim samym, więc wychodzi $n-3$ przekątnych."
         }
       ],
-      "prerekwizyty": [
-        "geometria.katy"
-      ],
       "grafiki": [
         {
           "id": "wielokaty-foremne",
           "klasy": [
-            7
+            7,
+            8
           ],
           "plik": "geometria/wielokaty-foremne.svg",
           "opis": "Cztery wielokąty foremne obok siebie: trójkąt równoboczny z kątami 60 stopni, kwadrat z kątami 90 stopni, pięciokąt foremny z kątami 108 stopni i sześciokąt foremny z kątami 120 stopni. Wszystkie boki każdej figury mają kreski oznaczające równość. Pod rysunkiem wzór na kąt wewnętrzny: n minus 2, razy 180 stopni, podzielone przez n.",
           "podpis": "Wielokąty foremne: kąty $60^\\circ$, $90^\\circ$, $108^\\circ$, $120^\\circ$; wzór $\\frac{(n-2)\\cdot 180^\\circ}{n}$."
         }
+      ],
+      "prerekwizyty": [
+        "geometria.katy"
       ]
     },
     {
@@ -3226,7 +3737,8 @@
       "typ": "metoda",
       "klasy": [
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl6.pola-zlozone"
@@ -3244,14 +3756,16 @@
         "figura w kształcie litery L"
       ],
       "streszczenie": {
-        "7": "W klasie VII pola figur złożonych utrwalasz przy zadaniach z twierdzeniem Pitagorasa i polach figur w układzie współrzędnych."
+        "7": "W klasie VII pola figur złożonych utrwalasz przy zadaniach z twierdzeniem Pitagorasa i polach figur w układzie współrzędnych.",
+        "8": "W klasie VIII pola figur złożonych liczysz także z udziałem kół, wycinków i pierścieni oraz w układzie współrzędnych; sposób podziału na części jest taki jak w klasach VI–VII."
       },
       "bloki": [
         {
           "id": "b1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Wielokąt złożony to wielokąt, którego pola nie obliczamy jednym wzorem, tylko dzielimy go na prostsze figury (prostokąty, trójkąty, trapezy) albo uzupełniamy do prostszej figury. Jego pole jest sumą pól części albo różnicą pól."
@@ -3260,7 +3774,8 @@
           "id": "b2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Metoda podziału: prowadzimy odcinki dzielące figurę na części, których pola znamy ($P=a\\cdot b$ dla prostokąta, $P=\\frac{a\\cdot h}{2}$ dla trójkąta, $P=\\frac{(a+b)\\cdot h}{2}$ dla trapezu), i dodajemy: $P=P_1+P_2+\\ldots$. Części nie mogą na siebie zachodzić ani zostawiać luk."
@@ -3269,7 +3784,8 @@
           "id": "b3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Metoda uzupełniania: dorysowujemy brakujący fragment, aby otrzymać prostą figurę (zwykle prostokąt), obliczamy jej pole i odejmujemy pole dorysowanego fragmentu: $P=P_{\\text{duża}}-P_{\\text{brakująca}}$. Tak liczymy figury z wycięciem oraz ramki i ścieżki wokół prostokąta."
@@ -3278,7 +3794,8 @@
           "id": "b4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Brakujące wymiary odczytujemy z innych boków. Gdy figura ma tylko kąty proste, długość boku często jest sumą albo różnicą innych boków, np. jeśli cała wysokość to $8$ cm, a jedna część ma $3$ cm, to druga ma $8-3=5$ cm."
@@ -3287,7 +3804,8 @@
           "id": "b5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Pole podłogi lub ściany pozwala obliczyć, ile płytek, farby lub tapety potrzeba. Gdy pytamy o liczbę opakowań lub płytek, dzielimy pole przez pole jednej sztuki i zaokrąglamy wynik w górę do całości."
@@ -3296,7 +3814,8 @@
           "id": "b6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Wszystkie wymiary muszą być w tej samej jednostce. Przy zamianie jednostek pola pamiętaj, że $1\\text{ m}^2=10\\,000\\text{ cm}^2$, a nie $100\\text{ cm}^2$."
@@ -3305,7 +3824,8 @@
           "id": "b7",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "wskazowka",
           "tekst": "Jeśli masz czas, policz pole drugim sposobem (np. podziałem, a potem uzupełnianiem). Dwa różne wyniki oznaczają błąd w wymiarach."
@@ -3316,7 +3836,8 @@
           "id": "k1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Przepisz lub dorysuj figurę i zapisz na rysunku wszystkie znane wymiary w jednej jednostce."
         },
@@ -3324,7 +3845,8 @@
           "id": "k2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Wybierz metodę: podział na części albo uzupełnienie do prostokąta."
         },
@@ -3332,7 +3854,8 @@
           "id": "k3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Wyznacz brakujące wymiary z różnic i sum znanych boków."
         },
@@ -3340,7 +3863,8 @@
           "id": "k4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Oblicz pola części (albo pola dużej figury i brakującego fragmentu) i dodaj albo odejmij."
         },
@@ -3348,7 +3872,8 @@
           "id": "k5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Zapisz wynik z jednostką pola i sprawdź drugim sposobem lub szacowaniem."
         }
@@ -3358,7 +3883,8 @@
           "id": "p1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Figura w kształcie litery L ma szerokość $9$ cm i wysokość $7$ cm. Z jej prawego górnego rogu wycięto prostokąt $5\\text{ cm}\\times 4\\text{ cm}$. Oblicz pole figury metodą podziału i metodą uzupełniania.",
           "kroki": [
@@ -3379,7 +3905,8 @@
           "id": "p2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Ogród ma kształt prostokąta $12\\text{ m}\\times 8\\text{ m}$. Wokół ogrodu, na zewnątrz, biegnie ścieżka szerokości $1$ m. Jakie pole ma ścieżka?",
           "kroki": [
@@ -3405,7 +3932,8 @@
           "id": "p3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Domek na rysunku składa się z prostokąta $6\\text{ cm}\\times 4\\text{ cm}$ i trójkąta (dachu) o podstawie $6$ cm i wysokości $2$ cm. Oblicz pole domku.",
           "kroki": [
@@ -3431,7 +3959,8 @@
           "id": "p4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Figura w kształcie litery L ma największą szerokość $10$ cm i największą wysokość $8$ cm. Krótszy z poziomych odcinków u góry ma $4$ cm, a prawy pionowy bok ma $3$ cm. Oblicz pole.",
           "kroki": [
@@ -3457,7 +3986,8 @@
           "id": "p5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Z kwadratu o boku $8$ cm odcięto w rogu trójkąt prostokątny o przyprostokątnych $3$ cm i $4$ cm. Jakie pole ma pozostała figura?",
           "kroki": [
@@ -3483,7 +4013,8 @@
           "id": "p6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Podłoga ma kształt litery L o polu $43\\text{ m}^2$. Ile płytek kwadratowych o boku $50$ cm trzeba kupić, aby ją pokryć (bez zapasu)?",
           "kroki": [
@@ -3506,7 +4037,8 @@
           "id": "e1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Dodanie pola wyciętej części zamiast odjęcia: $P=63+20=83$.",
           "poprawnie": "Wycięty fragment nie należy do figury, więc go odejmujemy: $63-20=43$."
@@ -3515,7 +4047,8 @@
           "id": "e2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Pominięcie wycięcia: pole figury L jako $9\\cdot 7=63$.",
           "poprawnie": "$9\\cdot 7$ to pole prostokąta, w który figura jest wpisana. Trzeba odjąć wycięcie $5\\cdot 4=20$."
@@ -3524,7 +4057,8 @@
           "id": "e3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Podwójne liczenie wspólnej części przy nakładających się prostokątach: $4\\cdot 7+9\\cdot 3=28+27=55$.",
           "poprawnie": "Prostokąty $4\\times 7$ i $9\\times 3$ mają wspólny kwadrat $4\\times 3$, liczony dwa razy. Dzielimy figurę tak, aby części się nie nakładały: $28+15=43$."
@@ -3533,7 +4067,8 @@
           "id": "e4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Użycie boku ukośnego zamiast wysokości w trójkącie: pole dachu to $\\frac{6\\cdot 2{,}5}{2}$, gdzie $2{,}5$ cm to długość ramienia.",
           "poprawnie": "W polu trójkąta używamy wysokości (odcinka prostopadłego do podstawy), czyli $2$ cm: $\\frac{6\\cdot 2}{2}=6$."
@@ -3542,7 +4077,8 @@
           "id": "e5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Brak dzielenia przez $2$ w polu trójkąta: $P=6\\cdot 2=12$.",
           "poprawnie": "Pole trójkąta to połowa iloczynu podstawy i wysokości: $\\frac{6\\cdot 2}{2}=6$."
@@ -3551,14 +4087,12 @@
           "id": "e6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Mieszanie jednostek: pokój $4$ m na $300$ cm ma pole $4\\cdot 300=1200$.",
           "poprawnie": "Zamieniamy na tę samą jednostkę: $4\\text{ m}\\cdot 3\\text{ m}=12\\text{ m}^2$."
         }
-      ],
-      "prerekwizyty": [
-        "geometria.pola-wielokatow"
       ],
       "grafiki": [
         {
@@ -3568,7 +4102,8 @@
           "podpis": "Podział figury L na dwa prostokąty: $P=4\\cdot 7+5\\cdot 3=28+15=43\\text{ cm}^2$.",
           "klasy": [
             6,
-            7
+            7,
+            8
           ]
         },
         {
@@ -3578,9 +4113,13 @@
           "podpis": "Uzupełnienie figury L do prostokąta: $P=9\\cdot 7-5\\cdot 4=63-20=43\\text{ cm}^2$.",
           "klasy": [
             6,
-            7
+            7,
+            8
           ]
         }
+      ],
+      "prerekwizyty": [
+        "geometria.pola-wielokatow"
       ]
     },
     {
@@ -3589,7 +4128,8 @@
       "temat": "geometria",
       "typ": "twierdzenie",
       "klasy": [
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl7.pitagoras"
@@ -3607,11 +4147,26 @@
         "odwrotne twierdzenie Pitagorasa",
         "wzór Pitagorasa"
       ],
+      "synonimyKlasowe": {
+        "8": [
+          "wysokość trójkąta równobocznego",
+          "trójkąt 30-60-90",
+          "pole trójkąta równobocznego",
+          "trapez równoramienny wysokość",
+          "drabina po zsunięciu",
+          "twierdzenie odwrotne do twierdzenia Pitagorasa",
+          "przekątna prostokąta w zadaniu"
+        ]
+      },
+      "streszczenie": {
+        "8": "W klasie VIII stosujesz twierdzenie Pitagorasa do wysokości i pola trójkąta równobocznego, trójkąta o kątach $30^\\circ$, $60^\\circ$, $90^\\circ$, trapezu równoramiennego i zadań z drabiną oraz sprawdzasz, czy trójkąt jest prostokątny."
+      },
       "bloki": [
         {
           "id": "b1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "W trójkącie prostokątnym boki przy kącie prostym nazywamy przyprostokątnymi, a bok leżący naprzeciw kąta prostego – przeciwprostokątną. Jest to najdłuższy bok tego trójkąta."
@@ -3619,7 +4174,8 @@
         {
           "id": "b2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Twierdzenie Pitagorasa: w trójkącie prostokątnym suma kwadratów długości przyprostokątnych jest równa kwadratowi długości przeciwprostokątnej: $a^2+b^2=c^2$. Pole kwadratu zbudowanego na przeciwprostokątnej jest więc równe sumie pól kwadratów zbudowanych na przyprostokątnych."
@@ -3627,7 +4183,8 @@
         {
           "id": "b3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Z twierdzenia obliczamy brakujący bok. Przeciwprostokątna: $c=\\sqrt{a^2+b^2}$. Przyprostokątna: $a=\\sqrt{c^2-b^2}$. Długości najpierw podnosimy do kwadratu, potem dodajemy (lub odejmujemy), na końcu pierwiastkujemy. Gdy wynik nie jest kwadratem liczby całkowitej, zostawiamy pierwiastek, np. $\\sqrt{29}$, i w razie potrzeby szacujemy: $5\\lt\\sqrt{29}\\lt 6$."
@@ -3635,7 +4192,8 @@
         {
           "id": "b4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Twierdzenie odwrotne: jeśli w trójkącie $a^2+b^2=c^2$, gdzie $c$ jest najdłuższym bokiem, to trójkąt jest prostokątny. Dzięki temu sprawdzamy, czy trójkąt o danych bokach ma kąt prosty. Trójkąt o bokach $9$, $12$, $15$ jest prostokątny, bo $81+144=225$, a o bokach $7$, $8$, $11$ nie, bo $49+64=113\\ne 121$."
@@ -3643,7 +4201,8 @@
         {
           "id": "b5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Trójki pitagorejskie to trójki liczb naturalnych spełniające $a^2+b^2=c^2$. Warto znać: $(3,4,5)$, $(5,12,13)$, $(8,15,17)$, $(7,24,25)$ i ich wielokrotności, np. $(6,8,10)$ i $(9,12,15)$."
@@ -3651,7 +4210,8 @@
         {
           "id": "b6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zastosowania: przekątna prostokąta o bokach $a$ i $b$ ma długość $\\sqrt{a^2+b^2}$, a przekątna kwadratu o boku $a$ ma długość $a\\sqrt{2}$. W rombie przekątne dzielą się na połowy pod kątem prostym, więc bok rombu jest przeciwprostokątną trójkąta o przyprostokątnych równych połowom przekątnych. W trójkącie równoramiennym wysokość poprowadzona na podstawę dzieli podstawę na połowy."
@@ -3659,7 +4219,8 @@
         {
           "id": "b7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Typowe sytuacje z życia: drabina oparta o ścianę, maszt złamany przez wiatr, najkrótsza trasa po przekątnej. Szukamy trójkąta prostokątnego: pion i poziom tworzą kąt prosty, a odległość „na wprost” to przeciwprostokątna."
@@ -3667,17 +4228,51 @@
         {
           "id": "b8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Przeciwprostokątna jest zawsze najdłuższym bokiem trójkąta prostokątnego. Jeśli po obliczeniach jest krótsza od którejś przyprostokątnej, rachunek jest błędny (zwykle dodano zamiast odjąć albo odwrotnie)."
+        },
+        {
+          "id": "v8b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Wysokość trójkąta równobocznego o boku $a$ dzieli go na dwa trójkąty prostokątne o bokach $\\frac{a}{2}$, $h$, $a$. Z twierdzenia Pitagorasa $h^2=a^2-\\frac{a^2}{4}=\\frac{3a^2}{4}$, więc $h=\\frac{a\\sqrt{3}}{2}$, a pole to $\\frac{a^2\\sqrt{3}}{4}$."
+        },
+        {
+          "id": "v8b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Trójkąt prostokątny o kątach $30^\\circ$, $60^\\circ$, $90^\\circ$ to połowa trójkąta równobocznego: przyprostokątna leżąca naprzeciw kąta $30^\\circ$ ma połowę długości przeciwprostokątnej, a druga przyprostokątna jest $\\sqrt{3}$ razy dłuższa od niej. Boki mają się jak $1:\\sqrt{3}:2$."
+        },
+        {
+          "id": "v8b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Trapez równoramienny: wysokości opuszczone z końców krótszej podstawy odcinają na dłuższej dwa odcinki po $\\frac{a-b}{2}$ każdy. Powstaje trójkąt prostokątny o przyprostokątnych $h$ i $\\frac{a-b}{2}$ oraz przeciwprostokątnej równej ramieniu."
+        },
+        {
+          "id": "v8b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zadania z drabiną: drabina o długości $d$ jest przeciwprostokątną trójkąta, którego przyprostokątnymi są odległość podstawy od ściany i wysokość na ścianie. Gdy podstawę odsuniemy, drabina nie zmienia długości, więc nową wysokość obliczamy znowu z twierdzenia Pitagorasa."
         }
       ],
       "wzory": [
         {
           "id": "w1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Twierdzenie Pitagorasa",
           "zapis": "a^2+b^2=c^2",
@@ -3686,7 +4281,8 @@
         {
           "id": "w2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Przeciwprostokątna",
           "zapis": "c=\\sqrt{a^2+b^2}"
@@ -3694,7 +4290,8 @@
         {
           "id": "w3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Przyprostokątna",
           "zapis": "a=\\sqrt{c^2-b^2}"
@@ -3702,7 +4299,8 @@
         {
           "id": "w4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Przekątna prostokąta",
           "zapis": "d=\\sqrt{a^2+b^2}"
@@ -3710,7 +4308,8 @@
         {
           "id": "w5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Przekątna kwadratu",
           "zapis": "d=a\\sqrt{2}"
@@ -3720,42 +4319,48 @@
         {
           "id": "k1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Narysuj szkic trójkąta prostokątnego i zaznacz kąt prosty."
         },
         {
           "id": "k2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Wskaż przeciwprostokątną: bok naprzeciw kąta prostego, najdłuższy."
         },
         {
           "id": "k3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Zapisz równość $a^2+b^2=c^2$ z właściwymi literami dla tego zadania."
         },
         {
           "id": "k4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Wstaw znane długości (podnosząc je do kwadratu) i oblicz kwadrat szukanego boku."
         },
         {
           "id": "k5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Wyciągnij pierwiastek z wyniku. Gdy to nie jest liczba całkowita, zostaw pierwiastek albo oszacuj go."
         },
         {
           "id": "k6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Sprawdź, czy przeciwprostokątna wyszła najdłuższa, i zapisz odpowiedź z jednostką."
         }
@@ -3764,7 +4369,8 @@
         {
           "id": "p1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Przyprostokątne trójkąta prostokątnego mają $6$ cm i $8$ cm. Oblicz długość przeciwprostokątnej.",
           "kroki": [
@@ -3784,7 +4390,8 @@
         {
           "id": "p2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Przeciwprostokątna ma $13$ cm, a jedna przyprostokątna $5$ cm. Oblicz drugą przyprostokątną.",
           "kroki": [
@@ -3804,7 +4411,8 @@
         {
           "id": "p3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Drabina o długości $5$ m opiera się o pionową ścianę. Jej dolny koniec stoi $3$ m od ściany. Na jakiej wysokości drabina dotyka ściany?",
           "kroki": [
@@ -3824,7 +4432,8 @@
         {
           "id": "p4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Oblicz długość przekątnej prostokąta o bokach $12$ cm i $5$ cm oraz kwadratu o boku $7$ cm.",
           "kroki": [
@@ -3844,7 +4453,8 @@
         {
           "id": "p5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Przyprostokątne trójkąta prostokątnego mają $2$ cm i $5$ cm. Ile centymetrów ma przeciwprostokątna?",
           "kroki": [
@@ -3864,7 +4474,8 @@
         {
           "id": "p6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Romb ma przekątne długości $10$ cm i $24$ cm. Oblicz jego bok i obwód.",
           "kroki": [
@@ -3884,7 +4495,8 @@
         {
           "id": "p7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Trójkąt równoramienny ma ramiona po $17$ cm i podstawę $16$ cm. Oblicz wysokość opuszczoną na podstawę i pole trójkąta.",
           "kroki": [
@@ -3904,7 +4516,8 @@
         {
           "id": "p8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Czy trójkąt o bokach $9$ cm, $12$ cm i $15$ cm jest prostokątny? A trójkąt o bokach $7$, $8$ i $11$?",
           "kroki": [
@@ -3924,7 +4537,8 @@
         {
           "id": "p9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Trapez prostokątny ma podstawy $12$ cm i $7$ cm oraz wysokość $12$ cm. Oblicz długość ramienia skośnego.",
           "kroki": [
@@ -3940,13 +4554,119 @@
             }
           ],
           "odpowiedz": "Ramię skośne ma $13$ cm."
+        },
+        {
+          "id": "v8p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Oblicz wysokość i pole trójkąta równobocznego o boku $8$ cm.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wysokość.",
+              "zapis": "h=\\frac{8\\sqrt{3}}{2}=4\\sqrt{3}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pole.",
+              "zapis": "P=\\frac{8^2\\sqrt{3}}{4}=16\\sqrt{3}"
+            }
+          ],
+          "odpowiedz": "$h=4\\sqrt{3}$ cm, $P=16\\sqrt{3}\\text{ cm}^2$."
+        },
+        {
+          "id": "v8p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Trapez równoramienny ma podstawy $14$ cm i $6$ cm oraz ramię $5$ cm. Oblicz wysokość i pole.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Odcinek odcięty na dłuższej podstawie.",
+              "zapis": "\\frac{14-6}{2}=4"
+            },
+            {
+              "id": "s2",
+              "tekst": "Wysokość z twierdzenia Pitagorasa.",
+              "zapis": "h=\\sqrt{5^2-4^2}=3"
+            },
+            {
+              "id": "s3",
+              "tekst": "Pole.",
+              "zapis": "\\frac{(14+6)\\cdot 3}{2}=30"
+            }
+          ],
+          "odpowiedz": "Wysokość ma $3$ cm, pole $30\\text{ cm}^2$."
+        },
+        {
+          "id": "v8p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Trójkąt prostokątny ma kąty $30^\\circ$, $60^\\circ$, $90^\\circ$ i przeciwprostokątną $10$ cm. Oblicz przyprostokątne.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Przyprostokątna naprzeciw $30^\\circ$ ma połowę przeciwprostokątnej.",
+              "zapis": "10:2=5"
+            },
+            {
+              "id": "s2",
+              "tekst": "Druga przyprostokątna to $\\sqrt{3}$ razy dłuższa.",
+              "zapis": "5\\sqrt{3}"
+            }
+          ],
+          "odpowiedz": "Przyprostokątne mają $5$ cm i $5\\sqrt{3}$ cm."
+        },
+        {
+          "id": "v8p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Drabina o długości $2{,}5$ m jest oparta o pionową ścianę, a jej dolny koniec jest $0{,}7$ m od ściany. Odsunięto go o $0{,}8$ m dalej. O ile obniżył się górny koniec?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Najpierw wysokość.",
+              "zapis": "\\sqrt{2{,}5^2-0{,}7^2}=\\sqrt{5{,}76}=2{,}4"
+            },
+            {
+              "id": "s2",
+              "tekst": "Po odsunięciu dolny koniec jest $0{,}7+0{,}8=1{,}5$ m od ściany.",
+              "zapis": "\\sqrt{2{,}5^2-1{,}5^2}=\\sqrt{4}=2"
+            },
+            {
+              "id": "s3",
+              "tekst": "Różnica wysokości.",
+              "zapis": "2{,}4-2=0{,}4"
+            }
+          ],
+          "odpowiedz": "Górny koniec obniżył się o $0{,}4$ m."
+        },
+        {
+          "id": "v8p5",
+          "klasy": [
+            8
+          ],
+          "tresc": "Czy trójkąt o bokach $7$ cm, $24$ cm i $25$ cm jest prostokątny?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Sprawdzamy równość dla najdłuższego boku.",
+              "zapis": "7^2+24^2=49+576=625=25^2"
+            }
+          ],
+          "odpowiedz": "Tak, z twierdzenia odwrotnego do twierdzenia Pitagorasa jest prostokątny."
         }
       ],
       "typoweBledy": [
         {
           "id": "e1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Dodanie długości zamiast kwadratów: $c=a+b=6+8=14$.",
           "poprawnie": "$c^2=a^2+b^2=100$, więc $c=10$."
@@ -3954,7 +4674,8 @@
         {
           "id": "e2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Zapomnienie o pierwiastku: $c^2=100$, więc $c=100$.",
           "poprawnie": "Trzeba wyciągnąć pierwiastek: $c=\\sqrt{100}=10$."
@@ -3962,7 +4683,8 @@
         {
           "id": "e3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Dodanie kwadratów przy szukaniu przyprostokątnej: $b^2=c^2+a^2$.",
           "poprawnie": "Przeciwprostokątna jest największa: $b^2=c^2-a^2$."
@@ -3970,7 +4692,8 @@
         {
           "id": "e4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Użycie twierdzenia w trójkącie, który nie ma kąta prostego.",
           "poprawnie": "Twierdzenie dotyczy tylko trójkąta prostokątnego; sprawdź kąt prosty albo użyj twierdzenia odwrotnego."
@@ -3978,7 +4701,8 @@
         {
           "id": "e5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Przekątna kwadratu jako dwa boki: $d=2a$.",
           "poprawnie": "$d^2=a^2+a^2=2a^2$, więc $d=a\\sqrt{2}$."
@@ -3986,26 +4710,60 @@
         {
           "id": "e6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Wzięcie za przeciwprostokątną dowolnego boku: $a^2=b^2+c^2$ dla $c=13$ (najdłuższego).",
           "poprawnie": "Przeciwprostokątna leży naprzeciw kąta prostego i jest najdłuższa: $c^2=a^2+b^2$."
+        },
+        {
+          "id": "v8e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Wysokość trójkąta równobocznego równa $\\frac{a}{2}$ albo $a\\sqrt{3}$.",
+          "poprawnie": "Wysokość to $\\frac{a\\sqrt{3}}{2}$: z trójkąta o bokach $\\frac{a}{2}$, $h$, $a$."
+        },
+        {
+          "id": "v8e2",
+          "klasy": [
+            8
+          ],
+          "blad": "W trójkącie $30^\\circ$, $60^\\circ$, $90^\\circ$ połowa przeciwprostokątnej przypisana do kąta $60^\\circ$.",
+          "poprawnie": "Połowę przeciwprostokątnej ma przyprostokątna naprzeciw kąta $30^\\circ$."
+        },
+        {
+          "id": "v8e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Wysokość trapezu równoramiennego równa ramieniu.",
+          "poprawnie": "Ramię jest przeciwprostokątną trójkąta z wysokością i odcinkiem $\\frac{a-b}{2}$: $h=\\sqrt{5^2-4^2}=3$."
+        },
+        {
+          "id": "v8e4",
+          "klasy": [
+            8
+          ],
+          "blad": "Po odsunięciu drabiny górny koniec obniża się o tyle samo, o ile odsunięto dolny (tu o $0{,}8$ m).",
+          "poprawnie": "Nową wysokość obliczamy z twierdzenia Pitagorasa: z $2{,}4$ m na $2$ m, czyli o $0{,}4$ m."
         }
-      ],
-      "prerekwizyty": [
-        "geometria.trojkaty",
-        "potegi-pierwiastki.pierwiastki"
       ],
       "grafiki": [
         {
           "id": "pitagoras-kwadraty",
           "klasy": [
-            7
+            7,
+            8
           ],
           "plik": "geometria/pitagoras-kwadraty.svg",
           "opis": "Trójkąt prostokątny o przyprostokątnych 3 i 4 oraz przeciwprostokątnej 5. Na każdym boku zbudowano kwadrat na zewnątrz trójkąta: o polu 9 na krótszej przyprostokątnej, o polu 16 na dłuższej przyprostokątnej i o polu 25 na przeciwprostokątnej. Pola kwadratów spełniają równość 9 plus 16 równa się 25.",
           "podpis": "Pole kwadratu na przeciwprostokątnej jest równe sumie pól kwadratów na przyprostokątnych: $9+16=25$."
         }
+      ],
+      "prerekwizyty": [
+        "geometria.trojkaty",
+        "potegi-pierwiastki.pierwiastki"
       ]
     },
     {
@@ -4014,7 +4772,8 @@
       "temat": "geometria",
       "typ": "twierdzenie",
       "klasy": [
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl7.przystawanie"
@@ -4032,11 +4791,15 @@
         "cecha KBK",
         "boki odpowiadające"
       ],
+      "streszczenie": {
+        "8": "W klasie VIII cechy przystawania trójkątów są podstawą dowodów geometrycznych (hasło „Dowody geometryczne”) i uzasadnień własności symetralnej; same cechy są takie jak w klasie VII."
+      },
       "bloki": [
         {
           "id": "b1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Dwie figury są przystające, gdy można je na siebie nałożyć tak, by dokładnie się pokryły (po przesunięciu, obrocie lub odwróceniu). Odpowiadające sobie boki przystających figur mają równe długości, a odpowiadające sobie kąty równe miary. Mówimy np., że trójkąt $ABC$ jest przystający do trójkąta $DEF$ (zapis: $\\triangle ABC\\text{ przystaje do }\\triangle DEF$)."
@@ -4044,7 +4807,8 @@
         {
           "id": "b2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Kolejność liter w zapisie ma znaczenie: pierwszej literze odpowiada pierwsza, drugiej – druga, trzeciej – trzecia. Jeśli trójkąt $ABC$ jest przystający do trójkąta $DEF$, to $AB=DE$, $BC=EF$, $AC=DF$ oraz kąt przy $A$ jest równy kątowi przy $D$, przy $B$ – przy $E$, przy $C$ – przy $F$. Przystające trójkąty mają też równe obwody i pola."
@@ -4052,7 +4816,8 @@
         {
           "id": "b3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Cechy przystawania trójkątów (wystarczy znać trzy równe elementy w odpowiednim układzie): cecha BBB – trzy pary równych boków; cecha BKB – dwie pary równych boków i równe kąty zawarte między nimi; cecha KBK – para równych boków i równe kąty leżące przy tych bokach (oba kąty przyległe do boku)."
@@ -4060,7 +4825,8 @@
         {
           "id": "b4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Cechy mówią, że trójkąt jest jednoznacznie określony przez takie trzy dane. Z odcinków o długościach $3$, $4$ i $5$ zbudujemy tylko jeden kształt trójkąta; z dwóch boków i kąta między nimi też tylko jeden; z boku i dwóch kątów przy nim również."
@@ -4068,7 +4834,8 @@
         {
           "id": "b5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Nie są cechami przystawania: KKK (trzy pary równych kątów) – takie trójkąty mają ten sam kształt, ale mogą mieć różne rozmiary, np. jeden jest powiększeniem drugiego; oraz „dwa boki i kąt, który nie leży między nimi”. W drugim przypadku, gdy kąt leży naprzeciw krótszego z danych boków, można zbudować dwa różne trójkąty."
@@ -4076,7 +4843,8 @@
         {
           "id": "b6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Jak stosować cechy do dowodzenia równości odcinków i kątów: znajdź dwa trójkąty, wykaż ich przystawanie jedną z cech, a potem odczytaj równość pozostałych odpowiadających elementów. Np. gdy przekątne równoległoboku przecinają się w punkcie $S$, który jest środkiem każdej z nich, to trójkąty $ABS$ i $CDS$ są przystające (cecha BKB: $AS=CS$, $BS=DS$, a kąty wierzchołkowe $ASB$ i $CDS$ są równe)."
@@ -4084,7 +4852,8 @@
         {
           "id": "b7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "W trójkącie równoramiennym $ABC$ o ramionach $AC=BC$ środek $D$ podstawy $AB$ połączony z wierzchołkiem $C$ tworzy dwa trójkąty $ADC$ i $BDC$. Są one przystające (cecha BBB: $AC=BC$, $AD=BD$ i wspólny bok $CD$). Stąd kąty przy podstawie $A$ i $B$ są równe, a kąty $CDA$ i $CDB$ są równe i razem dają $180^\\circ$, więc każdy ma $90^\\circ$."
@@ -4092,7 +4861,8 @@
         {
           "id": "b8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Równe obwody albo równe pola nie wystarczają do przystawania. Trójkąty o bokach $3,4,5$ i $4,4,4$ mają ten sam obwód $12$, ale nie są przystające."
@@ -4102,7 +4872,8 @@
         {
           "id": "w1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Cecha BBB (bok, bok, bok)",
           "zapis": "AB=DE\\quad BC=EF\\quad AC=DF",
@@ -4111,7 +4882,8 @@
         {
           "id": "w2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Cecha BKB (bok, kąt, bok)",
           "zapis": "AB=DE\\quad AC=DF\\quad \\angle A=\\angle D",
@@ -4120,7 +4892,8 @@
         {
           "id": "w3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Cecha KBK (kąt, bok, kąt)",
           "zapis": "\\angle A=\\angle D\\quad AB=DE\\quad \\angle B=\\angle E",
@@ -4131,35 +4904,40 @@
         {
           "id": "k1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Zapisz, którym wierzchołkom odpowiadają wierzchołki drugiego trójkąta (kolejność liter jest ważna)."
         },
         {
           "id": "k2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Zaznacz na rysunku równe boki (kreskami) i równe kąty (łukami)."
         },
         {
           "id": "k3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Sprawdź, czy układ równych elementów to BBB, BKB lub KBK. Dla BKB kąt musi leżeć między równymi bokami."
         },
         {
           "id": "k4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Jeśli któraś cecha jest spełniona, zapisz $\\triangle ABC\\text{ przystaje do }\\triangle DEF$ i wskaż użytą cechę."
         },
         {
           "id": "k5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Odczytaj z przystawania szukane równości: pozostałe boki, kąty, obwody lub pola."
         }
@@ -4168,7 +4946,8 @@
         {
           "id": "p1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "W trójkątach $ABC$ i $DEF$ mamy $AB=DE=7$ cm, $BC=EF=9$ cm i $AC=DF=12$ cm. Czy trójkąty są przystające? Jaką cechą to uzasadnić?",
           "kroki": [
@@ -4183,7 +4962,8 @@
         {
           "id": "p2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "W trójkątach $ABC$ i $DEF$ jest $AB=DE=6$ cm, $AC=DF=8$ cm oraz kąt $A$ ma $50^\\circ$ i kąt $D$ ma $50^\\circ$. Czy trójkąty są przystające?",
           "kroki": [
@@ -4198,7 +4978,8 @@
         {
           "id": "p3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "W trójkątach $ABC$ i $DEF$ kąty przy $A$ i $D$ mają po $40^\\circ$, kąty przy $B$ i $E$ po $65^\\circ$, a $AB=DE=10$ cm. Czy trójkąty są przystające? Jaki jest kąt przy $F$?",
           "kroki": [
@@ -4218,7 +4999,8 @@
         {
           "id": "p4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "W trójkątach $ABC$ i $DEF$ jest $AB=DE=9$ cm, $BC=EF=7$ cm, a kąt przy $A$ i kąt przy $D$ mają po $30^\\circ$. Czy to wystarcza, aby uznać trójkąty za przystające?",
           "kroki": [
@@ -4236,7 +5018,8 @@
         {
           "id": "p5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "W dwóch trójkątach kąty mają miary $50^\\circ$, $60^\\circ$ i $70^\\circ$. Czy trójkąty muszą być przystające?",
           "kroki": [
@@ -4250,7 +5033,8 @@
         {
           "id": "p6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Odcinki $AC$ i $BD$ przecinają się w punkcie $S$, który jest środkiem każdego z nich. Wiadomo, że $AS=5$ cm, $BS=4$ cm i $AB=6$ cm. Oblicz obwód trójkąta $CDS$.",
           "kroki": [
@@ -4270,7 +5054,8 @@
         {
           "id": "p7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Trójkąty $ABC$ i $DEF$ są przystające, przy czym wierzchołkom $A$, $B$, $C$ odpowiadają kolejno $D$, $E$, $F$. Wiadomo, że $AB=7$ cm, $BC=9$ cm i $AC=11$ cm. Który odcinek jest równy $BC$ i ile wynosi obwód trójkąta $DEF$?",
           "kroki": [
@@ -4292,7 +5077,8 @@
         {
           "id": "e1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Uznanie trzech par równych kątów (KKK) za cechę przystawania.",
           "poprawnie": "Równe kąty dają ten sam kształt, ale nie rozmiar; potrzebne są równe boki."
@@ -4300,7 +5086,8 @@
         {
           "id": "e2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Użycie cechy BKB, gdy kąt nie leży między równymi bokami.",
           "poprawnie": "W BKB kąt musi być zawarty między dwoma równymi bokami; inaczej cecha nie działa."
@@ -4308,7 +5095,8 @@
         {
           "id": "e3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Uznanie za przystające trójkątów o równych obwodach lub równych polach.",
           "poprawnie": "Równe obwody i pola wynikają z przystawania, ale nie wystarczają do jego wykazania."
@@ -4316,7 +5104,8 @@
         {
           "id": "e4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Porównywanie boków bez zachowania odpowiedniości wierzchołków.",
           "poprawnie": "Najpierw ustal, które wierzchołki sobie odpowiadają; potem porównuj boki między odpowiadającymi wierzchołkami."
@@ -4324,7 +5113,8 @@
         {
           "id": "e5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "W cesze KBK wzięcie boku, który nie leży między danymi kątami.",
           "poprawnie": "W KBK równe kąty muszą leżeć przy końcach równego boku."
@@ -4332,25 +5122,2197 @@
         {
           "id": "e6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Wniosek o równości elementów przed wykazaniem przystawania.",
           "poprawnie": "Najpierw wykaż przystawanie cechą, dopiero potem odczytuj równość pozostałych boków i kątów."
         }
       ],
-      "prerekwizyty": [
-        "geometria.trojkaty"
-      ],
       "grafiki": [
         {
           "id": "przystawanie-cechy",
           "klasy": [
-            7
+            7,
+            8
           ],
           "plik": "geometria/przystawanie-cechy.svg",
           "opis": "Dwa jednakowe trójkąty ABC i DEF obok siebie. Równe boki AB i DE mają po jednej kresce, równe boki AC i DF mają po dwie kreski, a równe kąty przy wierzchołkach A i D zaznaczono łukami. Pod rysunkiem zapisano trzy cechy przystawania: BBB, BKB i KBK.",
           "podpis": "Trójkąty przystające mają równe odpowiadające boki i kąty. Cechy BBB, BKB i KBK wystarczają do wykazania przystawania."
         }
+      ],
+      "prerekwizyty": [
+        "geometria.trojkaty"
+      ]
+    },
+    {
+      "id": "geometria.dlugosc-okregu-pole-kola",
+      "tytul": "Długość okręgu i pole koła",
+      "temat": "geometria",
+      "typ": "wzor",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "kl8.dlugosc-okregu",
+        "kl8.pole-kola",
+        "kl8.promien-z-dlugosci",
+        "kl8.promien-z-pola"
+      ],
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.XIV.1",
+        "M.VII-VIII.XIV.2",
+        "M.VII-VIII.XIV.3",
+        "M.VII-VIII.XIV.4"
+      ],
+      "synonimy": [
+        "liczba pi",
+        "obwód koła",
+        "obwód okręgu",
+        "pole koła",
+        "promień z pola",
+        "promień z obwodu",
+        "średnica okręgu",
+        "wzór na długość okręgu",
+        "wzór na pole koła",
+        "przybliżenie pi"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Liczba $\\pi$ (czytaj: pi) to stosunek długości okręgu do jego średnicy; jest taki sam dla każdego okręgu. To liczba niewymierna: $\\pi=3{,}14159\\ldots$ W zadaniach zostawiamy $\\pi$ w wyniku (np. $12\\pi$) albo podstawiamy przybliżenie podane w treści, najczęściej $\\pi\\approx 3{,}14$."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Długość okręgu o promieniu $r$ i średnicy $d=2r$ obliczamy ze wzoru $L=2\\pi r=\\pi d$. Okrąg o promieniu $5$ cm ma długość $2\\cdot\\pi\\cdot 5=10\\pi$ cm, czyli około $31{,}4$ cm."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Pole koła o promieniu $r$ to $P=\\pi r^2$, czyli $\\pi\\cdot r\\cdot r$. Koło o promieniu $3$ cm ma pole $\\pi\\cdot 3^2=9\\pi\\text{ cm}^2$. Do kwadratu podnosimy tylko promień, a nie cały iloczyn $\\pi r$."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Promień lub średnicę wyznaczamy ze wzoru „w drugą stronę”. Z długości okręgu: $r=\\frac{L}{2\\pi}$ oraz $d=\\frac{L}{\\pi}$. Z pola: $r^2=\\frac{P}{\\pi}$, więc $r=\\sqrt{\\frac{P}{\\pi}}$. Gdy $L=18\\pi$, to $r=9$; gdy $P=49\\pi$, to $r^2=49$, czyli $r=7$."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Długość okręgu jest wprost proporcjonalna do promienia: dwa razy większy promień daje dwa razy dłuższy okrąg. Pole rośnie z kwadratem promienia: dwa razy większy promień daje cztery razy większe pole, a trzy razy większy – dziewięć razy większe."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Jeden pełny obrót koła po ziemi to droga równa długości okręgu. Koło o średnicy $60$ cm po $100$ obrotach pokonuje $100\\cdot 60\\pi=6000\\pi$ cm, czyli $60\\pi\\text{ m}\\approx 188{,}4$ m."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Okrąg wpisany w kwadrat o boku $a$ ma średnicę $a$, więc jego długość to $\\pi a$. Półkole o średnicy $d$ ma obwód równy łukowi i średnicy: $\\frac{1}{2}\\pi d+d$."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Przybliżenie $\\pi\\approx 3{,}14$ podstawiaj dopiero na końcu obliczeń. Wynik z literą $\\pi$ jest dokładny, a wynik z przybliżeniem – przybliżony. Długość podajemy w cm, a pole w $\\text{cm}^2$."
+        },
+        {
+          "id": "b9",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Długość okręgu i pole koła to różne wielkości. Liczbowo $2\\pi r$ i $\\pi r^2$ są równe tylko dla $r=2$ (obie to $4\\pi$), więc nie wolno zamieniać jednego wzoru drugim."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Długość okręgu",
+          "zapis": "L=2\\pi r",
+          "opis": "$r$ – promień okręgu."
+        },
+        {
+          "id": "w2",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Długość okręgu przez średnicę",
+          "zapis": "L=\\pi d",
+          "opis": "$d=2r$ – średnica okręgu."
+        },
+        {
+          "id": "w3",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Pole koła",
+          "zapis": "P=\\pi r^2",
+          "opis": "$r$ – promień koła."
+        },
+        {
+          "id": "w4",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Pole koła przez średnicę",
+          "zapis": "P=\\frac{\\pi d^2}{4}"
+        },
+        {
+          "id": "w5",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Promień z długości okręgu",
+          "zapis": "r=\\frac{L}{2\\pi}"
+        },
+        {
+          "id": "w6",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Promień z pola koła",
+          "zapis": "r=\\sqrt{\\frac{P}{\\pi}}"
+        },
+        {
+          "id": "w7",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Przybliżenie liczby pi",
+          "zapis": "\\pi\\approx 3{,}14",
+          "opis": "Używamy go tylko wtedy, gdy zadanie tego wymaga."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Oblicz długość okręgu o promieniu $7$ cm. Podaj wynik dokładny i przybliżony ($\\pi\\approx 3{,}14$).",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Podstawiamy do wzoru $L=2\\pi r$.",
+              "zapis": "L=2\\cdot\\pi\\cdot 7=14\\pi"
+            },
+            {
+              "id": "s2",
+              "tekst": "Podstawiamy przybliżenie liczby $\\pi$.",
+              "zapis": "14\\cdot 3{,}14=43{,}96"
+            }
+          ],
+          "odpowiedz": "$L=14\\pi\\text{ cm}\\approx 43{,}96\\text{ cm}$."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Oblicz pole koła o średnicy $10$ cm.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Promień to połowa średnicy.",
+              "zapis": "r=10:2=5"
+            },
+            {
+              "id": "s2",
+              "tekst": "Podstawiamy do wzoru $P=\\pi r^2$.",
+              "zapis": "P=\\pi\\cdot 5^2=25\\pi"
+            }
+          ],
+          "odpowiedz": "$P=25\\pi\\text{ cm}^2\\approx 78{,}5\\text{ cm}^2$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Długość okręgu wynosi $20\\pi$ cm. Oblicz pole koła ograniczonego tym okręgiem.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wyznaczamy promień z długości okręgu.",
+              "zapis": "2\\pi r=20\\pi\\ \\Rightarrow\\ r=10"
+            },
+            {
+              "id": "s2",
+              "tekst": "Obliczamy pole.",
+              "zapis": "P=\\pi\\cdot 10^2=100\\pi"
+            }
+          ],
+          "odpowiedz": "$P=100\\pi\\text{ cm}^2$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Pole koła wynosi $81\\pi\\text{ cm}^2$. Oblicz długość okręgu, który je ogranicza.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Z pola wyznaczamy kwadrat promienia.",
+              "zapis": "\\pi r^2=81\\pi\\ \\Rightarrow\\ r^2=81\\ \\Rightarrow\\ r=9"
+            },
+            {
+              "id": "s2",
+              "tekst": "Obliczamy długość okręgu.",
+              "zapis": "L=2\\pi\\cdot 9=18\\pi"
+            }
+          ],
+          "odpowiedz": "$L=18\\pi\\text{ cm}$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            8
+          ],
+          "tresc": "Koło roweru ma średnicę $50$ cm. Jaką drogę przejedzie rower, gdy koło wykona $200$ obrotów? Przyjmij $\\pi\\approx 3{,}14$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Jeden obrót to długość okręgu.",
+              "zapis": "L=\\pi d\\approx 3{,}14\\cdot 50=157\\text{ cm}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Po $200$ obrotach.",
+              "zapis": "200\\cdot 157=31\\,400\\text{ cm}=314\\text{ m}"
+            }
+          ],
+          "odpowiedz": "Rower przejedzie około $314$ m."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            8
+          ],
+          "tresc": "Oblicz obwód półkola o promieniu $6$ cm ($\\pi\\approx 3{,}14$).",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Łuk półkola to połowa długości okręgu.",
+              "zapis": "\\frac{1}{2}\\cdot 2\\pi\\cdot 6=6\\pi\\approx 18{,}84"
+            },
+            {
+              "id": "s2",
+              "tekst": "Do obwodu należy też średnica.",
+              "zapis": "12+18{,}84=30{,}84"
+            }
+          ],
+          "odpowiedz": "Obwód półkola to około $30{,}84$ cm."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            8
+          ],
+          "tresc": "Promień koła zwiększono $3$ razy. Ile razy wzrosła długość okręgu, a ile pole koła?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Długość okręgu jest proporcjonalna do $r$.",
+              "zapis": "2\\pi\\cdot 3r=3\\cdot 2\\pi r"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pole zależy od $r^2$.",
+              "zapis": "\\pi\\cdot(3r)^2=9\\cdot\\pi r^2"
+            }
+          ],
+          "odpowiedz": "Długość wzrosła $3$ razy, a pole $9$ razy."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            8
+          ],
+          "tresc": "Kwadrat ma pole $64\\text{ cm}^2$. Oblicz pole koła wpisanego w ten kwadrat i pole części kwadratu poza kołem ($\\pi\\approx 3{,}14$).",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Bok kwadratu to $8$ cm, więc średnica koła to $8$ cm, a promień $4$ cm.",
+              "zapis": "P_{koła}=\\pi\\cdot 4^2=16\\pi\\approx 50{,}24"
+            },
+            {
+              "id": "s2",
+              "tekst": "Odejmujemy pole koła od pola kwadratu.",
+              "zapis": "64-50{,}24=13{,}76"
+            }
+          ],
+          "odpowiedz": "Pole koła to około $50{,}24\\text{ cm}^2$, a poza kołem zostaje około $13{,}76\\text{ cm}^2$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Pomylenie średnicy z promieniem: koło o średnicy $10$ cm ma pole $\\pi\\cdot 10^2=100\\pi$.",
+          "poprawnie": "Promień to $5$ cm, więc $P=\\pi\\cdot 5^2=25\\pi$."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Użycie wzoru na długość okręgu w zadaniu o polu: dla $r=3$ pole to $2\\pi\\cdot 3=6\\pi$.",
+          "poprawnie": "Pole koła to $\\pi r^2=\\pi\\cdot 9=9\\pi$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Podniesienie do kwadratu całego iloczynu: $P=(\\pi r)^2$.",
+          "poprawnie": "Do kwadratu podnosimy tylko promień: $P=\\pi r^2$."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            8
+          ],
+          "blad": "Pominięcie kwadratu w jednostce pola: $P=25\\pi\\text{ cm}$.",
+          "poprawnie": "Pole podajemy w centymetrach kwadratowych: $25\\pi\\text{ cm}^2$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            8
+          ],
+          "blad": "Przekonanie, że dwa razy większy promień daje dwa razy większe pole.",
+          "poprawnie": "Pole rośnie z kwadratem promienia: $2^2=4$ razy większe pole."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            8
+          ],
+          "blad": "Obwód półkola równy tylko długości łuku: $6\\pi$ dla $r=6$.",
+          "poprawnie": "Do obwodu półkola należy jeszcze średnica: $6\\pi+12$."
+        },
+        {
+          "id": "e7",
+          "klasy": [
+            8
+          ],
+          "blad": "Zaokrąglenie $\\pi$ do $3$ w środku obliczeń: $10\\pi\\approx 30$.",
+          "poprawnie": "Przyjmij $\\pi\\approx 3{,}14$ i podstaw na końcu: $10\\cdot 3{,}14=31{,}4$."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "klasy": [
+            8
+          ],
+          "plik": "geometria/kolo-obwod-pole.svg",
+          "opis": "Koło o środku O i promieniu r. Niebieski odcinek od środka do okręgu to promień r, zielony odcinek przez środek to średnica d równa 2r. Czerwony okrąg ma długość L równą 2 pi r, a zacieniowane wnętrze koła ma pole P równe pi r kwadrat.",
+          "podpis": "Koło o promieniu $r$: długość okręgu $L=2\\pi r$ i pole $P=\\pi r^2$."
+        }
+      ],
+      "prerekwizyty": [
+        "geometria.okrag-kolo",
+        "geometria.pola-wielokatow",
+        "liczby.zaokraglanie-szacowanie"
+      ]
+    },
+    {
+      "id": "geometria.luk-wycinek-pierscien",
+      "tytul": "Długość łuku, pole wycinka i pierścienia",
+      "temat": "geometria",
+      "typ": "wzor",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "kl8.luk-wycinek",
+        "kl8.pierscien"
+      ],
+      "synonimy": [
+        "łuk okręgu",
+        "wycinek koła",
+        "pierścień kołowy",
+        "pole wycinka",
+        "długość łuku",
+        "kąt środkowy wycinka",
+        "obwód wycinka",
+        "pole pierścienia",
+        "półkole",
+        "ćwiartka koła"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Łuk to część okręgu, a wycinek koła to część koła ograniczona dwoma promieniami i łukiem. Rozmiar łuku i wycinka określa kąt środkowy $α$ zawarty między promieniami. Pełny okrąg odpowiada kątowi $360^\\circ$, więc łuk i wycinek stanowią ułamek $\\frac{α}{360^\\circ}$ okręgu i koła."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Długość łuku wyznaczonego przez kąt środkowy $α$ to ten ułamek długości całego okręgu: $l=\\frac{α}{360^\\circ}\\cdot 2\\pi r$. Dla $α=90^\\circ$ i $r=6$ mamy $l=\\frac{1}{4}\\cdot 12\\pi=3\\pi$."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Pole wycinka to ten sam ułamek pola całego koła: $P=\\frac{α}{360^\\circ}\\cdot\\pi r^2$. Dla $α=60^\\circ$ i $r=6$ mamy $P=\\frac{1}{6}\\cdot 36\\pi=6\\pi$."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Kąt środkowy wyznaczamy z proporcji. Dla łuku: $\\frac{α}{360^\\circ}=\\frac{l}{2\\pi r}$, a dla wycinka: $\\frac{α}{360^\\circ}=\\frac{P_{w}}{\\pi r^2}$. Na okręgu o promieniu $12$ (długość $24\\pi$) łuk $4\\pi$ daje $\\frac{4\\pi}{24\\pi}=\\frac{1}{6}$, czyli $α=60^\\circ$."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Obwód wycinka składa się z łuku i dwóch promieni: $o=l+2r$. Dla wycinka o kącie $90^\\circ$ i promieniu $4$ łuk ma $2\\pi$, więc obwód to $2\\pi+8$."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Pierścień kołowy to część płaszczyzny między dwoma okręgami o wspólnym środku i promieniach $R$ oraz $r$, gdzie $R\\gt r$. Jego szerokość to $R-r$, a pole to różnica pól dwóch kół: $P=\\pi R^2-\\pi r^2=\\pi(R^2-r^2)$."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Półkole to wycinek o kącie $180^\\circ$ (połowa koła), a ćwiartka koła – wycinek o kącie $90^\\circ$. Dla nich nie trzeba ułamka z kątem: pole półkola to $\\frac{1}{2}\\pi r^2$, a ćwiartki $\\frac{1}{4}\\pi r^2$."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Pole pierścienia to nie $\\pi(R-r)^2$. Odejmujemy pola kół, czyli kwadraty promieni, a nie same promienie: $\\pi(R^2-r^2)$."
+        },
+        {
+          "id": "b9",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Wskazówka zegara zakreśla kąt proporcjonalny do czasu: minutowa $6^\\circ$ na minutę, godzinowa $30^\\circ$ na godzinę. Koniec wskazówki o długości $r$ zakreśla łuk, a wskazówka – wycinek."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Długość łuku",
+          "zapis": "l=\\frac{α}{360^\\circ}\\cdot 2\\pi r",
+          "opis": "$α$ – kąt środkowy, $r$ – promień."
+        },
+        {
+          "id": "w2",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Pole wycinka koła",
+          "zapis": "P=\\frac{α}{360^\\circ}\\cdot\\pi r^2"
+        },
+        {
+          "id": "w3",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Obwód wycinka",
+          "zapis": "o=l+2r"
+        },
+        {
+          "id": "w4",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Kąt z długości łuku",
+          "zapis": "α=\\frac{l}{2\\pi r}\\cdot 360^\\circ"
+        },
+        {
+          "id": "w5",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Pole pierścienia",
+          "zapis": "P=\\pi R^2-\\pi r^2=\\pi(R^2-r^2)",
+          "opis": "$R$ – promień większego, $r$ – mniejszego okręgu."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Oblicz długość łuku okręgu o promieniu $9$ cm wyznaczonego przez kąt środkowy $40^\\circ$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąt $40^\\circ$ to $\\frac{40}{360}=\\frac{1}{9}$ okręgu.",
+              "zapis": "l=\\frac{1}{9}\\cdot 2\\pi\\cdot 9"
+            },
+            {
+              "id": "s2",
+              "tekst": "Upraszczamy.",
+              "zapis": "l=\\frac{1}{9}\\cdot 18\\pi=2\\pi"
+            }
+          ],
+          "odpowiedz": "$l=2\\pi\\text{ cm}$."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Oblicz pole wycinka koła o promieniu $6$ cm i kącie środkowym $150^\\circ$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Ułamek koła: $\\frac{150}{360}=\\frac{5}{12}$.",
+              "zapis": "P=\\frac{5}{12}\\cdot\\pi\\cdot 6^2"
+            },
+            {
+              "id": "s2",
+              "tekst": "Obliczamy.",
+              "zapis": "\\frac{5}{12}\\cdot 36\\pi=15\\pi"
+            }
+          ],
+          "odpowiedz": "$P=15\\pi\\text{ cm}^2$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Łuk okręgu o promieniu $10$ cm ma długość $5\\pi$ cm. Jaki jest kąt środkowy tego łuku?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Długość całego okręgu.",
+              "zapis": "L=2\\pi\\cdot 10=20\\pi"
+            },
+            {
+              "id": "s2",
+              "tekst": "Ułamek okręgu.",
+              "zapis": "\\frac{5\\pi}{20\\pi}=\\frac{1}{4}"
+            },
+            {
+              "id": "s3",
+              "tekst": "Kąt to tyle samo części pełnego kąta.",
+              "zapis": "α=\\frac{1}{4}\\cdot 360^\\circ=90^\\circ"
+            }
+          ],
+          "odpowiedz": "Kąt środkowy ma $90^\\circ$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Pole koła wynosi $144\\pi\\text{ cm}^2$, a pole wycinka tego koła $24\\pi\\text{ cm}^2$. Oblicz kąt środkowy wycinka.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Ułamek koła zajęty przez wycinek.",
+              "zapis": "\\frac{24\\pi}{144\\pi}=\\frac{1}{6}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Kąt środkowy.",
+              "zapis": "α=\\frac{1}{6}\\cdot 360^\\circ=60^\\circ"
+            }
+          ],
+          "odpowiedz": "Kąt środkowy ma $60^\\circ$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            8
+          ],
+          "tresc": "Oblicz obwód wycinka koła o promieniu $6$ cm i kącie $60^\\circ$ ($\\pi\\approx 3{,}14$).",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Łuk to $\\frac{1}{6}$ okręgu.",
+              "zapis": "l=\\frac{1}{6}\\cdot 12\\pi=2\\pi\\approx 6{,}28"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dodajemy dwa promienie.",
+              "zapis": "o=6{,}28+2\\cdot 6=18{,}28"
+            }
+          ],
+          "odpowiedz": "Obwód wycinka to około $18{,}28$ cm."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            8
+          ],
+          "tresc": "Oblicz pole pierścienia kołowego ograniczonego okręgami o promieniach $8$ cm i $5$ cm ($\\pi\\approx 3{,}14$).",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Różnica pól kół.",
+              "zapis": "P=\\pi\\cdot 8^2-\\pi\\cdot 5^2=\\pi(64-25)=39\\pi"
+            },
+            {
+              "id": "s2",
+              "tekst": "Przybliżenie.",
+              "zapis": "39\\cdot 3{,}14=122{,}46"
+            }
+          ],
+          "odpowiedz": "$P=39\\pi\\text{ cm}^2\\approx 122{,}46\\text{ cm}^2$."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            8
+          ],
+          "tresc": "Wokół okrągłego klombu o promieniu $4$ m wytyczono ścieżkę o szerokości $1$ m. Jakie pole ma ścieżka ($\\pi\\approx 3{,}14$)?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zewnętrzny promień to $4+1=5$ m.",
+              "zapis": "P=\\pi(5^2-4^2)=9\\pi"
+            },
+            {
+              "id": "s2",
+              "tekst": "Przybliżenie.",
+              "zapis": "9\\cdot 3{,}14=28{,}26"
+            }
+          ],
+          "odpowiedz": "Ścieżka ma około $28{,}26\\text{ m}^2$."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            8
+          ],
+          "tresc": "Wskazówka minutowa zegara ma $12$ cm. Jaką drogę przebywa jej koniec w ciągu $20$ minut ($\\pi\\approx 3{,}14$)?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "W $20$ minut wskazówka obraca się o $20\\cdot 6^\\circ=120^\\circ$, czyli o $\\frac{1}{3}$ obrotu.",
+              "zapis": "l=\\frac{1}{3}\\cdot 2\\pi\\cdot 12=8\\pi"
+            },
+            {
+              "id": "s2",
+              "tekst": "Przybliżenie.",
+              "zapis": "8\\cdot 3{,}14=25{,}12"
+            }
+          ],
+          "odpowiedz": "Koniec wskazówki przebywa około $25{,}12$ cm."
+        },
+        {
+          "id": "p9",
+          "klasy": [
+            8
+          ],
+          "tresc": "Pole pierścienia kołowego wynosi $40\\pi$, a mniejszy okrąg ma promień $3$. Oblicz promień większego okręgu.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zapisujemy pole pierścienia.",
+              "zapis": "\\pi(R^2-3^2)=40\\pi"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy przez $\\pi$.",
+              "zapis": "R^2-9=40\\ \\Rightarrow\\ R^2=49"
+            }
+          ],
+          "odpowiedz": "$R=7$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Pomylenie wzorów: długość łuku $=\\frac{α}{360^\\circ}\\cdot\\pi r^2$.",
+          "poprawnie": "Długość łuku to ułamek długości okręgu $2\\pi r$, a pole wycinka – ułamek pola koła $\\pi r^2$."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Pole pierścienia jako $\\pi(R-r)^2$.",
+          "poprawnie": "Odejmujemy kwadraty promieni: $\\pi(R^2-r^2)$; np. dla $R=5$, $r=3$ pole to $16\\pi$, a nie $4\\pi$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Obwód wycinka równy długości łuku.",
+          "poprawnie": "Do obwodu należą jeszcze dwa promienie: $o=l+2r$."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            8
+          ],
+          "blad": "Kąt $90^\\circ$ potraktowany jako połowa okręgu.",
+          "poprawnie": "Kąt $90^\\circ$ to ćwiartka ($\\frac{90}{360}=\\frac{1}{4}$), a połowa okręgu to kąt $180^\\circ$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            8
+          ],
+          "blad": "Wstawienie kąta zamiast ułamka: $l=60\\cdot 2\\pi\\cdot 6$.",
+          "poprawnie": "Kąt dzielimy przez $360^\\circ$: $l=\\frac{60}{360}\\cdot 2\\pi\\cdot 6=2\\pi$."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "klasy": [
+            8
+          ],
+          "plik": "geometria/luk-wycinek-pierscien.svg",
+          "opis": "Dwa rysunki. Po lewej koło o środku O i promieniu r z zacieniowanym wycinkiem o kącie środkowym alfa; czerwony łuk tego wycinka ma długość l. Po prawej pierścień kołowy między dwoma współśrodkowymi okręgami o promieniach R i r, gdzie szerokość pierścienia to R minus r.",
+          "podpis": "Wycinek koła o kącie $α$ z łukiem $l$ oraz pierścień kołowy o promieniach $R$ i $r$."
+        }
+      ],
+      "prerekwizyty": [
+        "geometria.dlugosc-okregu-pole-kola",
+        "geometria.katy"
+      ]
+    },
+    {
+      "id": "geometria.katy-w-okregu",
+      "tytul": "Kąty środkowe i wpisane, styczna do okręgu",
+      "temat": "geometria",
+      "typ": "twierdzenie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "kl8.katy-w-okregu",
+        "kl8.styczna"
+      ],
+      "synonimy": [
+        "kąt środkowy",
+        "kąt wpisany",
+        "styczna do okręgu",
+        "kąt oparty na łuku",
+        "kąt oparty na średnicy",
+        "punkt styczności",
+        "twierdzenie o kącie wpisanym",
+        "dwie styczne z jednego punktu"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Kąt środkowy to kąt, którego wierzchołkiem jest środek okręgu, a ramionami – promienie. Kąt wpisany to kąt, którego wierzchołek leży na okręgu, a ramiona zawierają cięciwy. Mówimy, że kąt jest oparty na łuku, który leży między jego ramionami."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Twierdzenie o kącie środkowym i wpisanym: kąt środkowy jest dwa razy większy od kąta wpisanego opartego na tym samym łuku, czyli $α=2β$. Np. kąt wpisany $35^\\circ$ odpowiada kątowi środkowemu $70^\\circ$."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Wnioski: wszystkie kąty wpisane oparte na tym samym łuku są równe (każdy ma połowę kąta środkowego). Kąt wpisany oparty na średnicy, czyli na półokręgu, ma $90^\\circ$, bo kąt środkowy oparty na średnicy to kąt półpełny $180^\\circ$."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Styczna do okręgu to prosta, która ma z okręgiem dokładnie jeden punkt wspólny, zwany punktem styczności. Styczna jest prostopadła do promienia poprowadzonego do punktu styczności."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Gdy z punktu $P$ poza okręgiem poprowadzimy dwie styczne, dotykające okręgu w punktach $A$ i $B$, to odcinki stycznych są równe: $|PA|=|PB|$. Czworokąt $PAOB$ ma dwa kąty proste przy $A$ i $B$, więc $\\angle APB+\\angle AOB=180^\\circ$."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Długość odcinka stycznej obliczamy z twierdzenia Pitagorasa w trójkącie prostokątnym $POA$ (kąt prosty przy $A$): $|PA|^2+r^2=|PO|^2$, więc $|PA|=\\sqrt{|PO|^2-r^2}$."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Trójkąt o dwóch bokach będących promieniami (np. $AOB$) jest równoramienny: kąty przy podstawie $AB$ są równe, a każdy ma $\\frac{180^\\circ-\\angle AOB}{2}$. Warto zaznaczać równe promienie na rysunku."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Twierdzenie o kącie środkowym i wpisanym dotyczy kątów opartych na tym samym łuku. Przed użyciem wskaż łuk, na którym oba kąty się opierają; inaczej łatwo pomylić kąt $α$ z jego dopełnieniem do $360^\\circ$."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Kąt środkowy i wpisany",
+          "zapis": "α=2β",
+          "opis": "$α$ – kąt środkowy, $β$ – kąt wpisany oparty na tym samym łuku."
+        },
+        {
+          "id": "w2",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Kąt wpisany",
+          "zapis": "β=\\frac{α}{2}"
+        },
+        {
+          "id": "w3",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Kąt oparty na średnicy",
+          "zapis": "β=90^\\circ",
+          "opis": "Kąt wpisany oparty na średnicy jest prosty."
+        },
+        {
+          "id": "w4",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Styczna i promień",
+          "zapis": "OA\\perp PA",
+          "opis": "$A$ – punkt styczności, $O$ – środek okręgu."
+        },
+        {
+          "id": "w5",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Odcinki stycznych",
+          "zapis": "|PA|=|PB|"
+        },
+        {
+          "id": "w6",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Długość odcinka stycznej",
+          "zapis": "|PA|=\\sqrt{|PO|^2-r^2}"
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "klasy": [
+            8
+          ],
+          "tekst": "Oznacz na rysunku środek okręgu i zaznacz równe promienie."
+        },
+        {
+          "id": "k2",
+          "klasy": [
+            8
+          ],
+          "tekst": "Wskaż łuk, na którym są oparte kąty z zadania (środkowy, wpisany)."
+        },
+        {
+          "id": "k3",
+          "klasy": [
+            8
+          ],
+          "tekst": "Zastosuj $α=2β$; jeżeli w rysunku jest średnica, kąt wpisany oparty na niej ma $90^\\circ$."
+        },
+        {
+          "id": "k4",
+          "klasy": [
+            8
+          ],
+          "tekst": "Gdy jest styczna, poprowadź promień do punktu styczności: powstaje kąt prosty."
+        },
+        {
+          "id": "k5",
+          "klasy": [
+            8
+          ],
+          "tekst": "Wykorzystaj trójkąty równoramienne (z dwóch promieni) i sumę kątów $180^\\circ$ w trójkącie lub $360^\\circ$ w czworokącie."
+        },
+        {
+          "id": "k6",
+          "klasy": [
+            8
+          ],
+          "tekst": "Sprawdź wynik, np. czy suma kątów trójkąta i czworokąta się zgadza."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Kąt wpisany oparty na łuku $AB$ ma $35^\\circ$. Ile stopni ma kąt środkowy oparty na tym samym łuku?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąt środkowy jest dwa razy większy od wpisanego.",
+              "zapis": "α=2\\cdot 35^\\circ=70^\\circ"
+            }
+          ],
+          "odpowiedz": "Kąt środkowy ma $70^\\circ$."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Kąt środkowy ma $124^\\circ$. Oblicz kąt wpisany oparty na tym samym łuku.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąt wpisany to połowa kąta środkowego.",
+              "zapis": "β=124^\\circ:2=62^\\circ"
+            }
+          ],
+          "odpowiedz": "Kąt wpisany ma $62^\\circ$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Odcinek $AB$ jest średnicą okręgu, a punkt $C$ leży na okręgu. Kąt $CAB$ ma $32^\\circ$. Oblicz pozostałe kąty trójkąta $ABC$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąt $ACB$ jest wpisany i oparty na średnicy.",
+              "zapis": "\\angle ACB=90^\\circ"
+            },
+            {
+              "id": "s2",
+              "tekst": "Suma kątów trójkąta.",
+              "zapis": "\\angle ABC=180^\\circ-90^\\circ-32^\\circ=58^\\circ"
+            }
+          ],
+          "odpowiedz": "$\\angle ACB=90^\\circ$, $\\angle ABC=58^\\circ$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Łuk $AC$ stanowi ćwiartkę okręgu. Jaki kąt wpisany jest oparty na tym łuku?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąt środkowy oparty na ćwiartce okręgu.",
+              "zapis": "α=\\frac{1}{4}\\cdot 360^\\circ=90^\\circ"
+            },
+            {
+              "id": "s2",
+              "tekst": "Kąt wpisany to jego połowa.",
+              "zapis": "β=90^\\circ:2=45^\\circ"
+            }
+          ],
+          "odpowiedz": "Kąt wpisany ma $45^\\circ$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            8
+          ],
+          "tresc": "Trójkąt $AOB$ ma wierzchołek w środku okręgu $O$ i kąt środkowy $AOB=80^\\circ$. Oblicz kąty $OAB$ i $OBA$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Boki $OA$ i $OB$ są promieniami, więc trójkąt jest równoramienny.",
+              "zapis": "\\angle OAB=\\angle OBA"
+            },
+            {
+              "id": "s2",
+              "tekst": "Z sumy kątów trójkąta.",
+              "zapis": "\\angle OAB=\\frac{180^\\circ-80^\\circ}{2}=50^\\circ"
+            }
+          ],
+          "odpowiedz": "Każdy z kątów $OAB$ i $OBA$ ma $50^\\circ$."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            8
+          ],
+          "tresc": "Prosta $PA$ jest styczna do okręgu o środku $O$ i promieniu $5$ w punkcie $A$. Wiadomo, że $|PO|=13$. Oblicz $|PA|$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Promień $OA$ jest prostopadły do stycznej: trójkąt $POA$ jest prostokątny.",
+              "zapis": "|PA|^2+5^2=13^2"
+            },
+            {
+              "id": "s2",
+              "tekst": "Obliczamy.",
+              "zapis": "|PA|^2=169-25=144\\ \\Rightarrow\\ |PA|=12"
+            }
+          ],
+          "odpowiedz": "$|PA|=12$."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            8
+          ],
+          "tresc": "Z punktu $P$ poprowadzono dwie styczne do okręgu o środku $O$, w punktach $A$ i $B$. Kąt $AOB$ ma $130^\\circ$. Ile stopni ma kąt $APB$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "W czworokącie $PAOB$ kąty przy $A$ i $B$ są proste, a suma kątów czworokąta to $360^\\circ$.",
+              "zapis": "\\angle APB=360^\\circ-90^\\circ-90^\\circ-130^\\circ"
+            },
+            {
+              "id": "s2",
+              "tekst": "Obliczamy.",
+              "zapis": "\\angle APB=50^\\circ"
+            }
+          ],
+          "odpowiedz": "Kąt $APB$ ma $50^\\circ$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Odwrócenie zależności: „kąt wpisany jest dwa razy większy od środkowego”.",
+          "poprawnie": "Kąt środkowy jest dwa razy większy od wpisanego: $α=2β$."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Kąt wpisany oparty na średnicy ma $180^\\circ$.",
+          "poprawnie": "Kąt środkowy oparty na średnicy ma $180^\\circ$, a wpisany – połowę, czyli $90^\\circ$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Styczna jest równoległa do promienia lub przechodzi przez środek okręgu.",
+          "poprawnie": "Styczna jest prostopadła do promienia poprowadzonego do punktu styczności i nie przechodzi przez środek."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            8
+          ],
+          "blad": "Długość odcinka stycznej jako różnica: $|PA|=|PO|-r=13-5=8$.",
+          "poprawnie": "Z twierdzenia Pitagorasa: $|PA|=\\sqrt{13^2-5^2}=12$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            8
+          ],
+          "blad": "Porównywanie kątów opartych na różnych łukach: „te kąty wpisane są równe”.",
+          "poprawnie": "Równe są tylko kąty wpisane oparte na tym samym łuku."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "klasy": [
+            8
+          ],
+          "plik": "geometria/katy-w-okregu.svg",
+          "opis": "Okrąg o środku O. Na łuku AB oparty jest czerwony kąt środkowy AOB o mierze alfa oraz zielony kąt wpisany ACB o mierze beta, przy czym alfa jest równe dwa razy beta. Po prawej stronie prosta styczna dotyka okręgu w punkcie T i jest prostopadła do promienia OT.",
+          "podpis": "Kąt środkowy $α=2β$ (kąt wpisany) oraz styczna prostopadła do promienia."
+        }
+      ],
+      "prerekwizyty": [
+        "geometria.katy-przy-prostych",
+        "geometria.okrag-kolo",
+        "geometria.trojkaty"
+      ]
+    },
+    {
+      "id": "geometria.symetralna-dwusieczna",
+      "tytul": "Symetralna odcinka i dwusieczna kąta",
+      "temat": "geometria",
+      "typ": "twierdzenie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "kl8.symetralna-dwusieczna",
+        "kl8.symetralna-wlasnosci"
+      ],
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.XV.1",
+        "M.VII-VIII.XV.2"
+      ],
+      "synonimy": [
+        "symetralna odcinka",
+        "dwusieczna kąta",
+        "konstrukcja symetralnej",
+        "konstrukcja dwusiecznej",
+        "równa odległość od końców odcinka",
+        "równa odległość od ramion kąta",
+        "środek okręgu opisanego",
+        "środek okręgu wpisanego",
+        "cyrkiel i linijka"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Symetralna odcinka to prosta prostopadła do tego odcinka, przechodząca przez jego środek."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Dwusieczna kąta to półprosta o początku w wierzchołku kąta, która dzieli kąt na dwa kąty równe. Dwusieczna kąta $70^\\circ$ tworzy z ramionami dwa kąty po $35^\\circ$."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Własność symetralnej: każdy punkt symetralnej odcinka $AB$ jest jednakowo oddalony od jego końców, czyli $|PA|=|PB|$. I odwrotnie: punkt jednakowo oddalony od $A$ i $B$ leży na symetralnej odcinka $AB$."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Własność dwusiecznej: każdy punkt dwusiecznej kąta jest jednakowo oddalony od ramion kąta. Odległość punktu od ramienia mierzymy wzdłuż odcinka prostopadłego do ramienia. I odwrotnie: punkt wewnątrz kąta równo oddalony od ramion leży na dwusiecznej."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Konstrukcja symetralnej odcinka $AB$ cyrklem i linijką: z punktów $A$ i $B$ rysujemy łuki o tym samym promieniu, większym od połowy $|AB|$, po obu stronach odcinka. Prosta przez punkty przecięcia łuków jest symetralną."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Konstrukcja dwusiecznej kąta o wierzchołku $O$: łukiem o środku $O$ zaznaczamy punkty $M$ i $N$ na ramionach, potem z $M$ i $N$ rysujemy łuki o tym samym promieniu. Półprosta z $O$ przez punkt przecięcia łuków jest dwusieczną."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zastosowania: symetralne boków trójkąta przecinają się w jednym punkcie – środku okręgu opisanego na trójkącie (równo oddalonym od wierzchołków). Dwusieczne kątów trójkąta przecinają się w środku okręgu wpisanego (równo oddalonym od boków)."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Nie każda prosta przez środek odcinka jest jego symetralną: musi być też prostopadła do odcinka. Nie każda półprosta dzieląca bok trójkąta na połowy jest dwusieczną – to inny odcinek (środkowa)."
+        },
+        {
+          "id": "b9",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "W układzie współrzędnych symetralna odcinka poziomego (lub pionowego) to prosta pionowa (lub pozioma) przez jego środek: dla $A=(1,2)$ i $B=(7,2)$ środek ma pierwszą współrzędną $4$, więc symetralną jest prosta $x=4$."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Własność symetralnej",
+          "zapis": "|PA|=|PB|",
+          "opis": "$P$ – dowolny punkt symetralnej odcinka $AB$."
+        },
+        {
+          "id": "w2",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Dwusieczna dzieli kąt na połowy",
+          "zapis": "\\angle AOC=\\angle COB=\\frac{1}{2}\\angle AOB",
+          "opis": "$OC$ – dwusieczna kąta $AOB$."
+        },
+        {
+          "id": "w3",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Własność dwusiecznej",
+          "zapis": "d(P,k)=d(P,l)",
+          "opis": "Odległości punktu $P$ dwusiecznej od ramion $k$ i $l$ są równe."
+        },
+        {
+          "id": "w4",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Środek odcinka na symetralnej",
+          "zapis": "M=\\left(\\frac{x_A+x_B}{2},\\frac{y_A+y_B}{2}\\right)",
+          "opis": "Symetralna $AB$ przechodzi przez $M$."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "klasy": [
+            8
+          ],
+          "tekst": "Symetralna: rozstaw cyrkiel na więcej niż połowę $|AB|$ i narysuj łuki z punktów $A$ i $B$."
+        },
+        {
+          "id": "k2",
+          "klasy": [
+            8
+          ],
+          "tekst": "Połącz linijką dwa punkty przecięcia łuków; ta prosta jest symetralną odcinka $AB$ (przecina go w środku pod kątem prostym)."
+        },
+        {
+          "id": "k3",
+          "klasy": [
+            8
+          ],
+          "tekst": "Dwusieczna: z wierzchołka $O$ narysuj łuk, który przetnie oba ramiona w punktach $M$ i $N$."
+        },
+        {
+          "id": "k4",
+          "klasy": [
+            8
+          ],
+          "tekst": "Z punktów $M$ i $N$ narysuj łuki o tym samym promieniu (większym od połowy $|MN|$); ich przecięcie oznacz $K$."
+        },
+        {
+          "id": "k5",
+          "klasy": [
+            8
+          ],
+          "tekst": "Poprowadź półprostą $OK$ – to dwusieczna kąta."
+        },
+        {
+          "id": "k6",
+          "klasy": [
+            8
+          ],
+          "tekst": "W zadaniu z własnością: zapisz równość odległości ($|PA|=|PB|$ lub równe odległości od ramion) i podstaw dane."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Punkt $P$ leży na symetralnej odcinka $AB$ i $|PA|=7$ cm. Ile wynosi $|PB|$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Punkt symetralnej jest jednakowo oddalony od końców odcinka.",
+              "zapis": "|PB|=|PA|=7"
+            }
+          ],
+          "odpowiedz": "$|PB|=7$ cm."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Kąt ma $70^\\circ$. Ile stopni ma każdy z kątów powstałych po poprowadzeniu dwusiecznej?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dwusieczna dzieli kąt na dwie równe części.",
+              "zapis": "70^\\circ:2=35^\\circ"
+            }
+          ],
+          "odpowiedz": "Każdy z kątów ma $35^\\circ$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Dwusieczna dzieli kąt na dwa kąty: $3x+4^\\circ$ oraz $5x-12^\\circ$. Oblicz miarę całego kąta.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąty są równe.",
+              "zapis": "3x+4=5x-12\\ \\Rightarrow\\ 2x=16\\ \\Rightarrow\\ x=8"
+            },
+            {
+              "id": "s2",
+              "tekst": "Jedna część: $3\\cdot 8+4=28$, więc cały kąt to dwie takie części.",
+              "zapis": "2\\cdot 28^\\circ=56^\\circ"
+            }
+          ],
+          "odpowiedz": "Cały kąt ma $56^\\circ$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Punkt $P$ leży na boku $BC$ trójkąta $ABC$ oraz na symetralnej boku $AB$. Wiadomo, że $|AC|=7$ i $|BC|=10$. Oblicz obwód trójkąta $APC$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Z własności symetralnej $|PA|=|PB|$.",
+              "zapis": "|AP|+|PC|=|BP|+|PC|=|BC|=10"
+            },
+            {
+              "id": "s2",
+              "tekst": "Obwód: $|AC|+|AP|+|PC|$.",
+              "zapis": "7+10=17"
+            }
+          ],
+          "odpowiedz": "Obwód trójkąta $APC$ wynosi $17$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            8
+          ],
+          "tresc": "Punkt $P$ leży na dwusiecznej kąta. Jego odległość od jednego ramienia kąta to $6$ cm. Jaka jest jego odległość od drugiego ramienia?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Punkt dwusiecznej jest jednakowo oddalony od ramion kąta.",
+              "zapis": "d_2=d_1=6"
+            }
+          ],
+          "odpowiedz": "Odległość od drugiego ramienia to $6$ cm."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            8
+          ],
+          "tresc": "Symetralne boków trójkąta przecinają się w punkcie $O$ i $|OA|=5$. Jakie są odległości $|OB|$ i $|OC|$ i co to za punkt?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Punkt symetralnej $AB$ jest równo oddalony od $A$ i $B$, a punkt symetralnej $BC$ od $B$ i $C$.",
+              "zapis": "|OA|=|OB|=|OC|=5"
+            }
+          ],
+          "odpowiedz": "$|OB|=|OC|=5$; $O$ jest środkiem okręgu o promieniu $5$ opisanego na trójkącie $ABC$."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            8
+          ],
+          "tresc": "Podaj równanie symetralnej odcinka o końcach $A=(1,2)$ i $B=(7,2)$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Odcinek jest poziomy, więc symetralna jest pionowa. Środek odcinka:",
+              "zapis": "\\frac{1+7}{2}=4"
+            }
+          ],
+          "odpowiedz": "Symetralną jest prosta $x=4$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Uznanie za symetralną dowolnej prostej przechodzącej przez środek odcinka.",
+          "poprawnie": "Symetralna musi być prostopadła do odcinka i przechodzić przez jego środek."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Mylenie dwusiecznej z odcinkiem, który dzieli przeciwległy bok na połowy.",
+          "poprawnie": "Dwusieczna dzieli kąt na dwa równe kąty; bok na połowy dzieli środkowa."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Mierzenie odległości punktu od ramienia kąta „na skos”.",
+          "poprawnie": "Odległość punktu od prostej to długość odcinka prostopadłego do tej prostej."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            8
+          ],
+          "blad": "Kąt $70^\\circ$ podzielony dwusieczną na kąty $70^\\circ$ i $0^\\circ$ albo $140^\\circ$.",
+          "poprawnie": "Dwusieczna tworzy dwa równe kąty: $70^\\circ:2=35^\\circ$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            8
+          ],
+          "blad": "Przy konstrukcji symetralnej łuki o promieniu mniejszym od połowy odcinka.",
+          "poprawnie": "Promień cyrkla musi być większy od połowy $|AB|$, aby łuki się przecięły."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "klasy": [
+            8
+          ],
+          "plik": "geometria/symetralna-dwusieczna.svg",
+          "opis": "Dwa rysunki. Po lewej odcinek AB i jego symetralna, prostopadła do odcinka w jego środku M; punkt P na symetralnej jest tak samo oddalony od końców A i B. Po prawej kąt o wierzchołku O z dwusieczną; punkt P na dwusiecznej ma równe odległości od obu ramion kąta.",
+          "podpis": "Symetralna odcinka ($|PA|=|PB|$) i dwusieczna kąta (równe odległości od ramion)."
+        }
+      ],
+      "prerekwizyty": [
+        "geometria.katy",
+        "geometria.proste-odcinki",
+        "geometria.przystawanie-trojkatow"
+      ]
+    },
+    {
+      "id": "geometria.symetria",
+      "tytul": "Symetria osiowa i środkowa",
+      "temat": "geometria",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "kl8.symetria-osiowa",
+        "kl8.symetria-srodkowa"
+      ],
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.XV.3",
+        "M.VII-VIII.XV.4"
+      ],
+      "synonimy": [
+        "symetria osiowa",
+        "symetria środkowa",
+        "oś symetrii",
+        "środek symetrii",
+        "figura osiowosymetryczna",
+        "figura środkowosymetryczna",
+        "obraz punktu w symetrii",
+        "odbicie względem prostej",
+        "uzupełnianie figury do symetrycznej"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Symetria osiowa względem prostej $k$ przyporządkowuje punktowi $A$ punkt $A'$ taki, że prosta $k$ jest symetralną odcinka $AA'$. Punkty prostej $k$ przechodzą na siebie. Prosta $k$ to oś symetrii."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Figura jest osiowosymetryczna, gdy ma oś symetrii, czyli gdy jej odbicie względem tej prostej pokrywa się z nią samą. Po zgięciu rysunku wzdłuż osi obie części się pokrywają."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Symetria środkowa względem punktu $S$ przyporządkowuje punktowi $A$ punkt $A'$ taki, że $S$ jest środkiem odcinka $AA'$. Figura jest środkowosymetryczna, gdy ma środek symetrii, czyli po obrocie o $180^\\circ$ wokół tego punktu pokrywa się sama ze sobą."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Liczba osi symetrii: kwadrat – $4$; prostokąt (niebędący kwadratem) – $2$; romb (niebędący kwadratem) – $2$; trójkąt równoboczny – $3$; trójkąt równoramienny (niebędący równobocznym) – $1$; trójkąt różnoboczny – $0$; trapez równoramienny (niebędący prostokątem) – $1$; deltoid (niebędący rombem) – $1$; wielokąt foremny o $n$ bokach – $n$; równoległobok (niebędący prostokątem ani rombem) – $0$; okrąg – nieskończenie wiele."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Środek symetrii mają: równoległobok (także prostokąt, romb i kwadrat), okrąg i koło oraz wielokąty foremne o parzystej liczbie boków (np. sześciokąt foremny). Nie mają go trójkąty, trapezy niebędące równoległobokami ani wielokąty foremne o nieparzystej liczbie boków."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "W układzie współrzędnych dla punktu $(x,y)$: obraz w symetrii względem osi $x$ to $(x,-y)$, względem osi $y$ to $(-x,y)$, względem początku układu to $(-x,-y)$, względem prostej $y=x$ to $(y,x)$, względem prostej pionowej $x=a$ to $(2a-x,\\ y)$, a względem poziomej $y=b$ to $(x,\\ 2b-y)$."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Aby uzupełnić figurę do osiowosymetrycznej, odbij jej wierzchołki względem osi i połącz obrazy w tej samej kolejności. Aby uzupełnić do środkowosymetrycznej, dla każdego wierzchołka znajdź punkt leżący po drugiej stronie środka symetrii w tej samej odległości."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Dwie symetrie osiowe względem prostych prostopadłych dają w efekcie symetrię środkową względem punktu ich przecięcia: odbicie punktu $(2,3)$ względem osi $x$, a potem osi $y$ daje $(-2,-3)$."
+        },
+        {
+          "id": "b9",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Równoległobok, który nie jest prostokątem ani rombem, nie ma osi symetrii, choć ma środek symetrii. Trójkąt równoramienny ma oś symetrii, ale nie ma środka symetrii."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Ile osi symetrii i czy środek symetrii ma sześciokąt foremny?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wielokąt foremny o $n$ bokach ma $n$ osi symetrii.",
+              "zapis": "n=6"
+            },
+            {
+              "id": "s2",
+              "tekst": "Liczba boków jest parzysta, więc sześciokąt ma środek symetrii."
+            }
+          ],
+          "odpowiedz": "Sześciokąt foremny ma $6$ osi symetrii i środek symetrii."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Podaj obrazy punktu $A=(3,-2)$ w symetriach względem osi $x$, osi $y$ i początku układu współrzędnych.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Względem osi $x$ zmienia się znak drugiej współrzędnej.",
+              "zapis": "(3,\\ 2)"
+            },
+            {
+              "id": "s2",
+              "tekst": "Względem osi $y$ zmienia się znak pierwszej współrzędnej.",
+              "zapis": "(-3,\\ -2)"
+            },
+            {
+              "id": "s3",
+              "tekst": "Względem początku układu zmieniają się oba znaki.",
+              "zapis": "(-3,\\ 2)"
+            }
+          ],
+          "odpowiedz": "Obrazy to $(3,2)$, $(-3,-2)$ oraz $(-3,2)$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Punkt $P=(5,1)$ odbito symetrycznie względem prostej $x=2$. Podaj współrzędne obrazu.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Prosta jest pionowa, więc druga współrzędna się nie zmienia, a pierwszą liczymy ze wzoru $2a-x$.",
+              "zapis": "2\\cdot 2-5=-1"
+            }
+          ],
+          "odpowiedz": "Obraz to punkt $(-1,1)$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Punkt $A=(1,4)$ odbito symetrycznie względem prostej $y=-1$. Jaki jest obraz?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Prosta jest pozioma, więc pierwsza współrzędna zostaje, a drugą liczymy ze wzoru $2b-y$.",
+              "zapis": "2\\cdot(-1)-4=-6"
+            }
+          ],
+          "odpowiedz": "Obraz to punkt $(1,-6)$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            8
+          ],
+          "tresc": "Punkt $A=(2,5)$ ma w symetrii środkowej obraz $A'=(8,-1)$. Znajdź środek symetrii.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Środek symetrii to środek odcinka $AA'$.",
+              "zapis": "S=\\left(\\frac{2+8}{2},\\ \\frac{5+(-1)}{2}\\right)=(5,2)"
+            }
+          ],
+          "odpowiedz": "Środek symetrii to $S=(5,2)$."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            8
+          ],
+          "tresc": "Trójkąt ma wierzchołki $(0,0)$, $(4,0)$, $(0,3)$. Uzupełnij go do figury osiowosymetrycznej względem osi $y$ i podaj pole powstałej figury.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Odbijamy wierzchołki względem osi $y$: $(4,0)$ na $(-4,0)$, a pozostałe leżą na osi."
+            },
+            {
+              "id": "s2",
+              "tekst": "Powstaje trójkąt równoramienny o podstawie $8$ i wysokości $3$.",
+              "zapis": "P=\\frac{8\\cdot 3}{2}=12"
+            }
+          ],
+          "odpowiedz": "Pole figury to $12$ (dwa razy pole danego trójkąta: $2\\cdot 6$)."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            8
+          ],
+          "tresc": "Czy istnieje czworokąt, który ma środek symetrii, a nie ma osi symetrii?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Tak: równoległobok niebędący prostokątem ani rombem. Przekątne dzielą się na połowy w jednym punkcie (środek symetrii), ale żadna prosta nie przekłada go na siebie."
+            }
+          ],
+          "odpowiedz": "Tak, jest nim równoległobok o różnych bokach i niemających kątów prostych."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            8
+          ],
+          "tresc": "Punkt $(2,3)$ odbito symetrycznie względem osi $x$, a otrzymany punkt względem osi $y$. Jakie współrzędne ma punkt końcowy?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Po pierwszym odbiciu.",
+              "zapis": "(2,\\ -3)"
+            },
+            {
+              "id": "s2",
+              "tekst": "Po drugim odbiciu.",
+              "zapis": "(-2,\\ -3)"
+            }
+          ],
+          "odpowiedz": "Punkt końcowy to $(-2,-3)$, czyli obraz w symetrii względem początku układu."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Równoległobok o różnych bokach ma $2$ osie symetrii.",
+          "poprawnie": "Taki równoległobok nie ma osi symetrii. Dwie osie mają prostokąt i romb (niebędące kwadratami)."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Trójkąt równoramienny ma środek symetrii.",
+          "poprawnie": "Trójkąt nie ma środka symetrii; ma co najwyżej osie symetrii."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Obraz punktu $(3,-2)$ względem osi $x$ to $(-3,-2)$.",
+          "poprawnie": "Względem osi $x$ zmienia się znak drugiej współrzędnej: $(3,2)$."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            8
+          ],
+          "blad": "Obraz punktu $(5,1)$ względem prostej $x=2$ to $(-5,1)$ (jak względem osi $y$).",
+          "poprawnie": "Prosta $x=2$ nie jest osią $y$: $2\\cdot 2-5=-1$, więc obraz to $(-1,1)$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            8
+          ],
+          "blad": "Każdy trapez ma oś symetrii.",
+          "poprawnie": "Oś symetrii ma tylko trapez równoramienny; trapez prostokątny (niebędący prostokątem) jej nie ma."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "klasy": [
+            8
+          ],
+          "plik": "geometria/symetria-osie-srodek.svg",
+          "opis": "Trzy figury. Kwadrat z narysowanymi czterema osiami symetrii: dwiema przekątnymi i dwiema prostymi przez środki boków. Trójkąt równoramienny z jedną osią symetrii. Równoległobok z zaznaczonym środkiem symetrii S, w którym przecinają się przekątne, bez osi symetrii.",
+          "podpis": "Osie symetrii kwadratu i trójkąta równoramiennego oraz środek symetrii równoległoboku."
+        }
+      ],
+      "prerekwizyty": [
+        "geometria.wielokaty"
+      ]
+    },
+    {
+      "id": "geometria.dowody",
+      "tytul": "Dowody geometryczne",
+      "temat": "geometria",
+      "typ": "metoda",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "kl8.dowody"
+      ],
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.VIII.8"
+      ],
+      "synonimy": [
+        "dowód geometryczny",
+        "założenie i teza",
+        "uzasadnienie",
+        "kontrprzykład",
+        "rysunek pomocniczy",
+        "co należało wykazać",
+        "dowodzenie",
+        "wykaż, że"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Dowód to ciąg kroków, w którym każde zdanie wynika z założeń, z definicji, z poznanych twierdzeń albo z poprzednich kroków. Prowadzi od tego, co jest dane (założenie), do tego, co mamy wykazać (teza)."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Dobry zapis dowodu ma trzy części: Dane (założenia, najlepiej z oznaczeniami na rysunku), Teza (co trzeba wykazać) oraz Dowód (kroki ze słowem „ponieważ” i uzasadnieniem), zakończone zdaniem „co należało wykazać”."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Najczęściej używane twierdzenia: suma kątów trójkąta jest równa $180^\\circ$; kąty wierzchołkowe są równe; kąty przyległe dają razem $180^\\circ$; kąty naprzemianległe przy prostych równoległych są równe; kąty przy podstawie trójkąta równoramiennego są równe; cechy przystawania trójkątów; twierdzenie Pitagorasa i twierdzenie do niego odwrotne."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Cechy przystawania trójkątów: BBB (trzy pary równych boków), BKB (dwa boki i kąt między nimi), KBK (bok i dwa kąty do niego przyległe). Jeżeli trójkąty są przystające, to wszystkie odpowiadające sobie boki i kąty są równe – to zwykle prowadzi do tezy."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Sprawdzenie twierdzenia na jednym rysunku lub kilku liczbach nie jest dowodem. Żeby obalić twierdzenie, wystarczy jeden kontrprzykład, np. trapez równoramienny ma równe przekątne, a nie jest prostokątem."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Dowód kątów zapisujemy często literami: oznaczamy kąty jako $α$, $β$, $γ$, zapisujemy równości z uzasadnieniem i przekształcamy je tak jak równania. Np. kąt zewnętrzny trójkąta: $180^\\circ-γ=α+β$."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Oznacz równe odcinki i kąty takimi samymi kreskami na rysunku. Pytaj: „co już wiem?” i „jaki trójkąt lub twierdzenie da mi brakującą równość?”. Rysunek pomocniczy (np. dodatkowa prosta lub dwusieczna) wolno dorysować, ale trzeba to napisać."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Nie wolno przyjąć tezy za założenie ani wnioskować z rysunku („widać, że…”). Uzasadnienie musi odwoływać się do danych lub twierdzeń; rysunek tylko pomaga je zobaczyć."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "klasy": [
+            8
+          ],
+          "tekst": "Zapisz, co jest dane (założenie), i co trzeba wykazać (teza)."
+        },
+        {
+          "id": "k2",
+          "klasy": [
+            8
+          ],
+          "tekst": "Wykonaj rysunek i oznacz równe odcinki oraz kąty jednakowymi znacznikami."
+        },
+        {
+          "id": "k3",
+          "klasy": [
+            8
+          ],
+          "tekst": "Wybierz twierdzenie lub cechę, która może doprowadzić od założeń do tezy (np. przystawanie trójkątów)."
+        },
+        {
+          "id": "k4",
+          "klasy": [
+            8
+          ],
+          "tekst": "Zapisuj kolejne wnioski; przy każdym podaj uzasadnienie („ponieważ…”)."
+        },
+        {
+          "id": "k5",
+          "klasy": [
+            8
+          ],
+          "tekst": "Zakończ zdaniem „zatem … , co należało wykazać”."
+        },
+        {
+          "id": "k6",
+          "klasy": [
+            8
+          ],
+          "tekst": "Sprawdź, czy nigdzie nie użyto tezy jako założenia i czy każdy krok ma uzasadnienie."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Wykaż, że kąty wierzchołkowe są równe.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Proste $k$ i $l$ przecinają się w punkcie $S$; kąty $α$ i $β$ są wierzchołkowe, a $γ$ jest kątem przyległym do obu."
+            },
+            {
+              "id": "s2",
+              "tekst": "Kąty przyległe dają razem $180^\\circ$.",
+              "zapis": "α+γ=180^\\circ\\quad\\text{oraz}\\quad β+γ=180^\\circ"
+            },
+            {
+              "id": "s3",
+              "tekst": "Odejmujemy $γ$ od obu równości.",
+              "zapis": "α=180^\\circ-γ=β"
+            }
+          ],
+          "odpowiedz": "Zatem $α=β$, co należało wykazać."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Wykaż, że suma kątów trójkąta $ABC$ jest równa $180^\\circ$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Przez wierzchołek $C$ prowadzimy prostą równoległą do $AB$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Kąty naprzemianległe przy prostych równoległych są równe, więc kąty przy $C$ są równe kątom $α$ i $β$ trójkąta."
+            },
+            {
+              "id": "s3",
+              "tekst": "Przy $C$ trzy kąty tworzą kąt półpełny.",
+              "zapis": "α+γ+β=180^\\circ"
+            }
+          ],
+          "odpowiedz": "Suma kątów trójkąta jest równa $180^\\circ$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Wykaż, że w trójkącie równoramiennym $ABC$ ($|AC|=|BC|$) kąty przy podstawie są równe.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Poprowadź dwusieczną kąta $C$; przecina podstawę w punkcie $D$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Trójkąty $ACD$ i $BCD$ mają wspólny bok $CD$, $|AC|=|BC|$ i $\\angle ACD=\\angle BCD$ (cecha BKB)."
+            },
+            {
+              "id": "s3",
+              "tekst": "Zatem trójkąty są przystające, więc odpowiadające kąty są równe.",
+              "zapis": "\\angle CAD=\\angle CBD"
+            }
+          ],
+          "odpowiedz": "Kąty przy podstawie są równe, co należało wykazać."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Wykaż, że przekątne prostokąta $ABCD$ są równe.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Rozważ trójkąty $ABC$ i $BAD$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Mają wspólny bok $AB$, $|BC|=|AD|$ (boki przeciwległe prostokąta) i $\\angle ABC=\\angle BAD=90^\\circ$ (cecha BKB)."
+            },
+            {
+              "id": "s3",
+              "tekst": "Trójkąty są przystające, więc odpowiadające boki są równe.",
+              "zapis": "|AC|=|BD|"
+            }
+          ],
+          "odpowiedz": "Przekątne prostokąta są równe."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            8
+          ],
+          "tresc": "Czy twierdzenie „Każdy czworokąt o prostopadłych przekątnych jest rombem” jest prawdziwe? Uzasadnij.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Szukamy kontrprzykładu: deltoid o przekątnych prostopadłych, w którym dwie pary sąsiednich boków mają różne długości."
+            },
+            {
+              "id": "s2",
+              "tekst": "Taki deltoid nie ma wszystkich boków równych, więc nie jest rombem."
+            }
+          ],
+          "odpowiedz": "Twierdzenie jest fałszywe – deltoid niebędący rombem jest kontrprzykładem."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            8
+          ],
+          "tresc": "Wykaż, że trójkąt o bokach $5$, $12$, $13$ jest prostokątny.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Sprawdzamy równość z twierdzenia odwrotnego do twierdzenia Pitagorasa (najdłuższy bok to $13$).",
+              "zapis": "5^2+12^2=25+144=169=13^2"
+            }
+          ],
+          "odpowiedz": "Trójkąt jest prostokątny, bo $a^2+b^2=c^2$."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            8
+          ],
+          "tresc": "Wykaż, że kąt zewnętrzny trójkąta jest równy sumie dwóch kątów wewnętrznych do niego nieprzyległych.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąty wewnętrzne trójkąta mają miary $α$, $β$, $γ$; kąt zewnętrzny przy $C$ jest przyległy do $γ$.",
+              "zapis": "\\text{kąt zewnętrzny}=180^\\circ-γ"
+            },
+            {
+              "id": "s2",
+              "tekst": "Suma kątów trójkąta to $180^\\circ$, więc $α+β=180^\\circ-γ$.",
+              "zapis": "\\text{kąt zewnętrzny}=α+β"
+            }
+          ],
+          "odpowiedz": "Kąt zewnętrzny jest równy $α+β$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Sprawdzenie twierdzenia na jednym przykładzie i uznanie go za dowód.",
+          "poprawnie": "Przykład nie wystarcza; dowód musi działać dla każdej figury spełniającej założenia. Obalić twierdzenie można jednym kontrprzykładem."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Użycie tezy jako założenia: „skoro kąty przy podstawie są równe, to trójkąty są przystające”.",
+          "poprawnie": "Rozumowanie trzeba zacząć od założeń, a tezę otrzymać jako wniosek."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Kroki bez uzasadnienia: „z rysunku widać, że kąty są równe”.",
+          "poprawnie": "Przy każdej równości podaj powód: twierdzenie, definicję albo wcześniejszy krok."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            8
+          ],
+          "blad": "Błędna cecha przystawania: „dwa boki i dowolny kąt wystarczą”.",
+          "poprawnie": "Cecha BKB wymaga kąta zawartego między tymi bokami; trzy pary kątów (KKK) nie wystarczają."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            8
+          ],
+          "blad": "Użycie równości kątów naprzemianległych dla prostych, o których nie wiadomo, że są równoległe.",
+          "poprawnie": "Kąty naprzemianległe są równe tylko wtedy, gdy proste są równoległe – to musi wynikać z założenia."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "klasy": [
+            8
+          ],
+          "plik": "geometria/dowod-rysunek.svg",
+          "opis": "Trójkąt równoramienny ABC z podstawą AB i równymi ramionami AC i BC, oznaczonymi jednakowymi kreskami. Dwusieczna kąta przy wierzchołku C przecina podstawę w punkcie D i dzieli trójkąt na dwa trójkąty ACD i BCD. Równe kąty przy C oraz kąty przy A i B są oznaczone łukami.",
+          "podpis": "Rysunek pomocniczy do dowodu: dwusieczna $CD$ dzieli trójkąt równoramienny na dwa przystające trójkąty."
+        }
+      ],
+      "prerekwizyty": [
+        "geometria.katy-przy-prostych",
+        "geometria.pitagoras",
+        "geometria.przystawanie-trojkatow"
       ]
     }
   ]

@@ -16,8 +16,10 @@ const odczyt = (s) => readFileSync(new URL(s, import.meta.url));
 const json = (s) => JSON.parse(odczyt(s));
 const program = json('../public/data/program.json');
 const { katalog } = zbudujKatalog(program);
-const wynik = zbuduj({ program });
-const widokVI = widokDoKlasy(wynik, 6);
+const pelny = zbuduj({ program });
+// Q12j: klasa VIII dodała hasła i elementy, więc test klasy VII sprawdza widok danych ograniczony do klas IV–VII.
+const wynik = widokDoKlasy(pelny, 7);
+const widokVI = widokDoKlasy(pelny, 6);
 const plan = json('../public/data/encyklopedia/plan.json');
 const poId = new Map(wynik.hasla.map((h) => [h.id, h]));
 const kat = (id) => katalog.hasla.find((h) => h.id === id);
@@ -81,24 +83,23 @@ test('Q12i: plan klasy VII – wszystkie hasła klasy VII z planu są gotowe, no
   assert.deepEqual(gotowe.sort(), planVII.sort());
   assert.equal(planVII.length, 42);
   assert.deepEqual(wynik.hasla.filter((h) => h.klasy.length === 2 && h.klasy[0] === 7 && h.klasy[1] === 8 || (h.klasy.length === 1 && h.klasy[0] === 7)).map((h) => h.id).sort(), [...NOWE].sort());
-  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 64);
+  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 72); // 64 hasła IV–VII + 8 nowych haseł klasy VIII
   for (const id of planVII) {
     for (const p of plan.hasla[id].planowane) assert.ok(p.klasy.every((k) => k > 7), `${id}: planowane ${JSON.stringify(p)}`);
   }
 });
 
 test('Q12i: statusy w katalogu – „gotowe” dokładnie dla haseł z treścią, pozostałe „do-napisania”', () => {
-  const z = new Set(wynik.hasla.map((h) => h.id));
+  const z = new Set(wynik.wszystkie.map((h) => h.id));
   for (const h of katalog.hasla) assert.equal(h.status, z.has(h.id) ? 'gotowe' : 'do-napisania', h.id);
   for (const id of NOWE) assert.equal(kat(id).status, 'gotowe', id);
-  // Żadne hasło klasy VIII nie ma jeszcze treści.
-  for (const h of katalog.hasla.filter((x) => x.klasy.every((k) => k >= 8))) assert.equal(h.status, 'do-napisania', h.id);
+  // Q12j: hasła tylko klasy VIII mają już treść (sprawdza je test Q12j).
 });
 
 test('Q12i: pliki publiczne (indeks, mapa) i plan są aktualne, a liczba haseł zgadza się z katalogiem', () => {
   assert.equal(odczyt('../public/data/encyklopedia/indeks.json').toString('utf8'), serializuj(wynik.indeks));
   assert.equal(odczyt('../public/data/encyklopedia/mapa.json').toString('utf8'), serializuj(wynik.mapa));
-  assert.equal(wynik.indeks.liczbaHasel, 64);
+  assert.equal(wynik.indeks.liczbaHasel, 72); // Q12j: 64 hasła IV–VII + 8 nowych haseł klasy VIII
   assert.equal(Object.keys(plan.hasla).length, 72);
   assert.equal(katalog.hasla.length, 72);
 });
@@ -314,7 +315,7 @@ test('Q12i: grafiki klasy VII – pliki istnieją, są poprawne, mają opis, tyt
 
 test('Q12i: każdy plik SVG w katalogu grafik jest używany przez hasło (brak osieroconych plików)', () => {
   const baza = new URL('../public/data/encyklopedia/grafiki/', import.meta.url);
-  const uzyte = new Set(wynik.hasla.flatMap((h) => (h.grafiki ?? []).map((g) => g.plik)));
+  const uzyte = new Set(wynik.wszystkie.flatMap((h) => (h.grafiki ?? []).map((g) => g.plik)));
   for (const k of readdirSync(baza, { withFileTypes: true }).filter((d) => d.isDirectory())) {
     for (const p of readdirSync(new URL(`${k.name}/`, baza)).filter((n) => n.endsWith('.svg'))) assert.ok(uzyte.has(`${k.name}/${p}`), `${k.name}/${p}`);
   }
@@ -406,7 +407,7 @@ test('Q12i: plakietka „Grafika w przygotowaniu” znika, gdy hasło ma grafik�
   const graf = (id, klasa) => L.oznaczeniaHasla(model, id, klasa).grafika;
   const wpis = (id) => wynik.indeks.hasla.find((h) => h.id === id);
   // indeks zna klasy z grafiką (element bez `klasy` dotyczy wszystkich klas hasła)
-  assert.deepEqual(wpis('geometria.pitagoras').grafikiKlasy, [7]);
+  assert.deepEqual(wpis('geometria.pitagoras').grafikiKlasy, [7, 8]); // Q12j: klasa VIII widzi tę samą grafikę
   assert.ok(wpis('geometria.przystawanie-trojkatow').grafikiKlasy.includes(7));
   assert.equal(wpis('miary.czas').grafikiKlasy, undefined);
   // klasa z grafiką: bez plakietki, mimo że plan nadal zawiera planowaną grafikę
@@ -421,6 +422,6 @@ test('Q12i: plakietka „Grafika w przygotowaniu” znika, gdy hasło ma grafik�
   const m2 = L.zbudujModel(program, { ...wynik.indeks, hasla: wynik.indeks.hasla.map((h) => (h.id === 'miary.czas' ? { ...h, grafikiKlasy: [7] } : h)) }, wynik.mapa, plan);
   assert.equal(L.oznaczeniaHasla(m2, 'miary.czas', 7).grafika, null);
   assert.equal(L.oznaczeniaHasla(m2, 'miary.czas', 6).grafika, plan.hasla['miary.czas'].grafika);
-  // hasło spoza indeksu (tylko w planie) zachowuje plakietkę
-  assert.equal(L.oznaczeniaHasla(model, 'bryly.graniastoslupy-ostroslupy', 8).grafika, plan.hasla['bryly.graniastoslupy-ostroslupy'].grafika);
+  // Q12j: wszystkie hasła są w indeksie; hasło klasy VIII z grafiką klasy VIII nie ma plakietki
+  assert.equal(L.oznaczeniaHasla(model, 'bryly.graniastoslupy-ostroslupy', 8).grafika, null);
 });

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" role="img">
+<title>Wycinek koła z łukiem i pierścień kołowy</title>
+<desc>Dwa rysunki. Po lewej koło o środku O i promieniu r z zacieniowanym wycinkiem o kącie środkowym alfa; czerwony łuk tego wycinka ma długość l. Po prawej pierścień kołowy między dwoma współśrodkowymi okręgami o promieniach R i r, gdzie szerokość pierścienia to R minus r.</desc>
+<circle cx="80" cy="96" r="62" fill="#f4f8fd" stroke="#cfd8e3" stroke-width="1.5"/>
+<path d="M80,96 L142,96 A62 62 0 0 0 111,42.31 Z" fill="#fbe9e7" stroke="#222222" stroke-width="2"/>
+<path d="M142,96 A62 62 0 0 0 111,42.31" fill="none" stroke="#b3261e" stroke-width="4.5"/>
+<path d="M100,96 A20 20 0 0 0 90,78.68" fill="none" stroke="#222222" stroke-width="1.5"/>
+<circle cx="80" cy="96" r="3.5" fill="#222222" stroke="#222222" stroke-width="1"/>
+<text x="108" y="88" font-size="14" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">α</text>
+<text x="116" y="110" font-size="13" text-anchor="middle" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">r</text>
+<text x="149.82" y="62" font-size="14" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Arial, Helvetica, sans-serif">l</text>
+<text x="80" y="178" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">l = α/360° · 2πr</text>
+<text x="80" y="194" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">P = α/360° · πr²</text>
+<circle cx="242" cy="96" r="62" fill="#e8f1fb" stroke="#1f5fa8" stroke-width="2"/>
+<circle cx="242" cy="96" r="34" fill="#ffffff" stroke="#1f5fa8" stroke-width="2"/>
+<line x1="242" y1="96" x2="304" y2="96" stroke="#222222" stroke-width="2"/>
+<line x1="242" y1="96" x2="208" y2="96" stroke="#2e7d32" stroke-width="2.5"/>
+<circle cx="242" cy="96" r="3.5" fill="#222222" stroke="#222222" stroke-width="1"/>
+<text x="290" y="90" font-size="14" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">R</text>
+<text x="224" y="90" font-size="14" text-anchor="middle" fill="#2e7d32" font-weight="bold" font-family="Arial, Helvetica, sans-serif">r</text>
+<text x="242" y="178" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">P = π(R² − r²)</text>
+<text x="242" y="194" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">szerokość: R − r</text>
+</svg>

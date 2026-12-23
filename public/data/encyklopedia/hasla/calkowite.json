@@ -9,7 +9,8 @@
       "klasy": [
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl5.dzialania-calkowite"
@@ -27,7 +28,8 @@
       ],
       "streszczenie": {
         "6": "W klasie VI działania na liczbach całkowitych utrwalasz w wyrażeniach arytmetycznych i przy równaniach; treść jest taka jak w klasie V.",
-        "7": "W klasie VII działania na liczbach całkowitych utrwalasz przy liczbach wymiernych, mnożeniu wyrażeń algebraicznych i równaniach; treść jest taka jak w klasie V."
+        "7": "W klasie VII działania na liczbach całkowitych utrwalasz przy liczbach wymiernych, mnożeniu wyrażeń algebraicznych i równaniach; treść jest taka jak w klasie V.",
+        "8": "W klasie VIII działania na liczbach całkowitych utrwalasz w wyrażeniach z liczbami wymiernymi, w układzie współrzędnych i przy symetriach; zasady dotyczące znaków są takie jak w klasach V–VII."
       },
       "bloki": [
         {
@@ -242,7 +244,8 @@
       "klasy": [
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl5.liczby-ujemne",
@@ -263,7 +266,8 @@
       ],
       "streszczenie": {
         "6": "W klasie VI liczby całkowite utrwalasz w wyrażeniach arytmetycznych i przy odczytywaniu temperatury z wykresów; treść jest taka jak w klasie V.",
-        "7": "W klasie VII liczby całkowite utrwalasz przy zbiorach liczb na osi, współrzędnych punktów w układzie i przy liczbach wymiernych; treść jest taka jak w klasie V."
+        "7": "W klasie VII liczby całkowite utrwalasz przy zbiorach liczb na osi, współrzędnych punktów w układzie i przy liczbach wymiernych; treść jest taka jak w klasie V.",
+        "8": "W klasie VIII liczby całkowite i oś liczbowa służą Ci w układzie współrzędnych, przy symetriach i w zadaniach o temperaturze lub saldzie; treść jest taka jak w klasach V–VII."
       },
       "bloki": [
         {
@@ -369,9 +373,6 @@
           "poprawnie": "Zero nie jest ani dodatnie, ani ujemne. Leży na osi między liczbami ujemnymi i dodatnimi."
         }
       ],
-      "prerekwizyty": [
-        "liczby.os-liczbowa"
-      ],
       "grafiki": [
         {
           "id": "os-termometr",
@@ -379,6 +380,9 @@
           "opis": "Oś liczbowa od minus 5 do 5 z punktami A w minus 3 i B w 2 oraz pionowy termometr ze skalą od minus 10 do 10 stopni Celsjusza, na którym słupek wskazuje minus 5 stopni.",
           "podpis": "Oś liczbowa i termometr: $A=-3$, $B=2$; słupek termometru wskazuje $-5^{\\circ}\\text{C}$."
         }
+      ],
+      "prerekwizyty": [
+        "liczby.os-liczbowa"
       ]
     },
     {
@@ -389,7 +393,8 @@
       "klasy": [
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl5.wartosc-bezwzgledna"
@@ -403,7 +408,8 @@
       ],
       "streszczenie": {
         "6": "W klasie VI wartość bezwzględną utrwalasz przy porównywaniu odległości na osi liczbowej; treść jest taka jak w klasie V.",
-        "7": "W klasie VII wartość bezwzględną utrwalasz przy odległościach na osi liczbowej i długościach odcinków w układzie współrzędnych; treść jest taka jak w klasie V."
+        "7": "W klasie VII wartość bezwzględną utrwalasz przy odległościach na osi liczbowej i długościach odcinków w układzie współrzędnych; treść jest taka jak w klasie V.",
+        "8": "W klasie VIII wartość bezwzględną wykorzystujesz do odległości punktów na osi i w układzie współrzędnych oraz przy symetriach; treść jest taka jak w klasach V–VII."
       },
       "bloki": [
         {
@@ -495,9 +501,6 @@
           "poprawnie": "Odległość $4$ od zera mają dwie liczby: $4$ i $-4$."
         }
       ],
-      "prerekwizyty": [
-        "calkowite.liczby-calkowite"
-      ],
       "grafiki": [
         {
           "id": "odleglosc",
@@ -505,6 +508,9 @@
           "opis": "Oś liczbowa od minus 6 do 6. Punkty A w minus 4 i B w 4 leżą po przeciwnych stronach zera, każdy w odległości 4 od zera, więc wartość bezwzględna każdej z tych liczb jest równa 4.",
           "podpis": "Liczby $-4$ i $4$ są w tej samej odległości od zera: $\\left|⁠{-4}\\right|=4$ i $\\left|⁠4\\right|=4$."
         }
+      ],
+      "prerekwizyty": [
+        "calkowite.liczby-calkowite"
       ]
     }
   ]

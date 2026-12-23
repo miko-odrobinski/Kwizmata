@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" role="img">
+<title>Koło: promień, średnica, długość okręgu i pole</title>
+<desc>Koło o środku O i promieniu r. Niebieski odcinek od środka do okręgu to promień r, zielony odcinek przez środek to średnica d równa 2r. Czerwony okrąg ma długość L równą 2 pi r, a zacieniowane wnętrze koła ma pole P równe pi r kwadrat.</desc>
+<circle cx="105" cy="92" r="68" fill="#e8f1fb" stroke="#b3261e" stroke-width="4"/>
+<line x1="37" y1="92" x2="173" y2="92" stroke="#2e7d32" stroke-width="2.5"/>
+<line x1="105" y1="92" x2="148.71" y2="39.91" stroke="#1f5fa8" stroke-width="2.5"/>
+<circle cx="105" cy="92" r="3.5" fill="#222222" stroke="#222222" stroke-width="1"/>
+<text x="113" y="108" font-size="13" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">O</text>
+<text x="140.85" y="75.95" font-size="14" text-anchor="middle" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">r</text>
+<text x="71" y="108" font-size="12" text-anchor="middle" fill="#2e7d32" font-weight="bold" font-family="Arial, Helvetica, sans-serif">d = 2r</text>
+<text x="200" y="50" font-size="12" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Arial, Helvetica, sans-serif">okrąg:</text>
+<text x="200" y="68" font-size="14" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Arial, Helvetica, sans-serif">L = 2πr</text>
+<text x="200" y="100" font-size="12" text-anchor="start" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">koło:</text>
+<text x="200" y="118" font-size="14" text-anchor="start" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">P = πr²</text>
+<text x="200" y="150" font-size="12" text-anchor="start" fill="#767676" font-family="Arial, Helvetica, sans-serif">π ≈ 3,14</text>
+<text x="160" y="190" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">dla r = 5: L = 10π, P = 25π</text>
+</svg>

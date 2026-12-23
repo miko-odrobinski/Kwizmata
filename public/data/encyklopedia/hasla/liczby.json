@@ -382,7 +382,8 @@
       "klasy": [
         4,
         5,
-        6
+        6,
+        8
       ],
       "zagadnienia": [
         "kl4.dzielenie-z-reszta"
@@ -397,7 +398,8 @@
       ],
       "streszczenie": {
         "5": "W klasie V dzielenie z resztą wykorzystujesz przy cechach podzielności i liczbach pierwszych.",
-        "6": "W klasie VI dzielenie z resztą utrwalasz przy podzielności i rozwinięciach dziesiętnych ułamków; treść jest taka jak w klasach IV–V."
+        "6": "W klasie VI dzielenie z resztą utrwalasz przy podzielności i rozwinięciach dziesiętnych ułamków; treść jest taka jak w klasach IV–V.",
+        "8": "W klasie VIII dzielenie z resztą utrwalasz w zadaniach o powtarzających się wzorach i o podzielności; zasady są takie jak w klasach IV–VI."
       },
       "bloki": [
         {
@@ -496,7 +498,8 @@
         4,
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl4.kolejnosc-dzialan",
@@ -519,11 +522,21 @@
           "wyrażenia z liczbami ujemnymi",
           "dzielenie przez ułamek",
           "wyrażenia z nawiasami"
+        ],
+        "8": [
+          "wyrażenie wieloetapowe",
+          "kreska ułamkowa jako dzielenie",
+          "nawiasy kwadratowe",
+          "saldo konta",
+          "zmiana temperatury",
+          "wyrażenie z liczbami wymiernymi",
+          "działania na liczbach ujemnych w wyrażeniu"
         ]
       },
       "streszczenie": {
         "5": "W klasie V kolejność działań obowiązuje także w działaniach na ułamkach i liczbach całkowitych.",
-        "7": "W klasie VII kolejność działań stosujesz do liczb wymiernych, potęg i pierwiastków oraz przy wartościach wyrażeń algebraicznych."
+        "7": "W klasie VII kolejność działań stosujesz do liczb wymiernych, potęg i pierwiastków oraz przy wartościach wyrażeń algebraicznych.",
+        "8": "W klasie VIII obliczasz wieloetapowe wyrażenia z liczbami wymiernymi: z nawiasami, kreską ułamkową, liczbami ujemnymi i ułamkami zwykłymi i dziesiętnymi, a także w zadaniach o temperaturze i saldzie konta."
       },
       "bloki": [
         {
@@ -540,7 +553,8 @@
           "id": "b3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "W klasie VI obliczasz wyrażenia, w których występują ułamki zwykłe, ułamki dziesiętne, liczby mieszane, liczby ujemne oraz kwadraty i sześciany. Kolejność działań jest ta sama: nawiasy, potem potęgi (kwadraty i sześciany), potem mnożenie i dzielenie od lewej, na końcu dodawanie i odejmowanie od lewej."
@@ -549,7 +563,8 @@
           "id": "b4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Gdy w jednym działaniu są ułamki zwykłe i dziesiętne, ujednolicamy ich postać: zamieniamy na zwykłe albo na dziesiętne, zależnie od tego, co jest wygodniejsze. Np. $0{,}5+\\frac{1}{4}=\\frac{1}{2}+\\frac{1}{4}=\\frac{3}{4}$, ale $\\frac{3}{4}+0{,}25=0{,}75+0{,}25=1$."
@@ -558,7 +573,8 @@
           "id": "b5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Dzielenie przez ułamek zastępujemy mnożeniem przez odwrotność: $3:\\frac{3}{4}=3\\cdot\\frac{4}{3}=4$. Liczbę mieszaną przed działaniem zamieniamy na ułamek niewłaściwy: $2\\frac{1}{4}=\\frac{9}{4}$."
@@ -567,7 +583,8 @@
           "id": "b6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Przy liczbach ujemnych pamiętamy o znakach: $5-(-2)=5+2=7$, $(-2)\\cdot(-3)=6$, $8:(-4)=-2$, $-\\frac{1}{2}+\\frac{3}{4}=\\frac{1}{4}$. Iloczyn i iloraz liczb o różnych znakach są ujemne, a o jednakowych znakach – dodatnie."
@@ -576,10 +593,35 @@
           "id": "b7",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "wskazowka",
           "tekst": "Zapisuj obliczenia linijka pod linijką, wykonując po jednym działaniu i przepisując resztę wyrażenia. Najłatwiej zgubić znak minus albo nawias, gdy robisz kilka działań naraz."
+        },
+        {
+          "id": "v8b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Kreska ułamkowa zastępuje nawiasy: w wyrażeniu $\\frac{26-3\\cdot 2}{9-(-1)}$ obliczamy osobno licznik i mianownik, a potem dzielimy. Mianownik nie może być równy zero."
+        },
+        {
+          "id": "v8b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Nawiasy zagnieżdżone: zaczynamy od nawiasu najgłębiej. W wyrażeniu $[7-3\\cdot(4-6)]:(-13)$ najpierw $4-6=-2$, potem $3\\cdot(-2)=-6$, następnie $7-(-6)=13$ i na końcu $13:(-13)=-1$."
+        },
+        {
+          "id": "v8b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zadania z kontekstem: wzrost temperatury (wpłatę na konto) dodajemy, spadek (opłatę) odejmujemy. Początkowa wartość ujemna (np. $-7{,}5^\\circ\\text{C}$ lub saldo $-120$ zł) pozostaje liczbą ujemną w całym rachunku."
         }
       ],
       "kroki": [
@@ -661,7 +703,8 @@
           "id": "p4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Oblicz $\\frac{2}{3}+\\frac{1}{2}\\cdot\\frac{3}{4}$.",
           "kroki": [
@@ -687,7 +730,8 @@
           "id": "p5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Oblicz $\\frac{1}{2}+0{,}25\\cdot 6$.",
           "kroki": [
@@ -707,7 +751,8 @@
           "id": "p6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Oblicz $(3-7{,}5):1{,}5$.",
           "kroki": [
@@ -727,7 +772,8 @@
           "id": "p7",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Oblicz $2\\frac{1}{4}:\\left(\\frac{1}{2}+\\frac{1}{4}\\right)$.",
           "kroki": [
@@ -748,7 +794,8 @@
           "id": "p8",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Oblicz $(-2)\\cdot(-3)-8:(-4)$.",
           "kroki": [
@@ -769,7 +816,8 @@
           "id": "p9",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Oblicz $\\left(\\frac{3}{2}\\right)^2-1\\frac{1}{4}$.",
           "kroki": [
@@ -785,6 +833,116 @@
             }
           ],
           "odpowiedz": "Wynik to $1$."
+        },
+        {
+          "id": "v8p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Oblicz $\\frac{26-3\\cdot 2}{9-(-1)}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Licznik: najpierw mnożenie.",
+              "zapis": "26-6=20"
+            },
+            {
+              "id": "s2",
+              "tekst": "Mianownik.",
+              "zapis": "9-(-1)=10"
+            },
+            {
+              "id": "s3",
+              "tekst": "Dzielimy.",
+              "zapis": "20:10=2"
+            }
+          ],
+          "odpowiedz": "Wynik to $2$."
+        },
+        {
+          "id": "v8p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Oblicz $[7-3\\cdot(4-6)]:(-13)$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Nawias okrągły.",
+              "zapis": "4-6=-2"
+            },
+            {
+              "id": "s2",
+              "tekst": "Mnożenie i odejmowanie w nawiasie kwadratowym.",
+              "zapis": "7-3\\cdot(-2)=7+6=13"
+            },
+            {
+              "id": "s3",
+              "tekst": "Dzielenie.",
+              "zapis": "13:(-13)=-1"
+            }
+          ],
+          "odpowiedz": "Wynik to $-1$."
+        },
+        {
+          "id": "v8p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Oblicz $\\left(-\\frac{1}{3}+\\frac{1}{2}\\right)\\cdot 12-1{,}5$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "W nawiasie wspólny mianownik.",
+              "zapis": "-\\frac{2}{6}+\\frac{3}{6}=\\frac{1}{6}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Mnożymy, a potem odejmujemy.",
+              "zapis": "\\frac{1}{6}\\cdot 12-1{,}5=2-1{,}5=0{,}5"
+            }
+          ],
+          "odpowiedz": "Wynik to $0{,}5$."
+        },
+        {
+          "id": "v8p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Rano termometr wskazywał $-7{,}5^\\circ\\text{C}$. Do południa temperatura wzrosła o $11^\\circ\\text{C}$, a do wieczora spadła o $4{,}5^\\circ\\text{C}$. Ile wskazywał wieczorem?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wzrost dodajemy, spadek odejmujemy.",
+              "zapis": "-7{,}5+11-4{,}5"
+            },
+            {
+              "id": "s2",
+              "tekst": "Najpierw $-7{,}5+11=3{,}5$, potem $3{,}5-4{,}5$.",
+              "zapis": "-1"
+            }
+          ],
+          "odpowiedz": "Wieczorem termometr wskazywał $-1^\\circ\\text{C}$."
+        },
+        {
+          "id": "v8p5",
+          "klasy": [
+            8
+          ],
+          "tresc": "Saldo konta wynosiło $-120$ zł. Wpłacono trzy razy po $85$ zł, a potem zapłacono rachunek $64{,}50$ zł. Jakie jest saldo?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Trzy wpłaty.",
+              "zapis": "3\\cdot 85=255"
+            },
+            {
+              "id": "s2",
+              "tekst": "Saldo po operacjach.",
+              "zapis": "-120+255-64{,}50=70{,}50"
+            }
+          ],
+          "odpowiedz": "Saldo wynosi $70{,}50$ zł."
         }
       ],
       "typoweBledy": [
@@ -802,7 +960,8 @@
           "id": "e3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Dodawanie przed mnożeniem: $\\frac{2}{3}+\\frac{1}{2}\\cdot\\frac{3}{4}=\\left(\\frac{2}{3}+\\frac{1}{2}\\right)\\cdot\\frac{3}{4}$.",
           "poprawnie": "Mnożenie wykonujemy przed dodawaniem, jeśli nie ma nawiasu: $\\frac{2}{3}+\\frac{3}{8}$."
@@ -811,7 +970,8 @@
           "id": "e4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Dzielenie przez ułamek jak mnożenie przez ten sam ułamek: $3:\\frac{3}{4}=3\\cdot\\frac{3}{4}$.",
           "poprawnie": "Mnożymy przez odwrotność: $3\\cdot\\frac{4}{3}=4$."
@@ -820,7 +980,8 @@
           "id": "e5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Błąd znaku: $5-(-2)=3$.",
           "poprawnie": "Odjęcie liczby ujemnej to dodanie liczby przeciwnej: $5+2=7$."
@@ -829,7 +990,8 @@
           "id": "e6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Dodawanie liczników i mianowników: $\\frac{1}{2}+\\frac{1}{4}=\\frac{2}{6}$.",
           "poprawnie": "Najpierw wspólny mianownik: $\\frac{2}{4}+\\frac{1}{4}=\\frac{3}{4}$."
@@ -838,10 +1000,43 @@
           "id": "e7",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Mnożenie kwadratu tylko przez licznik: $\\left(\\frac{2}{3}\\right)^2=\\frac{4}{3}$.",
           "poprawnie": "Podnosimy do kwadratu licznik i mianownik: $\\frac{4}{9}$."
+        },
+        {
+          "id": "v8e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Kreska ułamkowa bez traktowania jej jak nawiasu: $\\frac{26-6}{9+1}$ liczone jako $26-6:9+1$.",
+          "poprawnie": "Licznik i mianownik obliczamy osobno: $20:10=2$."
+        },
+        {
+          "id": "v8e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Pominięcie znaku minus przy debecie: saldo $-120$ potraktowane jak $120$.",
+          "poprawnie": "Saldo ujemne to dług: $-120+255-64{,}50=70{,}50$, a nie $310{,}50$."
+        },
+        {
+          "id": "v8e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Znak ilorazu: $13:(-13)=1$.",
+          "poprawnie": "Iloraz liczb o różnych znakach jest ujemny: $-1$."
+        },
+        {
+          "id": "v8e4",
+          "klasy": [
+            8
+          ],
+          "blad": "Odejmowanie przed mnożeniem w nawiasie kwadratowym: $7-3=4$, potem $4\\cdot(-2)$.",
+          "poprawnie": "Najpierw mnożenie: $3\\cdot(-2)=-6$, a potem $7-(-6)=13$."
         }
       ],
       "prerekwizyty": [
@@ -1117,7 +1312,8 @@
       "klasy": [
         4,
         5,
-        6
+        6,
+        8
       ],
       "zagadnienia": [
         "kl4.szacowanie",
@@ -1138,8 +1334,20 @@
         "zaokrąglanie ułamków dziesiętnych",
         "zaokrąglanie do części dziesiątych i setnych"
       ],
+      "synonimyKlasowe": {
+        "8": [
+          "najlepsze oszacowanie",
+          "szacowanie iloczynu",
+          "szacowanie ilorazu",
+          "jaka kwota wystarczy",
+          "zaokrąglanie w górę do pełnych złotych",
+          "liczba po zaokrągleniu",
+          "zaokrąglanie liczb ujemnych"
+        ]
+      },
       "streszczenie": {
-        "6": "W klasie VI zaokrąglasz i szacujesz wyniki także przy obliczeniach pisemnych i na ułamkach dziesiętnych; treść jest taka jak w klasach IV–V."
+        "6": "W klasie VI zaokrąglasz i szacujesz wyniki także przy obliczeniach pisemnych i na ułamkach dziesiętnych; treść jest taka jak w klasach IV–V.",
+        "8": "W klasie VIII szacujesz iloczyny i ilorazy liczb bliskich „okrągłym”, zaokrąglasz także liczby ujemne, ustalasz, jakie liczby dają dany wynik po zaokrągleniu, i określasz, jaka kwota wystarczy na zakupy."
       },
       "bloki": [
         {
@@ -1180,6 +1388,38 @@
           "klasy": [
             5
           ]
+        },
+        {
+          "id": "v8b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Oszacowanie iloczynu i ilorazu: zaokrąglamy czynniki do wygodnych liczb i liczymy w pamięci. Dla $38{,}8\\cdot 4{,}1$ bierzemy $40\\cdot 4=160$ (dokładny wynik to $159{,}08$), a dla $598:2{,}9$ bierzemy $600:3=200$. Sprawdź rząd wielkości – nie $16$ ani $1600$."
+        },
+        {
+          "id": "v8b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zaokrąglanie liczb ujemnych: patrzymy na pierwszą odrzucaną cyfrę, a znak minus zostaje. Liczbę $-12{,}748$ zaokrąglona do części setnych to $-12{,}75$, bo odrzucana cyfra $8$ jest nie mniejsza od $5$."
+        },
+        {
+          "id": "v8b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Jaka liczba mogła się zaokrąglić do danej wartości? Do $7$ (do jedności) zaokrąglają się liczby od $6{,}5$ włącznie do $7{,}5$ wyłącznie: $6{,}5\\le x\\lt 7{,}5$. Do $2{,}3$ (do części dziesiątych) – liczby $2{,}25\\le x\\lt 2{,}35$."
+        },
+        {
+          "id": "v8b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Jaka kwota wystarczy? Gdy trzeba zapłacić $31{,}80$ zł, to $31$ zł nie wystarczy, a $32$ zł tak. W takich zadaniach zaokrąglamy w górę do pełnych złotych, a nie według reguły „5 i więcej”."
         }
       ],
       "kroki": [
@@ -1347,6 +1587,80 @@
           "klasy": [
             5
           ]
+        },
+        {
+          "id": "v8p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Które oszacowanie iloczynu $38{,}8\\cdot 4{,}1$ jest najlepsze: $16$, $160$ czy $1600$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zaokrąglamy czynniki do liczb okrągłych.",
+              "zapis": "38{,}8\\approx 40,\\quad 4{,}1\\approx 4"
+            },
+            {
+              "id": "s2",
+              "tekst": "Mnożymy.",
+              "zapis": "40\\cdot 4=160"
+            }
+          ],
+          "odpowiedz": "Najlepsze oszacowanie to $160$."
+        },
+        {
+          "id": "v8p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Zaokrąglij liczbę $-12{,}748$ do części setnych.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zostawiamy dwie cyfry po przecinku; pierwsza odrzucana cyfra to $8$, więc zwiększamy ostatnią cyfrę.",
+              "zapis": "12{,}748\\approx 12{,}75"
+            },
+            {
+              "id": "s2",
+              "tekst": "Znak minus pozostaje.",
+              "zapis": "-12{,}748\\approx -12{,}75"
+            }
+          ],
+          "odpowiedz": "$-12{,}75$."
+        },
+        {
+          "id": "v8p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Po zaokrągleniu do części dziesiątych pewna liczba dodatnia to $4{,}6$. Jakie liczby mogły to być?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Granice zbioru to połowa jednostki rzędu setnych.",
+              "zapis": "4{,}55\\le x\\lt 4{,}65"
+            }
+          ],
+          "odpowiedz": "Mogły to być liczby od $4{,}55$ włącznie do $4{,}65$ wyłącznie."
+        },
+        {
+          "id": "v8p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Kupujemy $4$ zeszyty po $5{,}85$ zł i segregator za $8{,}40$ zł. Jaka najmniejsza kwota w pełnych złotych wystarczy?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obliczamy koszt.",
+              "zapis": "4\\cdot 5{,}85+8{,}40=23{,}40+8{,}40=31{,}80"
+            },
+            {
+              "id": "s2",
+              "tekst": "$31$ zł nie wystarczy, więc zaokrąglamy w górę."
+            }
+          ],
+          "odpowiedz": "Wystarczy $32$ zł."
         }
       ],
       "typoweBledy": [
@@ -1391,6 +1705,38 @@
           "klasy": [
             5
           ]
+        },
+        {
+          "id": "v8e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Obcięcie cyfr zamiast zaokrąglenia: $12{,}748\\approx 12{,}74$.",
+          "poprawnie": "Odrzucana cyfra $8$ jest większa od $4$, więc ostatnią cyfrę zwiększamy: $12{,}75$."
+        },
+        {
+          "id": "v8e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Błędny rząd wielkości przy szacowaniu: $38{,}8\\cdot 4{,}1\\approx 40\\cdot 4=16$.",
+          "poprawnie": "$40\\cdot 4=160$; po oszacowaniu zawsze sprawdzaj rząd wielkości wyniku."
+        },
+        {
+          "id": "v8e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Zaokrąglenie kwoty „w dół”, bo odrzucana cyfra to $0$: $31{,}80$ zł $\\approx 31$ zł wystarczy na zakupy.",
+          "poprawnie": "Zaokrąglamy w górę do pełnych złotych: $32$ zł; tyle trzeba mieć."
+        },
+        {
+          "id": "v8e4",
+          "klasy": [
+            8
+          ],
+          "blad": "Uznanie $7{,}5$ za liczbę, która po zaokrągleniu do jedności daje $7$.",
+          "poprawnie": "$7{,}5\\approx 8$; do $7$ zaokrągla się $x\\lt 7{,}5$."
         }
       ],
       "prerekwizyty": [
@@ -1410,7 +1756,8 @@
       "klasy": [
         4,
         5,
-        6
+        6,
+        8
       ],
       "zagadnienia": [
         "kl4.rzymskie",
@@ -1437,7 +1784,8 @@
         ]
       },
       "streszczenie": {
-        "5": "W klasie V utrwalasz zapis rzymski liczb; treść jest taka jak w klasie IV."
+        "5": "W klasie V utrwalasz zapis rzymski liczb; treść jest taka jak w klasie IV.",
+        "8": "W klasie VIII zapis liczb dziesiętnych i rzymskich utrwalasz przy zaokrąglaniu, notacji wykładniczej i odczytywaniu danych; treść jest taka jak w klasach IV–VI."
       },
       "bloki": [
         {
@@ -1468,7 +1816,8 @@
         {
           "id": "b6",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Liczbę wielocyfrową zapisujemy, dzieląc jej cyfry od prawej strony na grupy po trzy (klasy): jedności, tysięcy, milionów i miliardów. W każdej grupie są setki, dziesiątki i jedności tej grupy. Np. w liczbie $5\\,308\\,047\\,291$ jest $5$ miliardów, $308$ milionów, $47$ tysięcy i $291$ jedności."
@@ -1476,7 +1825,8 @@
         {
           "id": "b7",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Czytamy grupy od lewej: $5\\,308\\,047\\,291$ to „pięć miliardów trzysta osiem milionów czterdzieści siedem tysięcy dwieście dziewięćdziesiąt jeden”. Aby zapisać liczbę cyframi, wpisujemy po kolei grupy, a grupę, której nie wymieniono, zapisujemy jako $000$: „dwa miliony czterdzieści tysięcy pięćset” to $2\\,040\\,500$ ($2$ | $040$ | $500$)."
@@ -1484,7 +1834,8 @@
         {
           "id": "b8",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Wartość cyfry zależy od miejsca (rzędu), na którym stoi. W liczbie $5\\,308\\,047\\,291$ cyfra $3$ stoi w rzędzie setek milionów i oznacza $300\\,000\\,000$, a cyfra $4$ stoi w rzędzie dziesiątek tysięcy i oznacza $40\\,000$. Cyfra $0$ zajmuje miejsce, które nie ma wartości, ale jest potrzebna: $3\\,000\\,405$ to nie to samo co $3405$."
@@ -1492,7 +1843,8 @@
         {
           "id": "b9",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Nazwy rzędów rosną co trzy cyfry: tysiąc to $1\\,000$ ($3$ zera), milion to $1\\,000\\,000$ ($6$ zer), miliard to $1\\,000\\,000\\,000$ ($9$ zer). Z dwóch liczb naturalnych większa jest ta, która ma więcej cyfr; gdy cyfr jest tyle samo, porównujemy cyfry kolejno od lewej."
@@ -1542,7 +1894,8 @@
         {
           "id": "p3",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Zapisz cyframi liczbę: dwa miliony czterdzieści tysięcy pięćset.",
           "kroki": [
@@ -1561,7 +1914,8 @@
         {
           "id": "p4",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Odczytaj liczbę $5\\,308\\,047\\,291$.",
           "kroki": [
@@ -1579,7 +1933,8 @@
         {
           "id": "p5",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Jaką wartość ma cyfra $7$ w liczbie $4\\,072\\,560\\,003$?",
           "kroki": [
@@ -1598,7 +1953,8 @@
         {
           "id": "p6",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Zapisz słowami liczbę $3\\,100\\,000\\,000$ i podaj, ile ma cyfr.",
           "kroki": [
@@ -1617,7 +1973,8 @@
         {
           "id": "p7",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Która liczba jest większa: $98\\,765\\,432$ czy $100\\,000\\,000$?",
           "kroki": [
@@ -1647,7 +2004,8 @@
         {
           "id": "e3",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Zapis „dwa miliony czterdzieści tysięcy pięćset” jako $2\\,400\\,500$ lub $2\\,40\\,500$.",
           "poprawnie": "Grupa tysięcy ma zawsze trzy cyfry: $040$. Poprawnie $2\\,040\\,500$."
@@ -1655,7 +2013,8 @@
         {
           "id": "e4",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Pominięcie grupy zer: „trzy miliony dwieście” zapisane jako $3\\,200$.",
           "poprawnie": "Brakujące grupy zapisujemy jako $000$: $3\\,000\\,200$."
@@ -1663,7 +2022,8 @@
         {
           "id": "e5",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Pomylenie rzędów: wartość cyfry $7$ w $4\\,072\\,560\\,003$ podana jako $7000$.",
           "poprawnie": "Cyfra $7$ stoi w rzędzie dziesiątek milionów, więc oznacza $70\\,000\\,000$."
@@ -1671,7 +2031,8 @@
         {
           "id": "e6",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Liczenie cyfr bez zer: liczba $3\\,100\\,000\\,000$ „ma $2$ cyfry”.",
           "poprawnie": "Zera też są cyframi. Ta liczba ma $10$ cyfr."
@@ -1691,7 +2052,8 @@
       "typ": "pojecie",
       "klasy": [
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl6.liczebnosc-zbiorow",
@@ -1699,7 +2061,8 @@
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.II.13",
-        "M.VII-VIII.X.1"
+        "M.VII-VIII.X.1",
+        "M.VII-VIII.XII.1"
       ],
       "synonimy": [
         "liczebność zbioru",
@@ -1719,14 +2082,27 @@
           "co najmniej",
           "co najwyżej",
           "część wspólna zbiorów"
+        ],
+        "8": [
+          "zliczanie obiektów",
+          "ile jest liczb spełniających warunek",
+          "liczby o danej własności",
+          "wypisywanie systematyczne",
+          "liczba elementów zbioru",
+          "zadania na zliczanie",
+          "ile liczb pierwszych"
         ]
+      },
+      "streszczenie": {
+        "8": "W klasie VIII liczysz, ile obiektów ma daną własność (liczb o określonej podzielności, sumie cyfr, pierwszych), wypisując je systematycznie lub korzystając ze wzorów z klas VI–VII; nie potrzebujesz reguł mnożenia ani dodawania."
       },
       "bloki": [
         {
           "id": "b1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Zbiór liczb to grupa liczb spełniających wspólny warunek, np. „liczby naturalne od $4$ do $11$” albo „liczby parzyste mniejsze od $20$”. Liczby w zbiorze nazywamy jego elementami, a ich liczbę – liczebnością zbioru. Na osi liczbowej każdej liczbie odpowiada jeden punkt, więc elementy zbioru możemy zaznaczyć punktami i policzyć."
@@ -1735,7 +2111,8 @@
           "id": "b2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Liczby naturalne od $a$ do $b$ włącznie (oba końce należą do zbioru) policzysz ze wzoru $b-a+1$. Dodajemy $1$, bo różnica $b-a$ liczy odstępy między liczbami, a liczb jest o jedną więcej. Np. od $4$ do $11$ jest $11-4+1=8$ liczb: $4,5,6,7,8,9,10,11$."
@@ -1744,7 +2121,8 @@
           "id": "b3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Jeśli końce nie należą do zbioru („większe od $a$ i mniejsze od $b$”, „między $a$ i $b$”), jest $b-a-1$ liczb. Jeśli należy tylko jeden koniec, jest ich $b-a$. Zawsze sprawdź w treści zadania słowa „włącznie”, „od … do”, „między”."
@@ -1792,7 +2170,8 @@
         {
           "id": "b9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Zbiór liczb opisujemy nierównością: $x\\gt a$ (liczby większe od $a$), $x\\ge a$ (większe lub równe $a$, czyli co najmniej $a$), $x\\lt a$ (mniejsze od $a$), $x\\le a$ (mniejsze lub równe $a$, czyli co najwyżej $a$). Warunek $-1\\le x\\lt 2$ opisuje wszystkie liczby od $-1$ (włącznie) do $2$ (bez liczby $2$)."
@@ -1800,7 +2179,8 @@
         {
           "id": "b10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Na osi liczbowej liczbę graniczną zaznaczamy kropką: pełną, gdy należy do zbioru ($\\le$, $\\ge$), i pustą, gdy nie należy ($\\lt$, $\\gt$). Zbiór to wszystkie punkty od kropki w kierunku, który wskazuje nierówność: dla $x\\gt 1$ jest to półprosta na prawo od $1$ (bez punktu $1$), a dla $-1\\le x\\lt 2$ odcinek między $-1$ a $2$."
@@ -1808,7 +2188,8 @@
         {
           "id": "b11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zamiana opisu słownego na nierówność: „większe od $3$” to $x\\gt 3$; „mniejsze od $3$” to $x\\lt 3$; „co najmniej $3$” albo „nie mniejsze niż $3$” to $x\\ge 3$; „co najwyżej $3$” albo „nie większe niż $3$” to $x\\le 3$; „dodatnie” to $x\\gt 0$; „nieujemne” to $x\\ge 0$; „ujemne” to $x\\lt 0$; „między $-2$ a $4$” to $-2\\lt x\\lt 4$."
@@ -1816,7 +2197,8 @@
         {
           "id": "b12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Liczby całkowite należące do zbioru: ustal granice, potem wypisz całkowite w kolejności rosnącej. Dla $-2{,}5\\lt x\\le 3$ są to $-2,-1,0,1,2,3$, czyli $6$ liczb. Granica niecałkowita nie jest liczbą całkowitą, więc pierwszą całkowitą na prawo od $-2{,}5$ jest $-2$. Największa całkowita spełniająca $x\\lt 4$ to $3$, a najmniejsza spełniająca $x\\ge -1{,}5$ to $-1$."
@@ -1824,7 +2206,8 @@
         {
           "id": "b13",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Dwa warunki jednocześnie to część wspólna zbiorów: spełnia je liczba, która spełnia oba. Dla $x\\gt -1$ i $x\\le 4$ otrzymujemy $-1\\lt x\\le 4$. Gdy zbiory nie mają części wspólnej (np. $x\\lt 1$ i $x\\gt 3$), żadna liczba nie spełnia obu warunków."
@@ -1832,10 +2215,51 @@
         {
           "id": "b14",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Liczby ujemne porównujemy według położenia na osi: $-2\\gt -3$, bo $-2$ leży na prawo od $-3$. Warunek $x\\gt -3$ spełniają więc $-2$, $-1$, $0$, a nie spełnia go $-4$."
+        },
+        {
+          "id": "v8b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Zliczanie obiektów o danej własności polega na ustaleniu zbioru, z którego wybieramy (np. liczby dwucyfrowe), i warunku, który obiekty spełniają (np. podzielność przez $4$), a potem na policzeniu elementów zbioru wyników."
+        },
+        {
+          "id": "v8b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Gdy warunek dotyczy wielokrotności, wyznaczamy pierwszą i ostatnią spełniającą warunek liczbę, a potem liczymy ze wzoru „(ostatnia − pierwsza) : krok + 1”. Dwucyfrowe wielokrotności $4$ to $12,16,\\ldots,96$, więc jest ich $\\frac{96-12}{4}+1=22$."
+        },
+        {
+          "id": "v8b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Gdy warunek dotyczy cyfr, wypisujemy liczby systematycznie, od najmniejszej, ustalając kolejno cyfry setek, dziesiątek i jedności. Liczby trzycyfrowe o sumie cyfr $3$: $102$, $111$, $120$, $201$, $210$, $300$ – razem $6$."
+        },
+        {
+          "id": "v8b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Czasem łatwiej policzyć obiekty, które warunku nie spełniają, i odjąć je od wszystkich. Wśród liczb od $1$ do $100$ podzielnych przez $5$ jest $20$, więc niepodzielnych jest $100-20=80$."
+        },
+        {
+          "id": "v8b5",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Po policzeniu sprawdź wynik na małym zbiorze lub wypisz kilka pierwszych i ostatnich elementów. Pamiętaj, że $1$ nie jest liczbą pierwszą, a liczba $0$ nie jest dwucyfrowa."
         }
       ],
       "przyklady": [
@@ -1843,7 +2267,8 @@
           "id": "p1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Ile jest liczb naturalnych od $17$ do $40$ włącznie?",
           "kroki": [
@@ -1859,7 +2284,8 @@
           "id": "p2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Ile jest liczb naturalnych większych od $25$ i mniejszych od $61$?",
           "kroki": [
@@ -1981,7 +2407,8 @@
         {
           "id": "p9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Zapisz nierównością: liczby nie mniejsze niż $-3$ i mniejsze od $2$.",
           "kroki": [
@@ -1996,7 +2423,8 @@
         {
           "id": "p10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Które z liczb $-2$, $-1$, $0$, $1$ spełniają warunek $x\\lt -1{,}5$?",
           "kroki": [
@@ -2011,7 +2439,8 @@
         {
           "id": "p11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Wypisz liczby całkowite spełniające warunek $-2{,}5\\lt x\\le 3$ i podaj, ile ich jest.",
           "kroki": [
@@ -2030,7 +2459,8 @@
         {
           "id": "p12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Jaka jest najmniejsza liczba całkowita spełniająca warunek $x\\gt -3{,}2$?",
           "kroki": [
@@ -2044,7 +2474,8 @@
         {
           "id": "p13",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Ile liczb całkowitych spełnia jednocześnie warunki $x\\ge -4$ i $x\\lt 1$?",
           "kroki": [
@@ -2059,7 +2490,8 @@
         {
           "id": "p14",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Opisz słowami i nierównością zbiór zaznaczony na osi: pusta kropka w $1$ i półprosta w prawo.",
           "kroki": [
@@ -2070,6 +2502,74 @@
             }
           ],
           "odpowiedz": "Zbiór to liczby większe od $1$: $x\\gt 1$."
+        },
+        {
+          "id": "v8p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Ile jest liczb dwucyfrowych podzielnych przez $4$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Najmniejsza taka liczba to $12$, największa to $96$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Liczymy kolejne wielokrotności co $4$.",
+              "zapis": "\\frac{96-12}{4}+1=22"
+            }
+          ],
+          "odpowiedz": "Jest $22$ takich liczb."
+        },
+        {
+          "id": "v8p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Ile liczb trzycyfrowych ma sumę cyfr równą $3$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Ustalamy cyfrę setek $1,2,3$ i dobieramy pozostałe cyfry.",
+              "zapis": "102,\\ 111,\\ 120,\\ 201,\\ 210,\\ 300"
+            }
+          ],
+          "odpowiedz": "Jest $6$ takich liczb."
+        },
+        {
+          "id": "v8p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Ile liczb od $1$ do $100$ nie jest podzielnych przez $5$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Podzielnych przez $5$ jest $100:5=20$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Niepodzielnych jest reszta.",
+              "zapis": "100-20=80"
+            }
+          ],
+          "odpowiedz": "Jest $80$ takich liczb."
+        },
+        {
+          "id": "v8p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Ile jest liczb pierwszych mniejszych od $30$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wypisujemy po kolei.",
+              "zapis": "2,3,5,7,11,13,17,19,23,29"
+            }
+          ],
+          "odpowiedz": "Jest $10$ takich liczb."
         }
       ],
       "typoweBledy": [
@@ -2077,7 +2577,8 @@
           "id": "e1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Pominięcie dodawania $1$: liczb od $17$ do $40$ jest $40-17=23$.",
           "poprawnie": "Oba końce należą do zbioru, więc $40-17+1=24$. Różnica liczy odstępy, a nie liczby."
@@ -2086,7 +2587,8 @@
           "id": "e2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Dodanie $1$ mimo wykluczonych końców: liczb między $25$ i $61$ jest $61-25+1=37$.",
           "poprawnie": "Gdy końce nie należą do zbioru, odejmujemy $1$: $61-25-1=35$."
@@ -2118,7 +2620,8 @@
         {
           "id": "e6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Zamiana znaczenia kropek: pełna kropka przy nierówności ostrej $x\\lt 2$.",
           "poprawnie": "Pełna kropka oznacza, że liczba należy do zbioru ($\\le$, $\\ge$). Przy $x\\lt 2$ kropka jest pusta."
@@ -2126,7 +2629,8 @@
         {
           "id": "e7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Uznanie liczby granicznej za należącą do zbioru przy ostrej nierówności: największa całkowita w $x\\lt 4$ to $4$.",
           "poprawnie": "Liczba $4$ nie spełnia $4\\lt 4$, więc największa całkowita to $3$."
@@ -2134,7 +2638,8 @@
         {
           "id": "e8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Liczenie liczb całkowitych w $-2{,}5\\lt x\\le 3$ jako $3-(-2{,}5)=5{,}5$.",
           "poprawnie": "Wypisujemy całkowite: $-2,-1,0,1,2,3$, czyli $6$ liczb."
@@ -2142,7 +2647,8 @@
         {
           "id": "e9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Pomylenie „co najmniej” z „co najwyżej”: „co najmniej $5$” zapisano jako $x\\le 5$.",
           "poprawnie": "„Co najmniej $5$” oznacza $x\\ge 5$; „co najwyżej $5$” oznacza $x\\le 5$."
@@ -2150,14 +2656,36 @@
         {
           "id": "e10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Ocena liczb ujemnych według wartości bezwzględnej: $-5\\gt -2$, bo $5\\gt 2$.",
           "poprawnie": "Na osi liczba $-2$ leży na prawo od $-5$, więc $-2\\gt -5$."
+        },
+        {
+          "id": "v8e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Zaokrąglenie ilorazu w górę: $90:4=22{,}5$, więc dwucyfrowych wielokrotności $4$ jest $23$.",
+          "poprawnie": "Liczymy od pierwszej do ostatniej wielokrotności w zbiorze: od $12$ do $96$ jest $22$."
+        },
+        {
+          "id": "v8e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Pominięcie liczby przy wypisywaniu: dla sumy cyfr $3$ wypisano $102$, $111$, $120$, $201$, $210$.",
+          "poprawnie": "Zabrakło liczby $300$ – wypisuj systematycznie, zmieniając po kolei cyfry setek, dziesiątek i jedności."
+        },
+        {
+          "id": "v8e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Zaliczenie liczby $1$ do liczb pierwszych.",
+          "poprawnie": "Liczba pierwsza ma dokładnie dwa dzielniki; $1$ ma jeden, więc nie jest pierwsza."
         }
-      ],
-      "prerekwizyty": [
-        "liczby.os-liczbowa"
       ],
       "grafiki": [
         {
@@ -2172,12 +2700,16 @@
         {
           "id": "zbior-przedzial",
           "klasy": [
-            7
+            7,
+            8
           ],
           "plik": "liczby/zbior-przedzial.svg",
           "opis": "Oś liczbowa z podziałką od minus 3 do 4. Niebieski odcinek biegnie od minus 1 do 2. Przy minus 1 jest pełna kropka, bo liczba minus 1 należy do zbioru, a przy 2 pusta kropka, bo liczba 2 do zbioru nie należy. Nad odcinkiem zapisano warunek minus 1 mniejsze lub równe x mniejsze od 2. Liczby całkowite z tego zbioru to minus 1, 0 i 1.",
           "podpis": "Zbiór $-1\\le x\\lt 2$: pełna kropka w $-1$, pusta w $2$; liczby całkowite $-1,0,1$."
         }
+      ],
+      "prerekwizyty": [
+        "liczby.os-liczbowa"
       ]
     },
     {
@@ -2190,7 +2722,8 @@
       "typ": "pojecie",
       "klasy": [
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl6.rozwiniecia",
@@ -2220,12 +2753,16 @@
           "rozwinięcie okresowe jako ułamek"
         ]
       },
+      "streszczenie": {
+        "8": "W klasie VIII liczby wymierne i ich rozwinięcia dziesiętne stosujesz w wyrażeniach wieloetapowych, przy przybliżeniach i w zadaniach egzaminacyjnych; treść jest taka jak w klasach VI–VII."
+      },
       "bloki": [
         {
           "id": "b1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Rozwinięcie dziesiętne ułamka zwykłego $\\frac{a}{b}$ to wynik dzielenia $a:b$ zapisany z przecinkiem. Kreska ułamkowa oznacza dzielenie, więc aby zamienić ułamek zwykły na dziesiętny, dzielimy licznik przez mianownik."
@@ -2234,7 +2771,8 @@
           "id": "b2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Gdy mianownik jest dzielnikiem liczby $10$, $100$ lub $1000$ (np. $2$, $4$, $5$, $8$, $20$, $25$, $50$, $125$), rozszerzamy ułamek do mianownika $10$, $100$ lub $1000$ i zapisujemy go dziesiętnie: $\\frac{3}{4}=\\frac{75}{100}=0{,}75$, $\\frac{7}{8}=\\frac{875}{1000}=0{,}875$, $\\frac{9}{25}=\\frac{36}{100}=0{,}36$."
@@ -2251,7 +2789,8 @@
           "id": "b4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Okres rozwinięcia to najkrótszy powtarzający się ciąg cyfr po przecinku. Zapisujemy go w nawiasie: $\\frac{1}{3}=0{,}333\\ldots=0{,}(3)$, $\\frac{5}{6}=0{,}8333\\ldots=0{,}8(3)$, $\\frac{4}{11}=0{,}3636\\ldots=0{,}(36)$. Cyfry przed okresem (tu $8$) nie należą do okresu."
@@ -2260,7 +2799,8 @@
           "id": "b5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Kiedy rozwinięcie jest skończone? Ułamek nieskracalny ma rozwinięcie skończone wtedy, gdy w rozkładzie jego mianownika na czynniki pierwsze występują tylko $2$ i $5$ (np. $8=2\\cdot2\\cdot2$, $20=2\\cdot2\\cdot5$, $125=5\\cdot5\\cdot5$). Gdy w mianowniku pojawia się inny czynnik, np. $3$ w mianownikach $3$, $6$, $9$, $12$, $15$ albo $11$ i $37$, rozwinięcie jest nieskończone okresowe."
@@ -2285,7 +2825,8 @@
           "id": "b8",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "wskazowka",
           "tekst": "Zapamiętaj kilka rozwinięć: $\\frac{1}{2}=0{,}5$, $\\frac{1}{4}=0{,}25$, $\\frac{3}{4}=0{,}75$, $\\frac{1}{5}=0{,}2$, $\\frac{1}{8}=0{,}125$, $\\frac{1}{3}=0{,}(3)$, $\\frac{2}{3}=0{,}(6)$."
@@ -2293,7 +2834,8 @@
         {
           "id": "b9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Liczby wymierne to liczby, które można zapisać w postaci ułamka $\\frac{a}{b}$, gdzie $a$ jest liczbą całkowitą, a $b$ liczbą całkowitą różną od zera. Należą do nich liczby całkowite, ułamki zwykłe i dziesiętne (skończone i okresowe), dodatnie, ujemne i zero: $-3$, $\\frac{2}{5}$, $-0{,}75$, $0{,}(3)$."
@@ -2301,7 +2843,8 @@
         {
           "id": "b10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Porównywanie: każda liczba dodatnia jest większa od zera, a zero od każdej ujemnej. Z dwóch liczb ujemnych większa jest ta, która leży bliżej zera, czyli ma mniejszą wartość bezwzględną: $-\\frac{1}{2}\\gt -\\frac{3}{4}$, bo $-0{,}5\\gt -0{,}75$. Liczby w różnych postaciach zapisz w jednej: wszystkie jako dziesiętne albo wszystkie jako zwykłe."
@@ -2309,7 +2852,8 @@
         {
           "id": "b11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Rozwinięcie okresowe zamieniamy na ułamek: $0{,}(c)=\\frac{c}{9}$ i $0{,}(cd)=\\frac{cd}{99}$, np. $0{,}(3)=\\frac{3}{9}=\\frac{1}{3}$ oraz $0{,}(36)=\\frac{36}{99}=\\frac{4}{11}$."
@@ -2317,7 +2861,8 @@
         {
           "id": "b12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Liczba przeciwna do $a$ to $-a$; suma liczb przeciwnych jest równa $0$. Liczba odwrotna do $a\\ne 0$ to $\\frac{1}{a}$; iloczyn liczb odwrotnych jest równy $1$. Dla ułamka zamieniamy miejscami licznik i mianownik: odwrotna do $-\\frac{2}{3}$ to $-\\frac{3}{2}$, a do $1\\frac{1}{2}=\\frac{3}{2}$ to $\\frac{2}{3}$. Zero nie ma liczby odwrotnej."
@@ -2325,7 +2870,8 @@
         {
           "id": "b13",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Odległość między liczbami $a$ i $b$ na osi liczbowej to $|a-b|$. Liczby leżące w odległości $d$ od liczby $a$ to $a-d$ oraz $a+d$. Np. odległość między $-1{,}5$ i $2{,}5$ to $4$, a w odległości $2{,}5$ od $-1$ leżą liczby $-3{,}5$ i $1{,}5$."
@@ -2333,7 +2879,8 @@
         {
           "id": "b14",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Działania: odejmowanie liczby to dodanie liczby przeciwnej, $a-(-b)=a+b$. Iloczyn i iloraz dwóch liczb o jednakowych znakach jest dodatni, a o różnych znakach – ujemny. Kolejność działań jest zawsze taka sama: nawiasy, potem mnożenie i dzielenie, potem dodawanie i odejmowanie. Liczby ujemne zapisujemy w nawiasach po znaku działania."
@@ -2341,7 +2888,8 @@
         {
           "id": "b15",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "wskazowka",
           "tekst": "Przed rachunkiem sprowadź liczby do jednej postaci i ustal znak wyniku. Dopiero potem licz wartości bezwzględne."
@@ -2352,7 +2900,8 @@
           "id": "p1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Zapisz ułamek $\\frac{3}{4}$ w postaci dziesiętnej.",
           "kroki": [
@@ -2413,7 +2962,8 @@
           "id": "p4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Znajdź rozwinięcie dziesiętne ułamka $\\frac{5}{6}$.",
           "kroki": [
@@ -2437,7 +2987,8 @@
           "id": "p5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Znajdź rozwinięcie dziesiętne ułamka $\\frac{4}{11}$.",
           "kroki": [
@@ -2529,7 +3080,8 @@
         {
           "id": "p9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Porównaj $-\\frac{3}{4}$ i $-0{,}8$.",
           "kroki": [
@@ -2549,7 +3101,8 @@
         {
           "id": "p10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Oblicz sumę liczby przeciwnej do $-\\frac{3}{4}$ i liczby odwrotnej do $\\frac{2}{5}$.",
           "kroki": [
@@ -2568,7 +3121,8 @@
         {
           "id": "p11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Jaka jest odległość liczb $-1{,}5$ i $2{,}5$ na osi liczbowej i jakie liczby leżą w odległości $2{,}5$ od liczby $-1$?",
           "kroki": [
@@ -2588,7 +3142,8 @@
         {
           "id": "p12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Oblicz $-\\frac{1}{2}+\\left(-\\frac{3}{4}\\right)$ oraz $\\left(-\\frac{2}{3}\\right):\\left(-\\frac{1}{2}\\right)$.",
           "kroki": [
@@ -2608,7 +3163,8 @@
         {
           "id": "p13",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Zapisz rozwinięcie $0{,}(36)$ w postaci ułamka nieskracalnego.",
           "kroki": [
@@ -2639,7 +3195,8 @@
           "id": "e2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Uznanie ułamka za skończony po dwóch cyfrach: $\\frac{1}{3}=0{,}33$.",
           "poprawnie": "Dzielenie $1:3$ nigdy się nie kończy: $\\frac{1}{3}=0{,}333\\ldots=0{,}(3)$. Liczba $0{,}33$ to $\\frac{33}{100}$."
@@ -2656,7 +3213,8 @@
           "id": "e4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Błędny okres: $\\frac{5}{6}=0{,}(83)$.",
           "poprawnie": "Cyfra $8$ nie powtarza się, więc stoi przed okresem: $\\frac{5}{6}=0{,}8(3)$."
@@ -2672,7 +3230,8 @@
         {
           "id": "e6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Uznanie, że z dwóch liczb ujemnych większa jest ta o większej wartości bezwzględnej: $-5\\gt -2$.",
           "poprawnie": "Na osi $-2$ leży na prawo od $-5$, więc $-2\\gt -5$."
@@ -2680,7 +3239,8 @@
         {
           "id": "e7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Utożsamienie liczby odwrotnej z przeciwną: odwrotna do $4$ to $-4$.",
           "poprawnie": "Liczba odwrotna do $4$ to $\\frac{1}{4}$; $-4$ jest liczbą przeciwną."
@@ -2688,7 +3248,8 @@
         {
           "id": "e8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Odjęcie liczby ujemnej jak dodatniej: $3-(-2)=1$.",
           "poprawnie": "Odejmowanie to dodawanie liczby przeciwnej: $3+2=5$."
@@ -2696,7 +3257,8 @@
         {
           "id": "e9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Zapis $0{,}(3)=\\frac{3}{10}$.",
           "poprawnie": "Jedna cyfra okresu daje mianownik $9$: $0{,}(3)=\\frac{3}{9}=\\frac{1}{3}$."
@@ -2704,7 +3266,8 @@
         {
           "id": "e10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Uznanie iloczynu lub ilorazu dwóch liczb ujemnych za ujemny.",
           "poprawnie": "Dwa minusy dają plus: $(-2)\\cdot(-3)=6$."

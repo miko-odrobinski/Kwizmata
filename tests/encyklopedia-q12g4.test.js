@@ -161,8 +161,8 @@ test('powiązania: relacje symetryczne, prerekwizyty istnieją, są z klasy nie 
 
 test('G4–G6: plik katalogu, plan i indeks zgodne (liczba haseł, status gotowe = hasła z treścią)', () => {
   const zTrescia = new Set(wynik.wszystkie.map((h) => h.id));
-  assert.equal(wynik.indeks.liczbaHasel, 64); // Q12i: 54 hasła IV–VI + 10 nowych haseł klasy VII
-  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 64);
+  assert.equal(wynik.indeks.liczbaHasel, 72); // Q12j: 64 hasła IV–VII + 8 nowych haseł klasy VIII
+  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 72);
   for (const h of katalog.hasla) assert.equal(h.status, zTrescia.has(h.id) ? 'gotowe' : 'do-napisania', h.id);
   for (const id of G4_G5) assert.ok(plan.hasla[id], id);
 });
@@ -326,10 +326,10 @@ test('synonimy klasowe: frazy wyłącznie klasy V nie znajdują haseł w IV, ale
   for (const q of ['tabela danych', 'interpretacja danych']) { assert.ok(ids(q, 4).includes(DANE), `IV: ${q}`); assert.ok(ids(q, 5).includes(DANE), `V: ${q}`); }
   // synonimy klasowe nie są na liście ogólnej, a indeks ma wpisy klasowe dla obu klas
   const h = haslo(BRYLY);
-  assert.deepEqual(h.synonimyKlasowe, { 5: ['ostrosłup', 'walec', 'stożek', 'kula', 'bryły obrotowe'] });
+  assert.deepEqual(h.synonimyKlasowe[5], ['ostrosłup', 'walec', 'stożek', 'kula', 'bryły obrotowe']); // Q12j dodało osobne synonimy klasy VIII
   assert.ok(!h.synonimy.includes('walec') && h.synonimy.includes('graniastosłup'));
   const wpis = wynik.indeks.hasla.find((x) => x.id === BRYLY);
-  assert.deepEqual(Object.keys(wpis.szukajKlasowe), ['4', '5', '6']);
+  assert.deepEqual(Object.keys(wpis.szukajKlasowe), ['4', '5', '6', '8']);
   assert.ok(!wpis.frazyKlasowe[4].includes('walec') && wpis.frazyKlasowe[5].includes('walec'));
 });
 

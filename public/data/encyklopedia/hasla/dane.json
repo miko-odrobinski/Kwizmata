@@ -15,7 +15,8 @@
         4,
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl4.tabela",
@@ -57,6 +58,9 @@
           "wnioski z danych"
         ]
       },
+      "streszczenie": {
+        "8": "W klasie VIII odczytywanie danych z tabel, diagramów i wykresów ćwiczysz na zadaniach egzaminacyjnych, przy średniej i przy prawdopodobieństwie; treść jest taka jak w klasach IV–VII."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -96,7 +100,8 @@
           "id": "b6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Diagram słupkowy przedstawia liczby słupkami: każdej kategorii odpowiada słupek, którego wysokość odczytujemy na osi pionowej. Wykres liniowy pokazuje, jak wielkość zmienia się w czasie: punkty odpowiadają pomiarom i są połączone linią łamaną, a oś pozioma to czas (np. godziny)."
@@ -105,7 +110,8 @@
           "id": "b7",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Odczytywanie: przeczytaj tytuł, opisy osi i jednostki, a potem sprawdź podziałkę (ile oznacza jedna kratka lub odstęp między kreskami). Aby odczytać słupek, poprowadź wzrokiem poziomą linię od jego górnego końca do osi. Aby odczytać punkt wykresu, znajdź na osi poziomej godzinę i przejdź pionowo do punktu, a stamtąd poziomo do osi z wartościami."
@@ -114,7 +120,8 @@
           "id": "b8",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Interpretacja: porównujemy wysokości słupków (który największy, o ile większy, jaka suma), a na wykresie liniowym opisujemy przebieg zmian: wartości rosną, maleją albo są stałe. Zmiana między dwiema chwilami to późniejsza wartość minus wcześniejsza, a gdy wartość maleje – wcześniejsza minus późniejsza."
@@ -123,7 +130,8 @@
           "id": "b9",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Część całości odczytujemy jako ułamek lub procent: jeśli $6$ osób z $30$ wybrało siatkówkę, to jest to $\\frac{6}{30}=\\frac{1}{5}=20\\%$ klasy. Na diagramie kołowym całe koło to całość ($100\\%$), połowa koła to $50\\%$, a ćwiartka to $25\\%$."
@@ -132,7 +140,8 @@
           "id": "b10",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Oś pionowa nie zawsze zaczyna się od $0$ i podziałka nie zawsze wynosi $1$. Odczytaj podziałkę, zanim policzysz wartość. Słupek kończący się między kreskami odczytujemy jako liczbę pośrednią."
@@ -140,7 +149,8 @@
         {
           "id": "b11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Diagram kołowy odczytujemy jako części całości. Wycinek o kącie $α$ stanowi $\\frac{α}{360^\\circ}$ całości, a wycinek z podanym procentem $p\\%$ – ułamek $\\frac{p}{100}$. Liczbę elementów w kategorii obliczamy, mnożąc tę część przez liczbę wszystkich danych: wycinek $90^\\circ$ dla $240$ osób to $\\frac{1}{4}\\cdot 240=60$ osób."
@@ -148,7 +158,8 @@
         {
           "id": "b12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Wykres w układzie współrzędnych odczytujemy punkt po punkcie: dla punktu na wykresie prowadzimy pionową kreskę do osi poziomej (czas lub argument) i poziomą do osi pionowej (wartość). Zmiana między dwoma momentami to różnica wartości; wykres rosnący oznacza wzrost, poziomy odcinek – brak zmiany, malejący – spadek."
@@ -156,7 +167,8 @@
         {
           "id": "b13",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Interpretacja: porównuj wartości (który największy, o ile i ile razy większy), obliczaj część całości jako procent, szukaj największej zmiany i przedziału, w którym zmiana jest najszybsza (najbardziej stroma linia). Wnioski formułuj tylko na podstawie danych: z wykresu temperatury nie wynika przyczyna zmiany."
@@ -164,7 +176,8 @@
         {
           "id": "b14",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "W diagramie kołowym nie ma osi ani liczb bezwzględnych, jeśli nie podano całości. Dwa diagramy o różnych całościach nie pozwalają porównywać liczb, a tylko udziały."
@@ -205,7 +218,8 @@
           "id": "k7",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Przeczytaj tytuł diagramu lub wykresu, opisy osi i jednostki."
         },
@@ -213,7 +227,8 @@
           "id": "k8",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Sprawdź podziałkę osi pionowej: ile oznacza odstęp między kreskami."
         },
@@ -221,7 +236,8 @@
           "id": "k9",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Odczytaj potrzebne wartości (słupek lub punkt) i zapisz je z jednostkami."
         },
@@ -229,7 +245,8 @@
           "id": "k10",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Wykonaj działanie wynikające z pytania (różnica, suma, część całości) i opisz przebieg zmian, jeśli o to pytają."
         }
@@ -358,7 +375,8 @@
           "id": "p8",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Na diagramie słupkowym uczniowie klasy VI (razem $30$) wybierali ulubiony sport. Słupek „pływanie” ma wysokość $8$. Ilu uczniów wybrało pływanie i ilu wybrało piłkę, jeśli jej słupek ma wysokość $12$?",
           "kroki": [
@@ -377,7 +395,8 @@
           "id": "p9",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Na tym samym diagramie piłka ma $12$, a tenis $4$ głosy. O ile więcej uczniów wybrało piłkę niż tenis?",
           "kroki": [
@@ -393,7 +412,8 @@
           "id": "p10",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Siatkówkę wybrało $6$ z $30$ uczniów. Jaką część klasy i ile procent to stanowi?",
           "kroki": [
@@ -414,7 +434,8 @@
           "id": "p11",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Wykres liniowy pokazuje temperaturę powietrza: o $6\\!:\\!00$ było $8^\\circ\\text{C}$, o $12\\!:\\!00$ było $17^\\circ\\text{C}$, o $15\\!:\\!00$ było $20^\\circ\\text{C}$, o $21\\!:\\!00$ było $10^\\circ\\text{C}$. O której godzinie było najcieplej i o ile stopni wzrosła temperatura między $6\\!:\\!00$ i $12\\!:\\!00$?",
           "kroki": [
@@ -434,7 +455,8 @@
           "id": "p12",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Na tym wykresie temperatura o $15\\!:\\!00$ wynosiła $20^\\circ\\text{C}$, a o $21\\!:\\!00$ – $10^\\circ\\text{C}$. Jak zmieniała się temperatura po godzinie $15\\!:\\!00$ i o ile spadła do $21\\!:\\!00$?",
           "kroki": [
@@ -454,7 +476,8 @@
           "id": "p13",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Na diagramie kołowym cała klasa ($40$ uczniów) to całe koło. Wycinek „piłka” zajmuje połowę koła, a wycinek „pływanie” ćwiartkę koła. Ilu uczniów wybrało pływanie?",
           "kroki": [
@@ -473,7 +496,8 @@
         {
           "id": "p14",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Na diagramie kołowym wycinek „rower” ma kąt $90^\\circ$. Ankietowano $240$ osób. Ile osób wybrało rower?",
           "kroki": [
@@ -493,7 +517,8 @@
         {
           "id": "p15",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Na diagramie kołowym wycinek „kot” stanowi $35\\%$ z $200$ ankietowanych osób. Ile to osób i jaki ma kąt?",
           "kroki": [
@@ -513,7 +538,8 @@
         {
           "id": "p16",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Na wykresie temperatury punkty to $(6;8)$, $(9;12)$, $(12;17)$, $(15;19)$, $(18;14)$ (godzina; $^\\circ$C). W którym przedziale godzin temperatura wzrosła najbardziej?",
           "kroki": [
@@ -565,7 +591,8 @@
           "id": "e6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Odczyt bez sprawdzenia podziałki: słupek o wysokości trzech kratek odczytany jako $3$, choć jedna kratka oznacza $2$.",
           "poprawnie": "Mnożymy liczbę kratek przez wartość kratki: $3\\cdot 2=6$."
@@ -574,7 +601,8 @@
           "id": "e7",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Odczyt słupka z niewłaściwej kreski (bez dokładnego poprowadzenia linii do osi).",
           "poprawnie": "Poprowadź poziomą linię od górnego końca słupka do osi i odczytaj wartość."
@@ -583,7 +611,8 @@
           "id": "e8",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Porównywanie słupków na osi niezaczynającej się od zera: „słupek jest dwa razy wyższy, więc wartość też”.",
           "poprawnie": "Na takiej osi różnica wysokości nie oznacza różnicy proporcjonalnej. Odczytaj liczby i dopiero je porównaj."
@@ -592,7 +621,8 @@
           "id": "e9",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Opisanie malejących wartości jako rosnących albo odwrotnie.",
           "poprawnie": "Wartości rosną, gdy wykres idzie w górę, a maleją, gdy idzie w dół (czytamy od lewej do prawej)."
@@ -601,7 +631,8 @@
           "id": "e10",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Obliczenie „o ile więcej” jako ilorazu zamiast różnicy.",
           "poprawnie": "Pytanie „o ile więcej” oznacza odejmowanie: $12-4=8$."
@@ -609,7 +640,8 @@
         {
           "id": "e11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Odczytanie z diagramu kołowego liczby osób bez uwzględnienia całości: kąt $90^\\circ$ oznacza $90$ osób.",
           "poprawnie": "Kąt $90^\\circ$ to $\\frac{1}{4}$ całości; dla $240$ osób jest to $60$ osób."
@@ -617,7 +649,8 @@
         {
           "id": "e12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Wnioskowanie z wykresu przyczyny zmian, której dane nie podają.",
           "poprawnie": "Z wykresu odczytujemy wartości i zmiany; przyczyn z niego nie wynika."
@@ -640,7 +673,8 @@
           "podpis": "Diagram słupkowy: piłka $12$, pływanie $8$, siatkówka $6$, tenis $4$ (razem $30$ uczniów).",
           "klasy": [
             6,
-            7
+            7,
+            8
           ]
         },
         {
@@ -650,7 +684,8 @@
           "podpis": "Wykres liniowy: temperatura rośnie do $20^\\circ\\text{C}$ o $15\\!:\\!00$, a potem maleje do $10^\\circ\\text{C}$.",
           "klasy": [
             6,
-            7
+            7,
+            8
           ]
         }
       ]
@@ -665,7 +700,8 @@
       "typ": "metoda",
       "klasy": [
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl6.zbieranie-danych",
@@ -698,12 +734,16 @@
           "procent na diagramie kołowym"
         ]
       },
+      "streszczenie": {
+        "8": "W klasie VIII gromadzenie danych i tworzenie diagramów utrwalasz przed zadaniami o średniej i prawdopodobieństwie; reguły są takie jak w klasach VI–VII."
+      },
       "bloki": [
         {
           "id": "b1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Dane to informacje zebrane o grupie osób lub rzeczy, np. ulubione zwierzę każdego ucznia w klasie albo wyniki sprawdzianu. Gromadzenie danych polega na zadaniu pytania (ankieta), obserwacji albo pomiarze i zapisaniu odpowiedzi. Porządkowanie danych to ułożenie ich w tabeli lub według wartości."
@@ -712,7 +752,8 @@
           "id": "b2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Liczymy dane za pomocą kresek: za każdą odpowiedź stawiamy jedną kreskę, a piątą kreskę rysujemy ukośnie przez cztery poprzednie. Kreski grupujemy po pięć, co ułatwia liczenie ($9$ to jedna grupa piątek i cztery kreski). Liczbę kresek zapisujemy w tabeli jako liczbę wystąpień."
@@ -721,7 +762,8 @@
           "id": "b3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Kontrola: suma liczb w tabeli musi być równa liczbie zebranych odpowiedzi. Jeśli ankietowano $20$ uczniów, a w tabeli jest razem $19$ odpowiedzi, jedną pominięto."
@@ -730,7 +772,8 @@
           "id": "b4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Dane liczbowe (np. oceny $3,4,3,5,2,4$) porządkujemy rosnąco i zliczamy powtórzenia: ile razy wystąpiła każda wartość. Wartość występującą najczęściej to ta o największej liczbie wystąpień."
@@ -739,7 +782,8 @@
           "id": "b5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Diagram słupkowy przedstawia liczby słupkami: każdej kategorii odpowiada jeden słupek, a jego wysokość pokazuje liczbę wystąpień. Diagram ma tytuł, opisane kategorie na osi poziomej i podziałkę na osi pionowej, która zaczyna się od $0$ i ma równe odstępy."
@@ -748,7 +792,8 @@
           "id": "b6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Dobór podziałki: największa liczba mieści się na osi, a odstępy są równe i wygodne (co $1$, $2$ albo $5$). Jeśli jedna kratka oznacza $2$ osoby, to słupek o wysokości $3$ kratek oznacza $6$ osób."
@@ -757,7 +802,8 @@
           "id": "b7",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Kategorie muszą być rozłączne i jednakowo nazwane: odpowiedzi „pies” i „Pies” to jedna kategoria. Przy kategorii „inne” sprawdź, czy nie ma w niej odpowiedzi, które pasują do pozostałych."
@@ -766,7 +812,8 @@
           "id": "b8",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "wskazowka",
           "tekst": "Zapisuj kreski od razu, w trakcie zbierania odpowiedzi, a nie z pamięci. Po policzeniu zawsze dodaj liczby z tabeli i porównaj z liczbą ankietowanych."
@@ -774,7 +821,8 @@
         {
           "id": "b9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Diagram kołowy przedstawia części całości jako wycinki koła. Całe koło to wszystkie dane, czyli $100\\%$, a jego kąt pełny ma $360^\\circ$. Wycinek odpowiadający $p\\%$ danych ma kąt $p\\%$ z $360^\\circ$, czyli $p\\cdot 3{,}6^\\circ$; jeden procent to $3{,}6^\\circ$."
@@ -782,7 +830,8 @@
         {
           "id": "b10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Rysowanie diagramu kołowego: oblicz, jaką część całości stanowi każda kategoria, zamień ją na kąt, narysuj okrąg i kątomierzem odmierzaj kolejne wycinki od jednego promienia. Kontrola: suma kątów jest równa $360^\\circ$, a suma procentów $100\\%$. Wycinki podpisujemy nazwami i procentami albo liczbami, a diagram tytułem."
@@ -790,7 +839,8 @@
         {
           "id": "b11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Przykład: wśród $30$ uczniów $12$ wybiera rower, $8$ – autobus, $6$ – pieszo i $4$ – samochód. Kąty wycinków: $\\frac{12}{30}\\cdot 360^\\circ=144^\\circ$, $\\frac{8}{30}\\cdot 360^\\circ=96^\\circ$, $\\frac{6}{30}\\cdot 360^\\circ=72^\\circ$, $\\frac{4}{30}\\cdot 360^\\circ=48^\\circ$. Suma: $144+96+72+48=360$."
@@ -798,7 +848,8 @@
         {
           "id": "b12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Diagram kołowy służy do porównywania części całości, a nie do pokazania zmian w czasie ani liczb bezwzględnych bez podania całości. Jeśli znamy kąt wycinka i liczbę danych, to liczbę elementów kategorii obliczamy jako $\\frac{\\text{kąt}}{360^\\circ}\\cdot\\text{całość}$."
@@ -806,7 +857,8 @@
         {
           "id": "b13",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Wykres w układzie współrzędnych (np. liniowy) rysujemy dla danych zmieniających się w czasie. Oś pozioma to czas, oś pionowa – mierzona wielkość. Zaznaczamy punkty $(\\text{czas};\\text{wartość})$ i łączymy je kolejno odcinkami. Skalę dobieramy tak, aby największa wartość mieściła się na rysunku, a jedna kratka miała wygodną wartość ($1$, $2$, $5$, $10$)."
@@ -814,7 +866,8 @@
         {
           "id": "b14",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Dobór skali: jeśli największa wartość to $45$, to oś co $5$ (jedna kratka to $5$) wymaga $9$ kratek. Skala zbyt gęsta powoduje wyjście poza kartkę, zbyt rzadka – spłaszcza różnice. Oś zaczynamy od zera, chyba że dane są duże, a różnice niewielkie; wtedy zaznaczamy to na rysunku."
@@ -822,7 +875,8 @@
         {
           "id": "b15",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Przy diagramie kołowym nie rysujemy wycinków „na oko”. Kąty mają być obliczone, a ich suma musi wynosić dokładnie $360^\\circ$."
@@ -833,7 +887,8 @@
           "id": "k1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Sformułuj pytanie i ustal kategorie odpowiedzi (np. pies, kot, chomik, ryba)."
         },
@@ -841,7 +896,8 @@
           "id": "k2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Zbierz odpowiedzi i zapisz je kreskami, grupując po pięć."
         },
@@ -849,7 +905,8 @@
           "id": "k3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Policz kreski i wpisz liczby do tabeli."
         },
@@ -857,7 +914,8 @@
           "id": "k4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Sprawdź, czy suma liczb w tabeli równa się liczbie odpowiedzi."
         },
@@ -865,7 +923,8 @@
           "id": "k5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Dobierz podziałkę osi pionowej i narysuj słupki o odpowiednich wysokościach."
         },
@@ -873,49 +932,56 @@
           "id": "k6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Podpisz kategorie i dodaj tytuł diagramu."
         },
         {
           "id": "k7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Ustal całość (liczbę wszystkich danych) i liczbę elementów każdej kategorii."
         },
         {
           "id": "k8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Oblicz, jaką częścią całości jest każda kategoria: $\\frac{\\text{liczba w kategorii}}{\\text{całość}}$."
         },
         {
           "id": "k9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Zamień każdą część na kąt wycinka: pomnóż ją przez $360^\\circ$."
         },
         {
           "id": "k10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Sprawdź, czy suma kątów jest równa $360^\\circ$."
         },
         {
           "id": "k11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Narysuj okrąg i kątomierzem odmierz kolejne wycinki od jednego promienia."
         },
         {
           "id": "k12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Podpisz wycinki (kategoria i liczba lub procent) oraz nadaj diagramowi tytuł."
         }
@@ -925,7 +991,8 @@
           "id": "p1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Zapytano $20$ uczniów o ulubione zwierzę. Odpowiedzi: pies, kot, pies, ryba, kot, pies, pies, chomik, kot, pies, kot, chomik, pies, kot, pies, ryba, pies, kot, chomik, pies. Uporządkuj dane w tabeli.",
           "kroki": [
@@ -945,7 +1012,8 @@
           "id": "p2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Wyniki sprawdzianu (oceny): $3,4,3,5,2,4,3,4,4,5,3,2,4,3,5,4$. Uporządkuj dane i podaj, ilu uczniów dostało co najmniej $4$.",
           "kroki": [
@@ -970,7 +1038,8 @@
           "id": "p3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "W tabeli zapisano odpowiedzi $20$ uczniów: pies $9$, kot $6$, chomik $3$, ryba $1$. Czy tabela jest poprawna?",
           "kroki": [
@@ -990,7 +1059,8 @@
           "id": "p4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Dane z tabeli ($9$, $6$, $3$, $2$) mają być przedstawione na diagramie słupkowym, w którym jedna kratka na osi pionowej oznacza $2$ osoby. Ile kratek ma mieć każdy słupek?",
           "kroki": [
@@ -1006,7 +1076,8 @@
           "id": "p5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Na diagramie słupkowym jedna kratka oznacza $5$ osób. Słupek o nazwie „piłka” ma $6$ kratek, a słupek „tenis” – $2$ kratki. Ile osób wybrało każdy sport i o ile więcej osób wybrało piłkę?",
           "kroki": [
@@ -1031,7 +1102,8 @@
         {
           "id": "p6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Ile stopni ma wycinek koła odpowiadający $25\\%$ danych, a ile odpowiadający $40\\%$?",
           "kroki": [
@@ -1051,7 +1123,8 @@
         {
           "id": "p7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "W ankiecie wśród $30$ uczniów $12$ wybrało rower, $8$ autobus, $6$ pieszo, a $4$ samochód. Oblicz kąty wycinków diagramu kołowego.",
           "kroki": [
@@ -1076,7 +1149,8 @@
         {
           "id": "p8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Na diagramie kołowym wycinek „kino” ma kąt $72^\\circ$. Ankietowano $150$ osób. Ile osób wybrało kino?",
           "kroki": [
@@ -1096,7 +1170,8 @@
         {
           "id": "p9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Jaką skalę osi pionowej dobierzesz dla największej wartości $45$ i ilu kratek potrzebujesz?",
           "kroki": [
@@ -1115,7 +1190,8 @@
         {
           "id": "p10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Temperatura o godz. $6,9,12,15,18$ wynosiła odpowiednio $8^\\circ$C, $12^\\circ$C, $17^\\circ$C, $19^\\circ$C, $14^\\circ$C. Jakie punkty zaznaczysz na wykresie?",
           "kroki": [
@@ -1137,7 +1213,8 @@
           "id": "e1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Pominięcie kontroli sumy: w tabeli jest razem $19$ odpowiedzi przy $20$ ankietowanych.",
           "poprawnie": "Suma w tabeli musi być równa liczbie odpowiedzi. Przejrzyj dane jeszcze raz i znajdź pominiętą odpowiedź."
@@ -1146,7 +1223,8 @@
           "id": "e2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Nierówne odstępy na osi pionowej: $0$, $2$, $5$, $6$, $10$.",
           "poprawnie": "Podziałka musi mieć równe odstępy, np. co $2$: $0$, $2$, $4$, $6$, $8$, $10$."
@@ -1155,7 +1233,8 @@
           "id": "e3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Odczytanie wysokości słupka jako liczby osób bez uwzględnienia podziałki (jedna kratka to $2$ osoby): słupek o $3$ kratkach to $3$ osoby.",
           "poprawnie": "Mnożymy przez wartość kratki: $3\\cdot 2=6$ osób."
@@ -1164,7 +1243,8 @@
           "id": "e4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Traktowanie tej samej odpowiedzi jako dwóch kategorii (np. „pies” i „Pies”).",
           "poprawnie": "To jedna kategoria. Przed liczeniem ujednolicamy nazwy."
@@ -1173,7 +1253,8 @@
           "id": "e5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Rozpoczęcie osi pionowej od $5$ zamiast od $0$.",
           "poprawnie": "Oś zaczyna się od $0$. Inaczej słupki wyglądają na bardzo różne, choć liczby są zbliżone."
@@ -1181,7 +1262,8 @@
         {
           "id": "e6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Rysowanie wycinków diagramu kołowego „na oko”, bez obliczania kątów.",
           "poprawnie": "Oblicz kąt każdego wycinka (część całości razy $360^\\circ$) i sprawdź, że suma wynosi $360^\\circ$."
@@ -1189,7 +1271,8 @@
         {
           "id": "e7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Przyjęcie, że $25\\%$ danych to wycinek o kącie $25^\\circ$.",
           "poprawnie": "Jeden procent to $3{,}6^\\circ$, więc $25\\%$ to $90^\\circ$."
@@ -1197,7 +1280,8 @@
         {
           "id": "e8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Zmieniająca się skala na jednej osi: odstępy kratek raz po $2$, raz po $5$.",
           "poprawnie": "Skala na osi ma być stała; równe odstępy oznaczają równe przyrosty."
@@ -1205,14 +1289,12 @@
         {
           "id": "e9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Użycie diagramu kołowego do przedstawienia zmian temperatury w ciągu dnia.",
           "poprawnie": "Zmiany w czasie pokazuje wykres liniowy; diagram kołowy przedstawia części całości."
         }
-      ],
-      "prerekwizyty": [
-        "dane.odczytywanie-danych"
       ],
       "grafiki": [
         {
@@ -1222,18 +1304,23 @@
           "podpis": "Od zliczania kreskami do diagramu słupkowego: $9+6+3+2=20$ uczniów.",
           "klasy": [
             6,
-            7
+            7,
+            8
           ]
         },
         {
           "id": "diagram-kolowy",
           "klasy": [
-            7
+            7,
+            8
           ],
           "plik": "dane/diagram-kolowy.svg",
           "opis": "Diagram kołowy podzielony na cztery wycinki: A 40 procent o kącie 144 stopnie, B 30 procent o kącie 108 stopni, C 20 procent o kącie 72 stopnie i D 10 procent o kącie 36 stopni. Obok legenda z kolorami i zasada, że całe koło to 100 procent i 360 stopni, więc jeden procent odpowiada 3,6 stopnia.",
           "podpis": "Diagram kołowy: $100\\%$ to $360^\\circ$, więc $1\\%$ to $3{,}6^\\circ$."
         }
+      ],
+      "prerekwizyty": [
+        "dane.odczytywanie-danych"
       ]
     },
     {
@@ -1242,7 +1329,8 @@
       "temat": "dane",
       "typ": "wzor",
       "klasy": [
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl7.srednia-cennik",
@@ -1261,11 +1349,24 @@
         "brakująca dana",
         "średnia grupy"
       ],
+      "synonimyKlasowe": {
+        "8": [
+          "brakująca ocena",
+          "jaką ocenę trzeba uzyskać",
+          "średnia po dołożeniu liczby",
+          "suma ze średniej",
+          "średnia z wielu wartości"
+        ]
+      },
+      "streszczenie": {
+        "8": "W klasie VIII wykorzystujesz średnią arytmetyczną także „w drugą stronę”: z danej średniej obliczasz sumę, brakującą liczbę i nową średnią po dołożeniu liczby."
+      },
       "bloki": [
         {
           "id": "b1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Średnia arytmetyczna $n$ liczb to ich suma podzielona przez $n$: $\\bar{x}=\\frac{x_1+x_2+\\ldots+x_n}{n}$. Mówi, jaką wartość miałaby każda z danych, gdyby wszystkie były równe i ich suma pozostała taka sama."
@@ -1273,7 +1374,8 @@
         {
           "id": "b2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Np. oceny $4,5,3,4,4$ dają sumę $20$, a średnia to $20:5=4$. Średnia leży między najmniejszą a największą daną i nie musi być jedną z danych. Dane równe $0$ też liczymy do $n$."
@@ -1281,7 +1383,8 @@
         {
           "id": "b3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Średnia z tabeli: gdy wartość $x_i$ występuje $n_i$ razy, mnożymy wartość przez liczbę jej wystąpień, dodajemy iloczyny i dzielimy przez łączną liczbę danych: $\\bar{x}=\\frac{x_1n_1+x_2n_2+\\ldots}{n_1+n_2+\\ldots}$. Mianownik to suma liczności, a nie liczba wierszy tabeli."
@@ -1289,7 +1392,8 @@
         {
           "id": "b4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Średnia cena (cennik): łączny koszt dzielimy przez łączną liczbę sztuk. Gdy kupiono $4$ bułki po $1{,}50$ zł i $6$ jogurtów po $2{,}50$ zł, to koszt wynosi $4\\cdot 1{,}5+6\\cdot 2{,}5=21$ zł, a średnia cena jednej sztuki to $21:10=2{,}10$ zł. Nie jest to średnia z dwóch cen: $(1{,}5+2{,}5):2=2$."
@@ -1297,7 +1401,8 @@
         {
           "id": "b5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Brakująca dana: z definicji suma danych to średnia razy liczba danych, $x_1+\\ldots+x_n=n\\cdot\\bar{x}$. Jeśli średnia pięciu liczb to $12$, to ich suma wynosi $60$; znając cztery liczby, odejmujemy je od $60$ i otrzymujemy piątą."
@@ -1305,7 +1410,8 @@
         {
           "id": "b6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zmiana średniej po dopisaniu danej: liczymy nową sumę (stara suma plus nowa dana) i dzielimy przez nową liczbę danych. Jeśli średnia czterech liczb to $8$, a dopisano $18$, to nowa średnia wynosi $\\frac{4\\cdot 8+18}{5}=10$."
@@ -1313,7 +1419,8 @@
         {
           "id": "b7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Łączenie grup: średnią z dwóch grup liczymy z sum, a nie ze średnich. Gdy w grupie $n_1$ osób średnia to $\\bar{x}_1$, a w grupie $n_2$ osób $\\bar{x}_2$, to średnia wspólna wynosi $\\frac{n_1\\bar{x}_1+n_2\\bar{x}_2}{n_1+n_2}$. Grupa większa ma większy wpływ na wynik."
@@ -1321,17 +1428,35 @@
         {
           "id": "b8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Średnia z dwóch średnich $\\frac{\\bar{x}_1+\\bar{x}_2}{2}$ jest poprawna tylko wtedy, gdy grupy mają tyle samo elementów."
+        },
+        {
+          "id": "v8b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Jeśli średnia z $n$ liczb wynosi $s$, to ich suma to $n\\cdot s$. Dzięki temu obliczamy brakującą liczbę: od sumy potrzebnej do uzyskania średniej odejmujemy sumę znanych liczb. Dla $5$ ocen i średniej $4{,}2$ suma ocen to $21$."
+        },
+        {
+          "id": "v8b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Po dołożeniu liczby do zestawu liczymy nową sumę i dzielimy przez nową liczbę elementów. Średnia z trzech liczb równa $12$ daje sumę $36$; jeśli po dołożeniu czwartej liczby średnia jest równa $14$, to nowa suma wynosi $56$."
         }
       ],
       "wzory": [
         {
           "id": "w1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Średnia arytmetyczna",
           "zapis": "\\bar{x}=\\frac{x_1+x_2+\\ldots+x_n}{n}"
@@ -1339,7 +1464,8 @@
         {
           "id": "w2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Suma danych ze średniej",
           "zapis": "x_1+x_2+\\ldots+x_n=n\\cdot\\bar{x}"
@@ -1347,7 +1473,8 @@
         {
           "id": "w3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Średnia z tabeli",
           "zapis": "\\bar{x}=\\frac{x_1n_1+x_2n_2+\\ldots+x_kn_k}{n_1+n_2+\\ldots+n_k}",
@@ -1356,7 +1483,8 @@
         {
           "id": "w4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Średnia z dwóch grup",
           "zapis": "\\bar{x}=\\frac{n_1\\bar{x}_1+n_2\\bar{x}_2}{n_1+n_2}"
@@ -1366,7 +1494,8 @@
         {
           "id": "p1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Oceny z matematyki to $4,5,3,4,4$. Oblicz średnią.",
           "kroki": [
@@ -1386,7 +1515,8 @@
         {
           "id": "p2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "W tabeli podano oceny i liczby uczniów: ocena $2$ – $1$ uczeń, $3$ – $4$ uczniów, $4$ – $3$ uczniów, $5$ – $2$ uczniów. Oblicz średnią ocen.",
           "kroki": [
@@ -1406,7 +1536,8 @@
         {
           "id": "p3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Kupiono $4$ bułki po $1{,}50$ zł i $6$ jogurtów po $2{,}50$ zł. Jaka jest średnia cena jednej sztuki?",
           "kroki": [
@@ -1426,7 +1557,8 @@
         {
           "id": "p4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Średnia z pięciu liczb wynosi $12$. Cztery z nich to $10$, $14$, $9$, $13$. Jaka jest piąta?",
           "kroki": [
@@ -1451,7 +1583,8 @@
         {
           "id": "p5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Średnia czterech liczb to $8$. Dopisano liczbę $18$. Jaka jest nowa średnia?",
           "kroki": [
@@ -1471,7 +1604,8 @@
         {
           "id": "p6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "W klasie A (20 uczniów) średnia z testu to $15$ pkt, a w klasie B (30 uczniów) $20$ pkt. Jaka jest średnia obu klas razem?",
           "kroki": [
@@ -1491,7 +1625,8 @@
         {
           "id": "p7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Po czterech testach średnia Oli to $70$ pkt. Ile punktów musi uzyskać z piątego, aby średnia z pięciu testów wynosiła $72$?",
           "kroki": [
@@ -1507,13 +1642,64 @@
             }
           ],
           "odpowiedz": "Z piątego testu musi uzyskać $80$ pkt."
+        },
+        {
+          "id": "v8p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Cztery oceny to $4$, $5$, $3$, $4$. Jaką piątą ocenę trzeba dostać, aby średnia wyniosła $4{,}2$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Suma pięciu ocen przy średniej $4{,}2$.",
+              "zapis": "5\\cdot 4{,}2=21"
+            },
+            {
+              "id": "s2",
+              "tekst": "Suma znanych ocen.",
+              "zapis": "4+5+3+4=16"
+            },
+            {
+              "id": "s3",
+              "tekst": "Brakująca ocena.",
+              "zapis": "21-16=5"
+            }
+          ],
+          "odpowiedz": "Trzeba dostać ocenę $5$."
+        },
+        {
+          "id": "v8p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Średnia trzech liczb wynosi $12$. Po dołączeniu czwartej liczby średnia wynosi $14$. Jaka to liczba?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Suma trzech liczb.",
+              "zapis": "3\\cdot 12=36"
+            },
+            {
+              "id": "s2",
+              "tekst": "Suma czterech liczb.",
+              "zapis": "4\\cdot 14=56"
+            },
+            {
+              "id": "s3",
+              "tekst": "Dołożona liczba.",
+              "zapis": "56-36=20"
+            }
+          ],
+          "odpowiedz": "Dołączona liczba to $20$."
         }
       ],
       "typoweBledy": [
         {
           "id": "e1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Dzielenie przez liczbę wierszy tabeli: średnia z tabeli ocen $2,3,4,5$ obliczona jako $(2+3+4+5):4$.",
           "poprawnie": "Każdą ocenę mnożymy przez liczbę wystąpień i dzielimy przez łączną liczbę danych."
@@ -1521,7 +1707,8 @@
         {
           "id": "e2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Średnia z dwóch średnich: grupy po $20$ i $30$ osób, średnie $15$ i $20$ dają $(15+20):2=17{,}5$.",
           "poprawnie": "Liczymy z sum: $\\frac{20\\cdot 15+30\\cdot 20}{50}=18$."
@@ -1529,7 +1716,8 @@
         {
           "id": "e3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Pominięcie danej równej $0$ przy liczeniu $n$.",
           "poprawnie": "Zero też jest daną: zwiększa liczbę danych, a nie zmienia sumy."
@@ -1537,7 +1725,8 @@
         {
           "id": "e4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Średnia cena jako średnia z cen: ceny $1{,}50$ zł i $2{,}50$ zł dają $2$ zł, mimo różnych liczb sztuk.",
           "poprawnie": "Łączny koszt dzielimy przez łączną liczbę sztuk."
@@ -1545,7 +1734,8 @@
         {
           "id": "e5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Średnia jako środek zakresu: dla $2,3,3,10$ średnia to $(2+10):2=6$.",
           "poprawnie": "Dodajemy wszystkie dane: $(2+3+3+10):4=4{,}5$."
@@ -1553,15 +1743,436 @@
         {
           "id": "e6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Brakująca dana policzona jako różnica średniej i danych: $12-10-14-9-13$.",
           "poprawnie": "Najpierw suma całkowita: $5\\cdot 12=60$, potem odejmujemy znane dane."
+        },
+        {
+          "id": "v8e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Średnia ze średniej i brakującej liczby: „aby średnia wyniosła $4{,}2$, piąta ocena to $4{,}2$”.",
+          "poprawnie": "Trzeba porównać sumy: potrzebna suma $21$, znana $16$, więc brakuje oceny $5$."
         }
       ],
       "prerekwizyty": [
         "dane.odczytywanie-danych",
         "liczby.dzialania-na-naturalnych"
+      ]
+    },
+    {
+      "id": "dane.prawdopodobienstwo",
+      "tytul": "Doświadczenia losowe i prawdopodobieństwo",
+      "temat": "dane",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "kl8.prawdopodobienstwo"
+      ],
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.XII.2"
+      ],
+      "synonimy": [
+        "szansa",
+        "zdarzenie losowe",
+        "wyniki sprzyjające",
+        "wszystkie wyniki",
+        "zdarzenie przeciwne",
+        "rzut kostką",
+        "rzut monetą",
+        "losowanie kul",
+        "zdarzenie pewne i niemożliwe",
+        "doświadczenie losowe"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Doświadczenie losowe to czynność, której wynik zależy od przypadku i której nie potrafimy przewidzieć, np. rzut monetą, rzut kostką, losowanie kuli z urny. Zdarzeniem nazywamy zbiór wyników doświadczenia, np. „wypadła parzysta liczba oczek”."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Jeżeli wszystkie wyniki doświadczenia są jednakowo możliwe, to prawdopodobieństwo zdarzenia $A$ jest równe stosunkowi liczby wyników sprzyjających zdarzeniu $A$ do liczby wszystkich możliwych wyników: $P(A)=\\frac{m}{n}$."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Prawdopodobieństwo jest liczbą z przedziału od $0$ do $1$: $0\\le P(A)\\le 1$. Zdarzenie niemożliwe ma prawdopodobieństwo $0$, a zdarzenie pewne $1$. Wynik można zapisać ułamkiem, liczbą dziesiętną lub procentem, np. $\\frac{1}{4}=0{,}25=25\\%$."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zdarzenie przeciwne do $A$ to „nie zaszło $A$”. Jego prawdopodobieństwo to $P(A')=1-P(A)$. Prawdopodobieństwo, że nie wyrzucimy szóstki, wynosi $1-\\frac{1}{6}=\\frac{5}{6}$."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Wyniki doświadczeń: kostka – sześć wyników ($1,2,3,4,5,6$); moneta – dwa ($O$, $R$); dwie monety – cztery ($OO$, $OR$, $RO$, $RR$); trzy monety – osiem; dwie kostki – $6\\cdot 6=36$ par; jedna kula z urny – tyle wyników, ile jest kul."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Rzut dwiema kostkami: pary $(a,b)$ zapisujemy w tabeli $6\\times 6$. Suma $7$ ma $6$ par ($1+6$, $2+5$, $3+4$, $4+3$, $5+2$, $6+1$), więc jest najbardziej prawdopodobna; jej prawdopodobieństwo to $\\frac{6}{36}=\\frac{1}{6}$."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Przy losowaniu bez zwracania liczba kul w urnie zmniejsza się po każdym wyjęciu. Gdy dokładamy lub zabieramy kule, liczymy nowe $m$ i $n$ i dopiero wtedy obliczamy prawdopodobieństwo."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Gdy doświadczenie powtarzamy bardzo wiele razy, częstość, z jaką zachodzi zdarzenie, zbliża się do jego prawdopodobieństwa. Prawdopodobieństwo nie mówi jednak, co stanie się w następnym rzucie: moneta „nie pamięta” poprzednich wyników."
+        },
+        {
+          "id": "b9",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Wzór $P(A)=\\frac{m}{n}$ działa tylko wtedy, gdy wszystkie wyniki są jednakowo możliwe. Dwa wyniki („szóstka” i „nie szóstka”) nie dają szansy $\\frac{1}{2}$, bo nie są jednakowo możliwe; za wyniki trzeba przyjąć liczby oczek $1$–$6$."
+        },
+        {
+          "id": "b10",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Zapis rozwiązania: wypisz lub policz wszystkie wyniki ($n$), policz wyniki sprzyjające ($m$), zapisz $P(A)=\\frac{m}{n}$ i skróć ułamek. Sprawdź, czy wynik jest nie większy od $1$."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Prawdopodobieństwo zdarzenia",
+          "zapis": "P(A)=\\frac{m}{n}",
+          "opis": "$m$ – liczba wyników sprzyjających, $n$ – liczba wszystkich wyników (jednakowo możliwych)."
+        },
+        {
+          "id": "w2",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Zakres prawdopodobieństwa",
+          "zapis": "0\\le P(A)\\le 1"
+        },
+        {
+          "id": "w3",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Zdarzenie przeciwne",
+          "zapis": "P(A')=1-P(A)"
+        },
+        {
+          "id": "w4",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Liczba wyników dwóch kostek",
+          "zapis": "n=6\\cdot 6=36"
+        },
+        {
+          "id": "w5",
+          "klasy": [
+            8
+          ],
+          "nazwa": "Liczba wyników trzech monet",
+          "zapis": "n=2\\cdot 2\\cdot 2=8"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Rzucamy raz sześcienną kostką. Jakie jest prawdopodobieństwo, że wypadnie parzysta liczba oczek?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wszystkie wyniki: $1,2,3,4,5,6$, więc $n=6$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Sprzyjające: $2,4,6$, więc $m=3$.",
+              "zapis": "P=\\frac{3}{6}=\\frac{1}{2}"
+            }
+          ],
+          "odpowiedz": "Prawdopodobieństwo to $\\frac{1}{2}$."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "W urnie jest $3$ kule czerwone, $5$ zielonych i $2$ białe. Losujemy jedną kulę. Oblicz prawdopodobieństwo wylosowania kuli zielonej oraz kuli niebiałej.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wszystkich kul jest $3+5+2=10$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Zielona: $m=5$.",
+              "zapis": "P=\\frac{5}{10}=\\frac{1}{2}"
+            },
+            {
+              "id": "s3",
+              "tekst": "Niebiała: $3+5=8$ kul (albo $1-P(\\text{biała})$).",
+              "zapis": "P=\\frac{8}{10}=\\frac{4}{5}"
+            }
+          ],
+          "odpowiedz": "Zielona: $\\frac{1}{2}$, niebiała: $\\frac{4}{5}$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Rzucamy dwa razy monetą. Oblicz prawdopodobieństwo wyrzucenia dwóch orłów oraz dokładnie jednego orła.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wyniki: $OO$, $OR$, $RO$, $RR$, więc $n=4$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Dwa orły: jeden wynik.",
+              "zapis": "P=\\frac{1}{4}"
+            },
+            {
+              "id": "s3",
+              "tekst": "Dokładnie jeden orzeł: $OR$ i $RO$.",
+              "zapis": "P=\\frac{2}{4}=\\frac{1}{2}"
+            }
+          ],
+          "odpowiedz": "Dwa orły: $\\frac{1}{4}$, dokładnie jeden orzeł: $\\frac{1}{2}$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Rzucamy dwiema kostkami. Oblicz prawdopodobieństwo, że suma oczek wyniesie $8$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wszystkich wyników jest $6\\cdot 6=36$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Sprzyjają pary $(2,6)$, $(3,5)$, $(4,4)$, $(5,3)$, $(6,2)$, czyli $m=5$.",
+              "zapis": "P=\\frac{5}{36}"
+            }
+          ],
+          "odpowiedz": "Prawdopodobieństwo to $\\frac{5}{36}$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            8
+          ],
+          "tresc": "W urnie jest $12$ kul. Prawdopodobieństwo wylosowania kuli czerwonej wynosi $\\frac{1}{3}$. Ile jest kul czerwonych?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Liczba czerwonych kul to $\\frac{1}{3}$ wszystkich.",
+              "zapis": "m=\\frac{1}{3}\\cdot 12=4"
+            }
+          ],
+          "odpowiedz": "Czerwonych kul jest $4$."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            8
+          ],
+          "tresc": "W pudełku jest $4$ kule niebieskie i $6$ żółtych. Ile żółtych kul trzeba dołożyć, aby prawdopodobieństwo wylosowania żółtej wynosiło $\\frac{3}{4}$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Po dołożeniu $x$ żółtych kul: żółtych jest $6+x$, a wszystkich $10+x$.",
+              "zapis": "\\frac{6+x}{10+x}=\\frac{3}{4}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Mnożymy na krzyż.",
+              "zapis": "24+4x=30+3x\\ \\Rightarrow\\ x=6"
+            },
+            {
+              "id": "s3",
+              "tekst": "Sprawdzenie: $\\frac{12}{16}=\\frac{3}{4}$."
+            }
+          ],
+          "odpowiedz": "Trzeba dołożyć $6$ żółtych kul."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            8
+          ],
+          "tresc": "Prawdopodobieństwo trafienia do celu wynosi $35\\%$. Jakie jest prawdopodobieństwo, że strzelec nie trafi?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zdarzenie przeciwne.",
+              "zapis": "P(A')=1-0{,}35=0{,}65"
+            }
+          ],
+          "odpowiedz": "Prawdopodobieństwo chybienia to $0{,}65=65\\%$."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            8
+          ],
+          "tresc": "Losujemy jedną liczbę ze zbioru wszystkich liczb dwucyfrowych. Jakie jest prawdopodobieństwo, że będzie podzielna przez $10$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Liczb dwucyfrowych jest $90$ (od $10$ do $99$)."
+            },
+            {
+              "id": "s2",
+              "tekst": "Podzielne przez $10$: $10,20,\\ldots,90$, czyli $9$ liczb.",
+              "zapis": "P=\\frac{9}{90}=\\frac{1}{10}"
+            }
+          ],
+          "odpowiedz": "Prawdopodobieństwo to $\\frac{1}{10}$."
+        },
+        {
+          "id": "p9",
+          "klasy": [
+            8
+          ],
+          "tresc": "Rzucamy trzy razy monetą. Jakie jest prawdopodobieństwo, że orzeł wypadnie co najmniej dwa razy?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wszystkich wyników jest $2\\cdot 2\\cdot 2=8$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Sprzyjające: $OOO$, $OOR$, $ORO$, $ROO$, czyli $4$ wyniki.",
+              "zapis": "P=\\frac{4}{8}=\\frac{1}{2}"
+            }
+          ],
+          "odpowiedz": "Prawdopodobieństwo to $\\frac{1}{2}$."
+        },
+        {
+          "id": "p10",
+          "klasy": [
+            8
+          ],
+          "tresc": "Kasia ma w urnie $2$ kule czerwone z $5$, a Ola $3$ czerwone z $8$. Która z dziewcząt ma większą szansę wylosowania czerwonej kuli?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Porównujemy ułamki.",
+              "zapis": "\\frac{2}{5}=0{,}4,\\quad \\frac{3}{8}=0{,}375"
+            }
+          ],
+          "odpowiedz": "Większą szansę ma Kasia, bo $0{,}4\\gt 0{,}375$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            8
+          ],
+          "blad": "„Są dwa wyniki: szóstka i nie szóstka, więc prawdopodobieństwo szóstki to $\\frac{1}{2}$.”",
+          "poprawnie": "Wyniki muszą być jednakowo możliwe: $6$ wyników kostki, jedna szóstka, więc $\\frac{1}{6}$."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Stosunek wyników sprzyjających do niesprzyjających: $3$ czerwone, $5$ zielonych, więc $P(\\text{czerwona})=\\frac{3}{5}$.",
+          "poprawnie": "Dzielimy przez wszystkie wyniki: $\\frac{3}{3+5}=\\frac{3}{8}$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Dla dwóch kostek $12$ wyników zamiast $36$.",
+          "poprawnie": "Każdej liczbie oczek na pierwszej kostce odpowiada $6$ na drugiej: $6\\cdot 6=36$."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            8
+          ],
+          "blad": "Dla dwóch monet trzy wyniki: $OO$, $OR$, $RR$.",
+          "poprawnie": "$OR$ i $RO$ to różne wyniki; razem są $4$ wyniki."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            8
+          ],
+          "blad": "Prawdopodobieństwo większe od $1$, np. $\\frac{5}{4}$, albo ujemne.",
+          "poprawnie": "Zawsze $0\\le P(A)\\le 1$; liczba wyników sprzyjających nie może być większa od liczby wszystkich."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            8
+          ],
+          "blad": "„Po trzech orłach z rzędu musi wypaść reszka.”",
+          "poprawnie": "Rzuty są niezależne – w każdym rzucie prawdopodobieństwo reszki wynosi $\\frac{1}{2}$."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "klasy": [
+            8
+          ],
+          "plik": "dane/dwie-kostki-tabela.svg",
+          "opis": "Tabela rzutu dwiema kostkami o rozmiarze sześć na sześć. Wiersze to liczby oczek na pierwszej kostce, kolumny na drugiej, a w polach są sumy oczek. Zacieniowana jest przekątna, na której suma wynosi 7; takich pól jest 6 spośród 36.",
+          "podpis": "Wszystkie $36$ wyników rzutu dwiema kostkami (sumy oczek); sumę $7$ daje $6$ par."
+        }
+      ],
+      "prerekwizyty": [
+        "dane.odczytywanie-danych",
+        "ulamki.ulamek-jako-czesc"
       ]
     }
   ]

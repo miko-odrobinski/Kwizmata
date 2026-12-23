@@ -7,7 +7,8 @@
       "temat": "uklad",
       "typ": "metoda",
       "klasy": [
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl7.uklad-odcinki",
@@ -32,11 +33,26 @@
         "punkty kratowe",
         "zaznaczanie punktów"
       ],
+      "synonimyKlasowe": {
+        "8": [
+          "symetria punktu w układzie współrzędnych",
+          "obraz punktu",
+          "odbicie względem osi",
+          "odległość punktu od jego obrazu",
+          "środek odcinka z obrazem punktu",
+          "pole czworokąta z obrazów",
+          "symetria względem prostej x = a"
+        ]
+      },
+      "streszczenie": {
+        "8": "W klasie VIII wyznaczasz obrazy punktów w symetrii względem osi, początku układu i prostych równoległych do osi, obliczasz odległość punktu od jego obrazu oraz długości i pola figur powstałych z punktów i ich obrazów."
+      },
       "bloki": [
         {
           "id": "b1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Układ współrzędnych tworzą dwie prostopadłe osie liczbowe o wspólnym początku $O(0;0)$: pozioma oś $x$ i pionowa oś $y$. Położenie punktu opisuje para liczb $(x;y)$ zwana współrzędnymi punktu: pierwsza to odcięta (położenie na osi $x$), druga to rzędna (położenie na osi $y$)."
@@ -44,7 +60,8 @@
         {
           "id": "b2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Osie dzielą płaszczyznę na cztery ćwiartki: I ($x\\gt 0$, $y\\gt 0$), II ($x\\lt 0$, $y\\gt 0$), III ($x\\lt 0$, $y\\lt 0$) i IV ($x\\gt 0$, $y\\lt 0$). Numerujemy je przeciwnie do ruchu wskazówek zegara, zaczynając od prawej górnej. Punkty leżące na osiach nie należą do żadnej ćwiartki: $(x;0)$ leży na osi $x$, a $(0;y)$ na osi $y$."
@@ -52,7 +69,8 @@
         {
           "id": "b3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zaznaczanie punktu $P(x;y)$: zaczynamy w początku układu, przesuwamy się o $x$ jednostek wzdłuż osi $x$ (w prawo, gdy $x\\gt 0$, w lewo, gdy $x\\lt 0$), a potem o $y$ jednostek równolegle do osi $y$ (w górę, gdy $y\\gt 0$, w dół, gdy $y\\lt 0$). Np. punkt $A(-3;2)$: trzy kratki w lewo i dwie w górę (ćwiartka II)."
@@ -60,7 +78,8 @@
         {
           "id": "b4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Odczytywanie współrzędnych: z punktu prowadzimy linię prostopadłą do osi $x$ i odczytujemy $x$, a potem linię prostopadłą do osi $y$ i odczytujemy $y$. Najpierw podajemy odciętą, potem rzędną; punkty $(2;5)$ i $(5;2)$ to różne punkty."
@@ -68,7 +87,8 @@
         {
           "id": "b5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Odległość punktu $P(x;y)$ od osi $x$ to $|y|$, a od osi $y$ to $|x|$. Przesunięcie punktu o $p$ jednostek w prawo i $q$ jednostek w górę daje punkt $(x+p;y+q)$; przesunięcie w lewo lub w dół oznacza ujemne $p$ lub $q$."
@@ -76,7 +96,8 @@
         {
           "id": "b6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Odcinek poziomy lub pionowy: długość to wartość bezwzględna różnicy współrzędnych, które się zmieniają. Dla $A(-3;2)$ i $B(4;2)$ mamy $|AB|=|4-(-3)|=7$. Pola prostokątów i trójkątów prostokątnych o bokach równoległych do osi liczymy z takich długości."
@@ -84,7 +105,8 @@
         {
           "id": "b7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Środek odcinka $AB$ to punkt o współrzędnych będących średnimi arytmetycznymi współrzędnych końców: $S=\\left(\\frac{x_A+x_B}{2};\\frac{y_A+y_B}{2}\\right)$. Gdy znamy środek $S$ i koniec $A$, drugi koniec to $B=(2x_S-x_A;\\,2y_S-y_A)$."
@@ -92,7 +114,8 @@
         {
           "id": "b8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Długość odcinka ukośnego obliczamy z twierdzenia Pitagorasa. Różnice współrzędnych $p=x_B-x_A$ i $q=y_B-y_A$ (liczone w poziomie i w pionie) są przyprostokątnymi trójkąta, więc $|AB|=\\sqrt{p^2+q^2}$. Dla $A(-2;-1)$ i $B(2;2)$: $p=4$, $q=3$, $|AB|=5$."
@@ -100,7 +123,8 @@
         {
           "id": "b9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Punkty kratowe to punkty o obu współrzędnych całkowitych. Na odcinku o końcach kratowych i różnicach współrzędnych $p$ i $q$ leży $\\text{NWD}(|p|,|q|)+1$ punktów kratowych (razem z końcami). Kolejne punkty kratowe na prostej przechodzącej przez dwa takie punkty różnią się o $\\left[\\frac{p}{\\text{NWD}};\\frac{q}{\\text{NWD}}\\right]$ (w poziomie i w pionie)."
@@ -108,7 +132,8 @@
         {
           "id": "b10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Pola figur w układzie liczymy ze wzorów, a długości boków i wysokości odczytujemy z różnic współrzędnych: pole trójkąta o podstawie poziomej $a$ i wysokości $h$ to $\\frac{a\\cdot h}{2}$, pole trapezu $\\frac{(a+b)\\cdot h}{2}$, pole równoległoboku $a\\cdot h$. Czwarty wierzchołek równoległoboku ABCD znajdujemy, dodając do współrzędnych $A$ różnice współrzędnych $C-B$ (o ile przesuwamy się z $B$ do $C$)."
@@ -116,52 +141,91 @@
         {
           "id": "b11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Współrzędne zapisujemy w kolejności $(x;y)$ i przy odczycie nie wolno ich zamieniać. Długość odcinka ukośnego to nie suma $|p|+|q|$, tylko pierwiastek z sumy kwadratów."
+        },
+        {
+          "id": "v8b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Obraz punktu $(x,y)$ w symetrii: względem osi $x$ to $(x,-y)$, względem osi $y$ to $(-x,y)$, względem początku układu to $(-x,-y)$, względem prostej $y=x$ to $(y,x)$, względem prostej pionowej $x=a$ to $(2a-x,y)$, a względem poziomej $y=b$ to $(x,2b-y)$."
+        },
+        {
+          "id": "v8b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Punkt $A(x,y)$ i jego obraz $A'$ względem osi $x$ są oddalone od siebie o $2|y|$, a środek odcinka $AA'$ leży na osi symetrii: ma współrzędne $(x,0)$. Względem osi $y$: odległość $2|x|$ i środek $(0,y)$."
+        },
+        {
+          "id": "v8b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Pola figur z obrazów: punkty $A$, $B$ i ich obrazy względem osi tworzą prostokąt lub trapez równoramienny. Długości boków pionowych i poziomych to wartości bezwzględne różnic współrzędnych, a ukośnych – obliczamy z twierdzenia Pitagorasa."
+        },
+        {
+          "id": "v8b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Przed obliczeniami narysuj układ i zaznacz punkty. Rysunek pokazuje, czy obraz leży w tej samej ćwiartce, i pozwala odczytać długości odcinków z kratek."
         }
       ],
       "kroki": [
         {
           "id": "k1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Zapisz współrzędne punktów w postaci $(x;y)$ i, gdy to potrzebne, wykonaj szkic w układzie współrzędnych."
         },
         {
           "id": "k2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Zaznaczanie punktu: od początku układu przesuń się o $x$ w poziomie, potem o $y$ w pionie."
         },
         {
           "id": "k3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Odcinek równoległy do osi: policz wartość bezwzględną różnicy tych współrzędnych, które się zmieniają."
         },
         {
           "id": "k4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Odcinek ukośny: oblicz różnice współrzędnych $p$ i $q$ i użyj wzoru $\\sqrt{p^2+q^2}$."
         },
         {
           "id": "k5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Środek odcinka: policz średnie arytmetyczne współrzędnych $x$ i $y$ końców; koniec znajdź z równań na środek."
         },
         {
           "id": "k6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Pola figur: odczytaj podstawy i wysokości z różnic współrzędnych i podstaw do wzoru. Sprawdź wynik na szkicu."
         }
@@ -170,7 +234,8 @@
         {
           "id": "p1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "W której ćwiartce leży punkt $A(-3;2)$ i jak go zaznaczyć?",
           "kroki": [
@@ -188,7 +253,8 @@
         {
           "id": "p2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Podaj odległości punktu $P(4;-5)$ od osi $x$ i od osi $y$ oraz ćwiartkę, w której leży.",
           "kroki": [
@@ -207,7 +273,8 @@
         {
           "id": "p3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Trzy wierzchołki prostokąta $ABCD$ to $A(1;1)$, $B(6;1)$, $C(6;4)$. Wyznacz $D$ oraz pole i obwód prostokąta.",
           "kroki": [
@@ -227,7 +294,8 @@
         {
           "id": "p4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Wyznacz środek odcinka o końcach $A(-2;5)$ i $B(6;-1)$.",
           "kroki": [
@@ -242,7 +310,8 @@
         {
           "id": "p5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Punkt $S(1;-2)$ jest środkiem odcinka $AB$, a $A(-3;4)$. Wyznacz $B$.",
           "kroki": [
@@ -257,7 +326,8 @@
         {
           "id": "p6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Oblicz długość odcinka $AB$ dla $A(-2;-1)$, $B(2;2)$ oraz dla $A(0;0)$, $B(3;2)$.",
           "kroki": [
@@ -277,7 +347,8 @@
         {
           "id": "p7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Trójkąt ma wierzchołki $A(0;0)$, $B(8;0)$ i $C(3;6)$. Oblicz jego pole.",
           "kroki": [
@@ -296,7 +367,8 @@
         {
           "id": "p8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Ile punktów kratowych leży na odcinku o końcach $A(0;0)$ i $B(6;9)$ (razem z końcami)? Wypisz je.",
           "kroki": [
@@ -316,7 +388,8 @@
         {
           "id": "p9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Trzy wierzchołki równoległoboku $ABCD$ to $A(0;0)$, $B(5;0)$, $C(7;3)$. Wyznacz $D$ i oblicz pole.",
           "kroki": [
@@ -332,13 +405,124 @@
             }
           ],
           "odpowiedz": "$D(2;3)$, pole równoległoboku to $15$."
+        },
+        {
+          "id": "v8p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Podaj obrazy punktu $P(-4,3)$ w symetrii względem osi $y$, osi $x$ i początku układu współrzędnych.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Względem osi $y$ zmieniamy znak pierwszej współrzędnej.",
+              "zapis": "(4,\\ 3)"
+            },
+            {
+              "id": "s2",
+              "tekst": "Względem osi $x$ – znak drugiej.",
+              "zapis": "(-4,\\ -3)"
+            },
+            {
+              "id": "s3",
+              "tekst": "Względem początku – znaki obu współrzędnych.",
+              "zapis": "(4,\\ -3)"
+            }
+          ],
+          "odpowiedz": "Obrazy to $(4,3)$, $(-4,-3)$ i $(4,-3)$."
+        },
+        {
+          "id": "v8p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Punkt $A(-2,5)$ odbito względem osi $x$ i otrzymano $A'$. Oblicz $|AA'|$ i podaj środek odcinka $AA'$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obraz.",
+              "zapis": "A'=(-2,-5)"
+            },
+            {
+              "id": "s2",
+              "tekst": "Odległość to dwie odległości od osi.",
+              "zapis": "|AA'|=2\\cdot 5=10"
+            },
+            {
+              "id": "s3",
+              "tekst": "Środek na osi symetrii.",
+              "zapis": "\\left(\\frac{-2+(-2)}{2},\\frac{5+(-5)}{2}\\right)=(-2,0)"
+            }
+          ],
+          "odpowiedz": "$|AA'|=10$, środek odcinka to $(-2,0)$."
+        },
+        {
+          "id": "v8p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Punkty $A(3,2)$ i $B(3,6)$ odbito względem osi $y$ i otrzymano $A'$ i $B'$. Oblicz pole czworokąta $ABB'A'$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obrazy.",
+              "zapis": "A'=(-3,2),\\quad B'=(-3,6)"
+            },
+            {
+              "id": "s2",
+              "tekst": "Czworokąt jest prostokątem o bokach $|AA'|=6$ i $|AB|=4$.",
+              "zapis": "6\\cdot 4=24"
+            }
+          ],
+          "odpowiedz": "Pole wynosi $24$."
+        },
+        {
+          "id": "v8p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Punkt $P(7,-2)$ odbito względem prostej $x=3$. Podaj współrzędne obrazu.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Prosta jest pionowa; zmienia się tylko pierwsza współrzędna: $2a-x$ dla $a=3$.",
+              "zapis": "2\\cdot 3-7=-1"
+            }
+          ],
+          "odpowiedz": "Obraz to $(-1,-2)$."
+        },
+        {
+          "id": "v8p5",
+          "klasy": [
+            8
+          ],
+          "tresc": "Punkt $A(3,4)$ odbito względem osi $x$ (obraz $A'$), a punkt $B(6,0)$ leży na osi $x$. Oblicz obwód trójkąta $AA'B$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obraz.",
+              "zapis": "A'=(3,-4),\\quad |AA'|=8"
+            },
+            {
+              "id": "s2",
+              "tekst": "Boki $AB$ i $A'B$ z twierdzenia Pitagorasa (różnice współrzędnych $3$ i $4$).",
+              "zapis": "|AB|=|A'B|=\\sqrt{9+16}=5"
+            },
+            {
+              "id": "s3",
+              "tekst": "Obwód.",
+              "zapis": "8+5+5=18"
+            }
+          ],
+          "odpowiedz": "Obwód wynosi $18$."
         }
       ],
       "typoweBledy": [
         {
           "id": "e1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Zamiana kolejności współrzędnych: punkt $(2;5)$ odczytano jako $5$ na osi $x$ i $2$ na osi $y$.",
           "poprawnie": "Pierwsza liczba to odcięta ($x$): dwie jednostki w poziomie, pięć w pionie."
@@ -346,7 +530,8 @@
         {
           "id": "e2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Pominięcie znaku przy różnicy: dla $A(-3;2)$ i $B(4;2)$ zapisano $|AB|=4-3=1$.",
           "poprawnie": "$|AB|=|4-(-3)|=7$."
@@ -354,7 +539,8 @@
         {
           "id": "e3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Środek odcinka jako suma współrzędnych bez dzielenia: $S=(x_A+x_B;\\,y_A+y_B)$.",
           "poprawnie": "Współrzędne środka to średnie arytmetyczne: dzielimy sumy przez $2$."
@@ -362,7 +548,8 @@
         {
           "id": "e4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Długość odcinka ukośnego jako suma różnic: $|AB|=|p|+|q|=4+3=7$.",
           "poprawnie": "Z twierdzenia Pitagorasa $|AB|=\\sqrt{4^2+3^2}=5$."
@@ -370,7 +557,8 @@
         {
           "id": "e5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Pole trójkąta bez dzielenia przez $2$: $P=8\\cdot 6=48$.",
           "poprawnie": "Pole trójkąta to połowa iloczynu podstawy i wysokości: $24$."
@@ -378,26 +566,69 @@
         {
           "id": "e6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Zaliczenie punktu $(0;3)$ do ćwiartki I lub II.",
           "poprawnie": "Punkty na osiach nie należą do żadnej ćwiartki: $(0;3)$ leży na osi $y$."
+        },
+        {
+          "id": "v8e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Zamiana współrzędnych miejscami w symetrii względem osi $x$: $(2,5)$ na $(5,2)$.",
+          "poprawnie": "Względem osi $x$ zmienia się znak drugiej współrzędnej: $(2,-5)$. Zamiana miejsc to symetria względem prostej $y=x$."
+        },
+        {
+          "id": "v8e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Odległość punktu $A(-2,5)$ od jego obrazu względem osi $x$ równa $5$.",
+          "poprawnie": "Punkt i obraz leżą po obu stronach osi: $|AA'|=2\\cdot 5=10$."
+        },
+        {
+          "id": "v8e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Obraz względem prostej $x=3$ jak względem osi $y$: $(7,-2)$ na $(-7,-2)$.",
+          "poprawnie": "Odbijamy względem prostej $x=3$: $2\\cdot 3-7=-1$, więc $(-1,-2)$."
+        },
+        {
+          "id": "v8e4",
+          "klasy": [
+            8
+          ],
+          "blad": "Długość odcinka ukośnego jako suma różnic współrzędnych: $|AB|=3+4=7$.",
+          "poprawnie": "Z twierdzenia Pitagorasa: $\\sqrt{3^2+4^2}=5$."
         }
-      ],
-      "prerekwizyty": [
-        "calkowite.liczby-calkowite",
-        "liczby.os-liczbowa"
       ],
       "grafiki": [
         {
           "id": "uklad-wspolrzednych",
           "klasy": [
-            7
+            7,
+            8
           ],
           "plik": "uklad/uklad-wspolrzednych.svg",
           "opis": "Układ współrzędnych z osią poziomą x i osią pionową y, podziałką od minus 4 do 5 na osi x i od minus 3 do 4 na osi y oraz ćwiartkami oznaczonymi cyframi rzymskimi od I do IV. Punkt A ma współrzędne minus 2 i minus 1, punkt B ma współrzędne 2 i 2. Odcinek AB jest przeciwprostokątną trójkąta o przyprostokątnych 4 i 3, więc ma długość 5.",
           "podpis": "Odcinek $AB$ dla $A(-2;-1)$ i $B(2;2)$: $p=4$, $q=3$, więc $|AB|=\\sqrt{4^2+3^2}=5$."
+        },
+        {
+          "id": "v8g1",
+          "klasy": [
+            8
+          ],
+          "plik": "uklad/symetria-w-ukladzie.svg",
+          "opis": "Układ współrzędnych z punktem P o współrzędnych 3 i 2 w pierwszej ćwiartce. Zaznaczono jego obrazy: P1 o współrzędnych 3 i minus 2 w symetrii względem osi x, P2 o współrzędnych minus 3 i 2 względem osi y oraz P3 o współrzędnych minus 3 i minus 2 względem początku układu. Cztery punkty tworzą wierzchołki prostokąta.",
+          "podpis": "Obrazy punktu $P(3,2)$ w symetriach względem osi $x$, osi $y$ i początku układu współrzędnych."
         }
+      ],
+      "prerekwizyty": [
+        "calkowite.liczby-calkowite",
+        "liczby.os-liczbowa"
       ]
     }
   ]

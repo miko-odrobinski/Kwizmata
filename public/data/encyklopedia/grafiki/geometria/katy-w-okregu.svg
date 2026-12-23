@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" role="img">
+<title>Kąt środkowy, kąt wpisany i styczna do okręgu</title>
+<desc>Okrąg o środku O. Na łuku AB oparty jest czerwony kąt środkowy AOB o mierze alfa oraz zielony kąt wpisany ACB o mierze beta, przy czym alfa jest równe dwa razy beta. Po prawej stronie prosta styczna dotyka okręgu w punkcie T i jest prostopadła do promienia OT.</desc>
+<circle cx="100" cy="112" r="80" fill="#f4f8fd" stroke="#222222" stroke-width="2"/>
+<line x1="100" y1="112" x2="178.78" y2="98.11" stroke="#b3261e" stroke-width="2.5"/>
+<line x1="100" y1="112" x2="72.64" y2="36.82" stroke="#b3261e" stroke-width="2.5"/>
+<line x1="54.11" y1="177.53" x2="178.78" y2="98.11" stroke="#2e7d32" stroke-width="2.5"/>
+<line x1="54.11" y1="177.53" x2="72.64" y2="36.82" stroke="#2e7d32" stroke-width="2.5"/>
+<path d="M121.67,108.18 A22 22 0 0 0 92.48,91.33" fill="none" stroke="#b3261e" stroke-width="2"/>
+<path d="M76.04,163.56 A26 26 0 0 0 57.51,151.75" fill="none" stroke="#2e7d32" stroke-width="2"/>
+<line x1="130.43" y1="200.19" x2="192.14" y2="126.65" stroke="#c25e00" stroke-width="2.5"/>
+<line x1="100" y1="112" x2="161.28" y2="163.42" stroke="#222222" stroke-width="1.5" stroke-dasharray="4 3"/>
+<polyline points="154.39,157.64 160.17,150.74 167.07,156.53" fill="none" stroke="#222222" stroke-width="1.5"/>
+<circle cx="178.78" cy="98.11" r="3.5" fill="#222222" stroke="#222222" stroke-width="1"/>
+<circle cx="72.64" cy="36.82" r="3.5" fill="#222222" stroke="#222222" stroke-width="1"/>
+<circle cx="54.11" cy="177.53" r="3.5" fill="#222222" stroke="#222222" stroke-width="1"/>
+<circle cx="161.28" cy="163.42" r="3.5" fill="#222222" stroke="#222222" stroke-width="1"/>
+<circle cx="100" cy="112" r="3.5" fill="#222222" stroke="#222222" stroke-width="1"/>
+<text x="106" y="106" font-size="13" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">O</text>
+<text x="186.78" y="96.11" font-size="13" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">A</text>
+<text x="68.64" y="28.82" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">B</text>
+<text x="44.11" y="191.53" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">C</text>
+<text x="171.28" y="177.42" font-size="13" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">T</text>
+<text x="108" y="80" font-size="14" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Arial, Helvetica, sans-serif">α</text>
+<text x="84.11" y="165.53" font-size="14" text-anchor="start" fill="#2e7d32" font-weight="bold" font-family="Arial, Helvetica, sans-serif">β</text>
+<text x="204" y="52" font-size="12" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Arial, Helvetica, sans-serif">α – kąt środkowy</text>
+<text x="204" y="72" font-size="12" text-anchor="start" fill="#2e7d32" font-weight="bold" font-family="Arial, Helvetica, sans-serif">β – kąt wpisany</text>
+<text x="204" y="98" font-size="14" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">α = 2β</text>
+<text x="204" y="138" font-size="12" text-anchor="start" fill="#c25e00" font-weight="bold" font-family="Arial, Helvetica, sans-serif">styczna w T</text>
+<text x="204" y="156" font-size="12" text-anchor="start" fill="#c25e00" font-family="Arial, Helvetica, sans-serif">jest prostopadła</text>
+<text x="204" y="172" font-size="12" text-anchor="start" fill="#c25e00" font-family="Arial, Helvetica, sans-serif">do promienia OT</text>
+</svg>

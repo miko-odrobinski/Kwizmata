@@ -260,7 +260,7 @@ test('dane Encyklopedii: struktura katalogu, hasła klasy IV (Q12e), indeks i ma
   assert.deepEqual(bledy, []);
   assert.equal(wczytaj('../public/data/encyklopedia/indeks.json'), serializuj(indeks));
   assert.equal(wczytaj('../public/data/encyklopedia/mapa.json'), serializuj(mapa));
-  assert.equal(indeks.liczbaHasel, 64); // Q12i: 54 hasła klas IV–VI + 10 nowych haseł klasy VII
+  assert.equal(indeks.liczbaHasel, 72); // Q12j: 64 hasła IV–VII + 8 nowych haseł klasy VIII
 });
 
 test('program.json: pole rodzaj uzupełnione we wszystkich 354 wpisach, reguła spójna z klasami VI–VIII', () => {

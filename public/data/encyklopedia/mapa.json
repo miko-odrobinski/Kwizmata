@@ -52,7 +52,9 @@
           "wymagania": [
             "M.IV-VI.XIV.5"
           ],
-          "hasla": []
+          "hasla": [
+            "praktyczne.zakupy-cennik"
+          ]
         }
       }
     },
@@ -144,7 +146,9 @@
           "wymagania": [
             "M.IV-VI.XII.6"
           ],
-          "hasla": []
+          "hasla": [
+            "miary.jednostki-dlugosci-masy"
+          ]
         }
       }
     },
@@ -337,7 +341,9 @@
           "wymagania": [
             "M.IV-VI.II.15"
           ],
-          "hasla": []
+          "hasla": [
+            "liczby.dzielenie-z-reszta"
+          ]
         }
       }
     },
@@ -429,7 +435,9 @@
           "wymagania": [
             "M.IV-VI.XII.4"
           ],
-          "hasla": []
+          "hasla": [
+            "miary.czas"
+          ]
         }
       }
     },
@@ -474,7 +482,9 @@
           "wymagania": [
             "M.IV-VI.VIII.4"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.katy"
+          ]
         }
       }
     },
@@ -519,7 +529,9 @@
           "wymagania": [
             "M.IV-VI.II.9"
           ],
-          "hasla": []
+          "hasla": [
+            "liczby.kolejnosc-dzialan"
+          ]
         }
       }
     },
@@ -611,7 +623,9 @@
           "wymagania": [
             "M.IV-VI.XII.7"
           ],
-          "hasla": []
+          "hasla": [
+            "miary.jednostki-dlugosci-masy"
+          ]
         }
       }
     },
@@ -693,7 +707,9 @@
           "wymagania": [
             "M.IV-VI.XI.2"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.obwod"
+          ]
         }
       }
     },
@@ -738,7 +754,9 @@
           "wymagania": [
             "M.IV-VI.IX.6"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.okrag-kolo"
+          ]
         }
       }
     },
@@ -793,7 +811,9 @@
           "wymagania": [
             "M.IV-VI.XIV.5"
           ],
-          "hasla": []
+          "hasla": [
+            "praktyczne.oszczedzanie"
+          ]
         }
       }
     },
@@ -850,7 +870,9 @@
             "M.IV-VI.XI.3",
             "M.VII-VIII.IX.2"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.pola-wielokatow"
+          ]
         }
       }
     },
@@ -1053,7 +1075,9 @@
           "wymagania": [
             "M.IV-VI.II.8"
           ],
-          "hasla": []
+          "hasla": [
+            "potegi-pierwiastki.potegi"
+          ]
         }
       }
     },
@@ -1114,7 +1138,9 @@
           "wymaganiaPlanowane": [
             "M.VII-VIII.VIII.2"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.proste-odcinki"
+          ]
         }
       }
     },
@@ -1162,7 +1188,9 @@
             "M.IV-VI.X.5",
             "M.VII-VIII.XI.2"
           ],
-          "hasla": []
+          "hasla": [
+            "bryly.rozpoznawanie-bryl"
+          ]
         }
       }
     },
@@ -1207,7 +1235,9 @@
           "wymagania": [
             "M.IV-VI.I.5"
           ],
-          "hasla": []
+          "hasla": [
+            "liczby.zapis-liczb"
+          ]
         }
       }
     },
@@ -1262,7 +1292,9 @@
           "wymagania": [
             "M.IV-VI.XII.8"
           ],
-          "hasla": []
+          "hasla": [
+            "proporcje.skala"
+          ]
         }
       }
     },
@@ -1344,7 +1376,9 @@
           "wymagania": [
             "M.IV-VI.II.10"
           ],
-          "hasla": []
+          "hasla": [
+            "liczby.zaokraglanie-szacowanie"
+          ]
         }
       }
     },
@@ -1401,7 +1435,9 @@
             "M.IV-VI.XIII.2",
             "M.VII-VIII.XIII.1"
           ],
-          "hasla": []
+          "hasla": [
+            "dane.odczytywanie-danych"
+          ]
         }
       }
     },
@@ -1473,7 +1509,9 @@
           "wymagania": [
             "M.IV-VI.XIV.5"
           ],
-          "hasla": []
+          "hasla": [
+            "praktyczne.zakupy-cennik"
+          ]
         }
       }
     },
@@ -1605,7 +1643,9 @@
           "wymagania": [
             "M.IV-VI.XII.3"
           ],
-          "hasla": []
+          "hasla": [
+            "miary.czas"
+          ]
         }
       }
     },
@@ -1640,7 +1680,9 @@
           "wymagania": [
             "M.IV-VI.II.6"
           ],
-          "hasla": []
+          "hasla": [
+            "podzielnosc.cechy-podzielnosci"
+          ]
         }
       }
     },
@@ -1689,7 +1731,9 @@
             "M.IV-VI.IX.4",
             "M.IV-VI.IX.5"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.czworokaty"
+          ]
         }
       }
     },
@@ -1736,7 +1780,9 @@
             "M.IV-VI.XIII.2",
             "M.VII-VIII.XIII.1"
           ],
-          "hasla": []
+          "hasla": [
+            "dane.odczytywanie-danych"
+          ]
         }
       }
     },
@@ -1781,7 +1827,9 @@
           "wymagania": [
             "M.IV-VI.III.5"
           ],
-          "hasla": []
+          "hasla": [
+            "calkowite.dzialania-calkowite"
+          ]
         }
       }
     },
@@ -1816,7 +1864,9 @@
           "wymagania": [
             "M.IV-VI.XI.7"
           ],
-          "hasla": []
+          "hasla": [
+            "miary.jednostki-pola-objetosci"
+          ]
         }
       }
     },
@@ -1861,7 +1911,9 @@
           "wymagania": [
             "M.IV-VI.XI.4"
           ],
-          "hasla": []
+          "hasla": [
+            "miary.jednostki-pola-objetosci"
+          ]
         }
       }
     },
@@ -1911,7 +1963,9 @@
             "M.IV-VI.XI.1",
             "M.VII-VIII.VIII.1"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.katy-przy-prostych"
+          ]
         }
       }
     },
@@ -1964,7 +2018,9 @@
             "M.IV-VI.XI.1",
             "M.VII-VIII.VIII.6"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.trojkaty"
+          ]
         }
       }
     },
@@ -2002,7 +2058,9 @@
             "M.IV-VI.II.7",
             "M.IV-VI.II.12"
           ],
-          "hasla": []
+          "hasla": [
+            "podzielnosc.liczby-pierwsze-rozklad"
+          ]
         }
       }
     },
@@ -2076,7 +2134,9 @@
           "wymagania": [
             "M.IV-VI.V.2"
           ],
-          "hasla": []
+          "hasla": [
+            "ulamki.dzialania-dziesietne"
+          ]
         }
       }
     },
@@ -2121,7 +2181,9 @@
           "wymagania": [
             "M.IV-VI.V.1"
           ],
-          "hasla": []
+          "hasla": [
+            "ulamki.mnozenie-dzielenie"
+          ]
         }
       }
     },
@@ -2159,7 +2221,9 @@
             "M.IV-VI.II.11",
             "M.IV-VI.II.12"
           ],
-          "hasla": []
+          "hasla": [
+            "podzielnosc.nwd-nww"
+          ]
         }
       }
     },
@@ -2195,7 +2259,9 @@
             "M.IV-VI.XI.6",
             "M.VII-VIII.XI.2"
           ],
-          "hasla": []
+          "hasla": [
+            "bryly.objetosc-prostopadloscianu"
+          ]
         }
       }
     },
@@ -2244,7 +2310,9 @@
             "M.IV-VI.III.2",
             "M.IV-VI.III.4"
           ],
-          "hasla": []
+          "hasla": [
+            "calkowite.liczby-calkowite"
+          ]
         }
       }
     },
@@ -2345,7 +2413,9 @@
             "M.IV-VI.XI.3",
             "M.VII-VIII.IX.2"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.pola-wielokatow"
+          ]
         }
       }
     },
@@ -2392,7 +2462,9 @@
             "M.IV-VI.XI.3",
             "M.VII-VIII.IX.2"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.pola-wielokatow"
+          ]
         }
       }
     },
@@ -2439,7 +2511,9 @@
             "M.IV-VI.XI.3",
             "M.VII-VIII.IX.2"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.pola-wielokatow"
+          ]
         }
       }
     },
@@ -2474,7 +2548,9 @@
           "wymagania": [
             "M.IV-VI.II.14"
           ],
-          "hasla": []
+          "hasla": [
+            "podzielnosc.liczby-pierwsze-rozklad"
+          ]
         }
       }
     },
@@ -2519,7 +2595,9 @@
           "wymagania": [
             "M.IV-VI.V.1"
           ],
-          "hasla": []
+          "hasla": [
+            "ulamki.dodawanie-odejmowanie"
+          ]
         }
       }
     },
@@ -2558,7 +2636,9 @@
             "M.IV-VI.X.2",
             "M.VII-VIII.XI.1"
           ],
-          "hasla": []
+          "hasla": [
+            "bryly.rozpoznawanie-bryl"
+          ]
         }
       }
     },
@@ -2627,7 +2707,9 @@
             "M.IV-VI.IX.2",
             "M.VII-VIII.VIII.5"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.trojkaty"
+          ]
         }
       }
     },
@@ -2662,7 +2744,9 @@
           "wymagania": [
             "M.IV-VI.V.4"
           ],
-          "hasla": []
+          "hasla": [
+            "ulamki.ulamek-liczby"
+          ]
         }
       }
     },
@@ -2707,7 +2791,9 @@
           "wymagania": [
             "M.IV-VI.III.3"
           ],
-          "hasla": []
+          "hasla": [
+            "calkowite.wartosc-bezwzgledna"
+          ]
         }
       }
     },
@@ -2796,7 +2882,9 @@
           "wymagania": [
             "M.IV-VI.XII.9"
           ],
-          "hasla": []
+          "hasla": [
+            "proporcje.droga-predkosc-czas"
+          ]
         }
       }
     },
@@ -2853,7 +2941,9 @@
             "M.VII-VIII.V.4",
             "M.VII-VIII.V.5"
           ],
-          "hasla": []
+          "hasla": [
+            "procenty.zmiana-procentowa"
+          ]
         }
       }
     },
@@ -2878,7 +2968,9 @@
           "wymagania": [
             "M.IV-VI.IV.13"
           ],
-          "hasla": []
+          "hasla": [
+            "ulamki.ulamek-liczby"
+          ]
         }
       }
     },
@@ -2904,7 +2996,9 @@
             "M.IV-VI.II.13",
             "M.VII-VIII.XII.1"
           ],
-          "hasla": []
+          "hasla": [
+            "liczby.zbiory-liczb"
+          ]
         }
       }
     },
@@ -2961,7 +3055,9 @@
           "wymagania": [
             "M.IV-VI.XI.5"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.pola-figur-zlozonych"
+          ]
         }
       }
     },
@@ -2996,7 +3092,9 @@
           "wymagania": [
             "M.IV-VI.V.5"
           ],
-          "hasla": []
+          "hasla": [
+            "potegi-pierwiastki.potegi"
+          ]
         }
       }
     },
@@ -3035,7 +3133,9 @@
             "M.VII-VIII.V.1",
             "M.VII-VIII.V.3"
           ],
-          "hasla": []
+          "hasla": [
+            "procenty.procent-i-obliczanie"
+          ]
         }
       }
     },
@@ -3072,7 +3172,9 @@
             "M.IV-VI.XII.2",
             "M.VII-VIII.V.2"
           ],
-          "hasla": []
+          "hasla": [
+            "procenty.procent-i-obliczanie"
+          ]
         }
       }
     },
@@ -3107,7 +3209,9 @@
             "M.VII-VIII.VII.2",
             "M.VII-VIII.VII.3"
           ],
-          "hasla": []
+          "hasla": [
+            "proporcje.proporcjonalnosc"
+          ]
         }
       }
     },
@@ -3172,7 +3276,9 @@
             "M.VII-VIII.VI.3",
             "M.VII-VIII.VI.4"
           ],
-          "hasla": []
+          "hasla": [
+            "rownania.proste-rownania"
+          ]
         }
       }
     },
@@ -3227,7 +3333,9 @@
             "M.IV-VI.IV.9",
             "M.IV-VI.IV.10"
           ],
-          "hasla": []
+          "hasla": [
+            "liczby.liczby-wymierne"
+          ]
         }
       }
     },
@@ -3252,7 +3360,9 @@
           "wymagania": [
             "M.IV-VI.IX.7"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.okrag-kolo"
+          ]
         }
       }
     },
@@ -3279,7 +3389,9 @@
             "M.IV-VI.X.3",
             "M.IV-VI.X.4"
           ],
-          "hasla": []
+          "hasla": [
+            "bryly.siatki"
+          ]
         }
       }
     },
@@ -3318,7 +3430,9 @@
             "M.VII-VIII.XIII.1",
             "M.VII-VIII.XIII.3"
           ],
-          "hasla": []
+          "hasla": [
+            "dane.odczytywanie-danych"
+          ]
         }
       }
     },
@@ -3363,7 +3477,9 @@
             "M.VII-VIII.IV.2",
             "M.VII-VIII.IV.3"
           ],
-          "hasla": []
+          "hasla": [
+            "algebra.wyrazenia-algebraiczne"
+          ]
         }
       }
     },
@@ -3401,7 +3517,9 @@
             "M.IV-VI.V.6",
             "M.IV-VI.V.7"
           ],
-          "hasla": []
+          "hasla": [
+            "liczby.kolejnosc-dzialan"
+          ]
         }
       }
     },
@@ -3438,7 +3556,9 @@
             "M.IV-VI.VI.1",
             "M.VII-VIII.III.2"
           ],
-          "hasla": []
+          "hasla": [
+            "algebra.wyrazenia-algebraiczne"
+          ]
         }
       }
     },
@@ -3495,7 +3615,9 @@
             "M.VII-VIII.V.5",
             "M.VII-VIII.VI.4"
           ],
-          "hasla": []
+          "hasla": [
+            "praktyczne.zadania-wieloetapowe"
+          ]
         }
       }
     },
@@ -3547,7 +3669,9 @@
           "wymagania": [
             "M.IV-VI.XIII.1"
           ],
-          "hasla": []
+          "hasla": [
+            "dane.zbieranie-i-diagramy"
+          ]
         }
       }
     },
@@ -3572,7 +3696,9 @@
           "wymagania": [
             "M.IV-VI.IV.14"
           ],
-          "hasla": []
+          "hasla": [
+            "ulamki.ulamek-liczby"
+          ]
         }
       }
     },
@@ -3597,7 +3723,9 @@
           "wymagania": [
             "M.VII-VIII.VIII.3"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.katy-przy-prostych"
+          ]
         }
       }
     },
@@ -3618,7 +3746,9 @@
           "podstawa": "pp2017",
           "rodzaj": "rozszerzenie",
           "wymagania": [],
-          "hasla": []
+          "hasla": [
+            "liczby.liczby-wymierne"
+          ]
         }
       }
     },
@@ -3643,7 +3773,9 @@
           "wymagania": [
             "M.VII-VIII.IV.4"
           ],
-          "hasla": []
+          "hasla": [
+            "algebra.mnozenie-dwumianow"
+          ]
         }
       }
     },
@@ -3668,7 +3800,9 @@
           "wymagania": [
             "M.VII-VIII.I.5"
           ],
-          "hasla": []
+          "hasla": [
+            "potegi-pierwiastki.notacja-wykladnicza"
+          ]
         }
       }
     },
@@ -3695,7 +3829,9 @@
             "M.VII-VIII.II.4",
             "M.VII-VIII.II.5"
           ],
-          "hasla": []
+          "hasla": [
+            "potegi-pierwiastki.dzialania-na-pierwiastkach"
+          ]
         }
       }
     },
@@ -3720,7 +3856,9 @@
           "wymagania": [
             "M.VII-VIII.II.1"
           ],
-          "hasla": []
+          "hasla": [
+            "potegi-pierwiastki.pierwiastki"
+          ]
         }
       }
     },
@@ -3747,7 +3885,9 @@
             "M.VII-VIII.II.2",
             "M.VII-VIII.II.3"
           ],
-          "hasla": []
+          "hasla": [
+            "potegi-pierwiastki.pierwiastki"
+          ]
         }
       }
     },
@@ -3772,7 +3912,9 @@
           "wymagania": [
             "M.VII-VIII.VIII.7"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.pitagoras"
+          ]
         }
       }
     },
@@ -3797,7 +3939,9 @@
           "wymagania": [
             "M.VII-VIII.I.4"
           ],
-          "hasla": []
+          "hasla": [
+            "potegi-pierwiastki.dzialania-na-potegach"
+          ]
         }
       }
     },
@@ -3822,7 +3966,9 @@
           "wymagania": [
             "M.VII-VIII.I.1"
           ],
-          "hasla": []
+          "hasla": [
+            "potegi-pierwiastki.potegi"
+          ]
         }
       }
     },
@@ -3849,7 +3995,9 @@
             "M.VII-VIII.I.2",
             "M.VII-VIII.I.3"
           ],
-          "hasla": []
+          "hasla": [
+            "potegi-pierwiastki.dzialania-na-potegach"
+          ]
         }
       }
     },
@@ -3874,7 +4022,9 @@
           "wymagania": [
             "M.VII-VIII.VI.5"
           ],
-          "hasla": []
+          "hasla": [
+            "rownania.przeksztalcanie-wzorow"
+          ]
         }
       }
     },
@@ -3899,7 +4049,9 @@
           "wymagania": [
             "M.VII-VIII.VIII.4"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.przystawanie-trojkatow"
+          ]
         }
       }
     },
@@ -3924,7 +4076,9 @@
           "wymagania": [
             "M.VII-VIII.III.4"
           ],
-          "hasla": []
+          "hasla": [
+            "algebra.wyrazenia-algebraiczne"
+          ]
         }
       }
     },
@@ -3949,7 +4103,9 @@
           "wymagania": [
             "M.VII-VIII.XIII.3"
           ],
-          "hasla": []
+          "hasla": [
+            "dane.srednia-arytmetyczna"
+          ]
         }
       }
     },
@@ -3974,7 +4130,9 @@
           "wymagania": [
             "M.VII-VIII.XIII.3"
           ],
-          "hasla": []
+          "hasla": [
+            "dane.srednia-arytmetyczna"
+          ]
         }
       }
     },
@@ -3999,7 +4157,9 @@
           "wymagania": [
             "M.VII-VIII.XIII.2"
           ],
-          "hasla": []
+          "hasla": [
+            "dane.zbieranie-i-diagramy"
+          ]
         }
       }
     },
@@ -4030,7 +4190,9 @@
             "M.VII-VIII.X.6",
             "M.VII-VIII.IX.2"
           ],
-          "hasla": []
+          "hasla": [
+            "uklad.punkty-odcinki"
+          ]
         }
       }
     },
@@ -4061,7 +4223,9 @@
           "wymaganiaPlanowane": [
             "M.VII-VIII.X.3"
           ],
-          "hasla": []
+          "hasla": [
+            "uklad.punkty-odcinki"
+          ]
         }
       }
     },
@@ -4086,7 +4250,9 @@
           "wymagania": [
             "M.VII-VIII.VII.1"
           ],
-          "hasla": []
+          "hasla": [
+            "proporcje.proporcjonalnosc"
+          ]
         }
       }
     },
@@ -4111,7 +4277,9 @@
           "wymagania": [
             "M.VII-VIII.IX.1"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.wielokaty"
+          ]
         }
       }
     },
@@ -4136,12 +4304,16 @@
           "wymagania": [
             "M.VII-VIII.X.1"
           ],
-          "hasla": []
+          "hasla": [
+            "liczby.zbiory-liczb"
+          ]
         }
       }
     },
     "kl8.dlugosc-okregu": {
-      "hasla": [],
+      "hasla": [
+        "geometria.dlugosc-okregu-pole-kola"
+      ],
       "klasy": {
         "8": {
           "podstawa": "pp2017",
@@ -4149,12 +4321,16 @@
           "wymagania": [
             "M.VII-VIII.XIV.1"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.dlugosc-okregu-pole-kola"
+          ]
         }
       }
     },
     "kl8.dowody": {
-      "hasla": [],
+      "hasla": [
+        "geometria.dowody"
+      ],
       "klasy": {
         "8": {
           "podstawa": "pp2017",
@@ -4162,12 +4338,16 @@
           "wymagania": [
             "M.VII-VIII.VIII.8"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.dowody"
+          ]
         }
       }
     },
     "kl8.graniastoslupy": {
-      "hasla": [],
+      "hasla": [
+        "bryly.graniastoslupy-ostroslupy"
+      ],
       "klasy": {
         "8": {
           "podstawa": "pp2017",
@@ -4175,34 +4355,46 @@
           "wymagania": [
             "M.VII-VIII.XI.2"
           ],
-          "hasla": []
+          "hasla": [
+            "bryly.graniastoslupy-ostroslupy"
+          ]
         }
       }
     },
     "kl8.katy-w-okregu": {
-      "hasla": [],
+      "hasla": [
+        "geometria.katy-w-okregu"
+      ],
       "klasy": {
         "8": {
           "podstawa": "pp2017",
           "rodzaj": "rozszerzenie",
           "wymagania": [],
-          "hasla": []
+          "hasla": [
+            "geometria.katy-w-okregu"
+          ]
         }
       }
     },
     "kl8.luk-wycinek": {
-      "hasla": [],
+      "hasla": [
+        "geometria.luk-wycinek-pierscien"
+      ],
       "klasy": {
         "8": {
           "podstawa": "pp2017",
           "rodzaj": "rozszerzenie",
           "wymagania": [],
-          "hasla": []
+          "hasla": [
+            "geometria.luk-wycinek-pierscien"
+          ]
         }
       }
     },
     "kl8.ostroslupy": {
-      "hasla": [],
+      "hasla": [
+        "bryly.graniastoslupy-ostroslupy"
+      ],
       "klasy": {
         "8": {
           "podstawa": "pp2017",
@@ -4210,23 +4402,31 @@
           "wymagania": [
             "M.VII-VIII.XI.3"
           ],
-          "hasla": []
+          "hasla": [
+            "bryly.graniastoslupy-ostroslupy"
+          ]
         }
       }
     },
     "kl8.pierscien": {
-      "hasla": [],
+      "hasla": [
+        "geometria.luk-wycinek-pierscien"
+      ],
       "klasy": {
         "8": {
           "podstawa": "pp2017",
           "rodzaj": "rozszerzenie",
           "wymagania": [],
-          "hasla": []
+          "hasla": [
+            "geometria.luk-wycinek-pierscien"
+          ]
         }
       }
     },
     "kl8.pole-kola": {
-      "hasla": [],
+      "hasla": [
+        "geometria.dlugosc-okregu-pole-kola"
+      ],
       "klasy": {
         "8": {
           "podstawa": "pp2017",
@@ -4234,12 +4434,16 @@
           "wymagania": [
             "M.VII-VIII.XIV.3"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.dlugosc-okregu-pole-kola"
+          ]
         }
       }
     },
     "kl8.prawdopodobienstwo": {
-      "hasla": [],
+      "hasla": [
+        "dane.prawdopodobienstwo"
+      ],
       "klasy": {
         "8": {
           "podstawa": "pp2017",
@@ -4247,12 +4451,16 @@
           "wymagania": [
             "M.VII-VIII.XII.2"
           ],
-          "hasla": []
+          "hasla": [
+            "dane.prawdopodobienstwo"
+          ]
         }
       }
     },
     "kl8.promien-z-dlugosci": {
-      "hasla": [],
+      "hasla": [
+        "geometria.dlugosc-okregu-pole-kola"
+      ],
       "klasy": {
         "8": {
           "podstawa": "pp2017",
@@ -4260,12 +4468,16 @@
           "wymagania": [
             "M.VII-VIII.XIV.2"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.dlugosc-okregu-pole-kola"
+          ]
         }
       }
     },
     "kl8.promien-z-pola": {
-      "hasla": [],
+      "hasla": [
+        "geometria.dlugosc-okregu-pole-kola"
+      ],
       "klasy": {
         "8": {
           "podstawa": "pp2017",
@@ -4273,23 +4485,31 @@
           "wymagania": [
             "M.VII-VIII.XIV.4"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.dlugosc-okregu-pole-kola"
+          ]
         }
       }
     },
     "kl8.styczna": {
-      "hasla": [],
+      "hasla": [
+        "geometria.katy-w-okregu"
+      ],
       "klasy": {
         "8": {
           "podstawa": "pp2017",
           "rodzaj": "rozszerzenie",
           "wymagania": [],
-          "hasla": []
+          "hasla": [
+            "geometria.katy-w-okregu"
+          ]
         }
       }
     },
     "kl8.symetralna-dwusieczna": {
-      "hasla": [],
+      "hasla": [
+        "geometria.symetralna-dwusieczna"
+      ],
       "klasy": {
         "8": {
           "podstawa": "pp2017",
@@ -4297,12 +4517,16 @@
           "wymagania": [
             "M.VII-VIII.XV.1"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.symetralna-dwusieczna"
+          ]
         }
       }
     },
     "kl8.symetralna-wlasnosci": {
-      "hasla": [],
+      "hasla": [
+        "geometria.symetralna-dwusieczna"
+      ],
       "klasy": {
         "8": {
           "podstawa": "pp2017",
@@ -4310,12 +4534,16 @@
           "wymagania": [
             "M.VII-VIII.XV.2"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.symetralna-dwusieczna"
+          ]
         }
       }
     },
     "kl8.symetria-osiowa": {
-      "hasla": [],
+      "hasla": [
+        "geometria.symetria"
+      ],
       "klasy": {
         "8": {
           "podstawa": "pp2017",
@@ -4323,12 +4551,16 @@
           "wymagania": [
             "M.VII-VIII.XV.3"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.symetria"
+          ]
         }
       }
     },
     "kl8.symetria-srodkowa": {
-      "hasla": [],
+      "hasla": [
+        "geometria.symetria"
+      ],
       "klasy": {
         "8": {
           "podstawa": "pp2017",
@@ -4336,12 +4568,16 @@
           "wymagania": [
             "M.VII-VIII.XV.4"
           ],
-          "hasla": []
+          "hasla": [
+            "geometria.symetria"
+          ]
         }
       }
     },
     "kl8.zadania-otwarte": {
-      "hasla": [],
+      "hasla": [
+        "praktyczne.zadania-wieloetapowe"
+      ],
       "klasy": {
         "8": {
           "podstawa": "pp2017",
@@ -4350,7 +4586,9 @@
             "M.VII-VIII.III.4",
             "M.VII-VIII.VI.4"
           ],
-          "hasla": []
+          "hasla": [
+            "praktyczne.zadania-wieloetapowe"
+          ]
         }
       }
     }

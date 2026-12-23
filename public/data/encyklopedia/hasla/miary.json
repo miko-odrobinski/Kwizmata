@@ -10,7 +10,8 @@
         4,
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl4.kalendarz",
@@ -31,7 +32,8 @@
       "streszczenie": {
         "5": "W klasie V obliczenia zegarowe i kalendarzowe utrwalasz w zadaniach tekstowych.",
         "6": "W klasie VI obliczenia zegarowe i kalendarzowe utrwalasz przy zadaniach o drodze, prędkości i czasie; treść jest taka jak w klasach IV–V.",
-        "7": "W klasie VII obliczenia na czasie utrwalasz w zadaniach o drodze, prędkości i czasie oraz w zadaniach wieloetapowych; treść jest taka jak w klasie V i VI."
+        "7": "W klasie VII obliczenia na czasie utrwalasz w zadaniach o drodze, prędkości i czasie oraz w zadaniach wieloetapowych; treść jest taka jak w klasie V i VI.",
+        "8": "W klasie VIII obliczenia zegarowe i kalendarzowe utrwalasz w zadaniach o drodze, prędkości i czasie oraz w zadaniach egzaminacyjnych; treść jest taka jak w klasach IV–VII."
       },
       "bloki": [
         {
@@ -149,7 +151,8 @@
         4,
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl4.dlugosc",
@@ -171,7 +174,8 @@
       "streszczenie": {
         "5": "W klasie V zamiany jednostek długości przydają się przed obliczaniem pól i objętości.",
         "6": "W klasie VI jednostki długości i masy utrwalasz w zadaniach wieloetapowych i przy pomiarach odcinków; treść jest taka jak w klasach IV–V.",
-        "7": "W klasie VII zamiany jednostek długości i masy utrwalasz przy proporcjach, notacji wykładniczej i zadaniach praktycznych; treść jest taka jak w klasie V i VI."
+        "7": "W klasie VII zamiany jednostek długości i masy utrwalasz przy proporcjach, notacji wykładniczej i zadaniach praktycznych; treść jest taka jak w klasie V i VI.",
+        "8": "W klasie VIII jednostki długości i masy utrwalasz w zadaniach z kołem, bryłami i skalą; zamiana jednostek jest taka jak w klasach IV–VII."
       },
       "bloki": [
         {
@@ -287,7 +291,8 @@
       "klasy": [
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl5.jednostki-pola",
@@ -309,7 +314,8 @@
       ],
       "streszczenie": {
         "6": "W klasie VI jednostki pola i objętości utrwalasz przy polach figur złożonych i siatkach brył; treść jest taka jak w klasie V.",
-        "7": "W klasie VII jednostki pola utrwalasz przy polach figur i wyznaczaniu długości z pola; treść jest taka jak w klasie V i VI."
+        "7": "W klasie VII jednostki pola utrwalasz przy polach figur i wyznaczaniu długości z pola; treść jest taka jak w klasie V i VI.",
+        "8": "W klasie VIII jednostki pola, objętości i pojemności stosujesz w zadaniach o kole, graniastosłupach i ostrosłupach, np. $1\\text{ l}=1\\text{ dm}^3$; zamiana jednostek jest taka jak w klasach V–VII."
       },
       "bloki": [
         {

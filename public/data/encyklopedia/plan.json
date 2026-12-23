@@ -359,14 +359,7 @@
         "kl6.punkty-i-odcinki"
       ],
       "grafika": "proste równoległe i prostopadłe, odcinki",
-      "planowane": [
-        {
-          "zagadnienie": "kl4.proste",
-          "klasy": [
-            8
-          ]
-        }
-      ]
+      "planowane": []
     },
     "geometria.przystawanie-trojkatow": {
       "tytul": "Cechy przystawania trójkątów",
@@ -881,14 +874,7 @@
         "kl7.uklad-punkty"
       ],
       "grafika": "układ współrzędnych z punktami i odcinkami",
-      "planowane": [
-        {
-          "zagadnienie": "kl7.uklad-punkty",
-          "klasy": [
-            8
-          ]
-        }
-      ]
+      "planowane": []
     },
     "ulamki.dodawanie-odejmowanie": {
       "tytul": "Dodawanie i odejmowanie ułamków zwykłych",

@@ -451,7 +451,7 @@ test('tytuły klasowe: walidator przyjmuje wariant dla klasy hasła i odrzuca b�
   const baza = rzeczywiste.hasla.find((h) => h.id === POLE);
   const ocen = (tk) => walidujHaslo({ ...baza, tytulyKlasowe: tk }, { zagadnienia: zagadnieniaProgramu(program), kody: kodyWymagan(program) });
   assert.deepEqual(ocen({ 4: 'Pola prostokąta' }), []);
-  assert.ok(ocen({ 8: 'Pola' }).some((b) => /klasa spoza/.test(b.komunikat)));
+  assert.ok(ocen({ 3: 'Pola' }).some((b) => /klasa spoza/.test(b.komunikat)));
   assert.ok(ocen({ 4: '' }).length);
   assert.ok(ocen({ 4: 'Pole $x$' }).length);
   assert.ok(ocen({ 4: baza.tytul }).some((b) => /równy tytułowi globalnemu/.test(b.komunikat)));

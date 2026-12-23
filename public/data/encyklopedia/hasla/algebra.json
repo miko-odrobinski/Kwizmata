@@ -8,7 +8,8 @@
       "typ": "pojecie",
       "klasy": [
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl6.wyrazenia-algebraiczne",
@@ -48,14 +49,27 @@
           "mnożenie sumy przez jednomian",
           "zapis rozwiązania wyrażeniem",
           "kolejne liczby całkowite w wyrażeniu"
+        ],
+        "8": [
+          "wyłączanie wspólnego czynnika przed nawias",
+          "wartość wyrażenia po uproszczeniu",
+          "przekształcanie wyrażeń algebraicznych",
+          "odejmowanie iloczynów dwumianów",
+          "pole figury wyrażeniem",
+          "redukcja wyrazów podobnych w zadaniach",
+          "zależność między literami"
         ]
+      },
+      "streszczenie": {
+        "8": "W klasie VIII przekształcasz wyrażenia z dwoma nawiasami i odejmowaniem iloczynów, wyłączasz wspólny czynnik przed nawias, obliczasz wartość wyrażenia po uproszczeniu i opisujesz pole figury wyrażeniem."
       },
       "bloki": [
         {
           "id": "b1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Wyrażenie algebraiczne to zapis, w którym obok liczb i znaków działań występują litery oznaczające liczby, np. $x+5$, $3a$, $2\\cdot(n-1)$. Litera zastępuje liczbę, której jeszcze nie znamy albo która może być różna w różnych sytuacjach."
@@ -64,7 +78,8 @@
           "id": "b2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zapis: znak mnożenia między liczbą a literą oraz między literami pomijamy: $3\\cdot x=3x$, $a\\cdot b=ab$. Między liczbami znaku mnożenia nie pomijamy. Dzielenie zapisujemy dwukropkiem lub kreską ułamkową: $x:2$ albo $\\frac{x}{2}$. Zapis $2x$ oznacza $2\\cdot x$, a nie liczbę dwucyfrową."
@@ -73,7 +88,8 @@
           "id": "b3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Słowa i działania: „o $5$ większa od $x$” to $x+5$; „o $5$ mniejsza od $x$” to $x-5$; „$5$ razy większa od $x$” to $5x$; „$5$ razy mniejsza od $x$” to $x:5$; „suma $a$ i $b$” to $a+b$; „różnica $a$ i $b$” to $a-b$ (kolejność jak w słowach); „iloczyn” to $ab$; „iloraz $a$ przez $b$” to $a:b$. Gdy działanie ma być wykonane najpierw, bierzemy je w nawias: „iloczyn liczby $5$ i sumy $a$ oraz $2$” to $5\\cdot(a+2)$."
@@ -82,7 +98,8 @@
           "id": "b4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Wartość wyrażenia: w miejsce litery wstawiamy podaną liczbę i obliczamy, zachowując kolejność działań. Dla $x=4$ wyrażenie $3x+5$ ma wartość $3\\cdot 4+5=17$. Ta sama litera zawsze oznacza w jednym zadaniu tę samą liczbę."
@@ -91,7 +108,8 @@
           "id": "b5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Wzór to zapis zależności między wielkościami za pomocą liter. Najczęściej używane wzory: obwód prostokąta $O=2a+2b$, pole prostokąta $P=a\\cdot b$, pole kwadratu $P=a\\cdot a$, droga $s=v\\cdot t$ (prędkość razy czas), koszt zakupu $K=n\\cdot c$ (liczba sztuk razy cena). Aby skorzystać ze wzoru, podstawiamy liczby w miejsce liter i obliczamy. Gdy znamy wynik, a nie znamy jednej wielkości (np. $P=48$, $a=6$), szukamy jej działaniem odwrotnym: $b=48:6=8$."
@@ -100,7 +118,8 @@
           "id": "b6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Wyrazy podobne to wyrazy z tą samą literą, np. $5x$ i $3x$. Dodajemy lub odejmujemy ich liczby: $5x+3x=8x$, $7x-2x=5x$. Liczby bez litery łączymy osobno: $5x+3+2x+4=7x+7$. Wyrazów z literą i bez litery nie łączymy: $5x+3$ nie jest równe $8x$. Przypominamy też, że $x+x=2x$."
@@ -109,7 +128,8 @@
           "id": "b7",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Mnożenie przez nawias: liczbę pomnożoną przez nawias mnożymy przez każdy składnik: $3(x+4)=3x+12$, $2(x-5)=2x-10$. Jest to rozdzielność mnożenia względem dodawania i odejmowania, którą znasz z liczb: $3\\cdot(10+4)=3\\cdot10+3\\cdot4$."
@@ -118,7 +138,8 @@
           "id": "b8",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Litera nie jest cyfrą. Dla $x=5$ wyrażenie $2x$ ma wartość $10$ (a nie $25$), a wyrażenie $x+2$ – wartość $7$. Wyrażenia $2x$ i $x+2$ mają różne wartości dla większości liczb."
@@ -127,7 +148,8 @@
           "id": "b9",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "wskazowka",
           "tekst": "Zapisując wyrażenie z treści, najpierw ustal, co oznacza litera, np. „$x$ – cena zeszytu w zł”. Potem zapisz po kolei każde działanie i sprawdź je na liczbach, np. dla $x=4$."
@@ -135,7 +157,8 @@
         {
           "id": "b10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Jednomian to wyrażenie będące iloczynem liczby i liter, np. $5x$, $-3ab$, $\\frac{1}{2}x^2y$. Liczba przy literach to współczynnik jednomianu: $x$ ma współczynnik $1$, a $-y$ ma współczynnik $-1$."
@@ -143,7 +166,8 @@
         {
           "id": "b11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Jednomiany podobne mają taką samą część literową, np. $3x^2$ i $-5x^2$ albo $ab$ i $4ab$. Dodajemy i odejmujemy je, działając na współczynnikach: $3x^2-5x^2=-2x^2$. Jednomianów niepodobnych nie łączymy: $2x+3y$ zostaje bez zmian, a $x+x=2x$ (a nie $x^2$)."
@@ -151,7 +175,8 @@
         {
           "id": "b12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Suma algebraiczna to jednomiany połączone dodawaniem i odejmowaniem. Redukujemy wyrazy podobne i porządkujemy wynik od największej potęgi: $4x-7+2x^2-x+3=2x^2+3x-4$. Wyrazy bez litery też łączymy między sobą: $-7+3=-4$."
@@ -159,7 +184,8 @@
         {
           "id": "b13",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Dodawanie i odejmowanie sum: przy plusie przed nawiasem opuszczamy nawias bez zmian, a przy minusie zmieniamy znaki wszystkich wyrazów w nawiasie. $(3x+2)+(x-5)=4x-3$, ale $(3x+2)-(x-5)=3x+2-x+5=2x+7$."
@@ -167,7 +193,8 @@
         {
           "id": "b14",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Mnożenie sumy algebraicznej przez jednomian: mnożymy jednomian przez każdy wyraz sumy, uważając na znaki. $-2x(3x-4)=-6x^2+8x$. Przy kilku iloczynach opuszczamy nawiasy i redukujemy: $2a(3a+b)-3a(a-b)=6a^2+2ab-3a^2+3ab=3a^2+5ab$."
@@ -175,7 +202,8 @@
         {
           "id": "b15",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Wartość wyrażenia dla liczby ujemnej lub ułamka: wstawiamy liczbę w nawiasie, a potem liczymy według kolejności działań. Dla $x=-3$: $x^2=(-3)^2=9$, ale $-x^2=-9$, a $2x-5=-11$. Dla $x=\\frac{1}{2}$: $4x^2=4\\cdot\\frac{1}{4}=1$."
@@ -183,7 +211,8 @@
         {
           "id": "b16",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zapis rozwiązania zadania wyrażeniem: oznacz szukaną wielkość literą i zapisz kolejne zależności. Obwód prostokąta o bokach $a$ i $a+3$: $2a+2(a+3)=4a+6$. Wiek: Ala ma $x$ lat, a Bartek jest o $4$ lata starszy, więc za $5$ lat ich wiek to $(x+5)+(x+4+5)=2x+14$. Trzy kolejne liczby całkowite: $n$, $n+1$, $n+2$, a ich suma to $3n+3$. Cena $x$ po obniżce o $20\\%$ to $0{,}8x$."
@@ -191,10 +220,43 @@
         {
           "id": "b17",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Minus przed nawiasem zmienia znak każdego wyrazu: $-(x-5)=-x+5$, a nie $-x-5$."
+        },
+        {
+          "id": "v8b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Odejmowanie iloczynów: każdy iloczyn rozwijamy w nawiasie, a minus przed nawiasem zmienia znaki wszystkich jego wyrazów. $(x+3)(x-2)-(x^2+x)=x^2+x-6-x^2-x=-6$."
+        },
+        {
+          "id": "v8b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Wyłączanie wspólnego czynnika przed nawias: szukamy największego wspólnego dzielnika współczynników i wspólnej części literowej o najniższym wykładniku. $12x^2+18x=6x(2x+3)$."
+        },
+        {
+          "id": "v8b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Wartość wyrażenia: najpierw upraszczamy, a potem podstawiamy. Często wystarczy wykorzystać daną zależność: gdy $a-b=4$, to $5a-5b+3=5(a-b)+3=23$."
+        },
+        {
+          "id": "v8b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Pole figury opisujemy wyrażeniem: z prostokąta o bokach $x+5$ i $x+2$ wycięto kwadrat o boku $3$ ($x\\gt 3$); pole pozostałej części to $(x+5)(x+2)-3^2=x^2+7x+10-9=x^2+7x+1$."
         }
       ],
       "przyklady": [
@@ -202,7 +264,8 @@
           "id": "p1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Zapisz wyrażeniami: a) liczba o $7$ większa od $x$, b) liczba $4$ razy mniejsza od $a$.",
           "kroki": [
@@ -223,7 +286,8 @@
           "id": "p2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Zapisz wyrażeniami: a) suma liczby $3$ razy większej od $n$ i liczby $8$, b) iloczyn liczby $5$ i sumy $a$ oraz $2$, c) różnica liczby $y$ i $6$, podzielona przez $2$.",
           "kroki": [
@@ -249,7 +313,8 @@
           "id": "p3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Bok kwadratu ma długość $x$ cm. Zapisz wyrażeniem obwód kwadratu i oblicz go dla $x=7$.",
           "kroki": [
@@ -270,7 +335,8 @@
           "id": "p4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Oblicz wartość wyrażenia $3x+5$ dla $x=4$ oraz dla $x=10$.",
           "kroki": [
@@ -291,7 +357,8 @@
           "id": "p5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Kupiono $3$ zeszyty po $x$ zł i $2$ długopisy po $y$ zł. Zapisz łączny koszt oraz resztę z $50$ zł. Oblicz je dla $x=4$ i $y=3$.",
           "kroki": [
@@ -317,7 +384,8 @@
           "id": "p6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Pole prostokąta wynosi $48\\text{ cm}^2$, a jeden bok ma $6$ cm. Jaką długość ma drugi bok?",
           "kroki": [
@@ -338,7 +406,8 @@
           "id": "p7",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Uprość wyrażenie $5x+3+2x+4$.",
           "kroki": [
@@ -359,7 +428,8 @@
           "id": "p8",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Opuść nawias i uprość wyrażenie $3(x+4)+2x$.",
           "kroki": [
@@ -379,7 +449,8 @@
         {
           "id": "p9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Uprość wyrażenie $4x-7+2x^2-x+3$.",
           "kroki": [
@@ -398,7 +469,8 @@
         {
           "id": "p10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Oblicz $(3x+2)-(x-5)$.",
           "kroki": [
@@ -418,7 +490,8 @@
         {
           "id": "p11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Pomnóż $-2x(3x-4)$.",
           "kroki": [
@@ -438,7 +511,8 @@
         {
           "id": "p12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Uprość $2a(3a+b)-3a(a-b)$.",
           "kroki": [
@@ -458,7 +532,8 @@
         {
           "id": "p13",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Oblicz wartość wyrażenia $x^2-2x+5$ dla $x=-3$.",
           "kroki": [
@@ -478,7 +553,8 @@
         {
           "id": "p14",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Ala ma $x$ lat, a Bartek jest o $4$ lata starszy. Zapisz wyrażeniem sumę ich wieku za $5$ lat.",
           "kroki": [
@@ -497,7 +573,8 @@
         {
           "id": "p15",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Boki prostokąta mają długości $a$ i $a+3$. Zapisz wyrażeniem obwód i oblicz go dla $a=5$.",
           "kroki": [
@@ -513,6 +590,106 @@
             }
           ],
           "odpowiedz": "Obwód to $4a+6$, a dla $a=5$ jest równy $26$."
+        },
+        {
+          "id": "v8p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Uprość wyrażenie $3(2x-4)-2(x-5)$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Opuszczamy nawiasy; minus zmienia znaki w drugim nawiasie.",
+              "zapis": "6x-12-2x+10"
+            },
+            {
+              "id": "s2",
+              "tekst": "Redukujemy wyrazy podobne.",
+              "zapis": "4x-2"
+            }
+          ],
+          "odpowiedz": "$3(2x-4)-2(x-5)=4x-2$."
+        },
+        {
+          "id": "v8p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Uprość wyrażenie $(x+3)(x-2)-(x^2+x)$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy dwumiany.",
+              "zapis": "(x+3)(x-2)=x^2-2x+3x-6=x^2+x-6"
+            },
+            {
+              "id": "s2",
+              "tekst": "Odejmujemy cały drugi nawias.",
+              "zapis": "x^2+x-6-x^2-x=-6"
+            }
+          ],
+          "odpowiedz": "Wyrażenie jest równe $-6$ dla każdego $x$."
+        },
+        {
+          "id": "v8p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Wyłącz przed nawias największy wspólny czynnik wyrażenia $12x^2+18x$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "NWD współczynników $12$ i $18$ to $6$, a wspólna część literowa to $x$.",
+              "zapis": "6x"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy każdy wyraz.",
+              "zapis": "12x^2+18x=6x(2x+3)"
+            }
+          ],
+          "odpowiedz": "$12x^2+18x=6x(2x+3)$."
+        },
+        {
+          "id": "v8p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Oblicz wartość wyrażenia $(x+4)(x-1)-x(x+2)$ dla $x=-2{,}5$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Upraszczamy.",
+              "zapis": "x^2+3x-4-x^2-2x=x-4"
+            },
+            {
+              "id": "s2",
+              "tekst": "Podstawiamy.",
+              "zapis": "-2{,}5-4=-6{,}5"
+            }
+          ],
+          "odpowiedz": "Wartość wyrażenia to $-6{,}5$."
+        },
+        {
+          "id": "v8p5",
+          "klasy": [
+            8
+          ],
+          "tresc": "Wiadomo, że $a-b=4$. Oblicz wartość wyrażenia $5a-5b+3$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wyłączamy $5$ przed nawias.",
+              "zapis": "5(a-b)+3"
+            },
+            {
+              "id": "s2",
+              "tekst": "Podstawiamy $a-b=4$.",
+              "zapis": "5\\cdot 4+3=23"
+            }
+          ],
+          "odpowiedz": "Wartość wyrażenia to $23$."
         }
       ],
       "typoweBledy": [
@@ -520,7 +697,8 @@
           "id": "e1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Zapisanie „liczba $3$ razy mniejsza od $x$” jako $3x$.",
           "poprawnie": "„Razy mniejsza” oznacza dzielenie: $x:3$. Wyrażenie $3x$ to liczba $3$ razy większa od $x$."
@@ -529,7 +707,8 @@
           "id": "e2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Traktowanie $2x$ jak liczby dwucyfrowej: dla $x=5$ wartość $2x$ to $25$.",
           "poprawnie": "$2x=2\\cdot x=2\\cdot 5=10$."
@@ -538,7 +717,8 @@
           "id": "e3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Łączenie wyrazów niepodobnych: $5x+3=8x$.",
           "poprawnie": "Wyraz z literą i liczba nie są podobne. Wyrażenie $5x+3$ pozostaje bez zmian."
@@ -547,7 +727,8 @@
           "id": "e4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Pomnożenie tylko pierwszego składnika nawiasu: $3(x+4)=3x+4$.",
           "poprawnie": "Mnożymy każdy składnik: $3(x+4)=3x+12$."
@@ -556,7 +737,8 @@
           "id": "e5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Zamiana kolejności w różnicy: „różnica $y$ i $6$” zapisana jako $6-y$.",
           "poprawnie": "Kolejność jak w słowach: $y-6$."
@@ -565,7 +747,8 @@
           "id": "e6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Pominięcie nawiasu: „iloczyn $5$ i sumy $a$ oraz $2$” zapisany jako $5a+2$.",
           "poprawnie": "Suma ma być pomnożona przez $5$, więc $5(a+2)=5a+10$. Zapis $5a+2$ to zupełnie inne wyrażenie."
@@ -573,7 +756,8 @@
         {
           "id": "e7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Łączenie jednomianów niepodobnych: $2x+3y=5xy$.",
           "poprawnie": "Wyrazy $2x$ i $3y$ mają różne części literowe, więc zostają: $2x+3y$."
@@ -581,7 +765,8 @@
         {
           "id": "e8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Niepełna zmiana znaków po minusie: $-(x-5)=-x-5$.",
           "poprawnie": "Zmieniamy znaki wszystkich wyrazów: $-(x-5)=-x+5$."
@@ -589,7 +774,8 @@
         {
           "id": "e9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Pomylenie znaku iloczynu: $-2x(3x-4)=-6x^2-8x$.",
           "poprawnie": "$(-2x)\\cdot(-4)=8x$, więc wynik to $-6x^2+8x$."
@@ -597,7 +783,8 @@
         {
           "id": "e10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Kwadrat liczby ujemnej jako liczba ujemna: dla $x=-3$ jest $x^2=-9$.",
           "poprawnie": "$(-3)^2=9$; ujemne byłoby dopiero $-x^2=-9$."
@@ -605,7 +792,8 @@
         {
           "id": "e11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Mnożenie jednomianów przez dodanie wykładników zastąpione mnożeniem: $3x\\cdot 2x=6x$.",
           "poprawnie": "$x\\cdot x=x^2$, więc $3x\\cdot 2x=6x^2$."
@@ -613,14 +801,36 @@
         {
           "id": "e12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Utożsamienie sumy z iloczynem: $x+x=x^2$.",
           "poprawnie": "$x+x=2x$, a $x\\cdot x=x^2$."
+        },
+        {
+          "id": "v8e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Niepełna zmiana znaków po minusie: $3(2x-4)-2(x-5)=6x-12-2x-10$.",
+          "poprawnie": "Drugi iloczyn $-2(x-5)=-2x+10$; razem $4x-2$."
+        },
+        {
+          "id": "v8e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Wyłączenie niewielkiego czynnika: $12x^2+18x=6(2x^2+3x)$ uznane za gotowe.",
+          "poprawnie": "Największy wspólny czynnik to $6x$: $6x(2x+3)$."
+        },
+        {
+          "id": "v8e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Zgubiony znak przy podstawieniu: dla $x=-2{,}5$ wyrażenie $x-4$ ma wartość $2{,}5-4=-1{,}5$.",
+          "poprawnie": "Podstawiamy liczbę ujemną: $-2{,}5-4=-6{,}5$."
         }
-      ],
-      "prerekwizyty": [
-        "liczby.kolejnosc-dzialan"
       ],
       "grafiki": [
         {
@@ -630,9 +840,13 @@
           "podpis": "Wzory $O=2a+2b$ i $P=a\\cdot b$ dla prostokąta o bokach $a=6$ cm i $b=4$ cm.",
           "klasy": [
             6,
-            7
+            7,
+            8
           ]
         }
+      ],
+      "prerekwizyty": [
+        "liczby.kolejnosc-dzialan"
       ]
     },
     {
@@ -641,7 +855,8 @@
       "temat": "algebra",
       "typ": "metoda",
       "klasy": [
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl7.mnozenie-dwumianow"
@@ -657,11 +872,15 @@
         "mnożenie sum algebraicznych",
         "mnożenie nawiasu przez nawias"
       ],
+      "streszczenie": {
+        "8": "W klasie VIII mnożenie dwumianów utrwalasz przy przekształcaniu wyrażeń, obliczaniu pól figur z niewiadomym bokiem i w zadaniach egzaminacyjnych; reguły są takie jak w klasie VII."
+      },
       "bloki": [
         {
           "id": "b1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Dwumian to suma algebraiczna o dwóch wyrazach, np. $x+3$, $2a-5$, $3x-4y$. Aby pomnożyć dwa dwumiany, mnożymy każdy wyraz pierwszego nawiasu przez każdy wyraz drugiego i dodajemy otrzymane iloczyny: $(a+b)(c+d)=ac+ad+bc+bd$."
@@ -669,7 +888,8 @@
         {
           "id": "b2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Reguła wynika z rozdzielności mnożenia względem dodawania. Pole prostokąta o bokach $a+b$ i $c+d$ jest sumą pól czterech mniejszych prostokątów o polach $ac$, $ad$, $bc$ i $bd$."
@@ -677,7 +897,8 @@
         {
           "id": "b3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Znak stoi przed wyrazem i należy do niego. W iloczynie $(x-3)(x+2)$ drugi wyraz pierwszego nawiasu to $-3$, więc $(-3)\\cdot x=-3x$ i $(-3)\\cdot 2=-6$. Całość: $x^2+2x-3x-6=x^2-x-6$. Przy mnożeniu liczb: plus razy plus daje plus, minus razy minus daje plus, a różne znaki dają minus."
@@ -685,7 +906,8 @@
         {
           "id": "b4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Iloczyn dwóch dwumianów ma przed uproszczeniem cztery składniki ($2\\cdot 2=4$). Potem redukujemy wyrazy podobne, czyli takie same części literowe, np. $2x$ i $-3x$. Wynik porządkujemy od największej potęgi: $ax^2+bx+c$."
@@ -693,7 +915,8 @@
         {
           "id": "b5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Gdy w nawiasach są dwie litery, postępujemy tak samo: $(a+2b)(3a-b)=3a^2-ab+6ab-2b^2=3a^2+5ab-2b^2$. Jednomiany $ab$ i $ba$ są takie same, więc wyrazy $-ab$ i $6ab$ są podobne."
@@ -701,7 +924,8 @@
         {
           "id": "b6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zastosowanie: pole prostokąta, którego boki mają długości $x+3$ i $x+5$, to $(x+3)(x+5)=x^2+8x+15$. Gdy bok zwiększamy o liczbę, nowy wymiar zapisujemy jako dwumian, a pole jako iloczyn dwumianów."
@@ -709,7 +933,8 @@
         {
           "id": "b7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "$(x+3)(x+3)$ to nie $x^2+9$. Przy mnożeniu $x+3$ przez siebie powstają cztery iloczyny: $x^2+3x+3x+9=x^2+6x+9$. Brakujące $6x$ to dwa równe iloczyny mieszane."
@@ -717,7 +942,8 @@
         {
           "id": "b8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "wskazowka",
           "tekst": "Sprawdzaj wynik na jednej liczbie. Dla $x=2$ iloczyn $(x+3)(x+5)$ to $5\\cdot 7=35$, a wynik $x^2+8x+15$ daje $4+16+15=35$. Jeśli liczby się różnią, w rachunku jest błąd."
@@ -727,42 +953,48 @@
         {
           "id": "k1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Zapisz oba nawiasy i zaznacz znak przy każdym wyrazie (znak stoi przed wyrazem)."
         },
         {
           "id": "k2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Pomnóż pierwszy wyraz pierwszego nawiasu przez każdy wyraz drugiego nawiasu."
         },
         {
           "id": "k3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Pomnóż drugi wyraz pierwszego nawiasu przez każdy wyraz drugiego nawiasu."
         },
         {
           "id": "k4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Zapisz wszystkie cztery iloczyny z właściwymi znakami."
         },
         {
           "id": "k5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Zredukuj wyrazy podobne i uporządkuj wynik od najwyższej potęgi."
         },
         {
           "id": "k6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tekst": "Sprawdź wynik, wstawiając do obu postaci tę samą prostą liczbę."
         }
@@ -771,7 +1003,8 @@
         {
           "id": "p1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Pomnóż $(x+2)(x+5)$.",
           "kroki": [
@@ -791,7 +1024,8 @@
         {
           "id": "p2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Pomnóż $(x-3)(x+4)$.",
           "kroki": [
@@ -811,7 +1045,8 @@
         {
           "id": "p3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Pomnóż $(2x-1)(3x-5)$.",
           "kroki": [
@@ -831,7 +1066,8 @@
         {
           "id": "p4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Pomnóż $(a+2b)(3a-b)$.",
           "kroki": [
@@ -851,7 +1087,8 @@
         {
           "id": "p5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Boki prostokąta mają długości $x+3$ i $x+5$. Zapisz pole prostokąta wyrażeniem i oblicz je dla $x=2$.",
           "kroki": [
@@ -871,7 +1108,8 @@
         {
           "id": "p6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Jaki jest współczynnik przy $x$ i wyraz wolny po wykonaniu mnożenia $(x+4)(x-7)$?",
           "kroki": [
@@ -891,7 +1129,8 @@
         {
           "id": "p7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Uprość $(x+3)(x+1)-(x-2)(x+2)$.",
           "kroki": [
@@ -918,7 +1157,8 @@
         {
           "id": "e1",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Pomnożenie tylko pierwszych i ostatnich wyrazów: $(x+2)(x+5)=x^2+10$.",
           "poprawnie": "Powstają cztery iloczyny: $x^2+5x+2x+10=x^2+7x+10$."
@@ -926,7 +1166,8 @@
         {
           "id": "e2",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Zgubiony znak przy wyrazie ujemnym: $(x-3)(x+4)=x^2+4x+3x-12$.",
           "poprawnie": "$-3\\cdot x=-3x$, więc $x^2+4x-3x-12=x^2+x-12$."
@@ -934,7 +1175,8 @@
         {
           "id": "e3",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Pomylenie znaku iloczynu dwóch liczb ujemnych: $(x-3)(x-4)=x^2-7x-12$.",
           "poprawnie": "$(-3)\\cdot(-4)=12$, więc $x^2-4x-3x+12=x^2-7x+12$."
@@ -942,7 +1184,8 @@
         {
           "id": "e4",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Łączenie wyrazów niepodobnych: $x^2+7x=8x^2$.",
           "poprawnie": "Wyrazy $x^2$ i $7x$ mają różne części literowe, więc zostają osobno."
@@ -950,7 +1193,8 @@
         {
           "id": "e5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Uznanie, że $(x+3)(x+3)=x^2+9$.",
           "poprawnie": "Iloczyn mieszany występuje dwa razy: $x^2+3x+3x+9=x^2+6x+9$."
@@ -958,7 +1202,8 @@
         {
           "id": "e6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Odjęcie tylko pierwszego wyrazu drugiego iloczynu: $A-(x^2-4)=A-x^2-4$.",
           "poprawnie": "Minus przed nawiasem zmienia znaki wszystkich wyrazów: $A-x^2+4$."

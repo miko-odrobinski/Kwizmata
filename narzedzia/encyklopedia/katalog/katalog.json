@@ -150,7 +150,7 @@
       "tytul": "Objętość i pole powierzchni graniastosłupów i ostrosłupów",
       "temat": "bryly",
       "typ": "wzor",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         8
       ],
@@ -699,7 +699,7 @@
       "tytul": "Doświadczenia losowe i prawdopodobieństwo",
       "temat": "dane",
       "typ": "pojecie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         8
       ],
@@ -953,7 +953,7 @@
       "tytul": "Długość okręgu i pole koła",
       "temat": "geometria",
       "typ": "wzor",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         8
       ],
@@ -1020,7 +1020,7 @@
       "tytul": "Dowody geometryczne",
       "temat": "geometria",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         8
       ],
@@ -1240,7 +1240,7 @@
       "tytul": "Kąty środkowe i wpisane, styczna do okręgu",
       "temat": "geometria",
       "typ": "twierdzenie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         8
       ],
@@ -1296,7 +1296,7 @@
       "tytul": "Długość łuku, pole wycinka i pierścienia",
       "temat": "geometria",
       "typ": "wzor",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         8
       ],
@@ -1856,7 +1856,7 @@
       "tytul": "Symetralna odcinka i dwusieczna kąta",
       "temat": "geometria",
       "typ": "twierdzenie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         8
       ],
@@ -1918,7 +1918,7 @@
       "tytul": "Symetria osiowa i środkowa",
       "temat": "geometria",
       "typ": "pojecie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         8
       ],

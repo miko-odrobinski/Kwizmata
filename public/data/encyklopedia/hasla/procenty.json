@@ -8,7 +8,8 @@
       "typ": "metoda",
       "klasy": [
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl6.procent-jako-czesc",
@@ -45,12 +46,16 @@
           "część jako procent"
         ]
       },
+      "streszczenie": {
+        "8": "W klasie VIII obliczanie procentu wielkości, liczby z jej procentu i stosunku procentowego utrwalasz w zadaniach wieloetapowych i egzaminacyjnych; treść jest taka jak w klasach VI–VII."
+      },
       "bloki": [
         {
           "id": "b1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Procent to jedna setna część całości: $1\\%=\\frac{1}{100}$. Całość to $100\\%$. Procentami opisujemy, jaką część całości stanowi dana wielkość, np. „$25\\%$ uczniów jeździ rowerem”."
@@ -59,7 +64,8 @@
           "id": "b2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Cztery procenty warto znać jako ułamki: $100\\%$ to cała wielkość, $50\\%=\\frac{1}{2}$ to połowa, $25\\%=\\frac{1}{4}$ to ćwierć, $10\\%=\\frac{1}{10}$ to jedna dziesiąta, $1\\%=\\frac{1}{100}$ to jedna setna. Procent, którego nie ma na liście, zapisujemy jako ułamek o mianowniku $100$: $20\\%=\\frac{20}{100}=\\frac{1}{5}$."
@@ -68,7 +74,8 @@
           "id": "b3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Aby obliczyć $p\\%$ wielkości, zamieniamy procent na część całości: $50\\%$ to połowa ($n:2$), $25\\%$ to ćwierć ($n:4$), $10\\%$ to $n:10$, $20\\%$ to dwa razy $10\\%$ (albo $n:5$), $1\\%$ to $n:100$. Np. $20\\%$ liczby $350$: $10\\%=350:10=35$, więc $20\\%=2\\cdot 35=70$."
@@ -77,7 +84,8 @@
           "id": "b4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Reszta do całości: jeśli zużyto $p\\%$ wielkości, zostało $100\\%-p\\%$. Obliczamy część ($p\\%$ wielkości) i odejmujemy ją od całości albo od razu liczymy pozostałe procenty."
@@ -86,7 +94,8 @@
           "id": "b5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Procent zawsze dotyczy jakiejś całości. $10\\%$ z $200$ zł to $20$ zł, a $10\\%$ z $50$ zł to tylko $5$ zł. Dwóch procentów nie porównujemy, jeśli nie wiemy, z jakich wielkości je policzono."
@@ -95,7 +104,8 @@
           "id": "b6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "wskazowka",
           "tekst": "Sprawdź sensowność wyniku: część nie może być większa od całości, a $50\\%$ to dokładnie połowa. Obliczenie $10\\%$ to „odcięcie jednego zera”: $10\\%$ z $350$ to $35$."
@@ -103,7 +113,8 @@
         {
           "id": "b7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Procent zapisujemy jako ułamek dziesiętny: $p\\%=\\frac{p}{100}=p:100$. Np. $35\\%=0{,}35$, $8\\%=0{,}08$, $120\\%=1{,}2$, $0{,}5\\%=0{,}005$. Procent danej liczby $n$ to $\\frac{p}{100}\\cdot n$."
@@ -111,7 +122,8 @@
         {
           "id": "b8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Procenty mogą być niecałkowite i większe od $100\\%$: $12{,}5\\%=\\frac{1}{8}$, a $0{,}5\\%$ to połowa jednego procenta. Wielkość $150\\%$ liczby $n$ to $1{,}5\\cdot n$ (cała liczba i jeszcze jej połowa), a $200\\%$ to $2n$. Wynik może więc być większy niż liczba, z której liczymy procent."
@@ -119,7 +131,8 @@
         {
           "id": "b9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Jaki procent liczby $b$ stanowi liczba $a$? Dzielimy część przez całość i wynik zapisujemy jako procent: $\\frac{a}{b}\\cdot 100\\%$. Np. $9$ z $12$ to $\\frac{9}{12}=0{,}75=75\\%$. Liczba, do której porównujemy (całość), stoi w mianowniku."
@@ -127,7 +140,8 @@
         {
           "id": "b10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Zadania z grupami: w klasie jest $25$ uczniów, a $7$ z nich nosi okulary. Okulary ma $\\frac{7}{25}=28\\%$ uczniów, a pozostałe osoby to $100\\%-28\\%=72\\%$ (czyli $18$ uczniów). Wielkości w różnych jednostkach sprowadzamy do jednej: jaki procent $2$ m stanowi $30$ cm? $30:200=0{,}15=15\\%$."
@@ -135,7 +149,8 @@
         {
           "id": "b11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Stężenie procentowe roztworu to jaki procent masy roztworu stanowi substancja rozpuszczona: $\\frac{\\text{masa substancji}}{\\text{masa roztworu}}\\cdot 100\\%$. Masa roztworu to masa substancji i rozpuszczalnika razem. Np. $20$ g soli w $180$ g wody daje roztwór o masie $200$ g, więc stężenie to $\\frac{20}{200}=10\\%$."
@@ -146,7 +161,8 @@
           "id": "w1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "nazwa": "Procent jako ułamek",
           "zapis": "p\\%=\\frac{p}{100}",
@@ -164,7 +180,8 @@
           "id": "w3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "nazwa": "Procent wielkości",
           "zapis": "p\\%\\text{ z }n=\\frac{p}{100}\\cdot n",
@@ -174,7 +191,8 @@
           "id": "w4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "nazwa": "Reszta do całości",
           "zapis": "100\\%-p\\%",
@@ -183,7 +201,8 @@
         {
           "id": "w5",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Procent jako ułamek dziesiętny",
           "zapis": "p\\%=\\frac{p}{100}"
@@ -191,7 +210,8 @@
         {
           "id": "w6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Jaki procent liczby $b$ stanowi $a$",
           "zapis": "\\frac{a}{b}\\cdot 100\\%"
@@ -199,7 +219,8 @@
         {
           "id": "w7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "nazwa": "Stężenie procentowe",
           "zapis": "c=\\frac{m_s}{m_r}\\cdot 100\\%",
@@ -211,7 +232,8 @@
           "id": "k1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Ustal, co jest całością ($100\\%$) i jaki procent masz obliczyć."
         },
@@ -219,7 +241,8 @@
           "id": "k2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Zamień procent na część całości: $50\\%\\rightarrow n:2$, $25\\%\\rightarrow n:4$, $10\\%\\rightarrow n:10$, $20\\%\\rightarrow 2\\cdot(n:10)$, $1\\%\\rightarrow n:100$."
         },
@@ -227,7 +250,8 @@
           "id": "k3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Wykonaj dzielenie (i ewentualnie mnożenie) i zapisz wynik z jednostką."
         },
@@ -235,7 +259,8 @@
           "id": "k4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Gdy trzeba, oblicz resztę: odejmij część od całości."
         },
@@ -243,7 +268,8 @@
           "id": "k5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Sprawdź, czy wynik jest sensowny (część mniejsza od całości)."
         }
@@ -283,7 +309,8 @@
           "id": "p3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Oblicz $50\\%$ liczby $84$.",
           "kroki": [
@@ -299,7 +326,8 @@
           "id": "p4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Buty kosztują $350$ zł. Ile to $10\\%$, a ile $20\\%$ tej ceny?",
           "kroki": [
@@ -320,7 +348,8 @@
           "id": "p5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "W klasie jest $30$ uczniów, a $20\\%$ z nich jeździ do szkoły rowerem. Ilu uczniów jeździ rowerem, a ilu nie?",
           "kroki": [
@@ -405,7 +434,8 @@
         {
           "id": "p9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Zapisz procenty jako ułamki dziesiętne i oblicz: $35\\%$ z $240$, $150\\%$ z $60$, $0{,}5\\%$ z $800$.",
           "kroki": [
@@ -430,7 +460,8 @@
         {
           "id": "p10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Jaki procent liczby $40$ stanowi liczba $14$?",
           "kroki": [
@@ -450,7 +481,8 @@
         {
           "id": "p11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "W klasie jest $25$ uczniów, a $7$ z nich ma okulary. Jaki procent uczniów ma okulary, a jaki nie ma?",
           "kroki": [
@@ -470,7 +502,8 @@
         {
           "id": "p12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Jaki procent długości $2$ m stanowi $30$ cm?",
           "kroki": [
@@ -485,7 +518,8 @@
         {
           "id": "p13",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Rozpuszczono $20$ g soli w $180$ g wody. Jakie jest stężenie procentowe roztworu?",
           "kroki": [
@@ -508,7 +542,8 @@
           "id": "e1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Odjęcie liczby procentów od liczby: $10\\%$ z $350$ to $350-10=340$.",
           "poprawnie": "$10\\%$ to jedna dziesiąta wielkości: $350:10=35$."
@@ -517,7 +552,8 @@
           "id": "e2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Dzielenie przez liczbę procentów: $50\\%$ z $84$ to $84:50$.",
           "poprawnie": "$50\\%=\\frac{1}{2}$, więc $50\\%$ z $84$ to $84:2=42$."
@@ -542,7 +578,8 @@
           "id": "e5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Po wydaniu $30\\%$ pieniędzy zostało $30\\%$.",
           "poprawnie": "Całość to $100\\%$, więc zostało $100\\%-30\\%=70\\%$."
@@ -558,7 +595,8 @@
         {
           "id": "e7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Dzielenie całości przez część: jaki procent $40$ stanowi $14$ – obliczono $40:14\\cdot 100\\%$.",
           "poprawnie": "Część dzielimy przez całość: $\\frac{14}{40}\\cdot 100\\%=35\\%$."
@@ -566,7 +604,8 @@
         {
           "id": "e8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Pominięcie rozpuszczalnika w masie roztworu: $20$ g soli w $180$ g wody to $\\frac{20}{180}\\approx 11\\%$.",
           "poprawnie": "Masa roztworu to $200$ g, więc stężenie to $\\frac{20}{200}=10\\%$."
@@ -574,7 +613,8 @@
         {
           "id": "e9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Zamiana $0{,}5\\%$ na $0{,}5$.",
           "poprawnie": "$0{,}5\\%=0{,}5:100=0{,}005$."
@@ -582,7 +622,8 @@
         {
           "id": "e10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Porównywanie liczb w różnych jednostkach: $30$ cm z $2$ m to $30:2=15$, czyli $1500\\%$.",
           "poprawnie": "Zamień metry na centymetry: $\\frac{30}{200}=15\\%$."
@@ -590,15 +631,12 @@
         {
           "id": "e11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Przekonanie, że procent z liczby nie może przekroczyć tej liczby.",
           "poprawnie": "Dla $p\\gt 100$ wynik jest większy od liczby: $150\\%$ z $60$ to $90$."
         }
-      ],
-      "prerekwizyty": [
-        "ulamki.ulamek-jako-czesc",
-        "ulamki.ulamek-liczby"
       ],
       "grafiki": [
         {
@@ -608,9 +646,14 @@
           "podpis": "Jedna kratka to $1\\%$ całości; $50\\%$ to połowa, $25\\%$ to ćwierć, $10\\%$ to dziesiąta część siatki.",
           "klasy": [
             6,
-            7
+            7,
+            8
           ]
         }
+      ],
+      "prerekwizyty": [
+        "ulamki.ulamek-jako-czesc",
+        "ulamki.ulamek-liczby"
       ]
     },
     {
@@ -620,7 +663,8 @@
       "typ": "metoda",
       "klasy": [
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl6.inne-procenty"
@@ -652,7 +696,19 @@
           "odsetki",
           "rabat na zakupy",
           "liczba z procentu"
+        ],
+        "8": [
+          "punkty procentowe",
+          "kolejne zmiany ceny",
+          "dwie obniżki zamiast jednej",
+          "stężenie procentowe roztworu",
+          "dolanie wody do roztworu",
+          "porównanie ofert w sklepach",
+          "procent z pozostałej kwoty"
         ]
+      },
+      "streszczenie": {
+        "8": "W klasie VIII porównujesz kolejne zmiany z jedną zmianą, odróżniasz punkty procentowe od procentów, liczysz procent z pozostałej kwoty i stężenie procentowe roztworu."
       },
       "bloki": [
         {
@@ -667,7 +723,8 @@
           "id": "b2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Dowolny procent wielkości obliczamy przez jeden procent: $1\\%$ wielkości to jej setna część, a $p\\%$ to $p$ takich części. Np. $15\\%$ z $240$ zł: $1\\%=240:100=2{,}4$ zł, więc $15\\%=15\\cdot 2{,}4=36$ zł."
@@ -676,7 +733,8 @@
           "id": "b3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Obniżka o $p\\%$: od ceny odejmujemy $p\\%$ ceny. Podwyżka o $p\\%$: do ceny dodajemy $p\\%$ ceny. Po obniżce o $30\\%$ płacimy $100\\%-30\\%=70\\%$ dawnej ceny, po podwyżce o $15\\%$ płacimy $115\\%$ dawnej ceny."
@@ -685,7 +743,8 @@
           "id": "b4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Całość na podstawie jej części: jeśli $p\\%$ całości to $c$, to $1\\%$ całości to $c:p$, a cała wielkość ($100\\%$) to $100\\cdot(c:p)$. Np. $12\\%$ liczby to $36$, więc $1\\%$ to $36:12=3$, a liczba to $300$."
@@ -694,7 +753,8 @@
           "id": "b5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Jaki procent liczby $n$ stanowi liczba $c$? Obliczamy $1\\%$ liczby $n$, czyli $n:100$, i sprawdzamy, ile razy mieści się w nim $c$. Np. $45$ zł z $300$ zł: $1\\%$ to $3$ zł, a $45:3=15$, więc $15\\%$."
@@ -703,7 +763,8 @@
           "id": "b6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Kolejne zmiany ceny liczymy za każdym razem od aktualnej ceny. Podwyżka o $10\\%$, a potem obniżka o $10\\%$ nie przywraca ceny początkowej: $200\\rightarrow 220\\rightarrow 198$ zł."
@@ -711,7 +772,8 @@
         {
           "id": "b7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Współczynnik zmiany: obniżka o $p\\%$ to pomnożenie ceny przez $1-\\frac{p}{100}$, a podwyżka o $p\\%$ – przez $1+\\frac{p}{100}$. Cena $200$ zł po obniżce o $15\\%$ to $0{,}85\\cdot 200=170$ zł. Dwie kolejne zmiany to mnożenie przez oba współczynniki: podwyżka o $20\\%$ i obniżka o $20\\%$ dają $1{,}2\\cdot 0{,}8=0{,}96$, czyli cena łącznie spada o $4\\%$."
@@ -719,7 +781,8 @@
         {
           "id": "b8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "O ile procent liczba $b$ jest większa (mniejsza) od liczby $a$? Różnicę dzielimy przez liczbę, z którą porównujemy, czyli przez $a$, i zapisujemy wynik w procentach: $\\frac{b-a}{a}\\cdot 100\\%$. Liczba $60$ jest o $\\frac{10}{50}=20\\%$ większa od $50$, ale $50$ jest o $\\frac{10}{60}\\approx 16{,}7\\%$ mniejsze od $60$. Punkt odniesienia ma znaczenie."
@@ -727,7 +790,8 @@
         {
           "id": "b9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Procent z procentu: $p\\%$ z $r\\%$ liczby $n$ to $\\frac{p}{100}\\cdot\\frac{r}{100}\\cdot n$. Np. $20\\%$ z $50\\%$ liczby $80$: $0{,}2\\cdot 0{,}5\\cdot 80=8$. Procentów nie dodajemy: $20\\%$ z $50\\%$ to nie $70\\%$."
@@ -735,7 +799,8 @@
         {
           "id": "b10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Cofanie zmiany: jeśli po zmianie wielkość wynosi $c$, a zmieniono ją o współczynnik $m$, to dawna wielkość to $c:m$. Po podwyżce o $25\\%$ cena $150$ zł oznacza cenę dawną $150:1{,}25=120$ zł. Po dwóch zmianach dzielimy kolejno przez oba współczynniki."
@@ -743,7 +808,8 @@
         {
           "id": "b11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Liczba z jej procentu: jeśli $p\\%$ liczby wynosi $c$, to liczba to $c:\\frac{p}{100}$. Dla $12{,}5\\%$ i wyniku $30$ mamy $30:0{,}125=240$. Wynik sprawdzamy: $12{,}5\\%$ z $240$ to $30$."
@@ -751,7 +817,8 @@
         {
           "id": "b12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Lokata z kapitalizacją roczną: odsetki dopisywane po każdym roku powiększają kapitał, więc następne odsetki liczy się od nowej kwoty. Po $2$ latach kapitał $K$ przy oprocentowaniu $s\\%$ to $K\\cdot\\left(1+\\frac{s}{100}\\right)^2$. Np. $1000$ zł przy $5\\%$: $1000\\cdot 1{,}05=1050$ zł, a po drugim roku $1050\\cdot 1{,}05=1102{,}50$ zł, a nie $1100$ zł."
@@ -759,10 +826,43 @@
         {
           "id": "b13",
           "klasy": [
-            7
+            7,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Rabat na zakupy: gdy udzielono rabatu od całej kwoty, najpierw obliczamy cenę bez rabatu, potem pozostałą część. Pięć biletów po $18$ zł z rabatem $30\\%$: $5\\cdot 18=90$ zł, po rabacie $0{,}7\\cdot 90=63$ zł. Wynik zapisujemy z jednostką, a reszta z banknotu to różnica kwot."
+        },
+        {
+          "id": "v8b1",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Dwie kolejne obniżki nie sumują się: obniżka o $20\\%$, a potem o $10\\%$ to mnożniki $0{,}8\\cdot 0{,}9=0{,}72$, czyli łączna obniżka o $28\\%$, a nie o $30\\%$. Takie same zasady działają dla podwyżek i dla zmian mieszanych."
+        },
+        {
+          "id": "v8b2",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Punkty procentowe to różnica dwóch wartości procentowych. Gdy poparcie wzrosło z $40\\%$ do $55\\%$, wzrost wynosi $15$ punktów procentowych, a względnie $\\frac{15}{40}=37{,}5\\%$."
+        },
+        {
+          "id": "v8b3",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Procent z pozostałej kwoty: jeśli najpierw wydano $p\\%$, a potem $q\\%$ tego, co zostało, to zostaje $(1-\\frac{p}{100})(1-\\frac{q}{100})$ całości. Dla $40\\%$ i $25\\%$ zostaje $0{,}6\\cdot 0{,}75=0{,}45$ całości, czyli $45\\%$, a nie $35\\%$."
+        },
+        {
+          "id": "v8b4",
+          "klasy": [
+            8
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Stężenie procentowe roztworu to stosunek masy substancji do masy całego roztworu: $c=\\frac{m_s}{m_r}\\cdot 100\\%$. Po dolaniu wody masa soli się nie zmienia, rośnie tylko masa roztworu: $200$ g roztworu $15\\%$ zawiera $30$ g soli, a po dolaniu $100$ g wody ma stężenie $\\frac{30}{300}=10\\%$."
         }
       ],
       "wzory": [
@@ -770,7 +870,8 @@
           "id": "w1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "nazwa": "Procent przez jeden procent",
           "zapis": "p\\%\\text{ z }n=(n:100)\\cdot p",
@@ -780,7 +881,8 @@
           "id": "w2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "nazwa": "Cena po obniżce o p%",
           "zapis": "n-\\frac{p}{100}\\cdot n=\\frac{100-p}{100}\\cdot n",
@@ -790,7 +892,8 @@
           "id": "w3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "nazwa": "Cena po podwyżce o p%",
           "zapis": "n+\\frac{p}{100}\\cdot n=\\frac{100+p}{100}\\cdot n",
@@ -800,7 +903,8 @@
           "id": "w4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "nazwa": "Całość, gdy p% całości to c",
           "zapis": "n=(c:p)\\cdot 100",
@@ -812,7 +916,8 @@
           "id": "k1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Ustal, która wielkość jest całością ($100\\%$) w danym etapie zadania."
         },
@@ -820,7 +925,8 @@
           "id": "k2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Oblicz $1\\%$ całości (podziel przez $100$) albo przejdź od części do całości przez $1\\%$."
         },
@@ -828,7 +934,8 @@
           "id": "k3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Pomnóż $1\\%$ przez liczbę procentów. Przy obniżce odejmij wynik od ceny, przy podwyżce dodaj."
         },
@@ -836,7 +943,8 @@
           "id": "k4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Przy kilku zmianach powtórz kroki, licząc za każdym razem od nowej ceny."
         },
@@ -844,7 +952,8 @@
           "id": "k5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tekst": "Sprawdź sensowność: po obniżce cena maleje, po podwyżce rośnie."
         }
@@ -854,7 +963,8 @@
           "id": "p1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Oblicz $15\\%$ ze $240$ zł.",
           "kroki": [
@@ -875,7 +985,8 @@
           "id": "p2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Rower kosztował $800$ zł. Cenę obniżono o $35\\%$. Ile kosztuje po obniżce?",
           "kroki": [
@@ -901,7 +1012,8 @@
           "id": "p3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Sweter kosztował $120$ zł. Cenę podniesiono o $15\\%$. Ile kosztuje po podwyżce?",
           "kroki": [
@@ -927,7 +1039,8 @@
           "id": "p4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "$12\\%$ pewnej liczby to $36$. Jaka to liczba?",
           "kroki": [
@@ -948,7 +1061,8 @@
           "id": "p5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Po obniżce o $30\\%$ plecak kosztuje $140$ zł. Ile kosztował przed obniżką?",
           "kroki": [
@@ -973,7 +1087,8 @@
           "id": "p6",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Ile procent kwoty $300$ zł stanowi $45$ zł?",
           "kroki": [
@@ -994,7 +1109,8 @@
           "id": "p7",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "tresc": "Cenę $200$ zł podniesiono o $10\\%$, a potem nową cenę obniżono o $10\\%$. Ile wynosi cena końcowa?",
           "kroki": [
@@ -1014,7 +1130,8 @@
         {
           "id": "p8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Ile to jest $20\\%$ z $50\\%$ liczby $80$?",
           "kroki": [
@@ -1034,7 +1151,8 @@
         {
           "id": "p9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "O ile procent liczba $60$ jest większa od $50$ i o ile procent liczba $50$ jest mniejsza od $60$?",
           "kroki": [
@@ -1054,7 +1172,8 @@
         {
           "id": "p10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Cena $200$ zł wzrosła o $20\\%$, a potem nową cenę obniżono o $20\\%$. Jaka jest cena końcowa i o ile procent zmieniła się cena łącznie?",
           "kroki": [
@@ -1079,7 +1198,8 @@
         {
           "id": "p11",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Po podwyżce o $25\\%$ towar kosztuje $150$ zł. Ile kosztował przed podwyżką?",
           "kroki": [
@@ -1099,7 +1219,8 @@
         {
           "id": "p12",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Na lokatę wpłacono $1000$ zł z oprocentowaniem $5\\%$ w skali roku, a odsetki są dopisywane po każdym roku. Ile będzie na lokacie po $2$ latach?",
           "kroki": [
@@ -1119,7 +1240,8 @@
         {
           "id": "p13",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "$12{,}5\\%$ pewnej liczby to $30$. Jaka to liczba?",
           "kroki": [
@@ -1139,7 +1261,8 @@
         {
           "id": "p14",
           "klasy": [
-            7
+            7,
+            8
           ],
           "tresc": "Kupiono $5$ biletów po $18$ zł i dostano $30\\%$ rabatu od całej kwoty. Ile zapłacono?",
           "kroki": [
@@ -1155,6 +1278,106 @@
             }
           ],
           "odpowiedz": "Zapłacono $63$ zł."
+        },
+        {
+          "id": "v8p1",
+          "klasy": [
+            8
+          ],
+          "tresc": "Towar kosztuje $400$ zł. W sklepie A obniżono cenę raz o $30\\%$, w sklepie B najpierw o $20\\%$, a potem nową cenę o $10\\%$. W którym sklepie cena jest niższa i o ile?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Sklep A.",
+              "zapis": "400\\cdot 0{,}7=280"
+            },
+            {
+              "id": "s2",
+              "tekst": "Sklep B.",
+              "zapis": "400\\cdot 0{,}8\\cdot 0{,}9=288"
+            }
+          ],
+          "odpowiedz": "W sklepie A cena jest niższa o $8$ zł ($280$ zł wobec $288$ zł)."
+        },
+        {
+          "id": "v8p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Poparcie dla projektu wzrosło z $40\\%$ do $55\\%$. O ile punktów procentowych i o ile procent wzrosło?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Różnica wartości procentowych.",
+              "zapis": "55-40=15"
+            },
+            {
+              "id": "s2",
+              "tekst": "Odniesienie do wartości początkowej.",
+              "zapis": "\\frac{15}{40}=0{,}375=37{,}5\\%"
+            }
+          ],
+          "odpowiedz": "Wzrost to $15$ punktów procentowych, czyli $37{,}5\\%$."
+        },
+        {
+          "id": "v8p3",
+          "klasy": [
+            8
+          ],
+          "tresc": "Kasia wydała $40\\%$ oszczędności na książki, a potem $25\\%$ pozostałej kwoty na bilety. Zostało jej $90$ zł. Ile miała na początku?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Po książkach zostało $60\\%$, po biletach $75\\%$ z tego.",
+              "zapis": "0{,}6\\cdot 0{,}75=0{,}45"
+            },
+            {
+              "id": "s2",
+              "tekst": "$0{,}45$ całości to $90$ zł.",
+              "zapis": "90:0{,}45=200"
+            }
+          ],
+          "odpowiedz": "Miała $200$ zł."
+        },
+        {
+          "id": "v8p4",
+          "klasy": [
+            8
+          ],
+          "tresc": "Do $200$ g roztworu soli o stężeniu $15\\%$ dolano $100$ g wody. Jakie stężenie ma nowy roztwór?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Masa soli.",
+              "zapis": "0{,}15\\cdot 200=30"
+            },
+            {
+              "id": "s2",
+              "tekst": "Nowa masa roztworu to $300$ g.",
+              "zapis": "\\frac{30}{300}=0{,}1=10\\%"
+            }
+          ],
+          "odpowiedz": "Stężenie wynosi $10\\%$."
+        },
+        {
+          "id": "v8p5",
+          "klasy": [
+            8
+          ],
+          "tresc": "Cenę towaru podniesiono o $20\\%$, a potem nową cenę obniżono o $25\\%$. Teraz towar kosztuje $270$ zł. Ile kosztował na początku?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Łączny mnożnik.",
+              "zapis": "1{,}2\\cdot 0{,}75=0{,}9"
+            },
+            {
+              "id": "s2",
+              "tekst": "Cena początkowa.",
+              "zapis": "270:0{,}9=300"
+            }
+          ],
+          "odpowiedz": "Towar kosztował $300$ zł."
         }
       ],
       "typoweBledy": [
@@ -1162,7 +1385,8 @@
           "id": "e1",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Odejmowanie procentów jak złotych: po obniżce o $20\\%$ ceny $150$ zł płacimy $150-20=130$ zł.",
           "poprawnie": "$20\\%$ ze $150$ zł to $30$ zł, więc cena po obniżce to $150-30=120$ zł."
@@ -1171,7 +1395,8 @@
           "id": "e2",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Doliczenie procentu do ceny po obniżce przy szukaniu ceny dawnej: po obniżce o $30\\%$ cena to $140$ zł, więc dawna to $140+30\\%\\cdot140=182$ zł.",
           "poprawnie": "$140$ zł to $70\\%$ dawnej ceny, więc dawna cena to $140:70\\cdot 100=200$ zł."
@@ -1180,7 +1405,8 @@
           "id": "e3",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Liczenie drugiej zmiany od ceny początkowej: $200\\rightarrow220$, potem obniżka $10\\%$ z $200$ daje $200$ zł.",
           "poprawnie": "Druga zmiana dotyczy aktualnej ceny $220$ zł: $220-22=198$ zł."
@@ -1189,7 +1415,8 @@
           "id": "e4",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Dzielenie przez liczbę procentów: $15\\%$ z $240$ to $240:15=16$.",
           "poprawnie": "Najpierw $1\\%$: $240:100=2{,}4$, potem $15\\cdot 2{,}4=36$."
@@ -1198,7 +1425,8 @@
           "id": "e5",
           "klasy": [
             6,
-            7
+            7,
+            8
           ],
           "blad": "Przekonanie, że podwyżka o $50\\%$ i obniżka o $50\\%$ wracają do ceny początkowej.",
           "poprawnie": "$100\\rightarrow150\\rightarrow75$. Obniżka dotyczy nowej ceny, więc cena końcowa jest niższa od początkowej."
@@ -1206,7 +1434,8 @@
         {
           "id": "e6",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Dodanie zmian procentowych: podwyżka o $20\\%$ i obniżka o $20\\%$ dają cenę początkową.",
           "poprawnie": "Druga zmiana dotyczy nowej ceny: $1{,}2\\cdot 0{,}8=0{,}96$, czyli cena jest o $4\\%$ niższa."
@@ -1214,7 +1443,8 @@
         {
           "id": "e7",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Zły punkt odniesienia: skoro $60$ jest o $20\\%$ większe od $50$, to $50$ jest o $20\\%$ mniejsze od $60$.",
           "poprawnie": "Dzielimy przez liczbę, z którą porównujemy: $\\frac{10}{60}\\approx 16{,}7\\%$."
@@ -1222,7 +1452,8 @@
         {
           "id": "e8",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Doliczenie odsetek w prostym schemacie: $5\\%$ przez $2$ lata to $10\\%$, czyli $1100$ zł.",
           "poprawnie": "Odsetki za drugi rok liczy się od nowej kwoty: $1050\\cdot 1{,}05=1102{,}50$ zł."
@@ -1230,7 +1461,8 @@
         {
           "id": "e9",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Cofanie podwyżki przez odjęcie procentu od ceny nowej: po podwyżce o $25\\%$ cena $150$ zł, więc dawna to $150-0{,}25\\cdot 150$.",
           "poprawnie": "Dzielimy przez współczynnik: $150:1{,}25=120$ zł."
@@ -1238,14 +1470,44 @@
         {
           "id": "e10",
           "klasy": [
-            7
+            7,
+            8
           ],
           "blad": "Dodawanie procentów przy procencie z procentu: $20\\%$ z $50\\%$ to $70\\%$.",
           "poprawnie": "Mnożymy ułamki: $0{,}2\\cdot 0{,}5=0{,}1$, czyli $10\\%$."
+        },
+        {
+          "id": "v8e1",
+          "klasy": [
+            8
+          ],
+          "blad": "Dodanie procentów kolejnych obniżek: $20\\%+10\\%=30\\%$.",
+          "poprawnie": "Mnożymy współczynniki: $0{,}8\\cdot 0{,}9=0{,}72$, czyli obniżka o $28\\%$."
+        },
+        {
+          "id": "v8e2",
+          "klasy": [
+            8
+          ],
+          "blad": "Mylenie punktów procentowych z procentami: „wzrost z $40\\%$ do $55\\%$ to wzrost o $15\\%$”.",
+          "poprawnie": "To $15$ punktów procentowych, a względnie $37{,}5\\%$."
+        },
+        {
+          "id": "v8e3",
+          "klasy": [
+            8
+          ],
+          "blad": "Po dolaniu wody uznanie, że stężenie się nie zmieniło, albo liczenie soli z nowej masy.",
+          "poprawnie": "Masa soli jest stała ($30$ g), a nową masę roztworu wstawiamy do mianownika: $\\frac{30}{300}=10\\%$."
+        },
+        {
+          "id": "v8e4",
+          "klasy": [
+            8
+          ],
+          "blad": "Procent z pozostałej kwoty liczony od całości: $40\\%+25\\%=65\\%$ wydano, zostało $35\\%$.",
+          "poprawnie": "Drugi procent dotyczy reszty: zostaje $60\\%\\cdot 75\\%=45\\%$ całości."
         }
-      ],
-      "prerekwizyty": [
-        "procenty.procent-i-obliczanie"
       ],
       "grafiki": [
         {
@@ -1255,9 +1517,13 @@
           "podpis": "Obniżka o $30\\%$ ceny $200$ zł: $30\\%=60$ zł, a po obniżce płacimy $70\\%=140$ zł.",
           "klasy": [
             6,
-            7
+            7,
+            8
           ]
         }
+      ],
+      "prerekwizyty": [
+        "procenty.procent-i-obliczanie"
       ]
     }
   ]

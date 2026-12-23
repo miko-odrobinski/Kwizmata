@@ -13,7 +13,8 @@
         4,
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl4.dodawanie-ulamkow",
@@ -32,7 +33,8 @@
       ],
       "streszczenie": {
         "6": "W klasie VI dodawanie i odejmowanie ułamków zwykłych utrwalasz w wyrażeniach arytmetycznych i przy różnicy ułamków; treść jest taka jak w klasach IV–V.",
-        "7": "W klasie VII dodawanie i odejmowanie ułamków utrwalasz przy liczbach wymiernych, równaniach z ułamkami i procentach."
+        "7": "W klasie VII dodawanie i odejmowanie ułamków utrwalasz przy liczbach wymiernych, równaniach z ułamkami i procentach.",
+        "8": "W klasie VIII dodawanie i odejmowanie ułamków utrwalasz w wyrażeniach z liczbami wymiernymi, równaniach z ułamkami i procentach; treść jest taka jak w klasach IV–VII."
       },
       "bloki": [
         {
@@ -51,7 +53,8 @@
           "tekst": "Ułamki o różnych mianownikach najpierw sprowadzamy do wspólnego mianownika, czyli rozszerzamy je tak, aby miały ten sam mianownik. Potem dodajemy lub odejmujemy liczniki. Najwygodniej wziąć najmniejszy wspólny mianownik, czyli NWW mianowników, np. $\\frac{1}{4}+\\frac{1}{6}=\\frac{3}{12}+\\frac{2}{12}=\\frac{5}{12}$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -60,7 +63,8 @@
           "tekst": "Liczby mieszane możemy dodawać na dwa sposoby: zamienić je na ułamki niewłaściwe albo dodać osobno części całkowite i osobno części ułamkowe. Przy odejmowaniu liczb mieszanych, gdy ułamek odjemnika jest większy od ułamka odjemnej, „pożyczamy” jedną całość: $3\\frac{1}{4}=2\\frac{5}{4}$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -69,7 +73,8 @@
           "tekst": "Mianowniki możemy też pomnożyć przez siebie, np. dla $4$ i $6$ otrzymamy $24$. Rachunek jest wtedy dłuższy i wynik trzeba częściej skracać, dlatego warto szukać NWW.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         }
       ],
@@ -83,7 +88,8 @@
           "tekst": "Przy liczbach mieszanych zamień je na ułamki niewłaściwe albo działaj osobno na częściach całkowitych i ułamkowych.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -91,7 +97,8 @@
           "tekst": "Gdy mianowniki są różne, znajdź wspólny mianownik (najlepiej NWW) i rozszerz oba ułamki do tego mianownika.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -186,7 +193,8 @@
           "odpowiedz": "$\\frac{1}{4}+\\frac{1}{6}=\\frac{5}{12}$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -211,7 +219,8 @@
           "odpowiedz": "$\\frac{5}{6}-\\frac{3}{8}=\\frac{11}{24}$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -237,7 +246,8 @@
           "odpowiedz": "$\\frac{3}{4}+\\frac{5}{6}=1\\frac{7}{12}$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -263,7 +273,8 @@
           "odpowiedz": "$2\\frac{1}{3}+1\\frac{3}{4}=4\\frac{1}{12}$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -289,7 +300,8 @@
           "odpowiedz": "$3\\frac{1}{4}-1\\frac{1}{2}=1\\frac{3}{4}$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         }
       ],
@@ -310,7 +322,8 @@
           "poprawnie": "Najpierw wspólny mianownik: $\\frac{1}{2}+\\frac{1}{3}=\\frac{3}{6}+\\frac{2}{6}=\\frac{5}{6}$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -319,7 +332,8 @@
           "poprawnie": "Licznik mnożymy przez tę samą liczbę co mianownik: $\\frac{1}{4}=\\frac{3}{12}$ i $\\frac{1}{6}=\\frac{2}{12}$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -328,7 +342,8 @@
           "poprawnie": "Ułamek odjemnika jest większy, więc pożyczamy całość: $2\\frac{5}{4}-1\\frac{2}{4}=1\\frac{3}{4}$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         }
       ],
@@ -349,7 +364,8 @@
         4,
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl4.dzialania-dziesietne",
@@ -367,7 +383,8 @@
       ],
       "streszczenie": {
         "6": "W klasie VI działania na ułamkach dziesiętnych utrwalasz w wyrażeniach i przy obliczeniach procentowych; treść jest taka jak w klasach IV–V.",
-        "7": "W klasie VII działania na ułamkach dziesiętnych utrwalasz przy procentach, notacji wykładniczej i obliczeniach średniej."
+        "7": "W klasie VII działania na ułamkach dziesiętnych utrwalasz przy procentach, notacji wykładniczej i obliczeniach średniej.",
+        "8": "W klasie VIII działania na ułamkach dziesiętnych utrwalasz przy procentach, kole (przybliżenie $\\pi\\approx 3{,}14$) i w zadaniach egzaminacyjnych; treść jest taka jak w klasach IV–VII."
       },
       "bloki": [
         {
@@ -386,7 +403,8 @@
           "tekst": "Ułamki dziesiętne mnożymy pisemnie jak liczby naturalne, pomijając przecinki. W wyniku oddzielamy przecinkiem tyle cyfr od prawej strony, ile cyfr po przecinku mają oba czynniki łącznie. Np. $1{,}2\\cdot 0{,}03$: $12\\cdot 3=36$, a po przecinku jest $1+2=3$ cyfry, więc wynik to $0{,}036$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -395,7 +413,8 @@
           "tekst": "Mnożenie przez $10$, $100$, $1000$ polega na przesunięciu przecinka w prawo o tyle miejsc, ile zer ma mnożnik, np. $3{,}47\\cdot 100=347$. Gdy brakuje cyfr, dopisujemy zera: $0{,}5\\cdot 1000=500$. Mnożenie przez $0{,}1$ lub $0{,}01$ przesuwa przecinek w lewo: $82\\cdot 0{,}1=8{,}2$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -404,7 +423,8 @@
           "tekst": "Przy mnożeniu nie trzeba wyrównywać przecinków. Wynik sprawdź szacowaniem, np. $3{,}8\\cdot 2{,}1\\approx 4\\cdot 2=8$. Mnożenie przez liczbę mniejszą od $1$ zmniejsza wynik, a przez liczbę większą od $1$ go zwiększa.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         }
       ],
@@ -434,7 +454,8 @@
           "tekst": "Mnożenie: zapisz czynniki jeden pod drugim i na razie pomiń przecinki.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -442,7 +463,8 @@
           "tekst": "Pomnóż liczby jak liczby naturalne.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -450,7 +472,8 @@
           "tekst": "Policz cyfry po przecinku w obu czynnikach łącznie.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -458,7 +481,8 @@
           "tekst": "W wyniku odetnij przecinkiem tyle cyfr od prawej, ile policzyłeś. Gdy cyfr jest za mało, dopisz zera z przodu, np. $0{,}036$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -466,7 +490,8 @@
           "tekst": "Oszacuj wynik, aby sprawdzić położenie przecinka.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         }
       ],
@@ -548,7 +573,8 @@
           "odpowiedz": "$2{,}4\\cdot 3=7{,}2$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -573,7 +599,8 @@
           "odpowiedz": "$1{,}5\\cdot 0{,}4=0{,}6$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -594,7 +621,8 @@
           "odpowiedz": "$0{,}12\\cdot 0{,}3=0{,}036$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -619,7 +647,8 @@
           "odpowiedz": "$3{,}8\\cdot 2{,}1=7{,}98$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -645,7 +674,8 @@
           "odpowiedz": "$456$, $700$ i $8{,}2$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -671,7 +701,8 @@
           "odpowiedz": "Za jabłka zapłacimy $9{,}50$ zł.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         }
       ],
@@ -692,7 +723,8 @@
           "poprawnie": "Liczymy cyfry po przecinku w obu czynnikach: $2+1=3$, więc $0{,}12\\cdot 0{,}3=0{,}036$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -701,7 +733,8 @@
           "poprawnie": "$2\\cdot 3=6$ i dwie cyfry po przecinku, więc $0{,}2\\cdot 0{,}3=0{,}06$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -710,7 +743,8 @@
           "poprawnie": "Mnożenie przez liczbę mniejszą od $1$ zmniejsza: $5\\cdot 0{,}1=0{,}5$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         },
         {
@@ -719,7 +753,8 @@
           "poprawnie": "Mnożenie przez $100$ powiększa liczbę: $4{,}5\\cdot 100=450$.",
           "klasy": [
             5,
-            7
+            7,
+            8
           ]
         }
       ],
@@ -829,7 +864,8 @@
       "klasy": [
         5,
         6,
-        7
+        7,
+        8
       ],
       "zagadnienia": [
         "kl5.mnozenie-ulamkow"
@@ -846,7 +882,8 @@
       ],
       "streszczenie": {
         "6": "W klasie VI mnożenie i dzielenie ułamków utrwalasz przy ułamku liczby, potęgach ułamków i wyrażeniach; treść jest taka jak w klasie V.",
-        "7": "W klasie VII mnożenie i dzielenie ułamków utrwalasz przy liczbach wymiernych, potęgach i równaniach z ułamkami; treść jest taka jak w klasie V."
+        "7": "W klasie VII mnożenie i dzielenie ułamków utrwalasz przy liczbach wymiernych, potęgach i równaniach z ułamkami; treść jest taka jak w klasie V.",
+        "8": "W klasie VIII mnożenie i dzielenie ułamków utrwalasz w wyrażeniach z liczbami wymiernymi, równaniach i prawdopodobieństwie; treść jest taka jak w klasach V–VII."
       },
       "bloki": [
         {
@@ -1714,7 +1751,8 @@
       "typ": "metoda",
       "klasy": [
         5,
-        6
+        6,
+        8
       ],
       "zagadnienia": [
         "kl5.ulamek-liczby",
@@ -1741,6 +1779,9 @@
           "obniżka o ułamek ceny"
         ]
       },
+      "streszczenie": {
+        "8": "W klasie VIII ułamek liczby i liczbę na podstawie jej części utrwalasz w zadaniach z procentami, prawdopodobieństwem i wycinkiem koła; treść jest taka jak w klasach V–VII."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -1765,7 +1806,8 @@
         {
           "id": "b5",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "definicja",
           "tekst": "Liczba na podstawie jej części: jeśli $\\frac{a}{b}$ pewnej liczby wynosi $c$, to jedna $b$-ta tej liczby to $c:a$, a cała liczba to $(c:a)\\cdot b$. Np. jeśli $\\frac{2}{5}$ liczby to $12$, to $\\frac{1}{5}$ to $12:2=6$, a cała liczba to $6\\cdot 5=30$."
@@ -1773,7 +1815,8 @@
         {
           "id": "b6",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Sprawdzenie: policz część z otrzymanej liczby. $\\frac{2}{5}$ z $30$ to $30:5\\cdot 2=12$, co zgadza się z treścią. Jeśli znamy resztę, np. po wydaniu $\\frac{3}{8}$ kwoty zostało $100$ zł, to reszta to $\\frac{5}{8}$ ($1-\\frac{3}{8}$), więc $\\frac{1}{8}$ to $100:5=20$ zł, a cała kwota to $8\\cdot 20=160$ zł."
@@ -1781,7 +1824,8 @@
         {
           "id": "b7",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "tekst",
           "tekst": "Powiększanie liczby o jej część: do liczby dodajemy tę część. Pomniejszanie: część odejmujemy. Np. $40$ powiększone o $\\frac{1}{4}$ tej liczby to $40+10=50$, a $40$ pomniejszone o $\\frac{3}{8}$ tej liczby to $40-15=25$. Tak samo liczymy ceny po obniżce albo podwyżce o część ceny."
@@ -1789,7 +1833,8 @@
         {
           "id": "b8",
           "klasy": [
-            6
+            6,
+            8
           ],
           "rodzaj": "uwaga",
           "tekst": "Część dotyczy zawsze tej samej całości: „powiększ $40$ o $\\frac{1}{4}$” to nie dodanie $\\frac{1}{4}$ do $40$, tylko dodanie $\\frac{1}{4}$ liczby $40$, czyli $10$."
@@ -1811,7 +1856,8 @@
         {
           "id": "w3",
           "klasy": [
-            6
+            6,
+            8
           ],
           "nazwa": "Liczba na podstawie jej części",
           "zapis": "n=c:\\frac{a}{b}=c\\cdot\\frac{b}{a}",
@@ -1820,7 +1866,8 @@
         {
           "id": "w4",
           "klasy": [
-            6
+            6,
+            8
           ],
           "nazwa": "Powiększenie liczby o jej część",
           "zapis": "n+\\frac{a}{b}\\cdot n=\\left(1+\\frac{a}{b}\\right)\\cdot n",
@@ -1829,7 +1876,8 @@
         {
           "id": "w5",
           "klasy": [
-            6
+            6,
+            8
           ],
           "nazwa": "Pomniejszenie liczby o jej część",
           "zapis": "n-\\frac{a}{b}\\cdot n=\\left(1-\\frac{a}{b}\\right)\\cdot n",
@@ -1860,28 +1908,32 @@
         {
           "id": "k6",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tekst": "Gdy znasz część, a szukasz całości: podziel część przez licznik, a wynik pomnóż przez mianownik."
         },
         {
           "id": "k7",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tekst": "Gdy znasz resztę, oblicz najpierw, jaką częścią całości jest reszta ($1-\\frac{a}{b}$), a potem postępuj jak wyżej."
         },
         {
           "id": "k8",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tekst": "Gdy zmieniasz liczbę o jej część: oblicz tę część i dodaj ją do liczby (powiększanie) albo odejmij (pomniejszanie)."
         },
         {
           "id": "k9",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tekst": "Sprawdź wynik, obliczając część z całości."
         }
@@ -2014,7 +2066,8 @@
         {
           "id": "p8",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "$\\frac{2}{5}$ pewnej liczby to $12$. Jaka to liczba?",
           "kroki": [
@@ -2038,7 +2091,8 @@
         {
           "id": "p9",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Marek przeczytał $\\frac{3}{8}$ książki, czyli $60$ stron. Ile stron ma cała książka?",
           "kroki": [
@@ -2058,7 +2112,8 @@
         {
           "id": "p10",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Przeczytałem $\\frac{3}{8}$ książki i zostało mi $100$ stron. Ile stron ma książka?",
           "kroki": [
@@ -2082,7 +2137,8 @@
         {
           "id": "p11",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Powiększ liczbę $40$ o $\\frac{1}{4}$ tej liczby oraz pomniejsz ją o $\\frac{3}{8}$ tej liczby.",
           "kroki": [
@@ -2102,7 +2158,8 @@
         {
           "id": "p12",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Plecak kosztował $120$ zł. Cenę obniżono o $\\frac{1}{4}$ ceny. Ile kosztuje po obniżce?",
           "kroki": [
@@ -2122,7 +2179,8 @@
         {
           "id": "p13",
           "klasy": [
-            6
+            6,
+            8
           ],
           "tresc": "Do $2\\frac{1}{2}$ kg mąki dosypano jeszcze $\\frac{1}{5}$ tej masy. Ile mąki jest teraz?",
           "kroki": [
@@ -2169,7 +2227,8 @@
         {
           "id": "e6",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Mnożenie zamiast dzielenia przy szukaniu całości: $\\frac{2}{5}$ liczby to $12$, więc liczba to $12\\cdot\\frac{2}{5}=4{,}8$.",
           "poprawnie": "Część jest mniejsza od całości. Dzielimy przez licznik i mnożymy przez mianownik: $12:2\\cdot 5=30$."
@@ -2177,7 +2236,8 @@
         {
           "id": "e7",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Dzielenie przez mianownik zamiast przez licznik: $12:5\\cdot 2=4{,}8$.",
           "poprawnie": "Najpierw ustal, ile wynosi jedna część: $\\frac{2}{5}$ to $12$, więc $\\frac{1}{5}$ to $12:2=6$."
@@ -2185,7 +2245,8 @@
         {
           "id": "e8",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Dodanie ułamka do liczby: $40$ powiększone o $\\frac{1}{4}$ to $40\\frac{1}{4}$.",
           "poprawnie": "Dodajemy $\\frac{1}{4}$ liczby $40$, czyli $10$: $40+10=50$."
@@ -2193,7 +2254,8 @@
         {
           "id": "e9",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Pominięcie odejmowania: $40$ pomniejszone o $\\frac{3}{8}$ to $15$.",
           "poprawnie": "Liczba $15$ to część do odjęcia. Wynik to $40-15=25$."
@@ -2201,14 +2263,12 @@
         {
           "id": "e10",
           "klasy": [
-            6
+            6,
+            8
           ],
           "blad": "Uznanie, że po wydaniu $\\frac{3}{8}$ kwoty zostało $\\frac{3}{8}$.",
           "poprawnie": "Zostało $1-\\frac{3}{8}=\\frac{5}{8}$ kwoty."
         }
-      ],
-      "prerekwizyty": [
-        "ulamki.mnozenie-dzielenie"
       ],
       "grafiki": [
         {
@@ -2217,9 +2277,13 @@
           "opis": "Pasek podzielony na pięć równych części. Dwie niebieskie części to dwie piąte pewnej liczby i razem mają wartość 12, więc każda część ma wartość 6. Cały pasek, czyli pięć części, oznacza liczbę 30.",
           "podpis": "Jeśli $\\frac{2}{5}$ liczby to $12$, to jedna piąta to $6$, a cała liczba to $30$.",
           "klasy": [
-            6
+            6,
+            8
           ]
         }
+      ],
+      "prerekwizyty": [
+        "ulamki.mnozenie-dzielenie"
       ]
     },
     {

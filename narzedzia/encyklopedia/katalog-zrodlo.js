@@ -90,18 +90,18 @@ export const KATALOG = [
   ['geometria.przystawanie-trojkatow', 'Cechy przystawania trójkątów', 'twierdzenie', ['kl7.przystawanie'], { status: 'gotowe', pre: ['geometria.trojkaty'], grafika: 'pary trójkątów przystających' }],
   ['geometria.pitagoras', 'Twierdzenie Pitagorasa', 'twierdzenie', ['kl7.pitagoras'], { status: 'gotowe', pre: ['geometria.trojkaty', 'potegi-pierwiastki.pierwiastki'], grafika: 'trójkąt prostokątny z kwadratami na bokach' }],
   ['geometria.okrag-kolo', 'Koło i okrąg', 'pojecie', ['kl4.okrag', 'kl6.rysowanie-okregu'], { status: 'gotowe', pre: ['geometria.proste-odcinki'], grafika: 'promień, średnica, cięciwa, łuk' }],
-  ['geometria.dlugosc-okregu-pole-kola', 'Długość okręgu i pole koła', 'wzor', ['kl8.dlugosc-okregu', 'kl8.promien-z-dlugosci', 'kl8.pole-kola', 'kl8.promien-z-pola'], { pre: ['geometria.okrag-kolo', 'geometria.pola-wielokatow', 'liczby.zaokraglanie-szacowanie'], grafika: 'koło z promieniem i obwodem' }],
-  ['geometria.luk-wycinek-pierscien', 'Długość łuku, pole wycinka i pierścienia', 'wzor', ['kl8.luk-wycinek', 'kl8.pierscien'], { pre: ['geometria.dlugosc-okregu-pole-kola', 'geometria.katy'], grafika: 'wycinek koła i pierścień kołowy' }],
-  ['geometria.katy-w-okregu', 'Kąty środkowe i wpisane, styczna do okręgu', 'twierdzenie', ['kl8.katy-w-okregu', 'kl8.styczna'], { pre: ['geometria.okrag-kolo', 'geometria.katy-przy-prostych', 'geometria.trojkaty'], grafika: 'okrąg z kątami środkowym i wpisanym oraz styczną' }],
-  ['geometria.symetralna-dwusieczna', 'Symetralna odcinka i dwusieczna kąta', 'twierdzenie', ['kl8.symetralna-dwusieczna', 'kl8.symetralna-wlasnosci'], { pre: ['geometria.katy', 'geometria.proste-odcinki', 'geometria.przystawanie-trojkatow'], grafika: 'konstrukcje symetralnej i dwusiecznej' }],
-  ['geometria.symetria', 'Symetria osiowa i środkowa', 'pojecie', ['kl8.symetria-osiowa', 'kl8.symetria-srodkowa'], { pre: ['geometria.wielokaty'], grafika: 'figury z osiami i środkiem symetrii' }],
-  ['geometria.dowody', 'Dowody geometryczne', 'metoda', ['kl8.dowody'], { pre: ['geometria.przystawanie-trojkatow', 'geometria.katy-przy-prostych', 'geometria.pitagoras'], grafika: 'rysunek pomocniczy do dowodu' }],
+  ['geometria.dlugosc-okregu-pole-kola', 'Długość okręgu i pole koła', 'wzor', ['kl8.dlugosc-okregu', 'kl8.promien-z-dlugosci', 'kl8.pole-kola', 'kl8.promien-z-pola'], { status: 'gotowe', pre: ['geometria.okrag-kolo', 'geometria.pola-wielokatow', 'liczby.zaokraglanie-szacowanie'], grafika: 'koło z promieniem i obwodem' }],
+  ['geometria.luk-wycinek-pierscien', 'Długość łuku, pole wycinka i pierścienia', 'wzor', ['kl8.luk-wycinek', 'kl8.pierscien'], { status: 'gotowe', pre: ['geometria.dlugosc-okregu-pole-kola', 'geometria.katy'], grafika: 'wycinek koła i pierścień kołowy' }],
+  ['geometria.katy-w-okregu', 'Kąty środkowe i wpisane, styczna do okręgu', 'twierdzenie', ['kl8.katy-w-okregu', 'kl8.styczna'], { status: 'gotowe', pre: ['geometria.okrag-kolo', 'geometria.katy-przy-prostych', 'geometria.trojkaty'], grafika: 'okrąg z kątami środkowym i wpisanym oraz styczną' }],
+  ['geometria.symetralna-dwusieczna', 'Symetralna odcinka i dwusieczna kąta', 'twierdzenie', ['kl8.symetralna-dwusieczna', 'kl8.symetralna-wlasnosci'], { status: 'gotowe', pre: ['geometria.katy', 'geometria.proste-odcinki', 'geometria.przystawanie-trojkatow'], grafika: 'konstrukcje symetralnej i dwusiecznej' }],
+  ['geometria.symetria', 'Symetria osiowa i środkowa', 'pojecie', ['kl8.symetria-osiowa', 'kl8.symetria-srodkowa'], { status: 'gotowe', pre: ['geometria.wielokaty'], grafika: 'figury z osiami i środkiem symetrii' }],
+  ['geometria.dowody', 'Dowody geometryczne', 'metoda', ['kl8.dowody'], { status: 'gotowe', pre: ['geometria.przystawanie-trojkatow', 'geometria.katy-przy-prostych', 'geometria.pitagoras'], grafika: 'rysunek pomocniczy do dowodu' }],
 
   // bryły
   ['bryly.rozpoznawanie-bryl', 'Prostopadłościan i rozpoznawanie brył', 'pojecie', ['kl4.prostopadloscian', 'kl5.rozpoznawanie-bryl'], { status: 'gotowe', pre: ['geometria.wielokaty'], grafika: 'bryły: prostopadłościan, graniastosłupy, ostrosłupy, walec, stożek, kula' }],
   ['bryly.siatki', 'Siatki brył', 'pojecie', ['kl5.siatki', 'kl6.siatki'], { status: 'gotowe', pre: ['bryly.rozpoznawanie-bryl'], grafika: 'siatki prostopadłościanu, graniastosłupów i ostrosłupów' }],
   ['bryly.objetosc-prostopadloscianu', 'Objętość prostopadłościanu', 'wzor', ['kl5.objetosc'], { status: 'gotowe', pre: ['bryly.rozpoznawanie-bryl', 'miary.jednostki-pola-objetosci', 'geometria.pola-wielokatow'], grafika: 'prostopadłościan z wymiarami i kostkami jednostkowymi' }],
-  ['bryly.graniastoslupy-ostroslupy', 'Objętość i pole powierzchni graniastosłupów i ostrosłupów', 'wzor', ['kl8.graniastoslupy', 'kl8.ostroslupy'], { pre: ['bryly.objetosc-prostopadloscianu', 'bryly.siatki'], grafika: 'graniastosłupy i ostrosłupy z wysokościami i siatkami' }],
+  ['bryly.graniastoslupy-ostroslupy', 'Objętość i pole powierzchni graniastosłupów i ostrosłupów', 'wzor', ['kl8.graniastoslupy', 'kl8.ostroslupy'], { status: 'gotowe', pre: ['bryly.objetosc-prostopadloscianu', 'bryly.siatki'], grafika: 'graniastosłupy i ostrosłupy z wysokościami i siatkami' }],
 
   // układ współrzędnych
   ['uklad.punkty-odcinki', 'Punkty i odcinki w układzie współrzędnych', 'metoda', ['kl7.uklad-punkty', 'kl7.uklad-odcinki'], { status: 'gotowe', pre: ['calkowite.liczby-calkowite', 'liczby.os-liczbowa'], grafika: 'układ współrzędnych z punktami i odcinkami' }],
@@ -110,7 +110,7 @@ export const KATALOG = [
   ['dane.odczytywanie-danych', 'Odczytywanie danych z tabel, diagramów i wykresów', 'metoda', ['kl4.tabela', 'kl5.diagramy', 'kl6.wykresy'], { status: 'gotowe', grafika: 'tabela, diagram słupkowy, wykres liniowy' }],
   ['dane.zbieranie-i-diagramy', 'Gromadzenie danych i tworzenie diagramów', 'metoda', ['kl6.zbieranie-danych', 'kl7.tworzenie-diagramow'], { status: 'gotowe', pre: ['dane.odczytywanie-danych'], grafika: 'diagramy tworzone krok po kroku' }],
   ['dane.srednia-arytmetyczna', 'Średnia arytmetyczna', 'wzor', ['kl7.srednia-tabela', 'kl7.srednia-cennik'], { status: 'gotowe', pre: ['dane.odczytywanie-danych', 'liczby.dzialania-na-naturalnych'] }],
-  ['dane.prawdopodobienstwo', 'Doświadczenia losowe i prawdopodobieństwo', 'pojecie', ['kl8.prawdopodobienstwo'], { pre: ['ulamki.ulamek-jako-czesc', 'dane.odczytywanie-danych'], wzory: true }],
+  ['dane.prawdopodobienstwo', 'Doświadczenia losowe i prawdopodobieństwo', 'pojecie', ['kl8.prawdopodobienstwo'], { status: 'gotowe', pre: ['ulamki.ulamek-jako-czesc', 'dane.odczytywanie-danych'], wzory: true }],
 
   // zadania praktyczne
   ['praktyczne.zakupy-cennik', 'Zakupy i cenniki', 'metoda', ['kl4.zakupy', 'kl4.cennik'], { status: 'gotowe', pre: ['liczby.dzialania-na-naturalnych'] }],
