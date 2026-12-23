@@ -186,7 +186,9 @@
           "wymagania": [
             "M.IV-VI.V.1"
           ],
-          "hasla": []
+          "hasla": [
+            "ulamki.dodawanie-odejmowanie"
+          ]
         },
         "6": {
           "podstawa": "pp2017",
@@ -252,7 +254,9 @@
           "wymagania": [
             "M.IV-VI.V.2"
           ],
-          "hasla": []
+          "hasla": [
+            "ulamki.dzialania-dziesietne"
+          ]
         },
         "6": {
           "podstawa": "pp2017",
@@ -1157,7 +1161,9 @@
           "wymagania": [
             "M.IV-VI.IV.3"
           ],
-          "hasla": []
+          "hasla": [
+            "ulamki.skracanie-rozszerzanie"
+          ]
         },
         "6": {
           "podstawa": "pp2017",
@@ -1190,7 +1196,9 @@
           "wymagania": [
             "M.IV-VI.II.10"
           ],
-          "hasla": []
+          "hasla": [
+            "liczby.zaokraglanie-szacowanie"
+          ]
         },
         "6": {
           "podstawa": "pp2017",
@@ -1348,7 +1356,9 @@
           "wymagania": [
             "M.IV-VI.I.4"
           ],
-          "hasla": []
+          "hasla": [
+            "liczby.zaokraglanie-szacowanie"
+          ]
         },
         "6": {
           "podstawa": "pp2017",
@@ -1816,7 +1826,9 @@
       }
     },
     "kl5.mnozenie-dziesietnych": {
-      "hasla": [],
+      "hasla": [
+        "ulamki.dzialania-dziesietne"
+      ],
       "klasy": {
         "5": {
           "podstawa": "pp2017",
@@ -1824,7 +1836,9 @@
           "wymagania": [
             "M.IV-VI.V.2"
           ],
-          "hasla": []
+          "hasla": [
+            "ulamki.dzialania-dziesietne"
+          ]
         },
         "6": {
           "podstawa": "pp2017",
@@ -1853,7 +1867,9 @@
       }
     },
     "kl5.mnozenie-ulamkow": {
-      "hasla": [],
+      "hasla": [
+        "ulamki.mnozenie-dzielenie"
+      ],
       "klasy": {
         "5": {
           "podstawa": "pp2017",
@@ -1861,7 +1877,9 @@
           "wymagania": [
             "M.IV-VI.V.1"
           ],
-          "hasla": []
+          "hasla": [
+            "ulamki.mnozenie-dzielenie"
+          ]
         },
         "6": {
           "podstawa": "pp2017",
@@ -2201,7 +2219,9 @@
       }
     },
     "kl5.rozne-mianowniki": {
-      "hasla": [],
+      "hasla": [
+        "ulamki.dodawanie-odejmowanie"
+      ],
       "klasy": {
         "5": {
           "podstawa": "pp2017",
@@ -2209,7 +2229,9 @@
           "wymagania": [
             "M.IV-VI.V.1"
           ],
-          "hasla": []
+          "hasla": [
+            "ulamki.dodawanie-odejmowanie"
+          ]
         },
         "6": {
           "podstawa": "pp2017",
@@ -2328,7 +2350,9 @@
       }
     },
     "kl5.ulamek-liczby": {
-      "hasla": [],
+      "hasla": [
+        "ulamki.ulamek-liczby"
+      ],
       "klasy": {
         "5": {
           "podstawa": "pp2017",
@@ -2336,7 +2360,9 @@
           "wymagania": [
             "M.IV-VI.V.4"
           ],
-          "hasla": []
+          "hasla": [
+            "ulamki.ulamek-liczby"
+          ]
         },
         "6": {
           "podstawa": "pp2017",
@@ -2398,7 +2424,9 @@
       }
     },
     "kl5.wspolny-mianownik": {
-      "hasla": [],
+      "hasla": [
+        "ulamki.skracanie-rozszerzanie"
+      ],
       "klasy": {
         "5": {
           "podstawa": "pp2017",
@@ -2406,7 +2434,9 @@
           "wymagania": [
             "M.IV-VI.IV.4"
           ],
-          "hasla": []
+          "hasla": [
+            "ulamki.skracanie-rozszerzanie"
+          ]
         },
         "6": {
           "podstawa": "pp2017",
@@ -2419,7 +2449,9 @@
       }
     },
     "kl5.zaokraglanie-dziesietnych": {
-      "hasla": [],
+      "hasla": [
+        "liczby.zaokraglanie-szacowanie"
+      ],
       "klasy": {
         "5": {
           "podstawa": "pp2017",
@@ -2427,7 +2459,9 @@
           "wymagania": [
             "M.IV-VI.IV.11"
           ],
-          "hasla": []
+          "hasla": [
+            "liczby.zaokraglanie-szacowanie"
+          ]
         },
         "6": {
           "podstawa": "pp2017",

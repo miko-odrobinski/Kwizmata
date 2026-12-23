@@ -633,20 +633,27 @@
       "temat": "liczby",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.szacowanie",
-        "kl4.zaokraglanie"
+        "kl4.zaokraglanie",
+        "kl5.zaokraglanie-dziesietnych"
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.1.1",
-        "M.IV-VI.1.37"
+        "M.IV-VI.1.37",
+        "M.IV-VI.I.4",
+        "M.IV-VI.II.10",
+        "M.IV-VI.IV.11"
       ],
       "synonimy": [
         "zaokrąglanie liczb",
         "szacowanie wyników",
-        "przybliżanie"
+        "przybliżanie",
+        "zaokrąglanie ułamków dziesiętnych",
+        "zaokrąglanie do części dziesiątych i setnych"
       ],
       "bloki": [
         {
@@ -657,12 +664,36 @@
         {
           "id": "b2",
           "rodzaj": "tekst",
-          "tekst": "Aby zaokrąglić do danego miejsca (do dziesiątek, setek, tysięcy), patrzymy na cyfrę stojącą tuż po prawej. Jeśli jest to $0,1,2,3,4$, cyfra zaokrąglanego miejsca zostaje, a dalsze cyfry zamieniamy na zera. Jeśli jest to $5,6,7,8,9$, zwiększamy cyfrę zaokrąglanego miejsca o $1$."
+          "tekst": "Aby zaokrąglić do danego miejsca (do dziesiątek, setek, tysięcy), patrzymy na cyfrę stojącą tuż po prawej. Jeśli jest to $0, 1, 2, 3, 4$, cyfra zaokrąglanego miejsca zostaje, a dalsze cyfry zamieniamy na zera. Jeśli jest to $5, 6, 7, 8, 9$, zwiększamy cyfrę zaokrąglanego miejsca o $1$."
         },
         {
           "id": "b3",
           "rodzaj": "tekst",
           "tekst": "Szacowanie wyniku polega na zaokrągleniu liczb i wykonaniu działania na liczbach „okrągłych”. Pozwala szybko sprawdzić, czy dokładny wynik jest sensowny."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "definicja",
+          "tekst": "Ułamek dziesiętny zaokrąglamy do wybranego miejsca po przecinku (części dziesiątych, setnych, tysięcznych) według tej samej reguły: patrzymy na cyfrę bezpośrednio po prawej. Cyfry $0$–$4$ zostawiają cyfrę zaokrąglanego miejsca bez zmian, a cyfry $5$–$9$ zwiększają ją o $1$. Dalsze cyfry po przecinku odrzucamy. Np. $3{,}746\\approx 3{,}7$ (do dziesiątych), $3{,}746\\approx 3{,}75$ (do setnych), $3{,}746\\approx 4$ (do jedności).",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "b5",
+          "rodzaj": "tekst",
+          "tekst": "Zapis po zaokrągleniu pokazuje dokładność, więc zero na końcu zostawiamy: $2{,}996\\approx 3{,}00$ do setnych. Zaokrąglenie do setnych oznacza dwie cyfry po przecinku, tak jak w kwotach w złotych (grosze). Gdy cyfrą zaokrąglanego miejsca jest $9$ i ją zwiększamy, następuje przeniesienie na wyższe miejsce, np. $0{,}96\\approx 1{,}0$ do dziesiątych.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "b6",
+          "rodzaj": "wskazowka",
+          "tekst": "Wynik działania na ułamkach dziesiętnych można oszacować, zaokrąglając składniki do jedności, np. $4{,}9\\cdot 6{,}1\\approx 5\\cdot 6=30$.",
+          "klasy": [
+            5
+          ]
         }
       ],
       "kroki": [
@@ -681,6 +712,20 @@
         {
           "id": "k4",
           "tekst": "Przy szacowaniu zaokrąglij każdy składnik, wykonaj działanie i porównaj z dokładnym wynikiem."
+        },
+        {
+          "id": "k5",
+          "tekst": "Ułamki dziesiętne: ustal, do którego miejsca po przecinku (lub do jedności) zaokrąglasz.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "k6",
+          "tekst": "Spójrz na następną cyfrę po prawej: $0$–$4$ zostaw, $5$–$9$ zwiększ o $1$. Pozostałe cyfry po przecinku odrzuć.",
+          "klasy": [
+            5
+          ]
         }
       ],
       "przyklady": [
@@ -732,6 +777,90 @@
             }
           ],
           "odpowiedz": "$28\\cdot 41\\approx 1200$."
+        },
+        {
+          "id": "p4",
+          "tresc": "Zaokrąglij liczbę $5{,}837$ do części dziesiątych, setnych i do jedności.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Do dziesiątych: cyfra po prawej to $3$, więc $8$ zostaje.",
+              "zapis": "5{,}837\\approx 5{,}8"
+            },
+            {
+              "id": "s2",
+              "tekst": "Do setnych: cyfra po prawej to $7$, więc $3$ zwiększamy o $1$.",
+              "zapis": "5{,}837\\approx 5{,}84"
+            },
+            {
+              "id": "s3",
+              "tekst": "Do jedności: cyfra po prawej to $8$, więc $5$ zwiększamy o $1$.",
+              "zapis": "5{,}837\\approx 6"
+            }
+          ],
+          "odpowiedz": "$5{,}8$, $5{,}84$ i $6$.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "p5",
+          "tresc": "Zaokrąglij liczbę $2{,}996$ do setnych i do dziesiątych.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Do setnych: cyfra po prawej to $6$, więc $9$ zwiększamy o $1$ i następuje przeniesienie.",
+              "zapis": "2{,}996\\approx 3{,}00"
+            },
+            {
+              "id": "s2",
+              "tekst": "Do dziesiątych: cyfra po prawej to $9$, więc $9$ zwiększamy o $1$.",
+              "zapis": "2{,}996\\approx 3{,}0"
+            }
+          ],
+          "odpowiedz": "$3{,}00$ i $3{,}0$.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "p6",
+          "tresc": "Oblicz $1{,}35\\cdot 2{,}7$ i zaokrąglij wynik do setnych.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy bez przecinków: $135\\cdot 27=3645$. Razem są trzy cyfry po przecinku.",
+              "zapis": "1{,}35\\cdot 2{,}7=3{,}645"
+            },
+            {
+              "id": "s2",
+              "tekst": "Cyfra po prawej miejsca setnych to $5$, więc $4$ zwiększamy o $1$.",
+              "zapis": "3{,}645\\approx 3{,}65"
+            }
+          ],
+          "odpowiedz": "$1{,}35\\cdot 2{,}7=3{,}645\\approx 3{,}65$.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "p7",
+          "tresc": "Oszacuj iloczyn $4{,}9\\cdot 6{,}1$ i porównaj z dokładnym wynikiem.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zaokrąglamy do jedności: $4{,}9\\approx 5$ i $6{,}1\\approx 6$.",
+              "zapis": "5\\cdot 6=30"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dokładny wynik to $29{,}89$, więc szacunek jest bliski."
+            }
+          ],
+          "odpowiedz": "$4{,}9\\cdot 6{,}1\\approx 30$.",
+          "klasy": [
+            5
+          ]
         }
       ],
       "typoweBledy": [
@@ -744,6 +873,38 @@
           "id": "e2",
           "blad": "Patrzenie na złą cyfrę, np. przy zaokrąglaniu do setek sprawdzanie cyfry jedności.",
           "poprawnie": "Patrzymy zawsze na cyfrę bezpośrednio po prawej od zaokrąglanego miejsca."
+        },
+        {
+          "id": "e3",
+          "blad": "Zaokrąglanie „kaskadowe”: $2{,}449\\approx 2{,}45\\approx 2{,}5$ (do dziesiątych).",
+          "poprawnie": "Patrzymy tylko na jedną cyfrę po prawej: cyfra $4$, więc $2{,}449\\approx 2{,}4$.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "e4",
+          "blad": "Pominięcie przeniesienia: $0{,}96\\approx 0{,}10$ do dziesiątych.",
+          "poprawnie": "Cyfrę $9$ zwiększamy o $1$, co daje przeniesienie: $0{,}96\\approx 1{,}0$.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "e5",
+          "blad": "Pomylenie setnych z setkami: $5{,}837$ do setnych jako $5{,}800$.",
+          "poprawnie": "Setne to druga cyfra po przecinku: $5{,}837\\approx 5{,}84$.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "e6",
+          "blad": "Zapis $3$ zamiast $3{,}00$ po zaokrągleniu $2{,}996$ do setnych.",
+          "poprawnie": "Zapis $3{,}00$ pokazuje, że zaokrąglono do setnych.",
+          "klasy": [
+            5
+          ]
         }
       ],
       "prerekwizyty": [

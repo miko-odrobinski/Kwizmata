@@ -39,8 +39,8 @@ export const KATALOG = [
   ['ulamki.skracanie-rozszerzanie', 'Skracanie i rozszerzanie ułamków, wspólny mianownik', 'metoda', ['kl4.skracanie-rozszerzanie', 'kl5.wspolny-mianownik'], { status: 'gotowe', pre: ['ulamki.ulamek-jako-czesc'] }],
   ['ulamki.porownywanie-ulamkow', 'Porównywanie ułamków zwykłych', 'metoda', ['kl4.porownywanie-ulamkow', 'kl6.roznica-ulamkow'], { status: 'gotowe', pre: ['ulamki.skracanie-rozszerzanie', 'liczby.porownywanie'] }],
   ['ulamki.dodawanie-odejmowanie', 'Dodawanie i odejmowanie ułamków zwykłych', 'metoda', ['kl4.dodawanie-ulamkow', 'kl5.rozne-mianowniki'], { status: 'gotowe', pre: ['ulamki.skracanie-rozszerzanie', 'ulamki.liczby-mieszane'] }],
-  ['ulamki.mnozenie-dzielenie', 'Mnożenie i dzielenie ułamków zwykłych', 'metoda', ['kl5.mnozenie-ulamkow'], { pre: ['ulamki.skracanie-rozszerzanie', 'ulamki.liczby-mieszane'] }],
-  ['ulamki.ulamek-liczby', 'Ułamek liczby i liczba na podstawie jej części', 'metoda', ['kl5.ulamek-liczby', 'kl6.liczba-z-czesci', 'kl6.zmiana-o-czesc'], { pre: ['ulamki.mnozenie-dzielenie'], wzory: true }],
+  ['ulamki.mnozenie-dzielenie', 'Mnożenie i dzielenie ułamków zwykłych', 'metoda', ['kl5.mnozenie-ulamkow'], { status: 'gotowe', pre: ['ulamki.skracanie-rozszerzanie', 'ulamki.liczby-mieszane'] }],
+  ['ulamki.ulamek-liczby', 'Ułamek liczby i liczba na podstawie jej części', 'metoda', ['kl5.ulamek-liczby', 'kl6.liczba-z-czesci', 'kl6.zmiana-o-czesc'], { status: 'gotowe', pre: ['ulamki.mnozenie-dzielenie'], wzory: true }],
   ['ulamki.ulamki-dziesietne', 'Ułamki dziesiętne: zapis i porównywanie', 'pojecie', ['kl4.zapis-dziesietny', 'kl4.porownywanie-dziesietnych'], { status: 'gotowe', pre: ['ulamki.ulamek-jako-czesc', 'liczby.zapis-liczb'] }],
   ['ulamki.dzialania-dziesietne', 'Działania na ułamkach dziesiętnych', 'metoda', ['kl4.dzialania-dziesietne', 'kl5.mnozenie-dziesietnych'], { status: 'gotowe', pre: ['ulamki.ulamki-dziesietne', 'liczby.dzialania-na-naturalnych'] }],
 

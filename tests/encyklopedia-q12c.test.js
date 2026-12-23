@@ -460,7 +460,7 @@ test('tytuły klasowe: walidator przyjmuje wariant dla klasy hasła i odrzuca b�
 });
 
 test('tytuły klasowe: 9 haseł IV ma wariant, tytuł globalny i ID bez zmian, indeks niesie warianty', () => {
-  const z = rzeczywiste.hasla.filter((h) => h.tytulyKlasowe);
+  const z = rzeczywiste.hasla.filter((h) => h.tytulyKlasowe?.[4]);
   assert.equal(z.length, 9);
   const h = rzeczywiste.hasla.find((x) => x.id === POLE);
   assert.equal(h.tytul, 'Pola prostokąta, równoległoboku, trójkąta i trapezu');

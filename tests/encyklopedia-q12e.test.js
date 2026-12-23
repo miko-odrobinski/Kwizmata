@@ -13,7 +13,15 @@ const program = JSON.parse(wczytaj('../public/data/program.json'));
 const { katalog } = zbudujKatalog(program);
 const plan = katalog.hasla.filter((h) => h.klasy.includes(4));
 const wynik = zbuduj({ program });
-const hasla4 = wynik.hasla.filter((h) => h.klasy.includes(4)); // Q12g-G1 dodaje hasła klasy V
+// Widok klasy IV: Q12g dodaje hasła klasy V i warianty klasy V w hasłach IV, więc elementy z filtrem klas bez IV odpadają.
+const widokIV = (h) => {
+  const dla = (l) => l?.filter((e) => !e.klasy || e.klasy.includes(4)).map(({ klasy, ...e }) => e);
+  const { bloki, wzory, kroki, przyklady, typoweBledy, ...reszta } = h;
+  const w = { ...reszta, klasy: [4], powiazane: h.powiazane?.filter((x) => wynik.hasla.find((y) => y.id === x)?.klasy.includes(4)), zagadnienia: h.zagadnienia.filter((z) => z.startsWith('kl4.')), bloki: dla(bloki) };
+  for (const [k, l] of Object.entries({ wzory, kroki, przyklady, typoweBledy })) if (l) w[k] = dla(l);
+  return w;
+};
+const hasla4 = wynik.hasla.filter((h) => h.klasy.includes(4)).map(widokIV);
 
 test('walidator Q12a: brak błędów, 28 haseł', () => {
   assert.deepEqual(wynik.bledy, []);
@@ -24,7 +32,7 @@ test('walidator Q12a: brak błędów, 28 haseł', () => {
 test('pliki publiczne indeks.json i mapa.json są aktualne', () => {
   assert.equal(wczytaj('../public/data/encyklopedia/indeks.json'), serializuj(wynik.indeks));
   assert.equal(wczytaj('../public/data/encyklopedia/mapa.json'), serializuj(wynik.mapa));
-  assert.equal(wynik.indeks.liczbaHasel, 35);
+  assert.equal(wynik.indeks.liczbaHasel, 37);
 });
 
 test('hasła zgodne z katalogiem Q12d: id, tytuł, temat, typ, wymagania, prerekwizyty', () => {
@@ -55,7 +63,7 @@ test('każde zagadnienie klasy IV (36) ma dokładnie jedno hasło i pełne pokry
 
 test('struktura: sekcje z katalogu, 1–3 przykłady z rozwiązaniem, typowe błędy, bez materiału wyższych klas', () => {
   for (const p of plan) {
-    const h = wynik.hasla.find((x) => x.id === p.id);
+    const h = hasla4.find((x) => x.id === p.id);
     assert.ok(h.bloki.some((b) => b.rodzaj === 'definicja'), `${h.id}: definicja`);
     assert.ok(h.przyklady.length >= 1 && h.przyklady.length <= 3, `${h.id}: przykłady`);
     for (const pr of h.przyklady) assert.ok(pr.kroki.length >= 1 && pr.odpowiedz, `${h.id}/${pr.id}`);

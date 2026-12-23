@@ -1,6 +1,6 @@
 {
   "wersja": 1,
-  "liczbaHasel": 35,
+  "liczbaHasel": 37,
   "hasla": [
     {
       "id": "bryly.rozpoznawanie-bryl",
@@ -733,28 +733,40 @@
       "temat": "liczby",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
         "kl4.szacowanie",
-        "kl4.zaokraglanie"
+        "kl4.zaokraglanie",
+        "kl5.zaokraglanie-dziesietnych"
       ],
       "synonimy": [
         "zaokrąglanie liczb",
         "szacowanie wyników",
-        "przybliżanie"
+        "przybliżanie",
+        "zaokrąglanie ułamków dziesiętnych",
+        "zaokrąglanie do części dziesiątych i setnych"
       ],
       "frazy": [
         "przyblizanie",
         "szacowanie wynikow",
+        "zaokraglanie do czesci dziesiatych i setnych",
         "zaokraglanie i szacowanie",
-        "zaokraglanie liczb"
+        "zaokraglanie liczb",
+        "zaokraglanie ulamkow dziesietnych"
       ],
       "szukaj": [
+        "czesci",
+        "do",
+        "dziesiatych",
+        "dziesietnych",
         "i",
         "liczb",
         "przyblizanie",
+        "setnych",
         "szacowanie",
+        "ulamkow",
         "wynikow",
         "zaokraglanie"
       ]
@@ -1195,27 +1207,40 @@
       "temat": "ulamki",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
-        "kl4.dodawanie-ulamkow"
+        "kl4.dodawanie-ulamkow",
+        "kl5.rozne-mianowniki"
       ],
       "synonimy": [
         "dodawanie ułamków",
-        "odejmowanie ułamków"
+        "odejmowanie ułamków",
+        "różne mianowniki",
+        "dodawanie liczb mieszanych",
+        "odejmowanie liczb mieszanych"
       ],
       "frazy": [
         "dodawanie i odejmowanie ulamkow zwyklych",
+        "dodawanie liczb mieszanych",
         "dodawanie ulamkow",
-        "odejmowanie ulamkow"
+        "odejmowanie liczb mieszanych",
+        "odejmowanie ulamkow",
+        "rozne mianowniki"
       ],
       "szukaj": [
         "dodawanie",
         "i",
         "jednakowych",
+        "liczb",
         "mianownikach",
+        "mianowniki",
+        "mieszanych",
         "o",
         "odejmowanie",
+        "rozne",
+        "roznych",
         "ulamkow",
         "zwyklych"
       ],
@@ -1225,8 +1250,11 @@
       "frazyKlasowe": {
         "4": [
           "dodawanie i odejmowanie ulamkow o jednakowych mianownikach",
+          "dodawanie liczb mieszanych",
           "dodawanie ulamkow",
-          "odejmowanie ulamkow"
+          "odejmowanie liczb mieszanych",
+          "odejmowanie ulamkow",
+          "rozne mianowniki"
         ]
       },
       "szukajKlasowe": {
@@ -1234,9 +1262,14 @@
           "dodawanie",
           "i",
           "jednakowych",
+          "liczb",
           "mianownikach",
+          "mianowniki",
+          "mieszanych",
           "o",
           "odejmowanie",
+          "rozne",
+          "roznych",
           "ulamkow"
         ]
       }
@@ -1247,27 +1280,39 @@
       "temat": "ulamki",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
-        "kl4.dzialania-dziesietne"
+        "kl4.dzialania-dziesietne",
+        "kl5.mnozenie-dziesietnych"
       ],
       "synonimy": [
         "dodawanie ułamków dziesiętnych",
-        "odejmowanie ułamków dziesiętnych"
+        "odejmowanie ułamków dziesiętnych",
+        "mnożenie ułamków dziesiętnych",
+        "mnożenie przez 10, 100, 1000"
       ],
       "frazy": [
         "dodawanie ulamkow dziesietnych",
         "dzialania na ulamkach dziesietnych",
+        "mnozenie przez 10, 100, 1000",
+        "mnozenie ulamkow dziesietnych",
         "odejmowanie ulamkow dziesietnych"
       ],
       "szukaj": [
+        "10",
+        "100",
+        "1000",
         "dodawanie",
         "dzialania",
+        "dzielenie",
         "dziesietnych",
         "i",
+        "mnozenie",
         "na",
         "odejmowanie",
+        "przez",
         "ulamkach",
         "ulamkow"
       ],
@@ -1278,15 +1323,23 @@
         "4": [
           "dodawanie i odejmowanie ulamkow dziesietnych",
           "dodawanie ulamkow dziesietnych",
+          "mnozenie przez 10, 100, 1000",
+          "mnozenie ulamkow dziesietnych",
           "odejmowanie ulamkow dziesietnych"
         ]
       },
       "szukajKlasowe": {
         "4": [
+          "10",
+          "100",
+          "1000",
           "dodawanie",
+          "dzielenie",
           "dziesietnych",
           "i",
+          "mnozenie",
           "odejmowanie",
+          "przez",
           "ulamkow"
         ]
       }
@@ -1324,6 +1377,44 @@
       ]
     },
     {
+      "id": "ulamki.mnozenie-dzielenie",
+      "tytul": "Mnożenie i dzielenie ułamków zwykłych",
+      "temat": "ulamki",
+      "typ": "metoda",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.mnozenie-ulamkow"
+      ],
+      "synonimy": [
+        "mnożenie ułamków",
+        "dzielenie ułamków",
+        "odwrotność liczby",
+        "mnożenie liczb mieszanych",
+        "dzielenie liczb mieszanych"
+      ],
+      "frazy": [
+        "dzielenie liczb mieszanych",
+        "dzielenie ulamkow",
+        "mnozenie i dzielenie ulamkow zwyklych",
+        "mnozenie liczb mieszanych",
+        "mnozenie ulamkow",
+        "odwrotnosc liczby"
+      ],
+      "szukaj": [
+        "dzielenie",
+        "i",
+        "liczb",
+        "liczby",
+        "mieszanych",
+        "mnozenie",
+        "odwrotnosc",
+        "ulamkow",
+        "zwyklych"
+      ]
+    },
+    {
       "id": "ulamki.porownywanie-ulamkow",
       "tytul": "Porównywanie ułamków zwykłych",
       "temat": "ulamki",
@@ -1353,30 +1444,40 @@
       "temat": "ulamki",
       "typ": "metoda",
       "klasy": [
-        4
+        4,
+        5
       ],
       "zagadnienia": [
-        "kl4.skracanie-rozszerzanie"
+        "kl4.skracanie-rozszerzanie",
+        "kl5.wspolny-mianownik"
       ],
       "synonimy": [
         "skracanie ułamków",
         "rozszerzanie ułamków",
-        "ułamki równe"
+        "ułamki równe",
+        "wspólny mianownik",
+        "sprowadzanie do wspólnego mianownika"
       ],
       "frazy": [
         "rozszerzanie ulamkow",
         "skracanie i rozszerzanie ulamkow, wspolny mianownik",
         "skracanie ulamkow",
-        "ulamki rowne"
+        "sprowadzanie do wspolnego mianownika",
+        "ulamki rowne",
+        "wspolny mianownik"
       ],
       "szukaj": [
+        "do",
         "i",
         "mianownik",
+        "mianownika",
         "rowne",
         "rozszerzanie",
         "skracanie",
+        "sprowadzanie",
         "ulamki",
         "ulamkow",
+        "wspolnego",
         "wspolny"
       ],
       "tytulyKlasowe": {
@@ -1387,17 +1488,25 @@
           "rozszerzanie ulamkow",
           "skracanie i rozszerzanie ulamkow",
           "skracanie ulamkow",
-          "ulamki rowne"
+          "sprowadzanie do wspolnego mianownika",
+          "ulamki rowne",
+          "wspolny mianownik"
         ]
       },
       "szukajKlasowe": {
         "4": [
+          "do",
           "i",
+          "mianownik",
+          "mianownika",
           "rowne",
           "rozszerzanie",
           "skracanie",
+          "sprowadzanie",
           "ulamki",
-          "ulamkow"
+          "ulamkow",
+          "wspolnego",
+          "wspolny"
         ]
       }
     },
@@ -1435,6 +1544,68 @@
         "ulamek",
         "zwykly"
       ]
+    },
+    {
+      "id": "ulamki.ulamek-liczby",
+      "tytul": "Ułamek liczby i liczba na podstawie jej części",
+      "temat": "ulamki",
+      "typ": "metoda",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.ulamek-liczby"
+      ],
+      "synonimy": [
+        "ułamek danej liczby",
+        "obliczanie ułamka liczby",
+        "część liczby",
+        "ułamek z liczby"
+      ],
+      "frazy": [
+        "czesc liczby",
+        "obliczanie ulamka liczby",
+        "ulamek danej liczby",
+        "ulamek liczby i liczba na podstawie jej czesci",
+        "ulamek z liczby"
+      ],
+      "szukaj": [
+        "czesc",
+        "czesci",
+        "danej",
+        "i",
+        "jej",
+        "liczba",
+        "liczby",
+        "na",
+        "obliczanie",
+        "podstawie",
+        "ulamek",
+        "ulamka",
+        "z"
+      ],
+      "tytulyKlasowe": {
+        "5": "Ułamek danej liczby"
+      },
+      "frazyKlasowe": {
+        "5": [
+          "czesc liczby",
+          "obliczanie ulamka liczby",
+          "ulamek danej liczby",
+          "ulamek z liczby"
+        ]
+      },
+      "szukajKlasowe": {
+        "5": [
+          "czesc",
+          "danej",
+          "liczby",
+          "obliczanie",
+          "ulamek",
+          "ulamka",
+          "z"
+        ]
+      }
     },
     {
       "id": "ulamki.ulamki-dziesietne",

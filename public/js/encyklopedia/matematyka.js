@@ -287,9 +287,16 @@ export function utworzRenderer(format) {
     const wynik = [];
     let lit = '';
     const zrzut = () => { if (lit) { wynik.push(lit); lit = ''; } };
-    for (const n of d) {
+    for (let i = 0; i < d.length; i++) {
+      const n = d[i];
       if (n.t === 'lit') { lit += n.v; continue; }
       zrzut();
+      // Liczba mieszana (liczba tuż przed ułamkiem) nie może się łamać między częścią całkowitą a ułamkiem.
+      if (!skrypt && n.t === 'liczba' && d[i + 1]?.t === 'ulamek') {
+        wynik.push(w('m-mieszana', [...sklad(n, skrypt), ...sklad(d[i + 1], skrypt)]));
+        i++;
+        continue;
+      }
       wynik.push(...sklad(n, skrypt));
       if (!skrypt && n.t === 'znak' && !n.un && (n.k === 'op' || n.k === 'rel' || n.k === 'przec')) wynik.push(ZWSP);
     }
