@@ -21,7 +21,7 @@ const P314 = 3.14;
 
 const rowne = (a, b) => Math.abs(a - b) <= Math.max(1e-9 * Math.max(Math.abs(a), Math.abs(b)), 1e-9);
 const liczby = (s) => (s.replace(/(\d) (?=\d{3}(?!\d))/g, '$1').match(/−?\d+(?:,\d+)?/g) ?? []).map((n) => Number(n.replace('−', '-').replace(',', '.')));
-const JEDNOSTKI = /\s?(cm²|cm³|cm|dm|m²|m³|m|l|°|%|razy)$/;
+const JEDNOSTKI = /\s?(cm²|cm³|cm|dm|m²|m³|m|l|°|%|razy|raz)$/;
 
 // Wartość odpowiedzi: liczba, a także zapisy z π i pierwiastkami (np. 12,5π, 25π/6, 6π + 12, 180 + 18√3).
 function wartoscOdp(o) {
@@ -564,7 +564,7 @@ for (const gen of NOWE) {
         const jawna = dobra.replace(/\u00a0/g, ' ').replace(/\.$/, '').replace(/^[xy] = /, '');
         const omow = p.omowienie.replace(/\u00a0/g, ' ');
         if (/\d/.test(jawna) && jawna.length < 30 && !/^(Krok|[a-d], )/.test(jawna)) {
-          assert.ok(omow.includes(jawna) || omow.includes(jawna.replace(/ (cm²|cm³|cm|m²|m³|m|l|°|%|razy)$/, '')), `${p.tresc} | ${dobra} | ${p.omowienie}`);
+          assert.ok(omow.includes(jawna) || omow.includes(jawna.replace(/ (cm²|cm³|cm|m²|m³|m|l|°|%|razy|raz)$/, '')), `${p.tresc} | ${dobra} | ${p.omowienie}`);
         }
         const poprzednia = klucze.get(p.klucz);
         if (poprzednia !== undefined && nazwa !== 'dowody') assert.equal(dobra, poprzednia, p.klucz);

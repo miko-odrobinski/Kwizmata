@@ -117,10 +117,10 @@ test('krótkie działania i przypisania zostają razem, długie zawijają się p
 const KLASA_V = program.klasy.find((k) => k.klasa === 5);
 const DZIALY_V = KLASA_V.dzialy.map((d) => d.id);
 
-test('quiz.html: można wybrać klasę IV (domyślnie), V, VI i VII, klasa VIII jest zablokowana', () => {
+test('quiz.html: można wybrać klasy IV (domyślnie), V, VI, VII i VIII', () => {
   const html = readFileSync(new URL('../public/quiz.html', import.meta.url), 'utf8');
   const pola = [...html.matchAll(/name="klasa" value="(\d)"([^>]*?)\s*\/>/g)].map((m) => [m[1], m[2].trim()]);
-  assert.deepEqual(pola, [['4', 'checked'], ['5', ''], ['6', ''], ['7', ''], ['8', 'disabled']]);
+  assert.deepEqual(pola, [['4', 'checked'], ['5', ''], ['6', ''], ['7', ''], ['8', '']]);
 });
 
 test('klasa V: działy i zagadnienia z podstawy pp2017, bez planowanych', () => {
@@ -135,7 +135,7 @@ test('klasa V: działy i zagadnienia z podstawy pp2017, bez planowanych', () => 
     }
     assert.ok(!dzialy.flatMap((d) => d.zagadnienia).includes('Siatki brył'));
   }
-  for (const klasa of [3, 8]) {
+  for (const klasa of [3, 9]) {
     assert.throws(() => dzialyDoWyboru(program, 1, klasa), RangeError);
     assert.throws(() => przygotujQuiz(program, { dzialy: ['dane'], liczba: 20, poziom: 1, klasa }), RangeError);
   }
@@ -212,4 +212,38 @@ test('fragment z ułamkiem i krótkim działaniem nie jest łamany', () => {
   ]);
   // Długie wyrażenie ma nadal miejsca łamania.
   assert.ok(dziel('1/2 + 3/4 + 5/6 + 7/8 + 9/10 + 11/12').length > 1);
+});
+
+// --- Klasa VIII w interfejsie ---
+
+const KLASA_VIII = program.klasy.find((k) => k.klasa === 8);
+const UKRYTE_VIII = ['kl6.siatki', 'kl6.rysowanie-okregu', 'kl8.katy-w-okregu', 'kl8.zadania-otwarte'];
+
+test('klasa VIII: 98 aktywnych zagadnień pp2017, cztery planowane ukryte', () => {
+  const nazwy = new Map(KLASA_VIII.dzialy.flatMap((d) => d.zagadnienia).map((z) => [z.id, z.nazwa]));
+  const widoczne = new Set();
+  for (const poziom of [1, 2, 3]) {
+    for (const d of dzialyDoWyboru(program, poziom, 8)) d.zagadnienia.forEach((n) => widoczne.add(n));
+  }
+  assert.equal(widoczne.size, 98);
+  for (const id of UKRYTE_VIII) assert.ok(!widoczne.has(nazwy.get(id)), id);
+});
+
+test('klasa VIII: quizy 20/25/30 na poziomach 1–3, wszystkie działy i pojedyncze', () => {
+  const wszystkie = KLASA_VIII.dzialy.map((d) => d.id);
+  for (const dzialy of [wszystkie, ...wszystkie.map((d) => [d])]) {
+    for (const poziom of [1, 2, 3]) {
+      const dostepne = new Set(dzialyDoWyboru(program, poziom, 8).map((d) => d.id));
+      if (!dzialy.every((d) => dostepne.has(d))) continue;
+      for (const liczba of LICZBY_PYTAN) {
+        const opis = `${dzialy} p${poziom} n${liczba}`;
+        const w = przygotujQuiz(program, { dzialy, liczba, poziom, klasa: 8 }, utworzLosowanie(opis));
+        assert.ok(w.pytania.length > 0, opis);
+        for (const p of w.pytania) assert.ok(!UKRYTE_VIII.includes(p.zagadnienie), opis);
+      }
+    }
+  }
+  const a = przygotujQuiz(program, { dzialy: wszystkie, liczba: 30, poziom: 2, klasa: 8 }, utworzLosowanie(5)).pytania;
+  const b = przygotujQuiz(program, { dzialy: wszystkie, liczba: 30, poziom: 2, klasa: 8 }, utworzLosowanie(5)).pytania;
+  assert.deepEqual(a, b);
 });

@@ -89,14 +89,16 @@ const przeksztalcenia = g('przeksztalcenia', 'kl6.wyrazenia-algebraiczne', [
 // --- Wartości wyrażeń ---
 
 const wartosci = g('wartosci-po-uproszczeniu', 'kl6.wzory', [
+  ['uprosc', 'zaleznosc'],
   ['uprosc', 'zaleznosc', 'roznica'],
-  ['uprosc', 'zaleznosc', 'roznica'],
-  ['uprosc', 'zaleznosc', 'roznica'],
+  ['zaleznosc', 'roznica', 'uprosc'],
 ], (los, poziom, typ, id) => {
   const x = poziom === 1 ? u(niezero(los, 2, 9)) : u(niezero(los, 11, 49), poziom === 2 ? 2 : 10);
   if (typ === 'uprosc') {
-    const [a, d] = [los.calkowita(2, 6), los.calkowita(2, 6)];
-    const [b, e] = [niezero(los, 1, 9), niezero(los, 1, 9)];
+    // L1: małe współczynniki; L2: średnie; L3: większe, więc wyrazy wolne łatwiej pomylić.
+    const [wsp, wolne] = poziom === 1 ? [4, 5] : poziom === 2 ? [6, 9] : [9, 12];
+    const [a, d] = [los.calkowita(2, wsp), los.calkowita(2, wsp)];
+    const [b, e] = [niezero(los, 1, wolne), niezero(los, 1, wolne)];
     const w1 = minus(razyLiczbe(liniowy(1, b), a), razyLiczbe(liniowy(1, e), d));
     const w = wartoscDla(w1, { x });
     const napis = `${a}(x ${stala(b)}) − ${d}(x ${stala(e)})`;

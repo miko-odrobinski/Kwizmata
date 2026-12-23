@@ -345,10 +345,10 @@ test('Q11d: wybór metody – wyrażenia i równania sprawdzone numerycznie', ()
         if (/o (\d+)% więcej/.test(t)) x = nn / (2 + Number(/o (\d+)% więcej/.exec(t)[1]) / 100);
         else if (/ razy więcej/.test(t)) x = nn / (1 + Number(/ma (\d+) razy/.exec(t)[1]));
         else if ((m = /o (\d+) zł więcej/.exec(t))) x = (nn - Number(m[1])) / 2;
-        else if (/średnia z pięciu ocen wyniosła ([\d,]+)/.test(t)) {
+        else if (/średnia z sześciu ocen wyniosła ([\d,]+)/.test(t)) {
           const cel = dec(/wyniosła ([\d,]+)/.exec(t)[1]);
-          const oc = /oceny: ([\d, ]+)\./.exec(t)[1].split(', ').map(Number);
-          x = 5 * cel - oc.reduce((a, b) => a + b);
+          const oc = /ocen: ([\d, ]+)\./.exec(t)[1].split(', ').map(Number);
+          x = 6 * cel - oc.reduce((a, b) => a + b);
         } else throw new Error(t);
         const spelnia = (o) => { const [l, r] = o.split(' = '); return rowne(wyr(l.replace(/x : (\d)/, 'x / $1'), x), wyr(r, x)); };
         tylkoDobra(p, spelnia);
@@ -423,7 +423,7 @@ test('Q11d: błędy w rozwiązaniu – pierwszy błąd jest w wskazanym kroku, w
         const poprawne = (a * k + c) / (mm - a);
         // krok 2 ma błędny znak, więc wynik z kroku 4 różni się od poprawnego
         assert.ok(kroki[1].includes(`${a * k} − ${c}`), t);
-        assert.ok(!kroki[3].includes(`x = ${poprawne}`) || (a * k - c) / (mm - a) === poprawne, t);
+        assert.ok(!new RegExp(`x = ${poprawne}(?![\\d/,])`).test(kroki[3]) || (a * k - c) / (mm - a) === poprawne, t);
         bladNr = 2; typy.add('rownanie');
       } else throw new Error(t);
       assert.equal(nr, bladNr, t);

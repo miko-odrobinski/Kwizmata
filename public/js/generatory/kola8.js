@@ -1,7 +1,7 @@
 // Klasa VIII – koła i okręgi: długość okręgu, pole koła, promień i średnica z danych
 // oraz rozszerzenia (łuk, wycinek, pierścień, styczna). Zadania opisane słownie.
 
-import { u, dz } from './pomoc.js';
+import { u, dz, formy } from './pomoc.js';
 import { liczba } from './zadania7.js';
 import { rodzina, wPi, skonczony, czesc, TROJKI } from './pomocgeo8.js';
 
@@ -88,7 +88,7 @@ const dlugosc = g('dlugosc-okregu', 'kl8.dlugosc-okregu', [
     const w = PI.pomnoz(d * n).dodaj(z);
     return liczba(los, id(d, n, z), `Wokół walca o średnicy ${d} cm owinięto sznurek ${n} razy, a na zawiązanie zostawiono jeszcze ${z} cm. Ile centymetrów sznurka zużyto? ${PRZYBLIZENIE}`, w, 'cm',
       [PI.pomnoz(d * n), PI.pomnoz(d).dodaj(z), PI.pomnoz(d * n).podziel(2).dodaj(z), PI.pomnoz(2 * d * n).dodaj(z)],
-      `Jeden zwój ma długość okręgu πd ≈ 3,14 · ${d} = ${przyb(d)} cm. ${n} zwojów: ${dz(PI.pomnoz(d))} · ${n} = ${dz(PI.pomnoz(d * n))} cm. Razem z zapasem: ${dz(PI.pomnoz(d * n))} + ${z} = ${dz(w)} cm.`);
+      `Jeden zwój ma długość okręgu πd ≈ 3,14 · ${d} = ${przyb(d)} cm. ${n} ${formy(n, 'zwój', 'zwoje', 'zwojów')}: ${dz(PI.pomnoz(d))} · ${n} = ${dz(PI.pomnoz(d * n))} cm. Razem z zapasem: ${dz(PI.pomnoz(d * n))} + ${z} = ${dz(w)} cm.`);
   }
   // bieznia: dwa odcinki proste i dwa półokręgi
   const r = los.calkowita(10, 40);
@@ -126,7 +126,7 @@ const promienZDlugosci = g('promien-z-dlugosci', 'kl8.promien-z-dlugosci', [
   if (typ === 'drut') {
     const d = los.calkowita(5, 40);
     const L = PI.pomnoz(d);
-    return liczba(los, id(d), `Z drutu o długości ${dz(L)} cm zwinięto okrąg bez zakładek. Jaką średnicę ma ten okrąg? ${PRZYBLIZENIE}`, d, 'cm', [u(d, 2), 2 * d, r2(d), 100 * d],
+    return liczba(los, id(d), `Z drutu o długości ${dz(L)} cm zwinięto okrąg bez zakładek. Jaką średnicę ma ten okrąg? ${PRZYBLIZENIE}`, d, 'cm', [L, u(d, 2), 2 * d, r2(d)],
       `Długość drutu jest długością okręgu: πd = ${dz(L)}. Stąd d = ${dz(L)} : 3,14 = ${d} cm.`);
   }
   if (typ === 'rower') {
@@ -162,8 +162,8 @@ const promienZDlugosci = g('promien-z-dlugosci', 'kl8.promien-z-dlugosci', [
       `Suma długości to 2π · (suma promieni) = ${2 * s}π, więc suma promieni wynosi ${s} cm. Drugi promień: ${s} − ${r1} = ${s - r1} cm.`);
   }
   const k = los.calkowita(2, 9);
-  return liczba(los, id(k), `Długość okręgu zmniejszono ${k} razy. Ile razy zmniejszył się promień tego okręgu?`, k, 'razy', [r2(k), 2 * k, k + 1, u(k, 2)],
-    `Długość okręgu L = 2πr jest wprost proporcjonalna do promienia. Gdy L maleje ${k} razy, tyle samo razy maleje r.`);
+  return liczba(los, id(k), `Pewien okrąg ma długość ${k} razy mniejszą od długości danego okręgu. Ile razy mniejszy jest jego promień od promienia danego okręgu?`, k, 'razy', [r2(k), 2 * k, k + 1, u(k, 2)],
+    `Długość okręgu L = 2πr jest wprost proporcjonalna do promienia. Gdy L jest ${k} razy mniejsze, to r też jest ${k} razy mniejszy.`);
 });
 
 // --- Pole koła ---
@@ -211,8 +211,8 @@ const pole = g('pole-kola', 'kl8.pole-kola', [
   }
   if (typ === 'razy') {
     const k = los.calkowita(2, 9);
-    return liczba(los, id(k), `Promień koła zwiększono ${k} razy. Ile razy zwiększyło się pole tego koła?`, r2(k), 'razy', [k, 2 * k, k + 1, 2 * r2(k)],
-      `Nowe pole to π(${k}r)² = ${k}² · πr² = ${r2(k)} · πr². Pole zwiększyło się ${r2(k)} razy, bo promień występuje we wzorze w kwadracie.`);
+    return liczba(los, id(k), `Pewne koło ma promień ${k} razy większy od promienia danego koła. Ile razy większe jest jego pole od pola danego koła?`, r2(k), 'razy', [k, 2 * k, k + 1, 2 * r2(k)],
+      `Nowe pole to π(${k}r)² = ${k}² · πr² = ${r2(k)} · πr². Pole jest ${r2(k)} razy większe, bo promień występuje we wzorze w kwadracie.`);
   }
   if (typ === 'z-dlugosci') {
     const r = los.calkowita(3, max);
@@ -276,8 +276,8 @@ const promienZPola = g('promien-z-pola', 'kl8.promien-z-pola', [
   }
   if (typ === 'wzrost') {
     const r = los.calkowita(2, 7);
-    return liczba(los, id(r), `Pole koła zwiększono ${r2(r)} razy. Ile razy zwiększył się promień tego koła?`, r, 'razy', [r2(r), 2 * r, u(r2(r), 2), r + 1],
-      `Pole jest proporcjonalne do kwadratu promienia: k² = ${r2(r)}, więc promień zwiększył się k = √${r2(r)} = ${r} razy.`);
+    return liczba(los, id(r), `Pewne koło ma pole ${r2(r)} razy większe od pola danego koła. Ile razy większy jest jego promień od promienia danego koła?`, r, 'razy', [r2(r), 2 * r, u(r2(r), 2), r + 1],
+      `Pole jest proporcjonalne do kwadratu promienia: k² = ${r2(r)}, więc promień jest k = √${r2(r)} = ${r} razy większy.`);
   }
   if (typ === 'przyrost') {
     const [a, b] = [los.calkowita(2, 12), los.calkowita(1, 8)];

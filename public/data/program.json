@@ -4757,7 +4757,8 @@
         },
         "M.IV-VI.V.7": {
           "opis": "wyrażenia arytmetyczne na liczbach wymiernych, także ujemnych",
-          "pokrycie": "pełne"
+          "pokrycie": "częściowe",
+          "pomija": "wyrażenia łączące w jednym zapisie liczby mieszane, ułamki dziesiętne i liczby ujemne"
         },
         "M.IV-VI.VI.1": {
           "opis": "korzystanie ze wzorów z oznaczeniami literowymi",
@@ -5215,7 +5216,7 @@
           "opis": "dowody geometryczne",
           "klasa": 8,
           "pokrycie": "częściowe",
-          "pomija": "samodzielne przeprowadzenie dowodu (tylko wybór uzasadnienia, kroku lub błędu z czterech odpowiedzi) i dowody z rysunkiem"
+          "pomija": "samodzielne przeprowadzenie dowodu (tylko wybór uzasadnienia, kroku lub błędu z czterech odpowiedzi), dowody z rysunkiem oraz dowody o wysokości w trójkącie równoramiennym i o trójkątach równobocznych na bokach prostokąta"
         },
         "M.VII-VIII.IX.1": {
           "opis": "wielokąt foremny",
@@ -5276,7 +5277,7 @@
           "opis": "objętość i pole powierzchni ostrosłupów prawidłowych i nieprawidłowych",
           "klasa": 8,
           "pokrycie": "częściowe",
-          "pomija": "ostrosłupy prawidłowe trójkątny i sześciokątny oraz zadania z rysunkiem lub siatką"
+          "pomija": "ostrosłupy prawidłowe trójkątny i sześciokątny, ostrosłup z wysokością opuszczoną na krawędź podstawy oraz zadania z rysunkiem lub siatką"
         },
         "M.VII-VIII.XII.1": {
           "opis": "zliczanie obiektów o danej własności bez reguł mnożenia i dodawania",

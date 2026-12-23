@@ -56,7 +56,7 @@ const graniastoslupy = g('graniastoslupy', 'kl8.graniastoslupy', [
     const p = podstawa(los, poziom);
     return liczba(los, id(p.opis, H), `Podstawą graniastosłupa prostego jest ${p.opis}. Wysokość graniastosłupa wynosi ${H} cm. Ile wynosi objętość tej bryły?`, p.pole * H, 'cm³',
       [u(p.pole * H, 3), p.pole + H, p.obwod * H, 2 * p.pole * H],
-      `Objętość graniastosłupa to pole podstawy razy wysokość. ${dodajBok(p)}Pole podstawy: ${p.jak} cm². Objętość: ${dz(u(p.pole))} · ${H} = ${dz(u(p.pole * H))} cm³.`);
+      `Objętość graniastosłupa to pole podstawy razy wysokość. Pole podstawy: ${p.jak} cm². Objętość: ${dz(u(p.pole))} · ${H} = ${dz(u(p.pole * H))} cm³.`);
   }
   if (typ === 'pole-boczne') {
     const p = podstawa(los, poziom);
@@ -75,7 +75,7 @@ const graniastoslupy = g('graniastoslupy', 'kl8.graniastoslupy', [
     const V = p.pole * H;
     return liczba(los, id(p.opis, V), `Podstawą graniastosłupa prostego jest ${p.opis}. Objętość tej bryły wynosi ${dz(u(V))} cm³. Jaką wysokość ma graniastosłup?`, H, 'cm',
       [u(V * 3, 1).podziel(p.pole), V - p.pole, u(V, p.obwod), u(H, 2)],
-      `Z wzoru V = Pp · H wyznaczamy H = V : Pp. ${dodajBok(p)}Pole podstawy: ${p.jak} cm². Wysokość: ${dz(u(V))} : ${dz(u(p.pole))} = ${H} cm.`);
+      `Z wzoru V = Pp · H wyznaczamy H = V : Pp. Pole podstawy: ${p.jak} cm². Wysokość: ${dz(u(V))} : ${dz(u(p.pole))} = ${H} cm.`);
   }
   if (typ === 'szescian-z-pola') {
     const a = los.calkowita(2, 12);
@@ -89,7 +89,7 @@ const graniastoslupy = g('graniastoslupy', 'kl8.graniastoslupy', [
     const NAZWA = { 3: 'trójkątny', 4: 'czworokątny', 5: 'pięciokątny', 6: 'sześciokątny', 8: 'ośmiokątny' };
     return liczba(los, id(n, a, h), `Graniastosłup prawidłowy ${NAZWA[n]} ma krawędź podstawy ${a} cm i krawędź boczną ${h} cm. Ile wynosi suma długości wszystkich jego krawędzi?`, 2 * n * a + n * h, 'cm',
       [n * a + n * h, 2 * n * a + h, 2 * n * (a + h), 3 * n * a],
-      `Mamy dwie podstawy po ${n} krawędzi długości ${a} cm: 2 · ${n} · ${a} = ${2 * n * a} cm. Krawędzi bocznych jest ${n}, każda ma ${h} cm: ${n} · ${h} = ${n * h} cm. Razem: ${2 * n * a} + ${n * h} = ${2 * n * a + n * h} cm.`);
+      `Mamy dwie podstawy po ${n} ${formy(n, 'krawędź', 'krawędzie', 'krawędzi')} długości ${a} cm: 2 · ${n} · ${a} = ${2 * n * a} cm. Krawędzi bocznych jest ${n}, każda ma ${h} cm: ${n} · ${h} = ${n * h} cm. Razem: ${2 * n * a} + ${n * h} = ${2 * n * a + n * h} cm.`);
   }
   if (typ === 'elementy') {
     const n = los.calkowita(3, 12);
@@ -97,8 +97,8 @@ const graniastoslupy = g('graniastoslupy', 'kl8.graniastoslupy', [
     return liczba(los, id(n, co), `Podstawą graniastosłupa jest ${n}-kąt. Ile ${co} ma ten graniastosłup?`, w, '',
       [co === 'ścian' ? n : n + 2, n * 2, 3 * n - 1, n + 1],
       co === 'ścian' ? `Są dwie podstawy i ${n} ${formy(n, 'ściana boczna', 'ściany boczne', 'ścian bocznych')}: ${n} + 2 = ${n + 2}.`
-        : co === 'krawędzi' ? `Każda podstawa ma ${n} krawędzi i jest ${n} krawędzi bocznych: 2 · ${n} + ${n} = ${3 * n}.`
-          : `Każda z dwóch podstaw ma ${n} wierzchołków: 2 · ${n} = ${2 * n}.`);
+        : co === 'krawędzi' ? `Każda podstawa ma ${n} ${formy(n, 'krawędź', 'krawędzie', 'krawędzi')}, a krawędzi bocznych jest ${n}: 2 · ${n} + ${n} = ${3 * n}.`
+          : `Każda z dwóch podstaw ma ${n} ${formy(n, 'wierzchołek', 'wierzchołki', 'wierzchołków')}: 2 · ${n} = ${2 * n}.`);
   }
   if (typ === 'akwarium') {
     const [a, b, c] = [5 * los.calkowita(4, 12), 5 * los.calkowita(3, 10), 5 * los.calkowita(3, 10)];
@@ -124,10 +124,10 @@ const graniastoslupy = g('graniastoslupy', 'kl8.graniastoslupy', [
   if (typ === 'zmiana-wymiarow') {
     const k = los.calkowita(2, 5);
     const objetosc = los.wybierz([true, false]);
-    return liczba(los, id(k, objetosc), `Każdą krawędź prostopadłościanu zwiększono ${k} razy. Ile razy zwiększyło się ${objetosc ? 'jego pole powierzchni całkowitej' : 'jego objętość'}?`, objetosc ? k ** 2 : k ** 3, 'razy',
+    return liczba(los, id(k, objetosc), `Każda krawędź pewnego prostopadłościanu jest ${k} razy dłuższa od odpowiedniej krawędzi danego prostopadłościanu. Ile razy ${objetosc ? 'większe jest jego pole powierzchni całkowitej' : 'większa jest jego objętość'} od ${objetosc ? 'pola' : 'objętości'} danego prostopadłościanu?`, objetosc ? k ** 2 : k ** 3, 'razy',
       objetosc ? [k, k ** 3, 3 * k, 2 * k] : [k, k ** 2, 3 * k, k + 2],
-      objetosc ? `Pole powierzchni składa się z iloczynów dwóch wymiarów, więc rośnie ${k} · ${k} = ${k ** 2} razy.`
-        : `Objętość to iloczyn trzech wymiarów, więc rośnie ${k} · ${k} · ${k} = ${k ** 3} razy.`);
+      objetosc ? `Pole powierzchni składa się z iloczynów dwóch wymiarów, więc jest ${k} · ${k} = ${k ** 2} razy większe.`
+        : `Objętość to iloczyn trzech wymiarów, więc jest ${k} · ${k} · ${k} = ${k ** 3} razy większa.`);
   }
   if (typ === 'poziom-wody') {
     const [a, b] = [5 * los.calkowita(4, 12), 5 * los.calkowita(3, 10)];
@@ -200,7 +200,7 @@ const ostroslupy = g('ostroslupy', 'kl8.ostroslupy', [
     return liczba(los, id(n, co), `Podstawą ostrosłupa jest ${n}-kąt. Ile ${co} ma ten ostrosłup?`, w, '',
       [co === 'krawędzi' ? 3 * n : n + 2, n, 2 * n + 1, n - 1],
       co === 'ścian' ? `Ściany boczne to ${n} trójkątów, do tego jedna podstawa: ${n} + 1 = ${n + 1}.`
-        : co === 'krawędzi' ? `Podstawa ma ${n} krawędzi i jest ${n} krawędzi bocznych: ${n} + ${n} = ${2 * n}.`
+        : co === 'krawędzi' ? `Podstawa ma ${n} ${formy(n, 'krawędź', 'krawędzie', 'krawędzi')}, a krawędzi bocznych jest ${n}: ${n} + ${n} = ${2 * n}.`
           : `Wierzchołki podstawy (${n}) i jeden wierzchołek, w którym schodzą się ściany boczne: ${n} + 1 = ${wierzcholki(n)}.`);
   }
   if (typ === 'porownanie') {
@@ -296,7 +296,7 @@ const rodzaje = g('rozpoznawanie-prawidlowych', 'kl5.rozpoznawanie-bryl', [
   if (typ === 'z-krawedzi') {
     const gran = los.wybierz([true, false]);
     const kr = gran ? 3 * n : 2 * n;
-    return liczba(los, id(n, gran), `${gran ? 'Graniastosłup' : 'Ostrosłup'} ma ${kr} krawędzi. Ile boków ma wielokąt będący jego podstawą?`, n, '',
+    return liczba(los, id(n, gran), `${gran ? 'Graniastosłup' : 'Ostrosłup'} ma ${kr} ${formy(kr, 'krawędź', 'krawędzie', 'krawędzi')}. Ile boków ma wielokąt będący jego podstawą?`, n, '',
       gran ? [Math.round(kr / 2), n + 1, n - 1, kr - n] : [Math.round(kr / 3), n + 1, n - 1, kr],
       gran ? `Graniastosłup, którego podstawą jest n-kąt, ma 3n krawędzi: 3n = ${kr}, więc n = ${n}.` : `Ostrosłup, którego podstawą jest n-kąt, ma 2n krawędzi: 2n = ${kr}, więc n = ${n}.`);
   }
@@ -311,7 +311,7 @@ const rodzaje = g('rozpoznawanie-prawidlowych', 'kl5.rozpoznawanie-bryl', [
   if (typ === 'z-wierzcholkow') {
     const gran = los.wybierz([true, false]);
     const w = gran ? 2 * n : n + 1;
-    return liczba(los, id(n, gran, 'w'), `${gran ? 'Graniastosłup' : 'Ostrosłup'} ma ${w} wierzchołków. Ile ścian bocznych ma ta bryła?`, n, '',
+    return liczba(los, id(n, gran, 'w'), `${gran ? 'Graniastosłup' : 'Ostrosłup'} ma ${w} ${formy(w, 'wierzchołek', 'wierzchołki', 'wierzchołków')}. Ile ścian bocznych ma ta bryła?`, n, '',
       [n + 2, n + 1, gran ? w : w - 1, 2 * n],
       gran ? `Dwie podstawy mają razem 2n wierzchołków: 2n = ${w}, więc n = ${n}. Ścian bocznych jest n = ${n}.` : `Ostrosłup ma n + 1 wierzchołków: n + 1 = ${w}, więc n = ${n}. Ścian bocznych jest n = ${n}.`);
   }
@@ -339,7 +339,7 @@ const rodzaje = g('rozpoznawanie-prawidlowych', 'kl5.rozpoznawanie-bryl', [
   if (typ === 'z-sciany') {
     const zeSciana = los.calkowita(5, 14);
     const gran = los.wybierz([true, false]);
-    return liczba(los, id(zeSciana, gran), `${gran ? 'Graniastosłup' : 'Ostrosłup'} ma łącznie ${zeSciana} ścian. Ile krawędzi ma ta bryła?`, gran ? 3 * (zeSciana - 2) : 2 * (zeSciana - 1), '',
+    return liczba(los, id(zeSciana, gran), `${gran ? 'Graniastosłup' : 'Ostrosłup'} ma łącznie ${zeSciana} ${formy(zeSciana, 'ścianę', 'ściany', 'ścian')}. Ile krawędzi ma ta bryła?`, gran ? 3 * (zeSciana - 2) : 2 * (zeSciana - 1), '',
       [gran ? 2 * (zeSciana - 1) : 3 * (zeSciana - 2), 2 * zeSciana, 3 * zeSciana, zeSciana + 1],
       gran ? `Graniastosłup ma n ścian bocznych i 2 podstawy, więc n = ${zeSciana} − 2 = ${zeSciana - 2}. Krawędzi jest 3n = ${3 * (zeSciana - 2)}.`
         : `Ostrosłup ma n ścian bocznych i 1 podstawę, więc n = ${zeSciana} − 1 = ${zeSciana - 1}. Krawędzi jest 2n = ${2 * (zeSciana - 1)}.`);
@@ -347,7 +347,7 @@ const rodzaje = g('rozpoznawanie-prawidlowych', 'kl5.rozpoznawanie-bryl', [
   // prosta-czy-nie: równość wierzchołków, krawędzi i ścian
   const gran = los.wybierz([true, false]);
   const [W, K, S] = gran ? [2 * n, 3 * n, n + 2] : [n + 1, 2 * n, n + 1];
-  return liczba(los, id(n, gran, 'e'), `${gran ? 'Graniastosłup' : 'Ostrosłup'} ma ${W} wierzchołków i ${K} krawędzi. Ile ścian ma ta bryła? (Podpowiedź: dla każdej bryły wypukłej liczba wierzchołków minus liczba krawędzi plus liczba ścian wynosi 2.)`, S, '',
+  return liczba(los, id(n, gran, 'e'), `${gran ? 'Graniastosłup' : 'Ostrosłup'} ma ${W} ${formy(W, 'wierzchołek', 'wierzchołki', 'wierzchołków')} i ${K} ${formy(K, 'krawędź', 'krawędzie', 'krawędzi')}. Ile ścian ma ta bryła? (Podpowiedź: dla każdej bryły wypukłej liczba wierzchołków minus liczba krawędzi plus liczba ścian wynosi 2.)`, S, '',
     [K - W, W + K, K - W + 1, W - 2],
     `Ze wzoru W − K + S = 2 dostajemy S = 2 − ${W} + ${K} = ${S}.`);
 });

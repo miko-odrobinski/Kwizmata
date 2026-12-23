@@ -214,9 +214,19 @@ const WYJASNIENIE = {
   'Każdy kwadrat jest prostokątem.': 'Kwadrat ma cztery kąty proste, a to jest własność prostokąta.',
   'Każdy romb jest równoległobokiem.': 'Romb ma przeciwległe boki równoległe, więc jest równoległobokiem.',
   'Każdy prostokąt jest równoległobokiem.': 'Prostokąt ma przeciwległe boki równoległe, więc jest równoległobokiem.',
-  'Przekątne rombu są prostopadłe.': 'Romb jest deltoidem i jego przekątne przecinają się pod kątem prostym.',
+  'Przekątne rombu są prostopadłe.': 'W rombie przekątne przecinają się pod kątem prostym – to znana własność rombu.',
   'Przekątne równoległoboku przecinają się w połowie.': 'Przekątne równoległoboku dzielą się na połowy w punkcie przecięcia.',
   'Trapez równoramienny ma dwa równe kąty przy każdej podstawie.': 'W trapezie równoramiennym kąty przy tej samej podstawie są równe.',
+};
+// Kontrprzykłady do zdań fałszywych.
+const FALSZ_WYJASNIENIE = {
+  'Każdy romb jest kwadratem.': 'romb o kącie 60° ma równe boki, ale nie ma kątów prostych',
+  'Każdy prostokąt jest rombem.': 'prostokąt o bokach 2 cm i 3 cm nie ma wszystkich boków równych',
+  'Przekątne równoległoboku są równe.': 'w równoległoboku niebędącym prostokątem przekątne mają różne długości',
+  'Każdy trapez jest równoległobokiem.': 'trapez może mieć drugą parę boków nierównoległych, a wtedy nie jest równoległobokiem',
+  'Przekątne prostokąta są prostopadłe.': 'w prostokącie niebędącym kwadratem przekątne są równe, ale nie są prostopadłe',
+  'Każdy równoległobok ma oś symetrii.': 'równoległobok niebędący prostokątem ani rombem ma tylko środek symetrii',
+  'Każdy czworokąt o prostopadłych przekątnych jest rombem.': 'deltoid o prostopadłych przekątnych nie ma wszystkich boków równych',
 };
 
 const czworokaty = g('wlasnosci-czworokatow', 'kl5.czworokaty', [
@@ -258,7 +268,7 @@ const czworokaty = g('wlasnosci-czworokatow', 'kl5.czworokaty', [
     const dobra = los.wybierz(szukam ? PRAWDA : FALSZ);
     const pula = los.tasuj(szukam ? FALSZ : PRAWDA).slice(0, 3);
     return wybor(los, id(dobra, szukam), `Które zdanie o czworokątach jest ${szukam ? 'prawdziwe' : 'fałszywe'}?`, dobra, [dobra, ...pula],
-      szukam ? WYJASNIENIE[dobra] : `Zdanie „${dobra}” jest fałszywe. Pozostałe zdania są prawdziwe.`);
+      szukam ? WYJASNIENIE[dobra] : `Zdanie „${dobra}” jest fałszywe: ${FALSZ_WYJASNIENIE[dobra] ?? 'nie wynika z własności czworokątów'}. Pozostałe zdania są prawdziwe.`);
   }
   if (typ === 'prostokat-przekatne') {
     const a = los.calkowita(15, 40);

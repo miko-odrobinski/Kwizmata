@@ -119,7 +119,7 @@ const calosc = g('calosc-i-praktyka', 'kl6.inne-procenty', [
     return liczba(los, id(p, q, r),
       `W magazynie ${p}% wszystkich paczek to paczki małe, a ${q}% to paczki duże. Małych jest o ${r} więcej niż dużych. Ile jest wszystkich paczek?`,
       n, '', [Math.round((r * 100) / (p + q)), u(r * (100 + p - q), 100), Math.round((r * 100) / p), n + r],
-      `Różnica ${p}% − ${q}% = ${p - q}% całości to ${r} paczek. Całość: ${r} : ${dz(u(p - q, 100))} = ${n}.`);
+      `Różnica ${p}% − ${q}% = ${p - q}% całości to ${r} ${formy(r, 'paczka', 'paczki', 'paczek')}. Całość: ${r} : ${dz(u(p - q, 100))} = ${n}.`);
   }
   if (typ === 'woda') {
     const a = los.calkowita(1, 4);

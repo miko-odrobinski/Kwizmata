@@ -124,7 +124,7 @@ const notacja = g('notacja-w-zadaniach', 'kl7.notacja-wykladnicza', [
         : `Oblicz (${not(a, s)}) · (${not(b, t)}) i zapisz w notacji wykładniczej.`,
       poprawna: oNot(m, e),
       dystraktory: trzyNot(los, m, e, [oNot(m, s + t), oNot(m, s * t), oNot(...normuj(a.dodaj(b), s + t)), oNot(m, e - 1)]),
-      omowienie: `Mnożymy osobno liczby i potęgi dziesięciu: ${dz(a)} · ${dz(b)} = ${dz(surowe)}, a 10${wykl(s)} · 10${wykl(t)} = 10${wykl(s + t)}.${surowe.porownaj(10) >= 0 ? ` Ponieważ ${dz(surowe)} ≥ 10, przenosimy jedną dziesiątkę do potęgi.` : ''} Odpowiedź: ${not(m, e)}.`,
+      omowienie: `Mnożymy osobno liczby i potęgi dziesięciu: ${dz(a)} · ${dz(b)} = ${dz(surowe)}, a 10${wykl(s)} · 10${wykl(t)} = 10${wykl(s + t)}.${surowe.porownaj(10) >= 0 ? ` Ponieważ ${dz(surowe)} nie jest mniejsze od 10, przenosimy jedną dziesiątkę do potęgi.` : ''} Odpowiedź: ${not(m, e)}.`,
     };
   }
   if (typ === 'iloraz' || typ === 'ile-razy') {
@@ -183,7 +183,7 @@ const pierwiastki = g('zastosowania-pierwiastkow', 'kl7.pierwiastki-dzialania', 
       poprawna: dobra,
       dystraktory: trzyRozne(los, dobra, [bezWylaczania > 0 ? pierw(1, bezWylaczania) : null,
         pierw(skladniki.reduce((w, { k }) => w + k, 0), r), pierw(wsp, r * skladniki.length), pierw(wsp + 1, r)], (i) => pierw(wsp + i + 1, r)),
-      omowienie: `Wyłączamy czynnik przed pierwiastek: ${skladniki.map(({ k }) => `√${k * k * r} = ${k}√${r}`).join(', ')}. Dodajemy i odejmujemy pierwiastki podobne: ${skladniki.map(({ k, c, s }, i) => `${i ? (s < 0 ? '− ' : '+ ') : ''}${c * k}√${r}`).join(' ')} = ${wsp}√${r}. Odpowiedź: ${wsp}√${r}.`,
+      omowienie: `Wyłączamy czynnik przed pierwiastek: ${skladniki.map(({ k }) => `√${k * k * r} = ${k}√${r}`).join(', ')}. ${skladniki.some(({ s }) => s < 0) ? 'Dodajemy i odejmujemy' : 'Dodajemy'} pierwiastki podobne: ${skladniki.map(({ k, c, s }, i) => `${i ? (s < 0 ? '− ' : '+ ') : ''}${c * k}√${r}`).join(' ')} = ${wsp}√${r}. Odpowiedź: ${wsp}√${r}.`,
     };
   }
   if (typ === 'nawias') {

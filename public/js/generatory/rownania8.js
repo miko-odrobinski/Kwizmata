@@ -145,7 +145,7 @@ const zadania = g('zadania-rownaniami', 'kl6.rownania', [
   if (typ === 'mieszanka') {
     const tanie = los.calkowita(12, 25);
     const drogie = tanie + los.calkowita(5, 15);
-    const n = los.wybierz([4, 5, 8, 10, 20]);
+    const n = los.wybierz([4, 5, 10, 20]);
     const x = los.calkowita(1, n - 1);
     const cena = u(drogie * x + tanie * (n - x), n);
     return liczba(los, id(tanie, drogie, n, cena),
@@ -187,7 +187,7 @@ const zadania = g('zadania-rownaniami', 'kl6.rownania', [
   const poprawna = mozliwe ? zdanie(dwojki) : nie;
   const pula = mozliwe ? [nie, zdanie(n - dwojki), zdanie(dwojki + 1), zdanie(dwojki - 1)] : [zdanie(dol), zdanie(dol + 1), zdanie(n - dol), zdanie(n - dol - 1), zdanie(dol + 2)];
   return wybor(los, id(n, suma),
-    `Czy można mieć dokładnie ${n} monet, wyłącznie po 2 zł i po 5 zł, o łącznej wartości ${suma} zł?`,
+    `Czy można mieć dokładnie ${n} ${formy(n, 'monetę', 'monety', 'monet')}, wyłącznie po 2 zł i po 5 zł, o łącznej wartości ${suma} zł?`,
     poprawna, pula,
     `Monet po 2 zł jest x, po 5 zł ${n} − x. Równanie: 2x + 5(${n} − x) = ${suma}, stąd 3x = ${5 * n - suma}, x = ${zw(x)}. ${mozliwe ? `To liczba naturalna nie większa od ${n}, więc jest rozwiązaniem zadania` : 'Liczba monet musi być naturalna, więc takiego zestawu nie ma'}. Odpowiedź: ${poprawna}`);
 });

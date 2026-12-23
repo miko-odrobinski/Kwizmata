@@ -6,7 +6,7 @@ import { GENERATORY, generatoryZProgramu } from '../generatory/rejestr.js';
 
 export const KLASA = 4; // domyślna
 // Klasy dostępne w quizie i podstawa programowa, z której pochodzą ich działy.
-export const PODSTAWY = Object.freeze({ 4: 'pp2026', 5: 'pp2017', 6: 'pp2017', 7: 'pp2017' });
+export const PODSTAWY = Object.freeze({ 4: 'pp2026', 5: 'pp2017', 6: 'pp2017', 7: 'pp2017', 8: 'pp2017' });
 export const LICZBY_PYTAN = Object.freeze([20, 25, 30]);
 export const CZAS_NA_PYTANIE_MS = 2 * 60 * 1000;
 

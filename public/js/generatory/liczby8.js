@@ -19,10 +19,11 @@ const wyrazenia = g('wyrazenia-wymierne', 'kl6.wyrazenia-arytmetyczne', [
 ], (los, poziom, typ, id) => {
   // Na poziomie 1 liczby całkowite, dalej z częściami dziesiętnymi.
   const skala = poziom === 1 ? 1 : 10;
-  const losuj = () => u(niezero(los, 2, poziom === 1 ? 12 : 60), skala);
+  // L1: dodatnie liczby całkowite (bez zagnieżdżonych ujemnych w nawiasach); dalej liczby z częścią dziesiętną.
+  const losuj = () => (poziom === 1 ? u(los.calkowita(2, 12)) : u(niezero(los, 2, 60), skala));
   if (typ === 'nawiasy') {
     const [a, c, e] = [losuj(), losuj(), losuj()];
-    const b = u(niezero(los, 2, 6));
+    const b = poziom === 1 ? u(los.calkowita(2, 6)) : u(niezero(los, 2, 6));
     const nawiasie = c.odejmij(e);
     const iloczyn = b.pomnoz(nawiasie);
     const przed = a.odejmij(iloczyn);
@@ -43,7 +44,8 @@ const wyrazenia = g('wyrazenia-wymierne', 'kl6.wyrazenia-arytmetyczne', [
     const mianownik = niezero(los, 2, 8);
     const e = niezero(los, 1, 9);
     const s = mianownik + e;
-    const w = u(niezero(los, 2, 9), poziom === 1 ? 1 : 2);
+    // L1: wynik całkowity, L2: z połówkami, L3: z dziesiątymi.
+    const w = poziom === 3 ? u(niezero(los, 11, 45), 10) : u(niezero(los, 2, 9), poziom === 1 ? 1 : 2);
     const [q, r] = [niezero(los, 2, 6), niezero(los, 2, 7)];
     const licznik = w.pomnoz(mianownik);
     const p = licznik.dodaj(q * r);
@@ -146,7 +148,7 @@ const szacowanie = g('szacowanie-i-przyblizenia', 'kl4.szacowanie', [
       tresc: `Zaokrąglij liczbę ${dz(x)} do ${nazwa}.`,
       poprawna: odpD(w),
       dystraktory: trzyLiczby(los, w, kandydaci, u(1, 10 ** miejsca), dz),
-      omowienie: `Patrzymy na pierwszą odrzucaną cyfrę. ${gora ? 'Jest nią 5 lub więcej, więc ostatnią zostawioną cyfrę zwiększamy o 1' : 'Jest mniejsza od 5, więc ostatnia zostawiona cyfra się nie zmienia'} (co do wartości bezwzględnej). ${dz(x)} ≈ ${dz(w)}. Odpowiedź: ${dz(w)}.`,
+      omowienie: `Patrzymy na pierwszą odrzucaną cyfrę. ${gora ? 'Jest nią 5 lub więcej, więc ostatnią zostawioną cyfrę zwiększamy o 1' : 'Jest mniejsza od 5, więc ostatnia zostawiona cyfra się nie zmienia'}${s < 0 ? ' (co do wartości bezwzględnej)' : ''}. ${dz(x)} ≈ ${dz(w)}. Odpowiedź: ${dz(w)}.`,
     };
   }
   if (typ === 'mozliwa') {

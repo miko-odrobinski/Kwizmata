@@ -87,10 +87,10 @@ test('klasa VIII: aktywna pula bez planowanych, deterministyczna na każdym pozi
   }
 });
 
-test('klasa VIII: zablokowana w aplikacji i na stronie', () => {
-  assert.equal(PODSTAWY[8], undefined);
-  assert.throws(() => dzialyDoWyboru(program, 1, 8), RangeError);
-  assert.throws(() => przygotujQuiz(program, { dzialy: ['algebra'], liczba: 20, poziom: 1, klasa: 8 }), RangeError);
+test('klasa VIII: dostępna w aplikacji i na stronie (pp2017)', () => {
+  assert.equal(PODSTAWY[8], 'pp2017');
+  assert.ok(dzialyDoWyboru(program, 1, 8).length > 0);
+  assert.equal(przygotujQuiz(program, { dzialy: ['algebra'], liczba: 20, poziom: 1, klasa: 8 }).pytania.length > 0, true);
   const html = readFileSync(new URL('../public/quiz.html', import.meta.url), 'utf8');
-  assert.match(html, /name="klasa" value="8" disabled/);
+  assert.match(html, /name="klasa" value="8" \/>/);
 });

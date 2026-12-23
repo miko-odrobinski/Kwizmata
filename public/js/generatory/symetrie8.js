@@ -64,6 +64,7 @@ const symetralnaDwusieczna = g('symetralna-dwusieczna', 'kl8.symetralna-dwusiecz
     const c = los.calkowita(2, 20);
     const kat = k * x + c;
     const e = c - x;
+    if (e === 0) return null;
     const zapis = (a, b) => `${a}x ${b < 0 ? '−' : '+'} ${Math.abs(b)}`;
     return liczba(los, id(x, k, c), `Półprosta BD jest dwusieczną kąta ABC. Kąt ABD ma miarę (${zapis(k, c)})°, a kąt DBC ma miarę (${zapis(k + 1, e)})°. Ile wynosi miara kąta ABC?`, 2 * kat, '°',
       [kat, 180 - 2 * kat, x, 2 * x],
@@ -97,7 +98,7 @@ const symetralnaDwusieczna = g('symetralna-dwusieczna', 'kl8.symetralna-dwusiecz
   }
   // przylegle: dwusieczne kątów przyległych są prostopadłe
   const a = los.calkowita(30, 150);
-  return liczba(los, id(a), `Kąty α i β są przyległe, a α ma ${a}°. Dwusieczne tych kątów tworzą kąt. Jaką miarę ma ten kąt?`, 90, '°', [180 - a, a, 180, 45],
+  return liczba(los, id(a), `Kąty α i β są przyległe, a α ma ${a}°. Dwusieczne tych kątów tworzą ze sobą kąt. Jaką miarę ma ten kąt?`, 90, '°', [180 - a, a, 180, 45],
     `Kąty przyległe dają razem 180°, więc ich połówki dają 180° : 2 = 90°. Dwusieczne są prostopadłe, niezależnie od miary kąta ${a}°.`);
 });
 
@@ -154,7 +155,9 @@ const wlasnosci = g('symetralna-wlasnosci', 'kl8.symetralna-wlasnosci', [
       (pt) => pt[0] !== m);
   }
   if (typ === 'pole-dwusieczna') {
-    const [x, ab, bc] = [los.calkowita(2, 9), los.calkowita(4, 15), los.calkowita(4, 15)];
+    const [ab, bc] = [los.calkowita(4, 15), los.calkowita(4, 15)];
+    // Trójkąt istnieje, gdy x · (ab + bc) ≤ ab · bc (pole ≤ ½ · ab · bc).
+    const x = los.calkowita(2, Math.min(9, Math.floor((ab * bc) / (ab + bc))));
     return liczba(los, id(x, ab, bc), `W trójkącie ${A}${B}${C} punkt D leży na boku ${A}${C}, a odcinek ${B}D jest dwusieczną kąta ${A}${B}${C}. Odległość punktu D od boku ${A}${B} wynosi ${x} cm, a ${A}${B} = ${ab} cm i ${B}${C} = ${bc} cm. Ile wynosi pole trójkąta ${A}${B}${C}?`, u(x * (ab + bc), 2), 'cm²',
       [x * (ab + bc), u(x * ab, 2), u(ab * bc, 2), u(x * ab * bc, 2)],
       `D leży na dwusiecznej, więc jest tak samo daleko od boków ${A}${B} i ${B}${C} (${x} cm). Trójkąty ${A}${B}D i ${B}${C}D mają pola ${ab} · ${x} : 2 oraz ${bc} · ${x} : 2. Razem: ${x} · (${ab} + ${bc}) : 2 = ${dz(u(x * (ab + bc), 2))} cm².`);
@@ -355,7 +358,7 @@ const srodkowa = g('symetria-srodkowa', 'kl8.symetria-srodkowa', [
   const prost = x * B[0] + y * B[1] === 0;
   const nazwa = rowne && prost ? 'kwadrat' : rowne ? 'prostokąt niebędący kwadratem' : prost ? 'romb niebędący kwadratem' : 'równoległobok niebędący prostokątem ani rombem';
   return wybor(los, id(...A, ...B), `Punkty A = ${punkt(A)} i B = ${punkt(B)} odbito symetrycznie względem początku układu współrzędnych, otrzymując punkty A′ i B′. Jakim czworokątem jest ABA′B′?`, nazwa, KLASA,
-    `Początek układu jest środkiem odcinków AA′ i BB′, więc przekątne czworokąta ABA′B′ dzielą się na połowy: to równoległobok. Przekątne są równe, gdy OA = OB: ${kw(x)} + ${kw(y)} = ${kw(x) + kw(y)} oraz ${kw(B[0])} + ${kw(B[1])} = ${kw(B[0]) + kw(B[1])}, więc ${rowne ? 'są równe' : 'nie są równe'}. Przekątne są prostopadłe, gdy iloczyn skalarny ${nawias(x)} · ${nawias(B[0])} + ${nawias(y)} · ${nawias(B[1])} = ${x * B[0] + y * B[1]} jest równy 0: ${prost ? 'tak' : 'nie'}. Zatem ABA′B′ to ${nazwa}.`);
+    `Początek układu jest środkiem odcinków AA′ i BB′, więc przekątne czworokąta ABA′B′ dzielą się na połowy: to równoległobok. Przekątne są równe, gdy OA = OB: ${kw(x)} + ${kw(y)} = ${kw(x) + kw(y)} oraz ${kw(B[0])} + ${kw(B[1])} = ${kw(B[0]) + kw(B[1])}, więc ${rowne ? 'są równe' : 'nie są równe'}. Przekątne są prostopadłe, gdy trójkąt AOB ma kąt prosty przy O, czyli (z twierdzenia odwrotnego do twierdzenia Pitagorasa) gdy OA² + OB² = AB². Tutaj OA² + OB² = ${kw(x) + kw(y)} + ${kw(B[0]) + kw(B[1])} = ${kw(x) + kw(y) + kw(B[0]) + kw(B[1])}, a AB² = (${dz(x)} − ${nawias(B[0])})² + (${dz(y)} − ${nawias(B[1])})² = ${kw(x - B[0]) + kw(y - B[1])}, więc ${prost ? 'są prostopadłe' : 'nie są prostopadłe'}. Zatem ABA′B′ to ${nazwa}.`);
 });
 
 const nawias = (v) => (v < 0 ? `(${v})` : `${v}`);

@@ -421,18 +421,8 @@ input[type='checkbox']:indeterminate + span::before {
 
 .klasy {
   display: grid;
-  grid-template-columns: repeat(4, 1.4fr) 1fr;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 6px;
-}
-
-.klasy .niedostepna {
-  color: #77736a;
-  cursor: not-allowed;
-}
-
-.klasy .niedostepna input {
-  border: 1px dashed #55524c;
-  cursor: not-allowed;
 }
 
 .dzial {

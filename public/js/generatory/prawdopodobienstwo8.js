@@ -76,7 +76,7 @@ function zlozony(los, N) {
 // Opis doświadczenia z jedną liczbą wyniku; zwraca [zdanie wstępne, "która liczba jest …"].
 function liczbowe(los, N) {
   if (N === 6) return ['Rzucamy jeden raz symetryczną sześcienną kostką.', 'liczba oczek'];
-  return [`W pudełku jest ${N} jednakowych kartek ponumerowanych kolejnymi liczbami od 1 do ${N}. Losujemy jedną kartkę.`, 'liczba na wylosowanej kartce'];
+  return [`W pudełku jest ${N} ${formy(N, 'jednakowa kartka', 'jednakowe kartki', 'jednakowych kartek')} ponumerowanych kolejnymi liczbami od 1 do ${N}. Losujemy jedną kartkę.`, 'liczba na wylosowanej kartce'];
 }
 const wielkoscN = (los, poziom) => los.wybierz(ZAKRES[poziom - 1]);
 // Kostka lub kartki: kostka częściej na łatwym poziomie.
@@ -276,7 +276,7 @@ const obliczanie = wynikiG('obliczanie-prawdopodobienstwa', ZAG, [
     const w = u(sprzyja, 12);
     return ulamek(los, id(strona, z.opis, lub), `Rzucamy jeden raz symetryczną monetą i jeden raz symetryczną sześcienną kostką. Ile wynosi prawdopodobieństwo, że wypadnie ${strona} ${lub ? 'lub' : 'i'} liczba oczek będzie ${z.opis}?`, w,
       [u(1, 2), u(ile(6, z.f), 6), u(sprzyja, 12 - sprzyja), u(sprzyja, 8)],
-      `Wszystkich par (moneta, kostka) jest 2 · 6 = 12. Spośród nich wybieramy te, w których ${lub ? 'wypadł ' + strona + ' lub' : 'wypadł ' + strona + ' i'} liczba oczek jest ${z.opis}; jest ich ${sprzyja}. Prawdopodobieństwo: ${sprzyja}/12${w.mianownik === 12n ? '' : `, czyli ${w}`}.`, 12);
+      `Wszystkich par (moneta, kostka) jest 2 · 6 = 12. Spośród nich wybieramy te, w których ${lub ? (strona === 'reszka' ? 'wypadła ' : 'wypadł ') + strona + ' lub' : (strona === 'reszka' ? 'wypadła ' : 'wypadł ') + strona + ' i'} liczba oczek jest ${z.opis}; jest ich ${sprzyja}. Prawdopodobieństwo: ${sprzyja}/12${w.mianownik === 12n ? '' : `, czyli ${w}`}.`, 12);
   }
   if (typ === 'dolozono' || typ === 'wyjeto') {
     const r = los.calkowita(2, 8);
@@ -303,7 +303,7 @@ const obliczanie = wynikiG('obliczanie-prawdopodobienstwa', ZAG, [
     const nieb = (q - p) * t;
     const N = q * t;
     return liczba(los, id(p, q, t), `W worku są kule czerwone i niebieskie. Czerwonych jest ${r}, a prawdopodobieństwo wylosowania kuli czerwonej wynosi ${p}/${q}. Ile kul niebieskich jest w worku?`, nieb, '',
-      [N, q - p, r * (q - p), N - r + t], `Czerwone to ${p} z każdych ${q} kul, więc ${r} = ${p} · ${t} oznacza ${t} grup po ${q} kul. Wszystkich kul jest ${q} · ${t} = ${N}, a niebieskich ${N} − ${r} = ${nieb}.`);
+      [N, q - p, r * (q - p), N - r + t], `Czerwone to ${p} z każdych ${q} kul, więc ${r} = ${p} · ${t} oznacza ${t} ${formy(t, 'grupę', 'grupy', 'grup')} po ${q} ${formy(q, 'kulę', 'kule', 'kul')}. Wszystkich kul jest ${q} · ${t} = ${N}, a niebieskich ${N} − ${r} = ${nieb}.`);
   }
   if (typ === 'dwie-kostki') {
     const s = los.calkowita(2, 12);
@@ -342,7 +342,7 @@ const TAK = (los) => {
   return [
     `rzut symetryczną monetą – wynik: orzeł albo reszka`,
     `rzut symetryczną sześcienną kostką – wynik: liczba oczek`,
-    `losowanie jednej z ${n} jednakowych kartek ponumerowanych od 1 do ${n} – wynik: numer kartki`,
+    `losowanie jednej z ${n} ${formy(n, 'jednakowej kartki', 'jednakowych kartek', 'jednakowych kartek')} ponumerowanych od 1 do ${n} – wynik: numer kartki`,
     `losowanie jednej z ${n} jednakowych kul ponumerowanych od 1 do ${n} – wynik: numer kuli`,
   ];
 };
@@ -423,7 +423,7 @@ const rozumowanie = wynikiG('rozumowanie', ZAG, [
       poprawna: odp(zdanie(dobra)),
       dystraktory: zle.map((t) => odp(zdanie(t))),
       omowienie: pytamyTak
-        ? `Wyniki są jednakowo prawdopodobne, gdy każdy ma te same szanse – tak jest w doświadczeniu: ${dobra}. W pozostałych jedne wyniki mają większe szanse niż inne (np. kolor, gdy kul danego koloru jest więcej, suma oczek czy kąt sektora). Odpowiedź: ${zdanie(dobra)}.`
+        ? `Wyniki są jednakowo prawdopodobne, gdy każdy ma te same szanse – tak jest w doświadczeniu: ${dobra}. W pozostałych jedne wyniki mają większe szanse niż inne (np. kolor, gdy kul danego koloru jest więcej, suma oczek). Odpowiedź: ${zdanie(dobra)}.`
         : `W doświadczeniu „${dobra}” niektóre wyniki mają większe szanse niż inne, więc wyniki nie są jednakowo prawdopodobne. W pozostałych każdy wynik ma te same szanse. Odpowiedź: ${zdanie(dobra)}.`,
     };
   }

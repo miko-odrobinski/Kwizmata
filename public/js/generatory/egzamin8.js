@@ -40,6 +40,8 @@ const zadania = g('zadania-egzaminacyjne', ZAG, [
     const rabat = los.wybierz([10, 20, 25]);
     const calosc = px.pomnoz(x).dodaj(py.pomnoz(y));
     const po = calosc.pomnoz(u(100 - rabat, 100));
+    // Kwota do zapłaty musi być w pełnych groszach.
+    if (100 % Number(po.mianownik) !== 0) return null;
     return liczba(los, id(x, y, px, py, rabat), `Kupiono ${x} kg jabłek po ${zl(px)} za kilogram i ${y} kg gruszek po ${zl(py)} za kilogram. Sklep udzielił ${rabat}% rabatu na cały rachunek. Ile zapłacono?`, po, 'zł',
       [calosc, calosc.odejmij(rabat), px.pomnoz(x).pomnoz(u(100 - rabat, 100)).dodaj(py.pomnoz(y)), calosc.pomnoz(u(rabat, 100))],
       `Jabłka: ${x} · ${kwota(px)} = ${kwota(px.pomnoz(x))} zł, gruszki: ${y} · ${kwota(py)} = ${kwota(py.pomnoz(y))} zł. Razem: ${kwota(calosc)} zł. Po rabacie płacimy ${100 - rabat}% tej kwoty: ${kwota(calosc)} · ${dz(u(100 - rabat, 100))} = ${kwota(po)} zł.`);
@@ -64,7 +66,7 @@ const zadania = g('zadania-egzaminacyjne', ZAG, [
     const litry = u(a * b * h, 1000);
     const t = litry.podziel(wlew);
     if (!skonczony(t) || !skonczony(litry)) return null;
-    return liczba(los, id(a, b, h, wlew), `Do prostopadłościennego akwarium o wymiarach dna ${a} cm × ${b} cm nalewamy wodę do wysokości ${h} cm. Z kranu wypływa ${wlew} litrów wody na minutę. Ile minut potrwa napełnianie akwarium? (1 litr = 1000 cm³)`, t, 'min',
+    return liczba(los, id(a, b, h, wlew), `Do prostopadłościennego akwarium o wymiarach dna ${a} cm × ${b} cm nalewamy wodę do wysokości ${h} cm. Z kranu wypływa ${wlew} ${formy(wlew, 'litr', 'litry', 'litrów')} wody na minutę. Ile minut potrwa napełnianie akwarium? (1 litr = 1000 cm³)`, t, 'min',
       [litry, u(a * b * h, wlew), litry.pomnoz(wlew), u(a * b * h, 100 * wlew)],
       `Objętość wody: ${a} · ${b} · ${h} = ${a * b * h} cm³ = ${dz(litry)} l. Czas: ${dz(litry)} : ${wlew} = ${dz(t)} min.`);
   }
@@ -108,7 +110,7 @@ const zadania = g('zadania-egzaminacyjne', ZAG, [
     const ob = 2 * (a + b) * k;
     return liczba(los, id(a, b, k, cena), `Prostokątna działka ma jeden bok długości ${a * k} m, a jej przekątna ma długość ${d * k} m. Całą działkę trzeba ogrodzić siatką w cenie ${cena} zł za metr bieżący. Ile kosztuje siatka?`, ob * cena, 'zł',
       [2 * (a * k + d * k) * cena, (a + b) * k * cena, a * b * k * k * cena, (a * k + b * k) * cena + cena],
-      `Drugi bok z twierdzenia Pitagorasa: ${b * k}² = (${d * k})² − (${a * k})², więc ${b * k} m. Obwód: 2 · (${a * k} + ${b * k}) = ${ob} m. Koszt: ${ob} · ${cena} = ${ob * cena} zł.`);
+      `Drugi bok z twierdzenia Pitagorasa: ${b * k}² = ${d * k}² − ${a * k}², więc ${b * k} m. Obwód: 2 · (${a * k} + ${b * k}) = ${ob} m. Koszt: ${ob} · ${cena} = ${ob * cena} zł.`);
   }
   if (typ === 'basen-procent') {
     const a = los.wybierz([8, 10, 12, 15]);
@@ -207,11 +209,14 @@ const metody = g('wybor-metody', ZAG, [
       `Bartek ma x zł. Ania ma o ${p}% więcej, czyli ${dz(u(100 + p, 100))}x zł. Razem: x + ${dz(u(100 + p, 100))}x = ${n}.`, { rownanie: true, x: n / (1 + (100 + p) / 100) });
   }
   if (typ === 'srednia-brakujaca') {
-    const oceny = Array.from({ length: 4 }, () => los.calkowita(2, 6));
+    // Pięć ocen i średnia z sześciu: szósta ocena jest wtedy całkowita (1–6) także dla średnich 3,5 i 4,5.
+    const oceny = Array.from({ length: 5 }, () => los.calkowita(2, 6));
     const cel = los.wybierz(['4,5', '4', '3,5']);
-    return wyb(los, id(...oceny, cel), `Marta ma cztery oceny: ${oceny.join(', ')}. Chce, aby średnia z pięciu ocen wyniosła ${cel}. Niech x oznacza piątą ocenę. Które równanie jest poprawne?`, `(${oceny.join(' + ')} + x) : 5 = ${cel}`,
-      [`(${oceny.join(' + ')} + x) : 4 = ${cel}`, `${oceny.join(' + ')} + x : 5 = ${cel}`, `(${oceny.join(' + ')}) : 5 + x = ${cel}`, `(${oceny.join(' + ')} + x) · 5 = ${cel}`],
-      `Średnia z pięciu ocen to ich suma podzielona przez 5. Suma zawiera cztery znane oceny i x, więc (${oceny.join(' + ')} + x) : 5 = ${cel}. Nawiasy są potrzebne, bo dzielimy całą sumę.`, { rownanie: true, x: 5 * dec(cel) - suma(oceny) });
+    const brakuje = 6 * dec(cel) - suma(oceny);
+    if (brakuje < 1 || brakuje > 6) return null;
+    return wyb(los, id(...oceny, cel), `Marta ma pięć ocen: ${oceny.join(', ')}. Chce, aby średnia z sześciu ocen wyniosła ${cel}. Niech x oznacza szóstą ocenę. Które równanie jest poprawne?`, `(${oceny.join(' + ')} + x) : 6 = ${cel}`,
+      [`(${oceny.join(' + ')} + x) : 5 = ${cel}`, `${oceny.join(' + ')} + x : 6 = ${cel}`, `(${oceny.join(' + ')}) : 6 + x = ${cel}`, `(${oceny.join(' + ')} + x) · 6 = ${cel}`],
+      `Średnia z sześciu ocen to ich suma podzielona przez 6. Suma zawiera pięć znanych ocen i x, więc (${oceny.join(' + ')} + x) : 6 = ${cel}. Nawiasy są potrzebne, bo dzielimy całą sumę.`, { rownanie: true, x: brakuje });
   }
   if (typ === 'cena-przed-obnizka') {
     const p = los.wybierz([10, 20, 25, 30]);
@@ -237,7 +242,7 @@ const metody = g('wybor-metody', ZAG, [
   const r = los.calkowita(2, 8);
   const b = los.calkowita(2, 8);
   const z = los.calkowita(2, 8);
-  return wyb(los, id(r, b, z), `W urnie jest ${r} kul czerwonych, ${b} niebieskich i ${z} zielonych. Losujemy jedną kulę. Który zapis przedstawia prawdopodobieństwo, że nie będzie ona czerwona?`, `(${b} + ${z}) : (${r} + ${b} + ${z})`,
+  return wyb(los, id(r, b, z), `W urnie są kule w trzech kolorach: czerwonych jest ${r}, niebieskich ${b}, a zielonych ${z}. Losujemy jedną kulę. Który zapis przedstawia prawdopodobieństwo, że nie będzie ona czerwona?`, `(${b} + ${z}) : (${r} + ${b} + ${z})`,
     [`(${b} + ${z}) : ${r}`, `${r} : (${r} + ${b} + ${z})`, `(${b} + ${z}) : (${r} + ${b})`, `1 : 3`],
     `Wszystkich kul jest ${r} + ${b} + ${z}. Kulom, które nie są czerwone, sprzyja ${b} + ${z} wyników. Prawdopodobieństwo to liczba wyników sprzyjających podzielona przez liczbę wszystkich wyników.`);
 });
@@ -325,7 +330,7 @@ const SCENARIUSZE = {
 SCENARIUSZE.rownanie = (los) => {
   const a = los.calkowita(2, 4);
   const k = los.calkowita(2, 6);
-  const m = a + los.calkowita(1, 3);
+  const m = a + los.calkowita(2, 4);
   const x = los.calkowita(2, 9);
   const c = m * x - a * (x + k);
   if (c <= 0) return null;
