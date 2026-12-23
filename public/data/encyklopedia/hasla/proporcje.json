@@ -8,7 +8,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.skala"
@@ -24,7 +25,8 @@
         "pomniejszenie"
       ],
       "streszczenie": {
-        "5": "W klasie V skalę utrwalasz w zadaniach z planami i mapami."
+        "5": "W klasie V skalę utrwalasz w zadaniach z planami i mapami.",
+        "6": "W klasie VI skalę utrwalasz w zadaniach z długościami i w zadaniach wieloetapowych; treść jest taka jak w klasach IV–V."
       },
       "bloki": [
         {
@@ -106,6 +108,660 @@
       ],
       "prerekwizyty": [
         "miary.jednostki-dlugosci-masy"
+      ]
+    },
+    {
+      "id": "proporcje.proporcjonalnosc",
+      "tytul": "Proporcjonalność i podział w danym stosunku",
+      "temat": "proporcje",
+      "typ": "metoda",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.proporcjonalnosc"
+      ],
+      "synonimy": [
+        "stosunek",
+        "podział w stosunku",
+        "skracanie stosunku",
+        "proporcjonalność prosta",
+        "proporcjonalność odwrotna",
+        "wielkości proporcjonalne",
+        "stosunek dwóch liczb"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "To rozszerzenie programu klasy VI: porównujemy wielkości za pomocą stosunku i rozwiązujemy proste zadania na zależności „im więcej, tym więcej” oraz „im więcej, tym mniej”."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Stosunek dwóch liczb $a$ i $b$ ($b\\ne 0$) zapisujemy $a:b$ i czytamy „$a$ do $b$”. Mówi, ile razy jedna wielkość mieści się w drugiej. Stosunek skracamy i rozszerzamy jak ułamek: $12:18=2:3$. Kolejność ma znaczenie: $2:3$ to nie to samo co $3:2$."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Stosunek wielkości w różnych jednostkach zapisujemy po zamianie na tę samą jednostkę: $30\\text{ cm}$ do $1\\text{ m}$ to $30:100=3:10$, a nie $30:1$."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Podział w danym stosunku $a:b$: dodajemy części ($a+b$), dzielimy całość przez tę sumę, aby otrzymać jedną część, i mnożymy przez $a$ oraz przez $b$. Np. $40$ zł w stosunku $3:5$: $3+5=8$ części, jedna część to $40:8=5$ zł, więc części mają $15$ zł i $25$ zł."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zależność wprost proporcjonalna: gdy jedna wielkość rośnie kilka razy, druga rośnie tyle samo razy. Liczymy „na jedną sztukę”: jeśli $4$ zeszyty kosztują $14$ zł, to $1$ zeszyt kosztuje $14:4=3{,}5$ zł, a $10$ zeszytów $10\\cdot 3{,}5=35$ zł."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zależność odwrotnie proporcjonalna: gdy jedna wielkość rośnie kilka razy, druga maleje tyle samo razy; stały jest iloczyn. Jeśli $3$ malarzy maluje pokój przez $8$ dni, to praca to $3\\cdot 8=24$ „dni jednego malarza”, więc $6$ malarzy zrobi to w $24:6=4$ dni."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Nie każda zależność jest proporcjonalna. Dziecko, które w wieku $2$ lat ma $90$ cm, w wieku $4$ lat nie ma $180$ cm. Proporcjonalność zakładamy tylko wtedy, gdy wynika to z treści (te same przedmioty po tej samej cenie, ten sam rodzaj pracy)."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "klasy": [
+            6
+          ],
+          "tekst": "Ustal, czy zależność jest wprost czy odwrotnie proporcjonalna (czy po zwiększeniu jednej wielkości druga rośnie, czy maleje)."
+        },
+        {
+          "id": "k2",
+          "klasy": [
+            6
+          ],
+          "tekst": "Przy proporcjonalności prostej oblicz wartość dla jednej sztuki; przy odwrotnej oblicz stały iloczyn."
+        },
+        {
+          "id": "k3",
+          "klasy": [
+            6
+          ],
+          "tekst": "Przy podziale w stosunku dodaj części, oblicz jedną część i pomnóż."
+        },
+        {
+          "id": "k4",
+          "klasy": [
+            6
+          ],
+          "tekst": "Sprawdź sensowność (np. suma części ma dać całość) i zapisz odpowiedź z jednostką."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            6
+          ],
+          "tresc": "W klubie jest $12$ dziewczynek i $18$ chłopców. Jaki jest stosunek liczby dziewczynek do liczby chłopców?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zapisujemy stosunek w podanej kolejności.",
+              "zapis": "12:18"
+            },
+            {
+              "id": "s2",
+              "tekst": "Skracamy przez $6$.",
+              "zapis": "12:18=2:3"
+            }
+          ],
+          "odpowiedz": "Stosunek wynosi $2:3$."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            6
+          ],
+          "tresc": "Jaki jest stosunek długości $30\\text{ cm}$ do $1\\text{ m}$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zamieniamy $1\\text{ m}$ na centymetry.",
+              "zapis": "1\\text{ m}=100\\text{ cm}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Zapisujemy i skracamy przez $10$.",
+              "zapis": "30:100=3:10"
+            }
+          ],
+          "odpowiedz": "Stosunek wynosi $3:10$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            6
+          ],
+          "tresc": "Wstążkę o długości $40$ cm pocięto na dwie części w stosunku $3:5$. Jakie długości mają części?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Liczba wszystkich części:",
+              "zapis": "3+5=8"
+            },
+            {
+              "id": "s2",
+              "tekst": "Jedna część:",
+              "zapis": "40:8=5"
+            },
+            {
+              "id": "s3",
+              "tekst": "Dwie części:",
+              "zapis": "3\\cdot 5=15,\\quad 5\\cdot 5=25"
+            },
+            {
+              "id": "s4",
+              "tekst": "Sprawdzenie: $15+25=40$."
+            }
+          ],
+          "odpowiedz": "Części mają $15$ cm i $25$ cm."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            6
+          ],
+          "tresc": "Napój przygotowano z soku i wody w stosunku $1:4$. Ile wody trzeba dodać do $150$ ml soku?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Na jedną część soku przypadają cztery części wody, a soku jest jedna część ($150$ ml).",
+              "zapis": "4\\cdot 150=600"
+            }
+          ],
+          "odpowiedz": "Trzeba dodać $600$ ml wody."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            6
+          ],
+          "tresc": "$4$ zeszyty kosztują $14$ zł. Ile kosztuje $10$ takich zeszytów?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Cena jednego zeszytu:",
+              "zapis": "14:4=3{,}5"
+            },
+            {
+              "id": "s2",
+              "tekst": "Cena $10$ zeszytów:",
+              "zapis": "10\\cdot 3{,}5=35"
+            }
+          ],
+          "odpowiedz": "$10$ zeszytów kosztuje $35$ zł."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            6
+          ],
+          "tresc": "$3$ malarzy maluje pokój przez $8$ dni. W ile dni pomaluje go $6$ malarzy, pracujących tak samo?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Cała praca w „dniach jednego malarza”:",
+              "zapis": "3\\cdot 8=24"
+            },
+            {
+              "id": "s2",
+              "tekst": "Przy $6$ malarzach:",
+              "zapis": "24:6=4"
+            }
+          ],
+          "odpowiedz": "$6$ malarzy pomaluje pokój w $4$ dni."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            6
+          ],
+          "tresc": "Dwie liczby są w stosunku $2:7$, a większa jest o $15$ większa od mniejszej. Jakie to liczby?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Różnica części:",
+              "zapis": "7-2=5"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pięć części to $15$, więc jedna część to",
+              "zapis": "15:5=3"
+            },
+            {
+              "id": "s3",
+              "tekst": "Liczby to",
+              "zapis": "2\\cdot 3=6,\\quad 7\\cdot 3=21"
+            },
+            {
+              "id": "s4",
+              "tekst": "Sprawdzenie: $21-6=15$ i $6:21=2:7$."
+            }
+          ],
+          "odpowiedz": "To liczby $6$ i $21$."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "podzial",
+          "plik": "proporcje/podzial-stosunek.svg",
+          "opis": "Pasek podzielony na osiem równych części przedstawia 40 złotych podzielone w stosunku 3 do 5. Trzy części, na niebiesko, to 15 złotych, a pięć części, na pomarańczowo, to 25 złotych. Jedna część to 5 złotych.",
+          "podpis": "Podział $40$ zł w stosunku $3:5$: osiem części po $5$ zł, czyli $15$ zł i $25$ zł.",
+          "klasy": [
+            6
+          ]
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            6
+          ],
+          "blad": "Zamiana kolejności w stosunku: dziewczynek $12$, chłopców $18$, więc stosunek dziewczynek do chłopców to $3:2$.",
+          "poprawnie": "Kolejność liczb jest taka, jak w pytaniu: dziewczynki do chłopców to $12:18=2:3$."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            6
+          ],
+          "blad": "Stosunek bez zamiany jednostek: $30\\text{ cm}$ do $1\\text{ m}$ to $30:1$.",
+          "poprawnie": "Zamieniamy na tę samą jednostkę: $30:100=3:10$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6
+          ],
+          "blad": "Dzielenie całości przez każdą z części osobno: $40$ zł w stosunku $3:5$ to $40:3$ i $40:5$.",
+          "poprawnie": "Najpierw sumujemy części: $3+5=8$, potem $40:8=5$ zł i części $15$ zł oraz $25$ zł."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6
+          ],
+          "blad": "Stosowanie proporcjonalności prostej do zależności odwrotnej: $6$ malarzy, czyli dwa razy więcej, potrzebuje $16$ dni.",
+          "poprawnie": "Więcej malarzy skraca czas: $24:6=4$ dni."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Założenie, że każda zależność jest proporcjonalna: wzrost $90$ cm w wieku $2$ lat daje $180$ cm w wieku $4$ lat.",
+          "poprawnie": "Wzrost nie rośnie proporcjonalnie do wieku. Proporcjonalność trzeba uzasadnić treścią zadania."
+        }
+      ],
+      "prerekwizyty": [
+        "ulamki.ulamek-liczby"
+      ]
+    },
+    {
+      "id": "proporcje.droga-predkosc-czas",
+      "tytul": "Droga, prędkość i czas",
+      "temat": "proporcje",
+      "typ": "wzor",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.droga-predkosc-czas"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.XII.9"
+      ],
+      "synonimy": [
+        "prędkość",
+        "droga",
+        "czas jazdy",
+        "km/h",
+        "m/s",
+        "prędkość średnia",
+        "zamiana km/h na m/s",
+        "obliczanie prędkości",
+        "obliczanie czasu"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Prędkość mówi, jaką drogę ciało przebywa w jednostce czasu. Prędkość $60\\text{ km/h}$ oznacza, że w każdej godzinie ciało przebywa $60$ km. Zależność między drogą $s$, prędkością $v$ i czasem $t$ jest prosta, o ile ciało porusza się ze stałą prędkością."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Wzór na drogę to $s=v\\cdot t$. Z niego otrzymujemy prędkość $v=s:t$ oraz czas $t=s:v$. Jednostki muszą do siebie pasować: kilometry z godzinami dają $\\text{km/h}$, metry z sekundami dają $\\text{m/s}$."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Czas w minutach zamieniamy na godziny ułamkiem: $30\\text{ min}=\\frac{1}{2}\\text{ h}$, $15\\text{ min}=\\frac{1}{4}\\text{ h}$, $45\\text{ min}=\\frac{3}{4}\\text{ h}$, $20\\text{ min}=\\frac{1}{3}\\text{ h}$, $10\\text{ min}=\\frac{1}{6}\\text{ h}$. Czas $2\\text{ h }30\\text{ min}$ to $2\\frac{1}{2}\\text{ h}$, czyli $2{,}5\\text{ h}$ (a nie $2{,}30\\text{ h}$)."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zamiana jednostek prędkości: $1\\text{ m/s}=3{,}6\\text{ km/h}$, bo w ciągu godziny ($3600$ s) ciało przebywa $3600$ m, czyli $3{,}6$ km. Dlatego $10\\text{ m/s}=36\\text{ km/h}$, a $72\\text{ km/h}=72:3{,}6=20\\text{ m/s}$. Możesz też liczyć drogę w metrach i dzielić przez $3600$ s."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Godzinę przyjazdu znajdujemy, dodając czas jazdy do godziny odjazdu (np. $8\\!:\\!45$ i $2\\text{ h }30\\text{ min}$ dają $11\\!:\\!15$). Postój wlicza się do całkowitego czasu podróży, ale nie do czasu jazdy."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Gdy dwa obiekty jadą naprzeciw siebie, odległość między nimi maleje z prędkością równą sumie ich prędkości $v_1+v_2$. Czas do spotkania to odległość podzielona przez tę sumę."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Schemat postępowania: wypisz dane z jednostkami, ujednolić jednostki (minuty na godziny), wybierz wzór ($s=v\\cdot t$, $v=s:t$ albo $t=s:v$), oblicz i sprawdź sens wyniku (czy prędkość samochodu nie wyszła $3\\text{ km/h}$)."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "klasy": [
+            6
+          ],
+          "nazwa": "Droga",
+          "zapis": "s=v\\cdot t",
+          "opis": "Droga to prędkość razy czas."
+        },
+        {
+          "id": "w2",
+          "klasy": [
+            6
+          ],
+          "nazwa": "Prędkość",
+          "zapis": "v=\\frac{s}{t}",
+          "opis": "Prędkość to droga podzielona przez czas."
+        },
+        {
+          "id": "w3",
+          "klasy": [
+            6
+          ],
+          "nazwa": "Czas",
+          "zapis": "t=\\frac{s}{v}",
+          "opis": "Czas to droga podzielona przez prędkość."
+        },
+        {
+          "id": "w4",
+          "klasy": [
+            6
+          ],
+          "nazwa": "Zamiana jednostek prędkości",
+          "zapis": "1\\text{ m/s}=3{,}6\\text{ km/h}",
+          "opis": "Z km/h na m/s dzielimy przez $3{,}6$, a z m/s na km/h mnożymy przez $3{,}6$."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            6
+          ],
+          "tresc": "Rowerzysta jedzie z prędkością $15\\text{ km/h}$ przez $3$ godziny. Jaką drogę pokona?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Stosujemy wzór na drogę.",
+              "zapis": "s=v\\cdot t=15\\cdot 3=45"
+            }
+          ],
+          "odpowiedz": "Rowerzysta pokona $45$ km."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            6
+          ],
+          "tresc": "Pociąg pokonał $240$ km w $3$ godziny. Z jaką średnią prędkością jechał?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dzielimy drogę przez czas.",
+              "zapis": "v=240:3=80"
+            }
+          ],
+          "odpowiedz": "Pociąg jechał z prędkością $80\\text{ km/h}$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            6
+          ],
+          "tresc": "Samochód jedzie z prędkością $90\\text{ km/h}$. Ile czasu potrzebuje na trasę $270$ km?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dzielimy drogę przez prędkość.",
+              "zapis": "t=270:90=3"
+            }
+          ],
+          "odpowiedz": "Potrzebuje $3$ godzin."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            6
+          ],
+          "tresc": "Chłopiec idzie z prędkością $4\\text{ km/h}$ przez $45$ minut. Jaką drogę przejdzie?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zamieniamy minuty na godziny.",
+              "zapis": "45\\text{ min}=\\frac{3}{4}\\text{ h}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Obliczamy drogę.",
+              "zapis": "s=4\\cdot\\frac{3}{4}=3"
+            }
+          ],
+          "odpowiedz": "Chłopiec przejdzie $3$ km."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            6
+          ],
+          "tresc": "Biegacz przebiegł $8$ km w $40$ minut. Z jaką prędkością biegł (w km/h)?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zamieniamy $40$ minut na godziny.",
+              "zapis": "40\\text{ min}=\\frac{2}{3}\\text{ h}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy drogę przez czas.",
+              "zapis": "v=8:\\frac{2}{3}=8\\cdot\\frac{3}{2}=12"
+            }
+          ],
+          "odpowiedz": "Biegacz biegł z prędkością $12\\text{ km/h}$."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            6
+          ],
+          "tresc": "Zamień $10\\text{ m/s}$ na km/h oraz $72\\text{ km/h}$ na m/s.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "W ciągu $3600$ s ciało o prędkości $10\\text{ m/s}$ przebywa $10\\cdot 3600=36\\,000$ m, czyli $36$ km.",
+              "zapis": "10\\text{ m/s}=36\\text{ km/h}"
+            },
+            {
+              "id": "s2",
+              "tekst": "W ciągu godziny przy $72\\text{ km/h}$ jest $72\\,000$ m, a godzina ma $3600$ s.",
+              "zapis": "72\\,000:3600=20"
+            }
+          ],
+          "odpowiedz": "$10\\text{ m/s}=36\\text{ km/h}$ oraz $72\\text{ km/h}=20\\text{ m/s}$."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            6
+          ],
+          "tresc": "Pociąg odjechał o $8\\!:\\!45$ i jechał $2$ godziny $30$ minut z prędkością $80\\text{ km/h}$. O której przyjechał i jaką drogę pokonał?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dodajemy czas jazdy do godziny odjazdu.",
+              "zapis": "8\\!:\\!45+2\\text{ h }30\\text{ min}=11\\!:\\!15"
+            },
+            {
+              "id": "s2",
+              "tekst": "Czas jazdy to $2{,}5$ h.",
+              "zapis": "s=80\\cdot 2{,}5=200"
+            }
+          ],
+          "odpowiedz": "Pociąg przyjechał o $11\\!:\\!15$, pokonując $200$ km."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            6
+          ],
+          "tresc": "Dwaj rowerzyści wyjeżdżają naprzeciw siebie z miejscowości odległych o $60$ km, jadąc z prędkościami $14\\text{ km/h}$ i $16\\text{ km/h}$. Po ilu godzinach się spotkają?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Odległość maleje z prędkością równą sumie prędkości.",
+              "zapis": "14+16=30"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy odległość przez tę prędkość.",
+              "zapis": "t=60:30=2"
+            }
+          ],
+          "odpowiedz": "Spotkają się po $2$ godzinach."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "droga",
+          "plik": "proporcje/droga-w-czasie.svg",
+          "opis": "Odcinek czasu i drogi dla rowerzysty jadącego ze stałą prędkością 60 kilometrów na godzinę. W chwili zero jest na początku trasy, po godzinie przejeżdża 60 kilometrów, po dwóch godzinach 120, a po trzech godzinach 180 kilometrów. W każdej godzinie przybywa tyle samo kilometrów.",
+          "podpis": "Przy $v=60\\text{ km/h}$ po $1$, $2$ i $3$ godzinach rowerzysta pokonuje $60$, $120$ i $180$ km.",
+          "klasy": [
+            6
+          ]
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            6
+          ],
+          "blad": "Wpisanie minut jako godzin: $45$ minut przy $4\\text{ km/h}$ daje $4\\cdot 45=180$ km.",
+          "poprawnie": "Najpierw zamieniamy: $45\\text{ min}=\\frac{3}{4}\\text{ h}$, więc $s=4\\cdot\\frac{3}{4}=3$ km."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            6
+          ],
+          "blad": "Użycie niewłaściwego wzoru: droga to prędkość podzielona przez czas, $s=v:t$.",
+          "poprawnie": "Droga to prędkość razy czas: $s=v\\cdot t$. Dzielimy, gdy szukamy prędkości lub czasu."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6
+          ],
+          "blad": "Mieszanie jednostek: $90$ km w $30$ minut daje $v=90:30=3\\text{ km/h}$.",
+          "poprawnie": "$30\\text{ min}=\\frac{1}{2}\\text{ h}$, więc $v=90:\\frac{1}{2}=180\\text{ km/h}$."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6
+          ],
+          "blad": "Pominięcie przeliczenia: $10\\text{ m/s}=10\\text{ km/h}$.",
+          "poprawnie": "$1\\text{ m/s}=3{,}6\\text{ km/h}$, więc $10\\text{ m/s}=36\\text{ km/h}$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Odejmowanie prędkości przy jeździe naprzeciw siebie: odległość $60$ km, prędkości $14$ i $16$, więc czas to $60:2=30$ h.",
+          "poprawnie": "Jadąc naprzeciw siebie, zbliżają się z prędkością $14+16=30\\text{ km/h}$, więc $t=60:30=2$ h."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            6
+          ],
+          "blad": "Zapis $2\\text{ h }30\\text{ min}$ jako $2{,}30\\text{ h}$.",
+          "poprawnie": "$30$ minut to pół godziny: $2\\text{ h }30\\text{ min}=2{,}5\\text{ h}$."
+        }
+      ],
+      "prerekwizyty": [
+        "miary.czas",
+        "proporcje.proporcjonalnosc"
       ]
     }
   ]

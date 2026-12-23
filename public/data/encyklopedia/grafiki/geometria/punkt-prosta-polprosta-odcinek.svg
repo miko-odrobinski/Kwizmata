@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 168" width="320" height="168" role="img">
+<title>Punkt, prosta, półprosta i odcinek</title>
+<desc>Cztery rysunki jeden pod drugim. Punkt A jest kropką. Prosta k ma strzałki na obu końcach i nie ma początku ani końca. Półprosta AB ma początek w punkcie A, przechodzi przez punkt B i ma strzałkę tylko z jednej strony. Odcinek AB ma początek w A i koniec w B, więc można zmierzyć jego długość.</desc>
+<text x="8" y="32" font-size="12" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">punkt A</text>
+<circle cx="200" cy="28" r="4" fill="#222222" stroke="#222222" stroke-width="1.5"/>
+<text x="212" y="24" font-size="13" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">A</text>
+<text x="8" y="68" font-size="12" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">prosta k</text>
+<line x1="140" y1="64" x2="304" y2="64" stroke="#222222" stroke-width="2"/>
+<polyline points="296,59 304,64 296,69" fill="none" stroke="#222222" stroke-width="2"/>
+<polyline points="148,59 140,64 148,69" fill="none" stroke="#222222" stroke-width="2"/>
+<text x="280" y="56" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">k</text>
+<text x="8" y="108" font-size="12" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">półprosta AB</text>
+<line x1="160" y1="104" x2="304" y2="104" stroke="#222222" stroke-width="2"/>
+<polyline points="296,99 304,104 296,109" fill="none" stroke="#222222" stroke-width="2"/>
+<circle cx="160" cy="104" r="4" fill="#222222" stroke="#222222" stroke-width="1.5"/>
+<circle cx="220" cy="104" r="4" fill="#222222" stroke="#222222" stroke-width="1.5"/>
+<text x="160" y="124" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">A</text>
+<text x="220" y="124" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">B</text>
+<text x="8" y="148" font-size="12" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">odcinek AB</text>
+<line x1="160" y1="144" x2="260" y2="144" stroke="#222222" stroke-width="2"/>
+<circle cx="160" cy="144" r="4" fill="#222222" stroke="#222222" stroke-width="1.5"/>
+<circle cx="260" cy="144" r="4" fill="#222222" stroke="#222222" stroke-width="1.5"/>
+<text x="160" y="162" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">A</text>
+<text x="260" y="162" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">B</text>
+</svg>

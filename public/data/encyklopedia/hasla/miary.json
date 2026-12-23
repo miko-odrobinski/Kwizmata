@@ -8,7 +8,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.kalendarz",
@@ -27,7 +28,8 @@
         "doba, tydzień, rok"
       ],
       "streszczenie": {
-        "5": "W klasie V obliczenia zegarowe i kalendarzowe utrwalasz w zadaniach tekstowych."
+        "5": "W klasie V obliczenia zegarowe i kalendarzowe utrwalasz w zadaniach tekstowych.",
+        "6": "W klasie VI obliczenia zegarowe i kalendarzowe utrwalasz przy zadaniach o drodze, prędkości i czasie; treść jest taka jak w klasach IV–V."
       },
       "bloki": [
         {
@@ -143,7 +145,8 @@
       "typ": "zestawienie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.dlugosc",
@@ -163,7 +166,8 @@
         "kilogram"
       ],
       "streszczenie": {
-        "5": "W klasie V zamiany jednostek długości przydają się przed obliczaniem pól i objętości."
+        "5": "W klasie V zamiany jednostek długości przydają się przed obliczaniem pól i objętości.",
+        "6": "W klasie VI jednostki długości i masy utrwalasz w zadaniach wieloetapowych i przy pomiarach odcinków; treść jest taka jak w klasach IV–V."
       },
       "bloki": [
         {
@@ -277,7 +281,8 @@
       "temat": "miary",
       "typ": "zestawienie",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.jednostki-pola",
@@ -297,6 +302,9 @@
         "mililitr",
         "zamiana jednostek pola"
       ],
+      "streszczenie": {
+        "6": "W klasie VI jednostki pola i objętości utrwalasz przy polach figur złożonych i siatkach brył; treść jest taka jak w klasie V."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -504,7 +512,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.dwumianowane"
@@ -519,7 +528,8 @@
         "dwie jednostki"
       ],
       "streszczenie": {
-        "5": "W klasie V wyrażenia dwumianowane utrwalasz razem z ułamkami dziesiętnymi."
+        "5": "W klasie V wyrażenia dwumianowane utrwalasz razem z ułamkami dziesiętnymi.",
+        "6": "W klasie VI wyrażenia dwumianowane utrwalasz w zadaniach z jednostkami i ułamkami; treść jest taka jak w klasach IV–V."
       },
       "bloki": [
         {

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 192" width="320" height="192" role="img">
+<title>Okrąg: promień, średnica, cięciwa i łuk</title>
+<desc>Okrąg o środku O. Niebieski odcinek od środka do punktu okręgu to promień r. Zielony odcinek przez środek, łączący dwa punkty okręgu, to średnica d równa dwóm promieniom. Pomarańczowy odcinek AB łączący dwa punkty okręgu, ale niebiegnący przez środek, to cięciwa. Czerwona część okręgu to łuk.</desc>
+<circle cx="120" cy="96" r="70" fill="#f4f8fd" stroke="#222222" stroke-width="2"/>
+<line x1="50" y1="96" x2="190" y2="96" stroke="#2e7d32" stroke-width="2.5"/>
+<line x1="120" y1="96" x2="165" y2="149.6" stroke="#1f5fa8" stroke-width="2.5"/>
+<line x1="75" y1="42.4" x2="155" y2="35.4" stroke="#c25e00" stroke-width="2.5"/>
+<path d="M54.221516544986414,119.94141003279681 A70 70 0 0 0 96.05858996720315,161.77848345501357" fill="none" stroke="#b3261e" stroke-width="4.5"/>
+<circle cx="120" cy="96" r="3.5" fill="#222222" stroke="#222222" stroke-width="1.5"/>
+<text x="126" y="90" font-size="13" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">O</text>
+<text x="154.5" y="128.8" font-size="14" text-anchor="middle" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">r</text>
+<text x="84" y="112" font-size="14" text-anchor="middle" fill="#2e7d32" font-weight="bold" font-family="Arial, Helvetica, sans-serif">d</text>
+<text x="69" y="38.4" font-size="13" text-anchor="end" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">A</text>
+<text x="161" y="31.4" font-size="13" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">B</text>
+<text x="214" y="40" font-size="12" text-anchor="start" fill="#222222" font-family="Arial, Helvetica, sans-serif">O – środek</text>
+<text x="214" y="62" font-size="12" text-anchor="start" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">r – promień</text>
+<text x="214" y="84" font-size="12" text-anchor="start" fill="#2e7d32" font-weight="bold" font-family="Arial, Helvetica, sans-serif">d = 2r – średnica</text>
+<text x="214" y="106" font-size="12" text-anchor="start" fill="#c25e00" font-weight="bold" font-family="Arial, Helvetica, sans-serif">AB – cięciwa</text>
+<text x="214" y="128" font-size="12" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Arial, Helvetica, sans-serif">czerwony łuk</text>
+<text x="160" y="184" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">średnica to najdłuższa cięciwa</text>
+</svg>

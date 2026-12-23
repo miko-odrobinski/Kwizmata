@@ -184,7 +184,8 @@ test('walidacja zbioru: waliduj() przekazuje czytnik, a dane rzeczywiste pozosta
   const rzeczywiste = waliduj(wczytajPliki(), program, { czytajGrafike: czytnik });
   assert.deepEqual(rzeczywiste.bledy, []);
   assert.ok(rzeczywiste.hasla.length > 0);
-  assert.deepEqual(rzeczywiste.hasla.filter((h) => 'grafiki' in h).map((h) => h.id).sort(),
+  // Q12h dodaje grafiki klasy VI (elementy z klasy: [6]) – tu sprawdzamy tylko grafiki klas IV–V.
+  assert.deepEqual(rzeczywiste.hasla.filter((h) => h.grafiki?.some((g) => !g.klasy || g.klasy.some((k) => k <= 5))).map((h) => h.id).sort(),
     ['bryly.objetosc-prostopadloscianu', 'bryly.rozpoznawanie-bryl', 'bryly.siatki', 'calkowite.liczby-calkowite', 'calkowite.wartosc-bezwzgledna', 'dane.odczytywanie-danych', 'geometria.czworokaty', 'geometria.katy-przy-prostych', 'geometria.pola-wielokatow', 'geometria.trojkaty', 'liczby.os-liczbowa'], 'grafiki dodane w Q12g-G1 i G4–G5');
   assert.ok(zagadnieniaProgramu(program).size && kodyWymagan(program).size);
 });

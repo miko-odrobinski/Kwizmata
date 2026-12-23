@@ -51,12 +51,12 @@ const idZHrefu = (h) => new URLSearchParams(h.replace(/^[^#]*#/, '')).get('haslo
 
 // ---------- plan haseł i mapowanie ----------
 
-test('plan.json jest aktualny względem katalogu Q12d i zawiera 72 hasła (32 z grafiką, 4 z planowanymi wymaganiami)', () => {
+test('plan.json jest aktualny względem katalogu Q12d i zawiera 72 hasła (32 z grafiką, 2 z planowanymi wymaganiami klas VII–VIII)', () => {
   assert.equal(tekst('../public/data/encyklopedia/plan.json'), serializuj(planPubliczny(katalog)));
   const p = Object.values(plan.hasla);
   assert.equal(p.length, 72);
   assert.equal(p.filter((h) => h.grafika).length, 32);
-  assert.equal(p.filter((h) => h.planowane.length).length, 4);
+  assert.equal(p.filter((h) => h.planowane.length).length, 2);
 });
 
 test('mapowanie: każde z 129 zagadnień należy do hasła z planu, relacje wiele-do-jednego zachowane', () => {
@@ -106,7 +106,8 @@ test('haslaKlasy: tylko hasła przypisane do klasy, bez duplikatów, z tytułem 
   }
   assert.equal(L.haslaKlasy(model, stan(4)).length, 28);
   assert.equal(L.haslaKlasy(model, stan(5)).length, 42, 'klasa V: hasła Q12g-G1–G6 (całe pokrycie klasy V)');
-  for (const k of [6, 7, 8]) assert.equal(L.haslaKlasy(model, stan(k)).length, 0, 'treści tylko dla klas IV–V');
+  assert.equal(L.haslaKlasy(model, stan(6)).length, 53, 'klasa VI: hasła Q12h (pełne pokrycie klasy VI)');
+  for (const k of [7, 8]) assert.equal(L.haslaKlasy(model, stan(k)).length, 0, 'treści tylko dla klas IV–VI');
   const bryly = L.haslaKlasy(model, stan(4)).find((x) => x.haslo.id === 'bryly.rozpoznawanie-bryl');
   assert.equal(bryly.tytul, 'Prostopadłościan i graniastosłupy');
   assert.notEqual(bryly.tytul, bryly.haslo.tytul);
@@ -146,9 +147,9 @@ test('widok klasy IV → Hasła: tytuły klasowe, linki tylko do istniejących h
   assert.ok(hrefy(v.korzen).some((h) => h.includes('widok=hasla')), 'przełącznik widoku');
 });
 
-test('widok klasy VI → Hasła: brak martwych linków, lista „W przygotowaniu” z oznaczeniami, bez pustych elementów', async () => {
+test('widok klasy VII → Hasła: brak martwych linków, lista „W przygotowaniu” z oznaczeniami, bez pustych elementów', async () => {
   const v = nowyWidok();
-  await v.pokaz('#klasa=6&widok=hasla');
+  await v.pokaz('#klasa=7&widok=hasla');
   const t = v.korzen.textContent;
   assert.match(t, /W przygotowaniu \(\d+\)/);
   assert.match(t, /Dla tej klasy nie ma jeszcze gotowych haseł/);
@@ -156,19 +157,19 @@ test('widok klasy VI → Hasła: brak martwych linków, lista „W przygotowaniu
   assert.match(t, /Grafika w przygotowaniu/);
   assert.equal(hrefy(v.korzen).map(idZHrefu).filter(Boolean).length, 0);
   const pozycje = v.korzen.wszystkie((n) => n.className === 'enc-pozycja');
-  assert.equal(pozycje.length, L.haslaWPrzygotowaniu(model, 6).length);
+  assert.equal(pozycje.length, L.haslaWPrzygotowaniu(model, 7).length);
   assert.ok(pozycje.every((p) => p.textContent.trim().length > 3));
 });
 
 test('widok działów i zagadnień: „Hasło w przygotowaniu” zamiast „Brak haseł”, tytuł z planu', async () => {
   const v = nowyWidok();
-  // Klasa V ma już hasła dla wszystkich zagadnień (Q12g-G6), więc „w przygotowaniu” sprawdzamy w klasie VI.
-  const dzialVI = L.znajdzKlase(model, 6).dzialy.find((d) => d.zagadnienia.some((x) => !x.hasla.length));
-  await v.pokaz(`#klasa=6&dzial=${dzialVI.id}`);
+  // Klasy V i VI mają już hasła dla wszystkich zagadnień (Q12g-G6, Q12h), więc „w przygotowaniu” sprawdzamy w klasie VII.
+  const dzialVI = L.znajdzKlase(model, 7).dzialy.find((d) => d.zagadnienia.some((x) => !x.hasla.length));
+  await v.pokaz(`#klasa=7&dzial=${dzialVI.id}`);
   assert.match(v.korzen.textContent, /Hasło w przygotowaniu/);
   assert.doesNotMatch(v.korzen.textContent, /Brak haseł/);
-  const z = L.znajdzKlase(model, 6).dzialy.flatMap((d) => d.zagadnienia).find((x) => !x.hasla.length && model.planPoZagadnieniu.has(x.id));
-  await v.pokaz(`#klasa=6&zag=${z.id}`);
+  const z = L.znajdzKlase(model, 7).dzialy.flatMap((d) => d.zagadnienia).find((x) => !x.hasla.length && model.planPoZagadnieniu.has(x.id));
+  await v.pokaz(`#klasa=7&zag=${z.id}`);
   const tytul = model.plan.get(model.planPoZagadnieniu.get(z.id)[0]).tytul;
   assert.ok(v.korzen.textContent.includes(`Hasło „${tytul}” jest w przygotowaniu`));
 });
@@ -184,8 +185,11 @@ test('strona hasła: grafika i planowane wymagania są opisane, hasło bez oznac
   // Hasło klasy IV z wymaganą grafiką, której jeszcze nie ma (hasła G4–G5 mają już rysunki).
   await v.pokaz('#haslo=miary.czas&klasa=4');
   assert.ok(v.korzen.textContent.includes('Grafika do tego hasła jest w przygotowaniu'));
-  await v.pokaz('#haslo=geometria.katy&klasa=4');
-  assert.match(v.korzen.textContent, /Część wymagań powiązanych z tym hasłem \(klasa VI\) jest dopiero planowana/);
+  // Q12h: klasa VI ma już treść, więc hasło geometria.katy nie jest oznaczone jako „planowane” dla klasy VI.
+  await v.pokaz('#haslo=geometria.katy&klasa=6');
+  assert.doesNotMatch(v.korzen.textContent, /dopiero planowana/);
+  await v.pokaz('#haslo=geometria.proste-odcinki&klasa=4');
+  assert.match(v.korzen.textContent, /\(klasa VII, VIII\) jest dopiero planowana/);
   const czyste = [...idyIndeksu].find((id) => !plan.hasla[id].grafika && !plan.hasla[id].planowane.length);
   await v.pokaz(`#haslo=${czyste}&klasa=4`);
   assert.equal(v.korzen.wszystkie((n) => n.className === 'enc-uwaga').length, 0);
@@ -200,7 +204,7 @@ test('linkiZagadnienia: tylko z mapy, tylko gotowe hasła, globalne id w #haslo,
   assert.equal(l[0].href, 'encyklopedia.html#haslo=bryly.rozpoznawanie-bryl&klasa=4&zag=kl4.prostopadloscian');
   assert.equal(adresHasla('a.b', 5), 'encyklopedia.html#haslo=a.b&klasa=5');
   assert.deepEqual(linkiZagadnienia(mapa, indeks, 5, 'kl4.prostopadloscian').map((x) => x.id), ['bryly.rozpoznawanie-bryl'], 'klasa V ma to hasło od G5');
-  assert.deepEqual(linkiZagadnienia(mapa, indeks, 6, 'kl4.prostopadloscian'), [], 'klasa bez przypisania');
+  assert.deepEqual(linkiZagadnienia(mapa, indeks, 7, 'kl4.prostopadloscian'), [], 'klasa bez przypisania');
   assert.deepEqual(linkiZagadnienia(mapa, indeks, 4, 'nie.ma'), []);
   assert.deepEqual(linkiZagadnienia(null, null, 4, 'kl4.cennik'), []);
   // hasło z mapy, którego nie ma w indeksie (jeszcze bez treści), nie daje linku

@@ -1,0 +1,735 @@
+{
+  "temat": "procenty",
+  "hasla": [
+    {
+      "id": "procenty.procent-i-obliczanie",
+      "tytul": "Procent i obliczanie procentu wielkości",
+      "temat": "procenty",
+      "typ": "metoda",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.procent-jako-czesc",
+        "kl6.procent-wielkosci"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.XII.1",
+        "M.IV-VI.XII.2"
+      ],
+      "synonimy": [
+        "procenty",
+        "procent z liczby",
+        "procent wielkości",
+        "obliczanie procentów",
+        "ile to procent",
+        "50 procent",
+        "10 procent",
+        "20 procent",
+        "25 procent",
+        "jeden procent",
+        "połowa ćwierć"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Procent to jedna setna część całości: $1\\%=\\frac{1}{100}$. Całość to $100\\%$. Procentami opisujemy, jaką część całości stanowi dana wielkość, np. „$25\\%$ uczniów jeździ rowerem”."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Cztery procenty warto znać jako ułamki: $100\\%$ to cała wielkość, $50\\%=\\frac{1}{2}$ to połowa, $25\\%=\\frac{1}{4}$ to ćwierć, $10\\%=\\frac{1}{10}$ to jedna dziesiąta, $1\\%=\\frac{1}{100}$ to jedna setna. Procent, którego nie ma na liście, zapisujemy jako ułamek o mianowniku $100$: $20\\%=\\frac{20}{100}=\\frac{1}{5}$."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Aby obliczyć $p\\%$ wielkości, zamieniamy procent na część całości: $50\\%$ to połowa ($n:2$), $25\\%$ to ćwierć ($n:4$), $10\\%$ to $n:10$, $20\\%$ to dwa razy $10\\%$ (albo $n:5$), $1\\%$ to $n:100$. Np. $20\\%$ liczby $350$: $10\\%=350:10=35$, więc $20\\%=2\\cdot 35=70$."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Reszta do całości: jeśli zużyto $p\\%$ wielkości, zostało $100\\%-p\\%$. Obliczamy część ($p\\%$ wielkości) i odejmujemy ją od całości albo od razu liczymy pozostałe procenty."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Procent zawsze dotyczy jakiejś całości. $10\\%$ z $200$ zł to $20$ zł, a $10\\%$ z $50$ zł to tylko $5$ zł. Dwóch procentów nie porównujemy, jeśli nie wiemy, z jakich wielkości je policzono."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Sprawdź sensowność wyniku: część nie może być większa od całości, a $50\\%$ to dokładnie połowa. Obliczenie $10\\%$ to „odcięcie jednego zera”: $10\\%$ z $350$ to $35$."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "klasy": [
+            6
+          ],
+          "nazwa": "Procent jako ułamek",
+          "zapis": "p\\%=\\frac{p}{100}",
+          "opis": "Np. $20\\%=\\frac{20}{100}=\\frac{1}{5}$."
+        },
+        {
+          "id": "w2",
+          "klasy": [
+            6
+          ],
+          "nazwa": "Ważne procenty",
+          "zapis": "100\\%=1\\quad50\\%=\\frac{1}{2}\\quad25\\%=\\frac{1}{4}\\quad10\\%=\\frac{1}{10}\\quad1\\%=\\frac{1}{100}"
+        },
+        {
+          "id": "w3",
+          "klasy": [
+            6
+          ],
+          "nazwa": "Procent wielkości",
+          "zapis": "p\\%\\text{ z }n=\\frac{p}{100}\\cdot n",
+          "opis": "Dla $p=50$: $n:2$; dla $p=10$: $n:10$; dla $p=20$: $2\\cdot(n:10)$."
+        },
+        {
+          "id": "w4",
+          "klasy": [
+            6
+          ],
+          "nazwa": "Reszta do całości",
+          "zapis": "100\\%-p\\%",
+          "opis": "Po wydaniu $30\\%$ pieniędzy zostaje $70\\%$."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "klasy": [
+            6
+          ],
+          "tekst": "Ustal, co jest całością ($100\\%$) i jaki procent masz obliczyć."
+        },
+        {
+          "id": "k2",
+          "klasy": [
+            6
+          ],
+          "tekst": "Zamień procent na część całości: $50\\%\\rightarrow n:2$, $25\\%\\rightarrow n:4$, $10\\%\\rightarrow n:10$, $20\\%\\rightarrow 2\\cdot(n:10)$, $1\\%\\rightarrow n:100$."
+        },
+        {
+          "id": "k3",
+          "klasy": [
+            6
+          ],
+          "tekst": "Wykonaj dzielenie (i ewentualnie mnożenie) i zapisz wynik z jednostką."
+        },
+        {
+          "id": "k4",
+          "klasy": [
+            6
+          ],
+          "tekst": "Gdy trzeba, oblicz resztę: odejmij część od całości."
+        },
+        {
+          "id": "k5",
+          "klasy": [
+            6
+          ],
+          "tekst": "Sprawdź, czy wynik jest sensowny (część mniejsza od całości)."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            6
+          ],
+          "tresc": "Jaką częścią całości jest $25\\%$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zapisujemy procent jako ułamek o mianowniku $100$ i skracamy.",
+              "zapis": "25\\%=\\frac{25}{100}=\\frac{1}{4}"
+            }
+          ],
+          "odpowiedz": "$25\\%$ to jedna czwarta całości."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            6
+          ],
+          "tresc": "Ile procent całości stanowi $\\frac{1}{10}$ tej całości?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Rozszerzamy ułamek do mianownika $100$.",
+              "zapis": "\\frac{1}{10}=\\frac{10}{100}=10\\%"
+            }
+          ],
+          "odpowiedz": "Jedna dziesiąta całości to $10\\%$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            6
+          ],
+          "tresc": "Oblicz $50\\%$ liczby $84$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$50\\%$ to połowa, więc dzielimy przez $2$.",
+              "zapis": "84:2=42"
+            }
+          ],
+          "odpowiedz": "$50\\%$ liczby $84$ to $42$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            6
+          ],
+          "tresc": "Buty kosztują $350$ zł. Ile to $10\\%$, a ile $20\\%$ tej ceny?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$10\\%$ to jedna dziesiąta.",
+              "zapis": "350:10=35"
+            },
+            {
+              "id": "s2",
+              "tekst": "$20\\%$ to dwa razy $10\\%$.",
+              "zapis": "2\\cdot 35=70"
+            }
+          ],
+          "odpowiedz": "$10\\%$ ceny to $35$ zł, a $20\\%$ ceny to $70$ zł."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            6
+          ],
+          "tresc": "W klasie jest $30$ uczniów, a $20\\%$ z nich jeździ do szkoły rowerem. Ilu uczniów jeździ rowerem, a ilu nie?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obliczamy $10\\%$ liczby uczniów.",
+              "zapis": "30:10=3"
+            },
+            {
+              "id": "s2",
+              "tekst": "$20\\%$ to dwa razy tyle.",
+              "zapis": "2\\cdot 3=6"
+            },
+            {
+              "id": "s3",
+              "tekst": "Pozostali uczniowie:",
+              "zapis": "30-6=24"
+            }
+          ],
+          "odpowiedz": "Rowerem jeździ $6$ uczniów, a $24$ nie jeździ."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            6
+          ],
+          "tresc": "Trasa rajdu ma $120$ km. Uczestnicy przejechali $25\\%$ trasy. Ile kilometrów przejechali i ile im zostało?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$25\\%$ to ćwierć trasy.",
+              "zapis": "120:4=30"
+            },
+            {
+              "id": "s2",
+              "tekst": "Reszta trasy to $100\\%-25\\%=75\\%$ całej trasy.",
+              "zapis": "120-30=90"
+            }
+          ],
+          "odpowiedz": "Przejechali $30$ km, a zostało im $90$ km."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            6
+          ],
+          "tresc": "Marta miała $200$ zł. Wydała $50\\%$ tej kwoty, a potem $10\\%$ tego, co jej zostało. Ile złotych zostało?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Po wydaniu $50\\%$ zostaje połowa.",
+              "zapis": "200:2=100"
+            },
+            {
+              "id": "s2",
+              "tekst": "Teraz całością jest $100$ zł. $10\\%$ z $100$ zł to",
+              "zapis": "100:10=10"
+            },
+            {
+              "id": "s3",
+              "tekst": "Po drugim wydatku zostaje:",
+              "zapis": "100-10=90"
+            }
+          ],
+          "odpowiedz": "Marcie zostało $90$ zł."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            6
+          ],
+          "tresc": "Ile gramów to $1\\%$ masy $1500$ g?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$1\\%$ to jedna setna.",
+              "zapis": "1500:100=15"
+            }
+          ],
+          "odpowiedz": "$1\\%$ masy $1500$ g to $15$ g."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "siatka",
+          "plik": "procenty/siatka-procentow.svg",
+          "opis": "Siatka dziesięć na dziesięć kratek przedstawia całość, czyli 100 procent; jedna kratka to 1 procent. Lewa połowa, 50 kratek, jest niebieska i oznacza 50 procent. Prawa górna ćwiartka, 25 kratek, jest pomarańczowa i oznacza 25 procent. Dwa rzędy prawej dolnej ćwiartki, 10 kratek, są zielone i oznaczają 10 procent. Pozostałe 15 kratek jest białych.",
+          "podpis": "Jedna kratka to $1\\%$ całości; $50\\%$ to połowa, $25\\%$ to ćwierć, $10\\%$ to dziesiąta część siatki.",
+          "klasy": [
+            6
+          ]
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            6
+          ],
+          "blad": "Odjęcie liczby procentów od liczby: $10\\%$ z $350$ to $350-10=340$.",
+          "poprawnie": "$10\\%$ to jedna dziesiąta wielkości: $350:10=35$."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            6
+          ],
+          "blad": "Dzielenie przez liczbę procentów: $50\\%$ z $84$ to $84:50$.",
+          "poprawnie": "$50\\%=\\frac{1}{2}$, więc $50\\%$ z $84$ to $84:2=42$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6
+          ],
+          "blad": "Utożsamienie $20\\%$ z dzieleniem przez $20$: $20\\%$ ze $150$ to $150:20$.",
+          "poprawnie": "$20\\%=\\frac{1}{5}$, więc $150:5=30$ (albo $2\\cdot 15=30$)."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6
+          ],
+          "blad": "Pomylenie $25\\%$ z $\\frac{1}{25}$.",
+          "poprawnie": "$25\\%=\\frac{25}{100}=\\frac{1}{4}$ – to jedna czwarta, a nie jedna dwudziesta piąta."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Po wydaniu $30\\%$ pieniędzy zostało $30\\%$.",
+          "poprawnie": "Całość to $100\\%$, więc zostało $100\\%-30\\%=70\\%$."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            6
+          ],
+          "blad": "Uznanie, że $10\\%$ z $200$ zł i $10\\%$ z $50$ zł są równe, bo oba to $10\\%$.",
+          "poprawnie": "Procent zależy od całości: $10\\%$ z $200$ zł to $20$ zł, a $10\\%$ z $50$ zł to $5$ zł."
+        }
+      ],
+      "prerekwizyty": [
+        "ulamki.ulamek-jako-czesc",
+        "ulamki.ulamek-liczby"
+      ]
+    },
+    {
+      "id": "procenty.zmiana-procentowa",
+      "tytul": "Obniżki, podwyżki i inne zadania procentowe",
+      "temat": "procenty",
+      "typ": "metoda",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.inne-procenty"
+      ],
+      "synonimy": [
+        "obniżka",
+        "podwyżka",
+        "rabat",
+        "zniżka",
+        "cena po obniżce",
+        "cena po podwyżce",
+        "o ile procent",
+        "całość z procentu"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "To rozszerzenie programu klasy VI: wymagania klasy obejmują $50\\%$, $25\\%$, $20\\%$, $10\\%$ i $1\\%$ wielkości (hasło „Procent i obliczanie procentu wielkości”). Tu obliczamy dowolny procent oraz rozwiązujemy zadania o obniżkach i podwyżkach."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Dowolny procent wielkości obliczamy przez jeden procent: $1\\%$ wielkości to jej setna część, a $p\\%$ to $p$ takich części. Np. $15\\%$ z $240$ zł: $1\\%=240:100=2{,}4$ zł, więc $15\\%=15\\cdot 2{,}4=36$ zł."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Obniżka o $p\\%$: od ceny odejmujemy $p\\%$ ceny. Podwyżka o $p\\%$: do ceny dodajemy $p\\%$ ceny. Po obniżce o $30\\%$ płacimy $100\\%-30\\%=70\\%$ dawnej ceny, po podwyżce o $15\\%$ płacimy $115\\%$ dawnej ceny."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Całość na podstawie jej części: jeśli $p\\%$ całości to $c$, to $1\\%$ całości to $c:p$, a cała wielkość ($100\\%$) to $100\\cdot(c:p)$. Np. $12\\%$ liczby to $36$, więc $1\\%$ to $36:12=3$, a liczba to $300$."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Jaki procent liczby $n$ stanowi liczba $c$? Obliczamy $1\\%$ liczby $n$, czyli $n:100$, i sprawdzamy, ile razy mieści się w nim $c$. Np. $45$ zł z $300$ zł: $1\\%$ to $3$ zł, a $45:3=15$, więc $15\\%$."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Kolejne zmiany ceny liczymy za każdym razem od aktualnej ceny. Podwyżka o $10\\%$, a potem obniżka o $10\\%$ nie przywraca ceny początkowej: $200\\rightarrow 220\\rightarrow 198$ zł."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "klasy": [
+            6
+          ],
+          "nazwa": "Procent przez jeden procent",
+          "zapis": "p\\%\\text{ z }n=(n:100)\\cdot p",
+          "opis": "Np. $15\\%$ z $240$: $(240:100)\\cdot 15=36$."
+        },
+        {
+          "id": "w2",
+          "klasy": [
+            6
+          ],
+          "nazwa": "Cena po obniżce o p%",
+          "zapis": "n-\\frac{p}{100}\\cdot n=\\frac{100-p}{100}\\cdot n",
+          "opis": "Obniżka o $30\\%$ oznacza zapłatę $70\\%$ ceny."
+        },
+        {
+          "id": "w3",
+          "klasy": [
+            6
+          ],
+          "nazwa": "Cena po podwyżce o p%",
+          "zapis": "n+\\frac{p}{100}\\cdot n=\\frac{100+p}{100}\\cdot n",
+          "opis": "Podwyżka o $15\\%$ oznacza zapłatę $115\\%$ ceny."
+        },
+        {
+          "id": "w4",
+          "klasy": [
+            6
+          ],
+          "nazwa": "Całość, gdy p% całości to c",
+          "zapis": "n=(c:p)\\cdot 100",
+          "opis": "Np. $12\\%$ to $36$: $n=(36:12)\\cdot 100=300$."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "klasy": [
+            6
+          ],
+          "tekst": "Ustal, która wielkość jest całością ($100\\%$) w danym etapie zadania."
+        },
+        {
+          "id": "k2",
+          "klasy": [
+            6
+          ],
+          "tekst": "Oblicz $1\\%$ całości (podziel przez $100$) albo przejdź od części do całości przez $1\\%$."
+        },
+        {
+          "id": "k3",
+          "klasy": [
+            6
+          ],
+          "tekst": "Pomnóż $1\\%$ przez liczbę procentów. Przy obniżce odejmij wynik od ceny, przy podwyżce dodaj."
+        },
+        {
+          "id": "k4",
+          "klasy": [
+            6
+          ],
+          "tekst": "Przy kilku zmianach powtórz kroki, licząc za każdym razem od nowej ceny."
+        },
+        {
+          "id": "k5",
+          "klasy": [
+            6
+          ],
+          "tekst": "Sprawdź sensowność: po obniżce cena maleje, po podwyżce rośnie."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            6
+          ],
+          "tresc": "Oblicz $15\\%$ ze $240$ zł.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obliczamy $1\\%$.",
+              "zapis": "240:100=2{,}4"
+            },
+            {
+              "id": "s2",
+              "tekst": "Mnożymy przez $15$.",
+              "zapis": "15\\cdot 2{,}4=36"
+            }
+          ],
+          "odpowiedz": "$15\\%$ ze $240$ zł to $36$ zł."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            6
+          ],
+          "tresc": "Rower kosztował $800$ zł. Cenę obniżono o $35\\%$. Ile kosztuje po obniżce?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$1\\%$ ceny to",
+              "zapis": "800:100=8"
+            },
+            {
+              "id": "s2",
+              "tekst": "Obniżka to $35\\%$ ceny.",
+              "zapis": "35\\cdot 8=280"
+            },
+            {
+              "id": "s3",
+              "tekst": "Cena po obniżce:",
+              "zapis": "800-280=520"
+            }
+          ],
+          "odpowiedz": "Po obniżce rower kosztuje $520$ zł."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            6
+          ],
+          "tresc": "Sweter kosztował $120$ zł. Cenę podniesiono o $15\\%$. Ile kosztuje po podwyżce?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$1\\%$ ceny to",
+              "zapis": "120:100=1{,}2"
+            },
+            {
+              "id": "s2",
+              "tekst": "Podwyżka to $15\\%$ ceny.",
+              "zapis": "15\\cdot 1{,}2=18"
+            },
+            {
+              "id": "s3",
+              "tekst": "Nowa cena:",
+              "zapis": "120+18=138"
+            }
+          ],
+          "odpowiedz": "Po podwyżce sweter kosztuje $138$ zł."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            6
+          ],
+          "tresc": "$12\\%$ pewnej liczby to $36$. Jaka to liczba?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obliczamy $1\\%$ liczby.",
+              "zapis": "36:12=3"
+            },
+            {
+              "id": "s2",
+              "tekst": "Cała liczba to $100\\%$.",
+              "zapis": "100\\cdot 3=300"
+            }
+          ],
+          "odpowiedz": "Szukana liczba to $300$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            6
+          ],
+          "tresc": "Po obniżce o $30\\%$ plecak kosztuje $140$ zł. Ile kosztował przed obniżką?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Po obniżce zostało $100\\%-30\\%=70\\%$ dawnej ceny, więc $70\\%$ to $140$ zł."
+            },
+            {
+              "id": "s2",
+              "tekst": "$1\\%$ dawnej ceny to",
+              "zapis": "140:70=2"
+            },
+            {
+              "id": "s3",
+              "tekst": "Dawna cena ($100\\%$):",
+              "zapis": "100\\cdot 2=200"
+            }
+          ],
+          "odpowiedz": "Plecak kosztował $200$ zł."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            6
+          ],
+          "tresc": "Ile procent kwoty $300$ zł stanowi $45$ zł?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$1\\%$ kwoty $300$ zł to",
+              "zapis": "300:100=3"
+            },
+            {
+              "id": "s2",
+              "tekst": "Sprawdzamy, ile razy $3$ zł mieści się w $45$ zł.",
+              "zapis": "45:3=15"
+            }
+          ],
+          "odpowiedz": "Kwota $45$ zł to $15\\%$ kwoty $300$ zł."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            6
+          ],
+          "tresc": "Cenę $200$ zł podniesiono o $10\\%$, a potem nową cenę obniżono o $10\\%$. Ile wynosi cena końcowa?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Po podwyżce: $10\\%$ z $200$ zł to $20$ zł.",
+              "zapis": "200+20=220"
+            },
+            {
+              "id": "s2",
+              "tekst": "Obniżka to $10\\%$ z nowej ceny $220$ zł, czyli $22$ zł.",
+              "zapis": "220-22=198"
+            }
+          ],
+          "odpowiedz": "Cena końcowa to $198$ zł, czyli o $2$ zł mniej niż początkowa."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "obnizka",
+          "plik": "procenty/obnizka-pasek.svg",
+          "opis": "Pasek podzielony na dziesięć równych części przedstawia cenę plecaka przed obniżką: 100 procent, czyli 200 złotych, a każda część to 20 złotych. Trzy części oznaczają obniżkę o 30 procent, czyli 60 złotych. Siedem części to 70 procent, czyli 140 złotych, i tyle wynosi cena po obniżce.",
+          "podpis": "Obniżka o $30\\%$ ceny $200$ zł: $30\\%=60$ zł, a po obniżce płacimy $70\\%=140$ zł.",
+          "klasy": [
+            6
+          ]
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            6
+          ],
+          "blad": "Odejmowanie procentów jak złotych: po obniżce o $20\\%$ ceny $150$ zł płacimy $150-20=130$ zł.",
+          "poprawnie": "$20\\%$ ze $150$ zł to $30$ zł, więc cena po obniżce to $150-30=120$ zł."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            6
+          ],
+          "blad": "Doliczenie procentu do ceny po obniżce przy szukaniu ceny dawnej: po obniżce o $30\\%$ cena to $140$ zł, więc dawna to $140+30\\%\\cdot140=182$ zł.",
+          "poprawnie": "$140$ zł to $70\\%$ dawnej ceny, więc dawna cena to $140:70\\cdot 100=200$ zł."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6
+          ],
+          "blad": "Liczenie drugiej zmiany od ceny początkowej: $200\\rightarrow220$, potem obniżka $10\\%$ z $200$ daje $200$ zł.",
+          "poprawnie": "Druga zmiana dotyczy aktualnej ceny $220$ zł: $220-22=198$ zł."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6
+          ],
+          "blad": "Dzielenie przez liczbę procentów: $15\\%$ z $240$ to $240:15=16$.",
+          "poprawnie": "Najpierw $1\\%$: $240:100=2{,}4$, potem $15\\cdot 2{,}4=36$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Przekonanie, że podwyżka o $50\\%$ i obniżka o $50\\%$ wracają do ceny początkowej.",
+          "poprawnie": "$100\\rightarrow150\\rightarrow75$. Obniżka dotyczy nowej ceny, więc cena końcowa jest niższa od początkowej."
+        }
+      ],
+      "prerekwizyty": [
+        "procenty.procent-i-obliczanie"
+      ]
+    }
+  ]
+}

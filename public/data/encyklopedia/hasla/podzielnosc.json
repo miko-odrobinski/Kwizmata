@@ -7,7 +7,8 @@
       "temat": "podzielnosc",
       "typ": "twierdzenie",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.cechy-podzielnosci"
@@ -27,6 +28,9 @@
         "suma cyfr",
         "dzielenie bez reszty"
       ],
+      "streszczenie": {
+        "6": "W klasie VI cech podzielności używasz przy skracaniu ułamków, rozkładzie na czynniki i liczeniu wielokrotności w zbiorach; treść jest taka jak w klasie V."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -272,7 +276,8 @@
       "temat": "podzielnosc",
       "typ": "metoda",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.liczby-pierwsze",
@@ -291,6 +296,9 @@
         "rozkładanie na czynniki",
         "dzielniki liczby"
       ],
+      "streszczenie": {
+        "6": "W klasie VI rozkład na czynniki pierwsze utrwalasz przy NWD i NWW oraz ocenie rozwinięć dziesiętnych; treść jest taka jak w klasie V."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -513,7 +521,8 @@
       "temat": "podzielnosc",
       "typ": "metoda",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.nwd-nww"
@@ -532,6 +541,9 @@
         "NWD",
         "NWW"
       ],
+      "streszczenie": {
+        "6": "W klasie VI NWD i NWW utrwalasz przy skracaniu ułamków i wspólnych mianownikach; treść jest taka jak w klasie V."
+      },
       "bloki": [
         {
           "id": "b1",

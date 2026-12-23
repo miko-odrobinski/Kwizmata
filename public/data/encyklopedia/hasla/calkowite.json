@@ -7,7 +7,8 @@
       "temat": "calkowite",
       "typ": "metoda",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.dzialania-calkowite"
@@ -23,6 +24,9 @@
         "znak iloczynu i ilorazu",
         "znaki w działaniach"
       ],
+      "streszczenie": {
+        "6": "W klasie VI działania na liczbach całkowitych utrwalasz w wyrażeniach arytmetycznych i przy równaniach; treść jest taka jak w klasie V."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -234,7 +238,8 @@
       "temat": "calkowite",
       "typ": "pojecie",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.liczby-ujemne",
@@ -253,6 +258,9 @@
         "temperatura ujemna",
         "porównywanie liczb całkowitych"
       ],
+      "streszczenie": {
+        "6": "W klasie VI liczby całkowite utrwalasz w wyrażeniach arytmetycznych i przy odczytywaniu temperatury z wykresów; treść jest taka jak w klasie V."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -283,14 +291,6 @@
           "id": "b6",
           "rodzaj": "wskazowka",
           "tekst": "Liczby ujemne opisują też poziom poniżej morza ($-30$ m), piętro podziemne windy ($-1$) czy dług na koncie ($-50$ zł). Zero jest wtedy punktem odniesienia: parterem, poziomem morza, saldem równym zero."
-        }
-      ],
-      "grafiki": [
-        {
-          "id": "os-termometr",
-          "plik": "calkowite/os-i-termometr.svg",
-          "opis": "Oś liczbowa od minus 5 do 5 z punktami A w minus 3 i B w 2 oraz pionowy termometr ze skalą od minus 10 do 10 stopni Celsjusza, na którym słupek wskazuje minus 5 stopni.",
-          "podpis": "Oś liczbowa i termometr: $A=-3$, $B=2$; słupek termometru wskazuje $-5^{\\circ}\\text{C}$."
         }
       ],
       "przyklady": [
@@ -348,6 +348,14 @@
           "odpowiedz": "Cieplej było w południe, o $4$ stopnie."
         }
       ],
+      "grafiki": [
+        {
+          "id": "os-termometr",
+          "plik": "calkowite/os-i-termometr.svg",
+          "opis": "Oś liczbowa od minus 5 do 5 z punktami A w minus 3 i B w 2 oraz pionowy termometr ze skalą od minus 10 do 10 stopni Celsjusza, na którym słupek wskazuje minus 5 stopni.",
+          "podpis": "Oś liczbowa i termometr: $A=-3$, $B=2$; słupek termometru wskazuje $-5^{\\circ}\\text{C}$."
+        }
+      ],
       "typoweBledy": [
         {
           "id": "e1",
@@ -375,7 +383,8 @@
       "temat": "calkowite",
       "typ": "pojecie",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.wartosc-bezwzgledna"
@@ -387,6 +396,9 @@
         "moduł liczby",
         "odległość od zera"
       ],
+      "streszczenie": {
+        "6": "W klasie VI wartość bezwzględną utrwalasz przy porównywaniu odległości na osi liczbowej; treść jest taka jak w klasie V."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -407,14 +419,6 @@
           "id": "b4",
           "rodzaj": "wskazowka",
           "tekst": "Aby porównać wartości bezwzględne, porównaj odległości od zera, a nie same liczby. Np. $\\left|⁠{-8}\\right|\\gt \\left|⁠5\\right|$, bo $8\\gt 5$, chociaż $-8\\lt 5$."
-        }
-      ],
-      "grafiki": [
-        {
-          "id": "odleglosc",
-          "plik": "calkowite/odleglosc-od-zera.svg",
-          "opis": "Oś liczbowa od minus 6 do 6. Punkty A w minus 4 i B w 4 leżą po przeciwnych stronach zera, każdy w odległości 4 od zera, więc wartość bezwzględna każdej z tych liczb jest równa 4.",
-          "podpis": "Liczby $-4$ i $4$ są w tej samej odległości od zera: $\\left|⁠{-4}\\right|=4$ i $\\left|⁠4\\right|=4$."
         }
       ],
       "przyklady": [
@@ -466,6 +470,14 @@
             }
           ],
           "odpowiedz": "Liczby $4$ i $-4$."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "odleglosc",
+          "plik": "calkowite/odleglosc-od-zera.svg",
+          "opis": "Oś liczbowa od minus 6 do 6. Punkty A w minus 4 i B w 4 leżą po przeciwnych stronach zera, każdy w odległości 4 od zera, więc wartość bezwzględna każdej z tych liczb jest równa 4.",
+          "podpis": "Liczby $-4$ i $4$ są w tej samej odległości od zera: $\\left|⁠{-4}\\right|=4$ i $\\left|⁠4\\right|=4$."
         }
       ],
       "typoweBledy": [

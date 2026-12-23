@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 124" width="320" height="124" role="img">
+<title>Liczby naturalne od 4 do 11 na osi liczbowej</title>
+<desc>Oś liczbowa z podziałką od 2 do 13. Niebieskimi punktami zaznaczono wszystkie liczby naturalne od 4 do 11. Nad osią nawias obejmuje te punkty, a pod osią zapisano, że liczb jest 11 minus 4 plus 1, czyli 8.</desc>
+<line x1="14" y1="66" x2="306" y2="66" stroke="#222222" stroke-width="2"/>
+<polyline points="298,60 306,66 298,72" fill="none" stroke="#222222" stroke-width="2"/>
+<line x1="28" y1="61" x2="28" y2="71" stroke="#222222" stroke-width="1.5"/>
+<text x="28" y="87" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">2</text>
+<line x1="50" y1="61" x2="50" y2="71" stroke="#222222" stroke-width="1.5"/>
+<text x="50" y="87" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">3</text>
+<line x1="72" y1="61" x2="72" y2="71" stroke="#222222" stroke-width="1.5"/>
+<text x="72" y="87" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">4</text>
+<line x1="94" y1="61" x2="94" y2="71" stroke="#222222" stroke-width="1.5"/>
+<text x="94" y="87" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">5</text>
+<line x1="116" y1="61" x2="116" y2="71" stroke="#222222" stroke-width="1.5"/>
+<text x="116" y="87" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">6</text>
+<line x1="138" y1="61" x2="138" y2="71" stroke="#222222" stroke-width="1.5"/>
+<text x="138" y="87" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">7</text>
+<line x1="160" y1="61" x2="160" y2="71" stroke="#222222" stroke-width="1.5"/>
+<text x="160" y="87" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">8</text>
+<line x1="182" y1="61" x2="182" y2="71" stroke="#222222" stroke-width="1.5"/>
+<text x="182" y="87" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">9</text>
+<line x1="204" y1="61" x2="204" y2="71" stroke="#222222" stroke-width="1.5"/>
+<text x="204" y="87" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">10</text>
+<line x1="226" y1="61" x2="226" y2="71" stroke="#222222" stroke-width="1.5"/>
+<text x="226" y="87" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">11</text>
+<line x1="248" y1="61" x2="248" y2="71" stroke="#222222" stroke-width="1.5"/>
+<text x="248" y="87" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">12</text>
+<line x1="270" y1="61" x2="270" y2="71" stroke="#222222" stroke-width="1.5"/>
+<text x="270" y="87" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">13</text>
+<circle cx="72" cy="66" r="5.5" fill="#1f5fa8" stroke="#1f5fa8" stroke-width="1.5"/>
+<circle cx="94" cy="66" r="5.5" fill="#1f5fa8" stroke="#1f5fa8" stroke-width="1.5"/>
+<circle cx="116" cy="66" r="5.5" fill="#1f5fa8" stroke="#1f5fa8" stroke-width="1.5"/>
+<circle cx="138" cy="66" r="5.5" fill="#1f5fa8" stroke="#1f5fa8" stroke-width="1.5"/>
+<circle cx="160" cy="66" r="5.5" fill="#1f5fa8" stroke="#1f5fa8" stroke-width="1.5"/>
+<circle cx="182" cy="66" r="5.5" fill="#1f5fa8" stroke="#1f5fa8" stroke-width="1.5"/>
+<circle cx="204" cy="66" r="5.5" fill="#1f5fa8" stroke="#1f5fa8" stroke-width="1.5"/>
+<circle cx="226" cy="66" r="5.5" fill="#1f5fa8" stroke="#1f5fa8" stroke-width="1.5"/>
+<polyline points="72,40 72,34 226,34 226,40" fill="none" stroke="#1f5fa8" stroke-width="2"/>
+<text x="149" y="25" font-size="13" text-anchor="middle" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">liczby naturalne od 4 do 11</text>
+<text x="160" y="113" font-size="13" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">11 − 4 + 1 = 8 liczb</text>
+</svg>

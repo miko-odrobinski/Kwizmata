@@ -4,6 +4,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
+import { widokDoKlasy } from './pomocnik-widok-klas.js';
 import { zbuduj } from '../narzedzia/encyklopedia/narzedzie.js';
 import { zbudujKatalog } from '../narzedzia/encyklopedia/katalog.js';
 import { sprawdzSvg } from '../narzedzia/encyklopedia/grafiki.js';
@@ -11,7 +12,7 @@ import { LIMITY_GRAFIK } from '../narzedzia/encyklopedia/schemat.js';
 
 const program = JSON.parse(readFileSync(new URL('../public/data/program.json', import.meta.url)));
 const { katalog } = zbudujKatalog(program);
-const wynik = zbuduj({ program });
+const wynik = widokDoKlasy(zbuduj({ program }));
 const plan = JSON.parse(readFileSync(new URL('../public/data/encyklopedia/plan.json', import.meta.url)));
 
 const NOWE = ['geometria.katy-przy-prostych', 'geometria.trojkaty', 'geometria.czworokaty', 'miary.jednostki-pola-objetosci', 'bryly.siatki', 'bryly.objetosc-prostopadloscianu'];
@@ -159,9 +160,9 @@ test('powiązania: relacje symetryczne, prerekwizyty istnieją, są z klasy nie 
 });
 
 test('G4–G6: plik katalogu, plan i indeks zgodne (liczba haseł, status gotowe = hasła z treścią)', () => {
-  const zTrescia = new Set(wynik.hasla.map((h) => h.id));
-  assert.equal(wynik.indeks.liczbaHasel, 43);
-  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 43);
+  const zTrescia = new Set(wynik.wszystkie.map((h) => h.id));
+  assert.equal(wynik.indeks.liczbaHasel, 54);
+  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 54);
   for (const h of katalog.hasla) assert.equal(h.status, zTrescia.has(h.id) ? 'gotowe' : 'do-napisania', h.id);
   for (const id of G4_G5) assert.ok(plan.hasla[id], id);
 });
@@ -328,7 +329,7 @@ test('synonimy klasowe: frazy wyłącznie klasy V nie znajdują haseł w IV, ale
   assert.deepEqual(h.synonimyKlasowe, { 5: ['ostrosłup', 'walec', 'stożek', 'kula', 'bryły obrotowe'] });
   assert.ok(!h.synonimy.includes('walec') && h.synonimy.includes('graniastosłup'));
   const wpis = wynik.indeks.hasla.find((x) => x.id === BRYLY);
-  assert.deepEqual(Object.keys(wpis.szukajKlasowe), ['4', '5']);
+  assert.deepEqual(Object.keys(wpis.szukajKlasowe), ['4', '5', '6']);
   assert.ok(!wpis.frazyKlasowe[4].includes('walec') && wpis.frazyKlasowe[5].includes('walec'));
 });
 

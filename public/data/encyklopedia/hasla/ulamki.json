@@ -11,7 +11,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.dodawanie-ulamkow",
@@ -28,6 +29,9 @@
         "dodawanie liczb mieszanych",
         "odejmowanie liczb mieszanych"
       ],
+      "streszczenie": {
+        "6": "W klasie VI dodawanie i odejmowanie ułamków zwykłych utrwalasz w wyrażeniach arytmetycznych i przy różnicy ułamków; treść jest taka jak w klasach IV–V."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -328,7 +332,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.dzialania-dziesietne",
@@ -344,6 +349,9 @@
         "mnożenie ułamków dziesiętnych",
         "mnożenie przez 10, 100, 1000"
       ],
+      "streszczenie": {
+        "6": "W klasie VI działania na ułamkach dziesiętnych utrwalasz w wyrażeniach i przy obliczeniach procentowych; treść jest taka jak w klasach IV–V."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -692,7 +700,8 @@
       "typ": "pojecie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.liczby-mieszane"
@@ -707,7 +716,8 @@
         "liczba mieszana"
       ],
       "streszczenie": {
-        "5": "W klasie V liczb mieszanych używasz w działaniach na ułamkach zwykłych."
+        "5": "W klasie V liczb mieszanych używasz w działaniach na ułamkach zwykłych.",
+        "6": "W klasie VI liczb mieszanych używasz w wyrażeniach arytmetycznych i przy potęgach ułamków; treść jest taka jak w klasach IV–V."
       },
       "bloki": [
         {
@@ -782,7 +792,8 @@
       "temat": "ulamki",
       "typ": "metoda",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.mnozenie-ulamkow"
@@ -797,6 +808,9 @@
         "mnożenie liczb mieszanych",
         "dzielenie liczb mieszanych"
       ],
+      "streszczenie": {
+        "6": "W klasie VI mnożenie i dzielenie ułamków utrwalasz przy ułamku liczby, potęgach ułamków i wyrażeniach; treść jest taka jak w klasie V."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -1032,22 +1046,37 @@
     {
       "id": "ulamki.porownywanie-ulamkow",
       "tytul": "Porównywanie ułamków zwykłych",
+      "tytulyKlasowe": {
+        "6": "Porównywanie ułamków i różnica ułamków"
+      },
       "temat": "ulamki",
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
-        "kl4.porownywanie-ulamkow"
+        "kl4.porownywanie-ulamkow",
+        "kl6.roznica-ulamkow"
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.1.26",
-        "M.IV-VI.IV.12"
+        "M.IV-VI.IV.12",
+        "M.IV-VI.V.3"
       ],
       "synonimy": [
         "porównywanie ułamków"
       ],
+      "synonimyKlasowe": {
+        "6": [
+          "o ile większy ułamek",
+          "różnica ułamków",
+          "porównywanie różnicowe ułamków",
+          "który ułamek bliżej",
+          "ułamek zwykły i dziesiętny"
+        ]
+      },
       "streszczenie": {
         "5": "W klasie V porównujesz ułamki także przy sprowadzaniu do wspólnego mianownika."
       },
@@ -1066,6 +1095,38 @@
           "id": "b3",
           "rodzaj": "tekst",
           "tekst": "Gdy mianowniki są różne, rozszerzamy jeden z ułamków do mianownika drugiego (jeśli jeden mianownik jest wielokrotnością drugiego) i porównujemy liczniki."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Porównanie różnicowe ułamków polega na obliczeniu, o ile jeden ułamek jest większy od drugiego. Od większego ułamka odejmujemy mniejszy, więc wynik jest dodatni. Gdy ułamki mają różne mianowniki, najpierw sprowadzamy je do wspólnego mianownika: $\\frac{5}{6}-\\frac{3}{4}=\\frac{10}{12}-\\frac{9}{12}=\\frac{1}{12}$."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Ułamek zwykły i dziesiętny porównujemy po ujednoliceniu postaci: $\\frac{3}{4}$ i $0{,}7$ to $0{,}75$ i $0{,}70$, więc $\\frac{3}{4}$ jest większe o $0{,}05$, czyli o $\\frac{1}{20}$."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Pytanie „który ułamek jest bliżej danej liczby” rozstrzygamy, obliczając dla każdego ułamka różnicę (większy minus mniejszy) i porównując te różnice: bliżej jest ten, którego różnica jest mniejsza. Np. $\\frac{3}{5}$ jest bliżej $\\frac{1}{2}$ niż $\\frac{2}{3}$, bo $\\frac{3}{5}-\\frac{1}{2}=\\frac{1}{10}$, a $\\frac{2}{3}-\\frac{1}{2}=\\frac{1}{6}$ i $\\frac{1}{10}\\lt\\frac{1}{6}$."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Przy liczbach mieszanych zamieniamy je na ułamki niewłaściwe albo odejmujemy osobno części całkowite i ułamkowe: $2\\frac{1}{2}-1\\frac{3}{4}=\\frac{10}{4}-\\frac{7}{4}=\\frac{3}{4}$."
         }
       ],
       "kroki": [
@@ -1117,6 +1178,110 @@
             }
           ],
           "odpowiedz": "$\\frac{3}{4}\\gt\\frac{5}{8}$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            6
+          ],
+          "tresc": "O ile $\\frac{5}{6}$ jest większe od $\\frac{3}{4}$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wspólny mianownik $12$.",
+              "zapis": "\\frac{5}{6}=\\frac{10}{12},\\quad\\frac{3}{4}=\\frac{9}{12}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Odejmujemy mniejszy od większego.",
+              "zapis": "\\frac{10}{12}-\\frac{9}{12}=\\frac{1}{12}"
+            }
+          ],
+          "odpowiedz": "$\\frac{5}{6}$ jest większe o $\\frac{1}{12}$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            6
+          ],
+          "tresc": "Który z ułamków jest większy: $\\frac{3}{4}$ czy $0{,}7$? O ile?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zapisujemy oba w postaci dziesiętnej.",
+              "zapis": "\\frac{3}{4}=0{,}75,\\quad 0{,}7=0{,}70"
+            },
+            {
+              "id": "s2",
+              "tekst": "Różnica:",
+              "zapis": "0{,}75-0{,}70=0{,}05"
+            }
+          ],
+          "odpowiedz": "Większy jest $\\frac{3}{4}$, o $0{,}05$ (czyli o $\\frac{1}{20}$)."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            6
+          ],
+          "tresc": "Ola kupiła $2\\frac{1}{2}$ kg jabłek, a Ewa $1\\frac{3}{4}$ kg. O ile więcej jabłek kupiła Ola?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zamieniamy na ułamki niewłaściwe.",
+              "zapis": "2\\frac{1}{2}=\\frac{10}{4},\\quad 1\\frac{3}{4}=\\frac{7}{4}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Odejmujemy.",
+              "zapis": "\\frac{10}{4}-\\frac{7}{4}=\\frac{3}{4}"
+            }
+          ],
+          "odpowiedz": "Ola kupiła o $\\frac{3}{4}$ kg więcej."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            6
+          ],
+          "tresc": "Który z ułamków $\\frac{3}{5}$ i $\\frac{2}{3}$ jest bliżej $\\frac{1}{2}$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Różnica dla $\\frac{3}{5}$.",
+              "zapis": "\\frac{3}{5}-\\frac{1}{2}=\\frac{6}{10}-\\frac{5}{10}=\\frac{1}{10}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Różnica dla $\\frac{2}{3}$.",
+              "zapis": "\\frac{2}{3}-\\frac{1}{2}=\\frac{4}{6}-\\frac{3}{6}=\\frac{1}{6}"
+            },
+            {
+              "id": "s3",
+              "tekst": "Porównujemy: $\\frac{1}{10}\\lt\\frac{1}{6}$."
+            }
+          ],
+          "odpowiedz": "Bliżej $\\frac{1}{2}$ jest $\\frac{3}{5}$."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            6
+          ],
+          "tresc": "Który ułamek jest większy: $\\frac{7}{8}$ czy $\\frac{5}{6}$? O ile?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wspólny mianownik $24$.",
+              "zapis": "\\frac{7}{8}=\\frac{21}{24},\\quad\\frac{5}{6}=\\frac{20}{24}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Różnica:",
+              "zapis": "\\frac{21}{24}-\\frac{20}{24}=\\frac{1}{24}"
+            }
+          ],
+          "odpowiedz": "Większy jest $\\frac{7}{8}$, o $\\frac{1}{24}$."
         }
       ],
       "typoweBledy": [
@@ -1124,6 +1289,38 @@
           "id": "e1",
           "blad": "Uznanie, że $\\frac{1}{8}\\gt\\frac{1}{4}$, bo $8\\gt 4$.",
           "poprawnie": "Przy jednakowych licznikach większy jest ułamek o mniejszym mianowniku: $\\frac{1}{8}\\lt\\frac{1}{4}$."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            6
+          ],
+          "blad": "Odejmowanie liczników i mianowników: $\\frac{5}{6}-\\frac{3}{4}=\\frac{2}{2}$.",
+          "poprawnie": "Najpierw wspólny mianownik: $\\frac{10}{12}-\\frac{9}{12}=\\frac{1}{12}$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6
+          ],
+          "blad": "Wynik ujemny przy pytaniu „o ile większy”: $\\frac{3}{4}-\\frac{5}{6}=-\\frac{1}{12}$.",
+          "poprawnie": "Odejmujemy mniejszy od większego. Ułamek $\\frac{5}{6}$ jest większy, więc różnica to $\\frac{1}{12}$."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6
+          ],
+          "blad": "Porównanie po licznikach: „$\\frac{3}{4}$ jest mniejsze od $0{,}7$, bo $3\\lt 7$”.",
+          "poprawnie": "Ujednolicamy postać: $\\frac{3}{4}=0{,}75\\gt 0{,}7$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Wybór ułamka „bliżej” bez obliczania różnic.",
+          "poprawnie": "Oblicz odległość każdego ułamka od danej liczby i porównaj te odległości."
         }
       ],
       "prerekwizyty": [
@@ -1141,7 +1338,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.skracanie-rozszerzanie",
@@ -1159,6 +1357,9 @@
         "wspólny mianownik",
         "sprowadzanie do wspólnego mianownika"
       ],
+      "streszczenie": {
+        "6": "W klasie VI skracanie i rozszerzanie ułamków przydaje się przy rozwinięciach dziesiętnych i porównywaniu różnicowym; treść jest taka jak w klasach IV–V."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -1375,7 +1576,8 @@
       "typ": "pojecie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.czesc-calosci",
@@ -1393,7 +1595,8 @@
         "ułamek jako iloraz"
       ],
       "streszczenie": {
-        "5": "W klasie V ułamek jako część całości i iloraz utrwalasz przed mnożeniem i dzieleniem ułamków."
+        "5": "W klasie V ułamek jako część całości i iloraz utrwalasz przed mnożeniem i dzieleniem ułamków.",
+        "6": "W klasie VI ułamek jako część całości utrwalasz przed procentami, które też są częściami całości; treść jest taka jak w klasach IV–V."
       },
       "bloki": [
         {
@@ -1467,17 +1670,23 @@
       "id": "ulamki.ulamek-liczby",
       "tytul": "Ułamek liczby i liczba na podstawie jej części",
       "tytulyKlasowe": {
-        "5": "Ułamek danej liczby"
+        "5": "Ułamek danej liczby",
+        "6": "Liczba na podstawie jej części i zmiana o część"
       },
       "temat": "ulamki",
       "typ": "metoda",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
-        "kl5.ulamek-liczby"
+        "kl5.ulamek-liczby",
+        "kl6.liczba-z-czesci",
+        "kl6.zmiana-o-czesc"
       ],
       "wymaganiaPodstawy": [
+        "M.IV-VI.IV.13",
+        "M.IV-VI.IV.14",
         "M.IV-VI.V.4"
       ],
       "synonimy": [
@@ -1486,6 +1695,15 @@
         "część liczby",
         "ułamek z liczby"
       ],
+      "synonimyKlasowe": {
+        "6": [
+          "liczba na podstawie części",
+          "obliczanie całości z części",
+          "powiększanie o ułamek liczby",
+          "pomniejszanie o ułamek liczby",
+          "obniżka o ułamek ceny"
+        ]
+      },
       "bloki": [
         {
           "id": "b1",
@@ -1506,6 +1724,38 @@
           "id": "b4",
           "rodzaj": "wskazowka",
           "tekst": "Sprawdź sensowność wyniku: ułamek właściwy z liczby daje wynik mniejszy od tej liczby, a $\\frac{b}{b}$ liczby to cała liczba. Pamiętaj, że $\\frac{1}{2}$ z $n$ to połowa, a $\\frac{1}{4}$ z $n$ to ćwierć liczby $n$."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Liczba na podstawie jej części: jeśli $\\frac{a}{b}$ pewnej liczby wynosi $c$, to jedna $b$-ta tej liczby to $c:a$, a cała liczba to $(c:a)\\cdot b$. Np. jeśli $\\frac{2}{5}$ liczby to $12$, to $\\frac{1}{5}$ to $12:2=6$, a cała liczba to $6\\cdot 5=30$."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Sprawdzenie: policz część z otrzymanej liczby. $\\frac{2}{5}$ z $30$ to $30:5\\cdot 2=12$, co zgadza się z treścią. Jeśli znamy resztę, np. po wydaniu $\\frac{3}{8}$ kwoty zostało $100$ zł, to reszta to $\\frac{5}{8}$ ($1-\\frac{3}{8}$), więc $\\frac{1}{8}$ to $100:5=20$ zł, a cała kwota to $8\\cdot 20=160$ zł."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Powiększanie liczby o jej część: do liczby dodajemy tę część. Pomniejszanie: część odejmujemy. Np. $40$ powiększone o $\\frac{1}{4}$ tej liczby to $40+10=50$, a $40$ pomniejszone o $\\frac{3}{8}$ tej liczby to $40-15=25$. Tak samo liczymy ceny po obniżce albo podwyżce o część ceny."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Część dotyczy zawsze tej samej całości: „powiększ $40$ o $\\frac{1}{4}$” to nie dodanie $\\frac{1}{4}$ do $40$, tylko dodanie $\\frac{1}{4}$ liczby $40$, czyli $10$."
         }
       ],
       "wzory": [
@@ -1520,6 +1770,33 @@
           "nazwa": "Jedna część z b równych części",
           "zapis": "\\frac{1}{b}\\cdot n=n:b",
           "opis": "Np. $\\frac{1}{5}$ z $40$ to $40:5=8$."
+        },
+        {
+          "id": "w3",
+          "klasy": [
+            6
+          ],
+          "nazwa": "Liczba na podstawie jej części",
+          "zapis": "n=c:\\frac{a}{b}=c\\cdot\\frac{b}{a}",
+          "opis": "Jeśli $\\frac{a}{b}$ liczby $n$ wynosi $c$, to $n=(c:a)\\cdot b$."
+        },
+        {
+          "id": "w4",
+          "klasy": [
+            6
+          ],
+          "nazwa": "Powiększenie liczby o jej część",
+          "zapis": "n+\\frac{a}{b}\\cdot n=\\left(1+\\frac{a}{b}\\right)\\cdot n",
+          "opis": "Np. $40+\\frac{1}{4}\\cdot 40=50$."
+        },
+        {
+          "id": "w5",
+          "klasy": [
+            6
+          ],
+          "nazwa": "Pomniejszenie liczby o jej część",
+          "zapis": "n-\\frac{a}{b}\\cdot n=\\left(1-\\frac{a}{b}\\right)\\cdot n",
+          "opis": "Np. $40-\\frac{3}{8}\\cdot 40=25$."
         }
       ],
       "kroki": [
@@ -1542,6 +1819,34 @@
         {
           "id": "k5",
           "tekst": "Sprawdź sensowność wyniku i dopisz jednostkę."
+        },
+        {
+          "id": "k6",
+          "klasy": [
+            6
+          ],
+          "tekst": "Gdy znasz część, a szukasz całości: podziel część przez licznik, a wynik pomnóż przez mianownik."
+        },
+        {
+          "id": "k7",
+          "klasy": [
+            6
+          ],
+          "tekst": "Gdy znasz resztę, oblicz najpierw, jaką częścią całości jest reszta ($1-\\frac{a}{b}$), a potem postępuj jak wyżej."
+        },
+        {
+          "id": "k8",
+          "klasy": [
+            6
+          ],
+          "tekst": "Gdy zmieniasz liczbę o jej część: oblicz tę część i dodaj ją do liczby (powiększanie) albo odejmij (pomniejszanie)."
+        },
+        {
+          "id": "k9",
+          "klasy": [
+            6
+          ],
+          "tekst": "Sprawdź wynik, obliczając część z całości."
         }
       ],
       "przyklady": [
@@ -1668,6 +1973,134 @@
             }
           ],
           "odpowiedz": "$\\frac{3}{4}$ z $2\\frac{2}{3}$ to $2$."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            6
+          ],
+          "tresc": "$\\frac{2}{5}$ pewnej liczby to $12$. Jaka to liczba?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Jedna piąta liczby:",
+              "zapis": "12:2=6"
+            },
+            {
+              "id": "s2",
+              "tekst": "Cała liczba (pięć piątych):",
+              "zapis": "6\\cdot 5=30"
+            },
+            {
+              "id": "s3",
+              "tekst": "Sprawdzenie: $\\frac{2}{5}$ z $30$ to $30:5\\cdot 2=12$."
+            }
+          ],
+          "odpowiedz": "Szukana liczba to $30$."
+        },
+        {
+          "id": "p9",
+          "klasy": [
+            6
+          ],
+          "tresc": "Marek przeczytał $\\frac{3}{8}$ książki, czyli $60$ stron. Ile stron ma cała książka?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Jedna ósma książki:",
+              "zapis": "60:3=20"
+            },
+            {
+              "id": "s2",
+              "tekst": "Cała książka:",
+              "zapis": "20\\cdot 8=160"
+            }
+          ],
+          "odpowiedz": "Książka ma $160$ stron."
+        },
+        {
+          "id": "p10",
+          "klasy": [
+            6
+          ],
+          "tresc": "Przeczytałem $\\frac{3}{8}$ książki i zostało mi $100$ stron. Ile stron ma książka?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pozostało $1-\\frac{3}{8}=\\frac{5}{8}$ książki."
+            },
+            {
+              "id": "s2",
+              "tekst": "Jedna ósma:",
+              "zapis": "100:5=20"
+            },
+            {
+              "id": "s3",
+              "tekst": "Cała książka:",
+              "zapis": "20\\cdot 8=160"
+            }
+          ],
+          "odpowiedz": "Książka ma $160$ stron."
+        },
+        {
+          "id": "p11",
+          "klasy": [
+            6
+          ],
+          "tresc": "Powiększ liczbę $40$ o $\\frac{1}{4}$ tej liczby oraz pomniejsz ją o $\\frac{3}{8}$ tej liczby.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Jedna czwarta z $40$:",
+              "zapis": "40:4=10,\\quad 40+10=50"
+            },
+            {
+              "id": "s2",
+              "tekst": "Trzy ósme z $40$:",
+              "zapis": "40:8\\cdot 3=15,\\quad 40-15=25"
+            }
+          ],
+          "odpowiedz": "Po powiększeniu $50$, po pomniejszeniu $25$."
+        },
+        {
+          "id": "p12",
+          "klasy": [
+            6
+          ],
+          "tresc": "Plecak kosztował $120$ zł. Cenę obniżono o $\\frac{1}{4}$ ceny. Ile kosztuje po obniżce?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obniżka to jedna czwarta ceny.",
+              "zapis": "120:4=30"
+            },
+            {
+              "id": "s2",
+              "tekst": "Nowa cena:",
+              "zapis": "120-30=90"
+            }
+          ],
+          "odpowiedz": "Plecak kosztuje teraz $90$ zł."
+        },
+        {
+          "id": "p13",
+          "klasy": [
+            6
+          ],
+          "tresc": "Do $2\\frac{1}{2}$ kg mąki dosypano jeszcze $\\frac{1}{5}$ tej masy. Ile mąki jest teraz?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Jedna piąta z $2\\frac{1}{2}$:",
+              "zapis": "\\frac{1}{5}\\cdot\\frac{5}{2}=\\frac{1}{2}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Razem:",
+              "zapis": "2\\frac{1}{2}+\\frac{1}{2}=3"
+            }
+          ],
+          "odpowiedz": "Jest teraz $3$ kg mąki."
         }
       ],
       "typoweBledy": [
@@ -1695,10 +2128,61 @@
           "id": "e5",
           "blad": "Brak jednostki w odpowiedzi: $\\frac{3}{4}$ godziny to $45$.",
           "poprawnie": "Wynik jest w minutach: $45$ minut."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            6
+          ],
+          "blad": "Mnożenie zamiast dzielenia przy szukaniu całości: $\\frac{2}{5}$ liczby to $12$, więc liczba to $12\\cdot\\frac{2}{5}=4{,}8$.",
+          "poprawnie": "Część jest mniejsza od całości. Dzielimy przez licznik i mnożymy przez mianownik: $12:2\\cdot 5=30$."
+        },
+        {
+          "id": "e7",
+          "klasy": [
+            6
+          ],
+          "blad": "Dzielenie przez mianownik zamiast przez licznik: $12:5\\cdot 2=4{,}8$.",
+          "poprawnie": "Najpierw ustal, ile wynosi jedna część: $\\frac{2}{5}$ to $12$, więc $\\frac{1}{5}$ to $12:2=6$."
+        },
+        {
+          "id": "e8",
+          "klasy": [
+            6
+          ],
+          "blad": "Dodanie ułamka do liczby: $40$ powiększone o $\\frac{1}{4}$ to $40\\frac{1}{4}$.",
+          "poprawnie": "Dodajemy $\\frac{1}{4}$ liczby $40$, czyli $10$: $40+10=50$."
+        },
+        {
+          "id": "e9",
+          "klasy": [
+            6
+          ],
+          "blad": "Pominięcie odejmowania: $40$ pomniejszone o $\\frac{3}{8}$ to $15$.",
+          "poprawnie": "Liczba $15$ to część do odjęcia. Wynik to $40-15=25$."
+        },
+        {
+          "id": "e10",
+          "klasy": [
+            6
+          ],
+          "blad": "Uznanie, że po wydaniu $\\frac{3}{8}$ kwoty zostało $\\frac{3}{8}$.",
+          "poprawnie": "Zostało $1-\\frac{3}{8}=\\frac{5}{8}$ kwoty."
         }
       ],
       "prerekwizyty": [
         "ulamki.mnozenie-dzielenie"
+      ],
+      "grafiki": [
+        {
+          "id": "pasek-liczba",
+          "plik": "ulamki/liczba-z-czesci.svg",
+          "opis": "Pasek podzielony na pięć równych części. Dwie niebieskie części to dwie piąte pewnej liczby i razem mają wartość 12, więc każda część ma wartość 6. Cały pasek, czyli pięć części, oznacza liczbę 30.",
+          "podpis": "Jeśli $\\frac{2}{5}$ liczby to $12$, to jedna piąta to $6$, a cała liczba to $30$.",
+          "klasy": [
+            6
+          ]
+        }
       ]
     },
     {
@@ -1708,7 +2192,8 @@
       "typ": "pojecie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.porownywanie-dziesietnych",
@@ -1728,7 +2213,8 @@
         "porównywanie ułamków dziesiętnych"
       ],
       "streszczenie": {
-        "5": "W klasie V zapis i porównywanie ułamków dziesiętnych utrwalasz przed zaokrąglaniem i mnożeniem."
+        "5": "W klasie V zapis i porównywanie ułamków dziesiętnych utrwalasz przed zaokrąglaniem i mnożeniem.",
+        "6": "W klasie VI zapis ułamków dziesiętnych utrwalasz, a zamianę ułamków zwykłych na dziesiętne rozszerzasz w haśle o rozwinięciach dziesiętnych; treść jest taka jak w klasach IV–V."
       },
       "bloki": [
         {

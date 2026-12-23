@@ -25,8 +25,8 @@ export const KATALOG = [
   ['liczby.kolejnosc-dzialan', 'Kolejność działań i wyrażenia arytmetyczne', 'metoda', ['kl4.kolejnosc-dzialan', 'kl6.wyrazenia-arytmetyczne'], { status: 'gotowe', pre: ['liczby.dzialania-na-naturalnych'] }],
   ['liczby.zaokraglanie-szacowanie', 'Zaokrąglanie i szacowanie', 'metoda', ['kl4.zaokraglanie', 'kl4.szacowanie', 'kl5.zaokraglanie-dziesietnych'], { status: 'gotowe', pre: ['liczby.porownywanie', 'liczby.dzialania-na-naturalnych', 'ulamki.ulamki-dziesietne'] }],
   ['liczby.os-liczbowa', 'Oś liczbowa', 'pojecie', ['kl5.os-liczbowa', 'kl5.os-ulamki'], { status: 'gotowe', pre: ['liczby.porownywanie'], grafika: 'oś liczbowa z zaznaczonymi liczbami naturalnymi i ułamkami' }],
-  ['liczby.zbiory-liczb', 'Zbiory liczb na osi i ich liczebność', 'pojecie', ['kl7.zbiory-na-osi', 'kl6.liczebnosc-zbiorow'], { pre: ['liczby.os-liczbowa'], grafika: 'oś liczbowa z zaznaczonymi przedziałami' }],
-  ['liczby.liczby-wymierne', 'Liczby wymierne i ich rozwinięcia dziesiętne', 'pojecie', ['kl7.liczby-wymierne', 'kl6.rozwiniecia'], { pre: ['calkowite.liczby-calkowite', 'ulamki.ulamek-jako-czesc'] }],
+  ['liczby.zbiory-liczb', 'Zbiory liczb na osi i ich liczebność', 'pojecie', ['kl7.zbiory-na-osi', 'kl6.liczebnosc-zbiorow'], { status: 'gotowe', pre: ['liczby.os-liczbowa'], grafika: 'oś liczbowa z zaznaczonymi przedziałami' }],
+  ['liczby.liczby-wymierne', 'Liczby wymierne i ich rozwinięcia dziesiętne', 'pojecie', ['kl7.liczby-wymierne', 'kl6.rozwiniecia'], { status: 'gotowe', pre: ['calkowite.liczby-calkowite', 'ulamki.ulamek-jako-czesc'] }],
 
   // podzielność
   ['podzielnosc.cechy-podzielnosci', 'Cechy podzielności', 'twierdzenie', ['kl5.cechy-podzielnosci'], { status: 'gotowe', pre: ['liczby.dzielenie-z-reszta'] }],
@@ -56,19 +56,19 @@ export const KATALOG = [
   ['calkowite.dzialania-calkowite', 'Działania na liczbach całkowitych', 'metoda', ['kl5.dzialania-calkowite'], { status: 'gotowe', pre: ['calkowite.liczby-calkowite', 'calkowite.wartosc-bezwzgledna'] }],
 
   // procenty
-  ['procenty.procent-i-obliczanie', 'Procent i obliczanie procentu wielkości', 'metoda', ['kl6.procent-jako-czesc', 'kl6.procent-wielkosci'], { pre: ['ulamki.ulamek-jako-czesc', 'ulamki.ulamek-liczby'], wzory: true }],
-  ['procenty.zmiana-procentowa', 'Obniżki, podwyżki i inne zadania procentowe', 'metoda', ['kl6.inne-procenty'], { pre: ['procenty.procent-i-obliczanie'], wzory: true }],
+  ['procenty.procent-i-obliczanie', 'Procent i obliczanie procentu wielkości', 'metoda', ['kl6.procent-jako-czesc', 'kl6.procent-wielkosci'], { status: 'gotowe', pre: ['ulamki.ulamek-jako-czesc', 'ulamki.ulamek-liczby'], wzory: true }],
+  ['procenty.zmiana-procentowa', 'Obniżki, podwyżki i inne zadania procentowe', 'metoda', ['kl6.inne-procenty'], { status: 'gotowe', pre: ['procenty.procent-i-obliczanie'], wzory: true }],
 
   // algebra i równania
-  ['algebra.wyrazenia-algebraiczne', 'Wyrażenia algebraiczne i wzory z literami', 'pojecie', ['kl6.wyrazenia-algebraiczne', 'kl6.wzory', 'kl7.rozwiazanie-wyrazeniami'], { pre: ['liczby.kolejnosc-dzialan'] }],
+  ['algebra.wyrazenia-algebraiczne', 'Wyrażenia algebraiczne i wzory z literami', 'pojecie', ['kl6.wyrazenia-algebraiczne', 'kl6.wzory', 'kl7.rozwiazanie-wyrazeniami'], { status: 'gotowe', pre: ['liczby.kolejnosc-dzialan'] }],
   ['algebra.mnozenie-dwumianow', 'Mnożenie dwumianów', 'metoda', ['kl7.mnozenie-dwumianow'], { pre: ['algebra.wyrazenia-algebraiczne', 'calkowite.dzialania-calkowite'] }],
-  ['rownania.proste-rownania', 'Proste równania', 'metoda', ['kl6.rownania'], { pre: ['algebra.wyrazenia-algebraiczne'] }],
+  ['rownania.proste-rownania', 'Proste równania', 'metoda', ['kl6.rownania'], { status: 'gotowe', pre: ['algebra.wyrazenia-algebraiczne'] }],
   ['rownania.przeksztalcanie-wzorow', 'Przekształcanie wzorów', 'metoda', ['kl7.przeksztalcanie-wzorow'], { pre: ['rownania.proste-rownania'] }],
 
   // proporcje
   ['proporcje.skala', 'Skala', 'metoda', ['kl4.skala'], { status: 'gotowe', pre: ['miary.jednostki-dlugosci-masy'], grafika: 'plan lub mapa ze skalą liniową' }],
-  ['proporcje.proporcjonalnosc', 'Proporcjonalność i podział w danym stosunku', 'metoda', ['kl6.proporcjonalnosc', 'kl7.wielkosci-proporcjonalne'], { pre: ['ulamki.ulamek-liczby'] }],
-  ['proporcje.droga-predkosc-czas', 'Droga, prędkość i czas', 'wzor', ['kl6.droga-predkosc-czas'], { pre: ['proporcje.proporcjonalnosc', 'miary.czas'] }],
+  ['proporcje.proporcjonalnosc', 'Proporcjonalność i podział w danym stosunku', 'metoda', ['kl6.proporcjonalnosc', 'kl7.wielkosci-proporcjonalne'], { status: 'gotowe', pre: ['ulamki.ulamek-liczby'] }],
+  ['proporcje.droga-predkosc-czas', 'Droga, prędkość i czas', 'wzor', ['kl6.droga-predkosc-czas'], { status: 'gotowe', pre: ['proporcje.proporcjonalnosc', 'miary.czas'] }],
 
   // potęgi i pierwiastki
   ['potegi-pierwiastki.potegi', 'Potęgi: kwadraty, sześciany i zapis potęgowy', 'pojecie', ['kl4.potegi', 'kl6.potegi-ulamkow', 'kl7.potega-zapis'], { status: 'gotowe', pre: ['liczby.dzialania-na-naturalnych'] }],
@@ -86,7 +86,7 @@ export const KATALOG = [
   ['geometria.trojkaty', 'Trójkąty: rodzaje, budowa i suma kątów', 'twierdzenie', ['kl5.trojkaty', 'kl5.katy-trojkata'], { status: 'gotowe', pre: ['geometria.katy', 'geometria.wielokaty'], grafika: 'rodzaje trójkątów, wysokości, kąty trójkąta' }],
   ['geometria.czworokaty', 'Czworokąty i ich własności', 'zestawienie', ['kl5.czworokaty'], { status: 'gotowe', pre: ['geometria.wielokaty'], grafika: 'rodzina czworokątów (kwadrat, prostokąt, romb, równoległobok, trapez)' }],
   ['geometria.pola-wielokatow', 'Pola prostokąta, równoległoboku, trójkąta i trapezu', 'wzor', ['kl4.pole-prostokata', 'kl5.pole-rownolegloboku', 'kl5.pole-trojkata', 'kl5.pole-trapezu'], { status: 'gotowe', pre: ['geometria.obwod'], pow: ['geometria.trojkaty', 'geometria.czworokaty', 'miary.jednostki-pola-objetosci'], grafika: 'figury z zaznaczoną podstawą i wysokością' }],
-  ['geometria.pola-figur-zlozonych', 'Pola wielokątów złożonych', 'metoda', ['kl6.pola-zlozone'], { pre: ['geometria.pola-wielokatow'], grafika: 'figury złożone z podziałem na części' }],
+  ['geometria.pola-figur-zlozonych', 'Pola wielokątów złożonych', 'metoda', ['kl6.pola-zlozone'], { status: 'gotowe', pre: ['geometria.pola-wielokatow'], grafika: 'figury złożone z podziałem na części' }],
   ['geometria.przystawanie-trojkatow', 'Cechy przystawania trójkątów', 'twierdzenie', ['kl7.przystawanie'], { pre: ['geometria.trojkaty'], grafika: 'pary trójkątów przystających' }],
   ['geometria.pitagoras', 'Twierdzenie Pitagorasa', 'twierdzenie', ['kl7.pitagoras'], { pre: ['geometria.trojkaty', 'potegi-pierwiastki.pierwiastki'], grafika: 'trójkąt prostokątny z kwadratami na bokach' }],
   ['geometria.okrag-kolo', 'Koło i okrąg', 'pojecie', ['kl4.okrag', 'kl6.rysowanie-okregu'], { status: 'gotowe', pre: ['geometria.proste-odcinki'], grafika: 'promień, średnica, cięciwa, łuk' }],
@@ -108,12 +108,12 @@ export const KATALOG = [
 
   // dane
   ['dane.odczytywanie-danych', 'Odczytywanie danych z tabel, diagramów i wykresów', 'metoda', ['kl4.tabela', 'kl5.diagramy', 'kl6.wykresy'], { status: 'gotowe', grafika: 'tabela, diagram słupkowy, wykres liniowy' }],
-  ['dane.zbieranie-i-diagramy', 'Gromadzenie danych i tworzenie diagramów', 'metoda', ['kl6.zbieranie-danych', 'kl7.tworzenie-diagramow'], { pre: ['dane.odczytywanie-danych'], grafika: 'diagramy tworzone krok po kroku' }],
+  ['dane.zbieranie-i-diagramy', 'Gromadzenie danych i tworzenie diagramów', 'metoda', ['kl6.zbieranie-danych', 'kl7.tworzenie-diagramow'], { status: 'gotowe', pre: ['dane.odczytywanie-danych'], grafika: 'diagramy tworzone krok po kroku' }],
   ['dane.srednia-arytmetyczna', 'Średnia arytmetyczna', 'wzor', ['kl7.srednia-tabela', 'kl7.srednia-cennik'], { pre: ['dane.odczytywanie-danych', 'liczby.dzialania-na-naturalnych'] }],
   ['dane.prawdopodobienstwo', 'Doświadczenia losowe i prawdopodobieństwo', 'pojecie', ['kl8.prawdopodobienstwo'], { pre: ['ulamki.ulamek-jako-czesc', 'dane.odczytywanie-danych'], wzory: true }],
 
   // zadania praktyczne
   ['praktyczne.zakupy-cennik', 'Zakupy i cenniki', 'metoda', ['kl4.zakupy', 'kl4.cennik'], { status: 'gotowe', pre: ['liczby.dzialania-na-naturalnych'] }],
   ['praktyczne.oszczedzanie', 'Oszczędzanie', 'metoda', ['kl4.oszczedzanie'], { status: 'gotowe', pre: ['praktyczne.zakupy-cennik'] }],
-  ['praktyczne.zadania-wieloetapowe', 'Zadania wieloetapowe i otwarte', 'metoda', ['kl6.zadania-wieloetapowe', 'kl8.zadania-otwarte'], { pre: ['praktyczne.zakupy-cennik', 'liczby.kolejnosc-dzialan'] }],
+  ['praktyczne.zadania-wieloetapowe', 'Zadania wieloetapowe i otwarte', 'metoda', ['kl6.zadania-wieloetapowe', 'kl8.zadania-otwarte'], { status: 'gotowe', pre: ['praktyczne.zakupy-cennik', 'liczby.kolejnosc-dzialan'] }],
 ];

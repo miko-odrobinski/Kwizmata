@@ -1,0 +1,367 @@
+{
+  "temat": "rownania",
+  "hasla": [
+    {
+      "id": "rownania.proste-rownania",
+      "tytul": "Proste równania",
+      "temat": "rownania",
+      "typ": "metoda",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.rownania"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.VI.3"
+      ],
+      "synonimy": [
+        "równanie",
+        "niewiadoma",
+        "rozwiązanie równania",
+        "rozwiązywanie równań",
+        "równanie z jedną niewiadomą",
+        "sprawdzanie rozwiązania",
+        "działania odwrotne"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Równanie to równość, w której występuje niewiadoma (litera), np. $x+7=15$. Rozwiązać równanie to znaleźć liczbę, która po wstawieniu w miejsce niewiadomej daje równość prawdziwą. Ta liczba jest rozwiązaniem równania."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Proste równania rozwiązujemy działaniami odwrotnymi: z $x+a=b$ mamy $x=b-a$; z $x-a=b$ mamy $x=b+a$; z $a\\cdot x=b$ mamy $x=b:a$; z $x:a=b$ mamy $x=b\\cdot a$. Gdy niewiadoma jest odjemnikiem lub dzielnikiem, też liczymy działaniem odwrotnym: z $a-x=b$ mamy $x=a-b$, a z $a:x=b$ mamy $x=a:b$."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Równania z dwoma działaniami rozwiązujemy, cofając działania w odwrotnej kolejności, od ostatniego: w $2x+3=11$ ostatnie było dodawanie, więc najpierw odejmujemy $3$: $2x=8$, a potem dzielimy: $x=4$. W równaniu z nawiasem $3(x+2)=21$ ostatnie było mnożenie, więc najpierw dzielimy: $x+2=7$, a potem odejmujemy: $x=5$. W równaniu z wyrazami podobnymi, np. $3x+2x=20$, najpierw je łączymy: $5x=20$, więc $x=4$."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Równanie jest jak waga w równowadze: lewa i prawa strona mają taką samą wartość. Jeśli z obu stron odejmiemy tę samą liczbę (albo obie strony podzielimy przez tę samą liczbę różną od zera), równowaga zostaje zachowana. Dlatego z $x+7=15$ po odjęciu $7$ z obu stron mamy $x=8$."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Sprawdzenie rozwiązania: wstawiamy otrzymaną liczbę w miejsce niewiadomej i obliczamy osobno lewą i prawą stronę. Jeśli obie są równe ($L=P$), liczba jest rozwiązaniem. Sprawdzenie wykonujemy zawsze, gdy jest czas."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zadania tekstowe rozwiązujemy w czterech krokach: oznaczamy szukaną liczbę literą, układamy równanie zgodnie z treścią, rozwiązujemy je i sprawdzamy wynik w treści zadania. Np. „Pomyślałem liczbę, pomnożyłem ją przez $4$ i odjąłem $6$. Otrzymałem $22$” to równanie $4x-6=22$."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Dzielenia przez zero nie wykonujemy, więc w równaniu typu $a\\cdot x=b$ liczba $a$ jest różna od $0$. Wynik nie zawsze jest liczbą całkowitą, ale w zadaniach klasy VI zwykle jest."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "klasy": [
+            6
+          ],
+          "tekst": "Ustal niewiadomą i zapisz równanie (z treści lub z polecenia)."
+        },
+        {
+          "id": "k2",
+          "klasy": [
+            6
+          ],
+          "tekst": "Rozłóż równanie na działania: co zrobiono z niewiadomą po kolei."
+        },
+        {
+          "id": "k3",
+          "klasy": [
+            6
+          ],
+          "tekst": "Cofaj działania w odwrotnej kolejności, wykonując działania odwrotne po obu stronach."
+        },
+        {
+          "id": "k4",
+          "klasy": [
+            6
+          ],
+          "tekst": "Zapisz wartość niewiadomej."
+        },
+        {
+          "id": "k5",
+          "klasy": [
+            6
+          ],
+          "tekst": "Sprawdź: wstaw wynik i porównaj lewą i prawą stronę. W zadaniu tekstowym sprawdź też sens odpowiedzi."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            6
+          ],
+          "tresc": "Rozwiąż równanie $x+7=15$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Cofamy dodawanie $7$.",
+              "zapis": "x=15-7=8"
+            },
+            {
+              "id": "s2",
+              "tekst": "Sprawdzenie: $L=8+7=15=P$."
+            }
+          ],
+          "odpowiedz": "$x=8$."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            6
+          ],
+          "tresc": "Rozwiąż równanie $x-9=14$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Cofamy odejmowanie $9$, czyli dodajemy $9$.",
+              "zapis": "x=14+9=23"
+            },
+            {
+              "id": "s2",
+              "tekst": "Sprawdzenie: $L=23-9=14=P$."
+            }
+          ],
+          "odpowiedz": "$x=23$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            6
+          ],
+          "tresc": "Rozwiąż równania: a) $4x=36$, b) $x:5=6$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Cofamy mnożenie przez $4$, czyli dzielimy.",
+              "zapis": "x=36:4=9"
+            },
+            {
+              "id": "s2",
+              "tekst": "Cofamy dzielenie przez $5$, czyli mnożymy.",
+              "zapis": "x=6\\cdot 5=30"
+            }
+          ],
+          "odpowiedz": "a) $x=9$, b) $x=30$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            6
+          ],
+          "tresc": "Rozwiąż równanie $3x+5=26$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Ostatnie było dodawanie $5$, więc odejmujemy $5$.",
+              "zapis": "3x=26-5=21"
+            },
+            {
+              "id": "s2",
+              "tekst": "Cofamy mnożenie przez $3$.",
+              "zapis": "x=21:3=7"
+            },
+            {
+              "id": "s3",
+              "tekst": "Sprawdzenie: $L=3\\cdot 7+5=26=P$."
+            }
+          ],
+          "odpowiedz": "$x=7$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            6
+          ],
+          "tresc": "Rozwiąż równanie $2(x+3)=18$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Ostatnie było mnożenie przez $2$, więc dzielimy obie strony przez $2$.",
+              "zapis": "x+3=18:2=9"
+            },
+            {
+              "id": "s2",
+              "tekst": "Cofamy dodawanie $3$.",
+              "zapis": "x=9-3=6"
+            },
+            {
+              "id": "s3",
+              "tekst": "Sprawdzenie: $L=2\\cdot(6+3)=18=P$."
+            }
+          ],
+          "odpowiedz": "$x=6$."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            6
+          ],
+          "tresc": "Rozwiąż równanie $5x+3x=40$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Łączymy wyrazy podobne.",
+              "zapis": "8x=40"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy.",
+              "zapis": "x=40:8=5"
+            }
+          ],
+          "odpowiedz": "$x=5$."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            6
+          ],
+          "tresc": "Która z liczb $3$, $5$, $8$ jest rozwiązaniem równania $2x-1=9$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dla $x=3$: $2\\cdot 3-1=5\\ne 9$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Dla $x=5$: $2\\cdot 5-1=9$, więc $L=P$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Dla $x=8$: $2\\cdot 8-1=15\\ne 9$."
+            }
+          ],
+          "odpowiedz": "Rozwiązaniem jest liczba $5$."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            6
+          ],
+          "tresc": "Pomyślałem liczbę, pomnożyłem ją przez $4$ i odjąłem $6$. Otrzymałem $22$. Jaką liczbę pomyślałem?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Oznaczamy pomyślaną liczbę przez $x$ i układamy równanie.",
+              "zapis": "4x-6=22"
+            },
+            {
+              "id": "s2",
+              "tekst": "Cofamy odejmowanie $6$.",
+              "zapis": "4x=22+6=28"
+            },
+            {
+              "id": "s3",
+              "tekst": "Cofamy mnożenie przez $4$.",
+              "zapis": "x=28:4=7"
+            },
+            {
+              "id": "s4",
+              "tekst": "Sprawdzenie w treści: $7\\cdot 4=28$, a $28-6=22$."
+            }
+          ],
+          "odpowiedz": "Pomyślałem liczbę $7$."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "waga",
+          "plik": "rownania/waga.svg",
+          "opis": "Waga szalkowa w równowadze. Na lewej szali leżą niewiadoma x i ciężarek 7, na prawej ciężarek 15. Taka sama masa po obu stronach oznacza równanie x plus 7 równa się 15. Zdejmując z obu szal po 7, otrzymujemy x równe 8.",
+          "podpis": "Równanie $x+7=15$ jako waga w równowadze; po zdjęciu $7$ z obu szal $x=8$.",
+          "klasy": [
+            6
+          ]
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            6
+          ],
+          "blad": "Użycie tego samego działania zamiast odwrotnego: z $x+7=15$ otrzymano $x=15+7=22$.",
+          "poprawnie": "Dodawanie cofamy odejmowaniem: $x=15-7=8$."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            6
+          ],
+          "blad": "Odjęcie zamiast dzielenia: z $4x=36$ otrzymano $x=36-4=32$.",
+          "poprawnie": "Zapis $4x$ to mnożenie, więc cofamy je dzieleniem: $x=36:4=9$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6
+          ],
+          "blad": "Zła kolejność przy dwóch działaniach: w $3x+5=26$ najpierw podzielono $26$ przez $3$.",
+          "poprawnie": "Najpierw cofamy ostatnie działanie, czyli dodawanie $5$: $3x=21$, potem dzielimy: $x=7$."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6
+          ],
+          "blad": "Odwrotne dzielenie: z $x:5=6$ otrzymano $x=6:5$.",
+          "poprawnie": "Dzielenie przez $5$ cofamy mnożeniem przez $5$: $x=6\\cdot 5=30$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Mnożenie tylko pierwszego składnika nawiasu: $2(x+3)=18$ zapisano jako $2x+3=18$.",
+          "poprawnie": "Albo mnożymy każdy składnik ($2x+6=18$), albo dzielimy $18$ przez $2$: $x+3=9$. W obu przypadkach $x=6$."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            6
+          ],
+          "blad": "Brak sprawdzenia: uznanie $x=8$ za rozwiązanie $2x-1=9$.",
+          "poprawnie": "Po podstawieniu $2\\cdot 8-1=15$, a nie $9$. Rozwiązaniem jest $x=5$."
+        }
+      ],
+      "prerekwizyty": [
+        "algebra.wyrazenia-algebraiczne"
+      ]
+    }
+  ]
+}

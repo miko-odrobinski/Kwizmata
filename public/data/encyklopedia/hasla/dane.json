@@ -6,17 +6,20 @@
       "tytul": "Odczytywanie danych z tabel, diagramów i wykresów",
       "tytulyKlasowe": {
         "4": "Odczytywanie danych z tekstu i tabel",
-        "5": "Odczytywanie danych z tabel i diagramów obrazkowych"
+        "5": "Odczytywanie danych z tabel i diagramów obrazkowych",
+        "6": "Odczytywanie danych z tabel, diagramów słupkowych i wykresów"
       },
       "temat": "dane",
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.tabela",
-        "kl5.diagramy"
+        "kl5.diagramy",
+        "kl6.wykresy"
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.5.1",
@@ -32,6 +35,14 @@
           "diagram obrazkowy",
           "piktogram",
           "legenda diagramu"
+        ],
+        "6": [
+          "diagram słupkowy",
+          "wykres liniowy",
+          "odczytywanie wykresu",
+          "podziałka osi",
+          "diagram kołowy",
+          "zmiany w czasie"
         ]
       },
       "bloki": [
@@ -68,17 +79,46 @@
           "klasy": [
             5
           ]
-        }
-      ],
-      "grafiki": [
+        },
         {
-          "id": "piktogram",
-          "plik": "dane/diagram-obrazkowy.svg",
-          "opis": "Diagram obrazkowy. Jeden pełny krążek oznacza 10 książek, a pół krążka 5 książek. W poniedziałek 3 krążki, czyli 30 książek, we wtorek 4 i pół krążka, czyli 45 książek, w środę 2 krążki, czyli 20 książek, w czwartek 3 i pół krążka, czyli 35 książek, w piątek 5 krążków, czyli 50 książek.",
-          "podpis": "Diagram obrazkowy: $1$ krążek to $10$ książek, pół krążka to $5$ książek.",
+          "id": "b6",
           "klasy": [
-            5
-          ]
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Diagram słupkowy przedstawia liczby słupkami: każdej kategorii odpowiada słupek, którego wysokość odczytujemy na osi pionowej. Wykres liniowy pokazuje, jak wielkość zmienia się w czasie: punkty odpowiadają pomiarom i są połączone linią łamaną, a oś pozioma to czas (np. godziny)."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Odczytywanie: przeczytaj tytuł, opisy osi i jednostki, a potem sprawdź podziałkę (ile oznacza jedna kratka lub odstęp między kreskami). Aby odczytać słupek, poprowadź wzrokiem poziomą linię od jego górnego końca do osi. Aby odczytać punkt wykresu, znajdź na osi poziomej godzinę i przejdź pionowo do punktu, a stamtąd poziomo do osi z wartościami."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Interpretacja: porównujemy wysokości słupków (który największy, o ile większy, jaka suma), a na wykresie liniowym opisujemy przebieg zmian: wartości rosną, maleją albo są stałe. Zmiana między dwiema chwilami to późniejsza wartość minus wcześniejsza, a gdy wartość maleje – wcześniejsza minus późniejsza."
+        },
+        {
+          "id": "b9",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Część całości odczytujemy jako ułamek lub procent: jeśli $6$ osób z $30$ wybrało siatkówkę, to jest to $\\frac{6}{30}=\\frac{1}{5}=20\\%$ klasy. Na diagramie kołowym całe koło to całość ($100\\%$), połowa koła to $50\\%$, a ćwiartka to $25\\%$."
+        },
+        {
+          "id": "b10",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Oś pionowa nie zawsze zaczyna się od $0$ i podziałka nie zawsze wynosi $1$. Odczytaj podziałkę, zanim policzysz wartość. Słupek kończący się między kreskami odczytujemy jako liczbę pośrednią."
         }
       ],
       "kroki": [
@@ -111,6 +151,34 @@
         {
           "id": "k4",
           "tekst": "Wykonaj działanie i sprawdź, czy odpowiedź odpowiada na pytanie."
+        },
+        {
+          "id": "k7",
+          "klasy": [
+            6
+          ],
+          "tekst": "Przeczytaj tytuł diagramu lub wykresu, opisy osi i jednostki."
+        },
+        {
+          "id": "k8",
+          "klasy": [
+            6
+          ],
+          "tekst": "Sprawdź podziałkę osi pionowej: ile oznacza odstęp między kreskami."
+        },
+        {
+          "id": "k9",
+          "klasy": [
+            6
+          ],
+          "tekst": "Odczytaj potrzebne wartości (słupek lub punkt) i zapisz je z jednostkami."
+        },
+        {
+          "id": "k10",
+          "klasy": [
+            6
+          ],
+          "tekst": "Wykonaj działanie wynikające z pytania (różnica, suma, część całości) i opisz przebieg zmian, jeśli o to pytają."
         }
       ],
       "przyklady": [
@@ -232,6 +300,145 @@
           "klasy": [
             5
           ]
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            6
+          ],
+          "tresc": "Na diagramie słupkowym uczniowie klasy VI (razem $30$) wybierali ulubiony sport. Słupek „pływanie” ma wysokość $8$. Ilu uczniów wybrało pływanie i ilu wybrało piłkę, jeśli jej słupek ma wysokość $12$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Odczytujemy wysokości słupków z osi pionowej (podziałka co $2$)."
+            },
+            {
+              "id": "s2",
+              "tekst": "Pływanie: $8$ osób, piłka: $12$ osób."
+            }
+          ],
+          "odpowiedz": "Pływanie wybrało $8$ uczniów, a piłkę $12$ uczniów."
+        },
+        {
+          "id": "p9",
+          "klasy": [
+            6
+          ],
+          "tresc": "Na tym samym diagramie piłka ma $12$, a tenis $4$ głosy. O ile więcej uczniów wybrało piłkę niż tenis?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Różnica wysokości słupków.",
+              "zapis": "12-4=8"
+            }
+          ],
+          "odpowiedz": "Piłkę wybrało o $8$ uczniów więcej."
+        },
+        {
+          "id": "p10",
+          "klasy": [
+            6
+          ],
+          "tresc": "Siatkówkę wybrało $6$ z $30$ uczniów. Jaką część klasy i ile procent to stanowi?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Część klasy:",
+              "zapis": "\\frac{6}{30}=\\frac{1}{5}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Jedna piąta to $20\\%$.",
+              "zapis": "\\frac{1}{5}=20\\%"
+            }
+          ],
+          "odpowiedz": "Siatkówkę wybrała jedna piąta klasy, czyli $20\\%$."
+        },
+        {
+          "id": "p11",
+          "klasy": [
+            6
+          ],
+          "tresc": "Wykres liniowy pokazuje temperaturę powietrza: o $6\\!:\\!00$ było $8^\\circ\\text{C}$, o $12\\!:\\!00$ było $17^\\circ\\text{C}$, o $15\\!:\\!00$ było $20^\\circ\\text{C}$, o $21\\!:\\!00$ było $10^\\circ\\text{C}$. O której godzinie było najcieplej i o ile stopni wzrosła temperatura między $6\\!:\\!00$ i $12\\!:\\!00$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Największa wartość na wykresie to $20^\\circ\\text{C}$, o $15\\!:\\!00$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Wzrost temperatury (późniejsza minus wcześniejsza):",
+              "zapis": "17-8=9"
+            }
+          ],
+          "odpowiedz": "Najcieplej było o $15\\!:\\!00$ ($20^\\circ\\text{C}$), a od $6\\!:\\!00$ do $12\\!:\\!00$ temperatura wzrosła o $9^\\circ\\text{C}$."
+        },
+        {
+          "id": "p12",
+          "klasy": [
+            6
+          ],
+          "tresc": "Na tym wykresie temperatura o $15\\!:\\!00$ wynosiła $20^\\circ\\text{C}$, a o $21\\!:\\!00$ – $10^\\circ\\text{C}$. Jak zmieniała się temperatura po godzinie $15\\!:\\!00$ i o ile spadła do $21\\!:\\!00$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wartości po $15\\!:\\!00$ maleją: $20\\rightarrow 15\\rightarrow 10$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Spadek (wcześniejsza minus późniejsza):",
+              "zapis": "20-10=10"
+            }
+          ],
+          "odpowiedz": "Po $15\\!:\\!00$ temperatura malała i do $21\\!:\\!00$ spadła o $10^\\circ\\text{C}$."
+        },
+        {
+          "id": "p13",
+          "klasy": [
+            6
+          ],
+          "tresc": "Na diagramie kołowym cała klasa ($40$ uczniów) to całe koło. Wycinek „piłka” zajmuje połowę koła, a wycinek „pływanie” ćwiartkę koła. Ilu uczniów wybrało pływanie?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Ćwiartka koła to $25\\%$ całości."
+            },
+            {
+              "id": "s2",
+              "tekst": "$25\\%$ to jedna czwarta.",
+              "zapis": "40:4=10"
+            }
+          ],
+          "odpowiedz": "Pływanie wybrało $10$ uczniów (piłkę $20$)."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "piktogram",
+          "plik": "dane/diagram-obrazkowy.svg",
+          "opis": "Diagram obrazkowy. Jeden pełny krążek oznacza 10 książek, a pół krążka 5 książek. W poniedziałek 3 krążki, czyli 30 książek, we wtorek 4 i pół krążka, czyli 45 książek, w środę 2 krążki, czyli 20 książek, w czwartek 3 i pół krążka, czyli 35 książek, w piątek 5 krążków, czyli 50 książek.",
+          "podpis": "Diagram obrazkowy: $1$ krążek to $10$ książek, pół krążka to $5$ książek.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "slupkowy",
+          "plik": "dane/diagram-slupkowy.svg",
+          "opis": "Diagram słupkowy ulubionych sportów uczniów klasy szóstej, razem 30 uczniów. Oś pionowa ma podziałkę co 2 od 0 do 12. Piłka nożna ma słupek o wysokości 12, pływanie 8, siatkówka 6 i tenis 4.",
+          "podpis": "Diagram słupkowy: piłka $12$, pływanie $8$, siatkówka $6$, tenis $4$ (razem $30$ uczniów).",
+          "klasy": [
+            6
+          ]
+        },
+        {
+          "id": "liniowy",
+          "plik": "dane/wykres-liniowy.svg",
+          "opis": "Wykres liniowy temperatury powietrza w ciągu dnia. Oś pozioma pokazuje godziny od 6 do 21 co 3 godziny, a oś pionowa temperaturę w stopniach Celsjusza co 4 stopnie. Temperatury wynoszą 8 stopni o godzinie 6, 12 o godzinie 9, 17 o godzinie 12, 20 o godzinie 15, 15 o godzinie 18 i 10 o godzinie 21.",
+          "podpis": "Wykres liniowy: temperatura rośnie do $20^\\circ\\text{C}$ o $15\\!:\\!00$, a potem maleje do $10^\\circ\\text{C}$.",
+          "klasy": [
+            6
+          ]
         }
       ],
       "typoweBledy": [
@@ -268,7 +475,345 @@
           "klasy": [
             5
           ]
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            6
+          ],
+          "blad": "Odczyt bez sprawdzenia podziałki: słupek o wysokości trzech kratek odczytany jako $3$, choć jedna kratka oznacza $2$.",
+          "poprawnie": "Mnożymy liczbę kratek przez wartość kratki: $3\\cdot 2=6$."
+        },
+        {
+          "id": "e7",
+          "klasy": [
+            6
+          ],
+          "blad": "Odczyt słupka z niewłaściwej kreski (bez dokładnego poprowadzenia linii do osi).",
+          "poprawnie": "Poprowadź poziomą linię od górnego końca słupka do osi i odczytaj wartość."
+        },
+        {
+          "id": "e8",
+          "klasy": [
+            6
+          ],
+          "blad": "Porównywanie słupków na osi niezaczynającej się od zera: „słupek jest dwa razy wyższy, więc wartość też”.",
+          "poprawnie": "Na takiej osi różnica wysokości nie oznacza różnicy proporcjonalnej. Odczytaj liczby i dopiero je porównaj."
+        },
+        {
+          "id": "e9",
+          "klasy": [
+            6
+          ],
+          "blad": "Opisanie malejących wartości jako rosnących albo odwrotnie.",
+          "poprawnie": "Wartości rosną, gdy wykres idzie w górę, a maleją, gdy idzie w dół (czytamy od lewej do prawej)."
+        },
+        {
+          "id": "e10",
+          "klasy": [
+            6
+          ],
+          "blad": "Obliczenie „o ile więcej” jako ilorazu zamiast różnicy.",
+          "poprawnie": "Pytanie „o ile więcej” oznacza odejmowanie: $12-4=8$."
         }
+      ]
+    },
+    {
+      "id": "dane.zbieranie-i-diagramy",
+      "tytul": "Gromadzenie danych i tworzenie diagramów",
+      "tytulyKlasowe": {
+        "6": "Gromadzenie i porządkowanie danych"
+      },
+      "temat": "dane",
+      "typ": "metoda",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.zbieranie-danych"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.XIII.1"
+      ],
+      "synonimy": [
+        "ankieta",
+        "zbieranie danych",
+        "porządkowanie danych",
+        "tabela z kreskami",
+        "liczenie kreskami",
+        "diagram słupkowy",
+        "rysowanie diagramu",
+        "zestawienie danych"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Dane to informacje zebrane o grupie osób lub rzeczy, np. ulubione zwierzę każdego ucznia w klasie albo wyniki sprawdzianu. Gromadzenie danych polega na zadaniu pytania (ankieta), obserwacji albo pomiarze i zapisaniu odpowiedzi. Porządkowanie danych to ułożenie ich w tabeli lub według wartości."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Liczymy dane za pomocą kresek: za każdą odpowiedź stawiamy jedną kreskę, a piątą kreskę rysujemy ukośnie przez cztery poprzednie. Kreski grupujemy po pięć, co ułatwia liczenie ($9$ to jedna grupa piątek i cztery kreski). Liczbę kresek zapisujemy w tabeli jako liczbę wystąpień."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Kontrola: suma liczb w tabeli musi być równa liczbie zebranych odpowiedzi. Jeśli ankietowano $20$ uczniów, a w tabeli jest razem $19$ odpowiedzi, jedną pominięto."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Dane liczbowe (np. oceny $3,4,3,5,2,4$) porządkujemy rosnąco i zliczamy powtórzenia: ile razy wystąpiła każda wartość. Wartość występującą najczęściej to ta o największej liczbie wystąpień."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Diagram słupkowy przedstawia liczby słupkami: każdej kategorii odpowiada jeden słupek, a jego wysokość pokazuje liczbę wystąpień. Diagram ma tytuł, opisane kategorie na osi poziomej i podziałkę na osi pionowej, która zaczyna się od $0$ i ma równe odstępy."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Dobór podziałki: największa liczba mieści się na osi, a odstępy są równe i wygodne (co $1$, $2$ albo $5$). Jeśli jedna kratka oznacza $2$ osoby, to słupek o wysokości $3$ kratek oznacza $6$ osób."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Kategorie muszą być rozłączne i jednakowo nazwane: odpowiedzi „pies” i „Pies” to jedna kategoria. Przy kategorii „inne” sprawdź, czy nie ma w niej odpowiedzi, które pasują do pozostałych."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Zapisuj kreski od razu, w trakcie zbierania odpowiedzi, a nie z pamięci. Po policzeniu zawsze dodaj liczby z tabeli i porównaj z liczbą ankietowanych."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "klasy": [
+            6
+          ],
+          "tekst": "Sformułuj pytanie i ustal kategorie odpowiedzi (np. pies, kot, chomik, ryba)."
+        },
+        {
+          "id": "k2",
+          "klasy": [
+            6
+          ],
+          "tekst": "Zbierz odpowiedzi i zapisz je kreskami, grupując po pięć."
+        },
+        {
+          "id": "k3",
+          "klasy": [
+            6
+          ],
+          "tekst": "Policz kreski i wpisz liczby do tabeli."
+        },
+        {
+          "id": "k4",
+          "klasy": [
+            6
+          ],
+          "tekst": "Sprawdź, czy suma liczb w tabeli równa się liczbie odpowiedzi."
+        },
+        {
+          "id": "k5",
+          "klasy": [
+            6
+          ],
+          "tekst": "Dobierz podziałkę osi pionowej i narysuj słupki o odpowiednich wysokościach."
+        },
+        {
+          "id": "k6",
+          "klasy": [
+            6
+          ],
+          "tekst": "Podpisz kategorie i dodaj tytuł diagramu."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            6
+          ],
+          "tresc": "Zapytano $20$ uczniów o ulubione zwierzę. Odpowiedzi: pies, kot, pies, ryba, kot, pies, pies, chomik, kot, pies, kot, chomik, pies, kot, pies, ryba, pies, kot, chomik, pies. Uporządkuj dane w tabeli.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Przeglądamy odpowiedzi po kolei i zaznaczamy kreskami: pies – dziewięć kresek, kot – sześć, chomik – trzy, ryba – dwie."
+            },
+            {
+              "id": "s2",
+              "tekst": "Kontrola sumy.",
+              "zapis": "9+6+3+2=20"
+            }
+          ],
+          "odpowiedz": "Pies $9$, kot $6$, chomik $3$, ryba $2$ (razem $20$ odpowiedzi)."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            6
+          ],
+          "tresc": "Wyniki sprawdzianu (oceny): $3,4,3,5,2,4,3,4,4,5,3,2,4,3,5,4$. Uporządkuj dane i podaj, ilu uczniów dostało co najmniej $4$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zliczamy każdą ocenę: $2$ – dwa razy, $3$ – pięć razy, $4$ – sześć razy, $5$ – trzy razy."
+            },
+            {
+              "id": "s2",
+              "tekst": "Kontrola sumy.",
+              "zapis": "2+5+6+3=16"
+            },
+            {
+              "id": "s3",
+              "tekst": "Co najmniej $4$ to oceny $4$ i $5$.",
+              "zapis": "6+3=9"
+            }
+          ],
+          "odpowiedz": "Co najmniej ocenę $4$ dostało $9$ uczniów (z $16$)."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            6
+          ],
+          "tresc": "W tabeli zapisano odpowiedzi $20$ uczniów: pies $9$, kot $6$, chomik $3$, ryba $1$. Czy tabela jest poprawna?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dodajemy liczby w tabeli.",
+              "zapis": "9+6+3+1=19"
+            },
+            {
+              "id": "s2",
+              "tekst": "Ankietowano $20$ uczniów, a w tabeli jest $19$ odpowiedzi."
+            }
+          ],
+          "odpowiedz": "Nie, jedną odpowiedź pominięto (powinno być razem $20$)."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            6
+          ],
+          "tresc": "Dane z tabeli ($9$, $6$, $3$, $2$) mają być przedstawione na diagramie słupkowym, w którym jedna kratka na osi pionowej oznacza $2$ osoby. Ile kratek ma mieć każdy słupek?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dzielimy liczbę osób przez $2$.",
+              "zapis": "9:2=4{,}5,\\quad 6:2=3,\\quad 3:2=1{,}5,\\quad 2:2=1"
+            }
+          ],
+          "odpowiedz": "Słupki mają $4{,}5$; $3$; $1{,}5$ i $1$ kratki."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            6
+          ],
+          "tresc": "Na diagramie słupkowym jedna kratka oznacza $5$ osób. Słupek o nazwie „piłka” ma $6$ kratek, a słupek „tenis” – $2$ kratki. Ile osób wybrało każdy sport i o ile więcej osób wybrało piłkę?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Piłka:",
+              "zapis": "6\\cdot 5=30"
+            },
+            {
+              "id": "s2",
+              "tekst": "Tenis:",
+              "zapis": "2\\cdot 5=10"
+            },
+            {
+              "id": "s3",
+              "tekst": "Różnica:",
+              "zapis": "30-10=20"
+            }
+          ],
+          "odpowiedz": "Piłkę wybrało $30$ osób, tenis $10$ osób, czyli piłkę o $20$ osób więcej."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "kreski",
+          "plik": "dane/zbieranie-kreski.svg",
+          "opis": "Po lewej tabela kreskowa z odpowiedziami 20 uczniów na pytanie o ulubione zwierzę: pies 9 kresek, kot 6, chomik 3 i ryba 2. Piąta kreska w grupie jest przekreślona. Pod tabelą suma 9 plus 6 plus 3 plus 2 daje 20. Po prawej diagram słupkowy z słupkami o wysokościach 9, 6, 3 i 2.",
+          "podpis": "Od zliczania kreskami do diagramu słupkowego: $9+6+3+2=20$ uczniów.",
+          "klasy": [
+            6
+          ]
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            6
+          ],
+          "blad": "Pominięcie kontroli sumy: w tabeli jest razem $19$ odpowiedzi przy $20$ ankietowanych.",
+          "poprawnie": "Suma w tabeli musi być równa liczbie odpowiedzi. Przejrzyj dane jeszcze raz i znajdź pominiętą odpowiedź."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            6
+          ],
+          "blad": "Nierówne odstępy na osi pionowej: $0$, $2$, $5$, $6$, $10$.",
+          "poprawnie": "Podziałka musi mieć równe odstępy, np. co $2$: $0$, $2$, $4$, $6$, $8$, $10$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6
+          ],
+          "blad": "Odczytanie wysokości słupka jako liczby osób bez uwzględnienia podziałki (jedna kratka to $2$ osoby): słupek o $3$ kratkach to $3$ osoby.",
+          "poprawnie": "Mnożymy przez wartość kratki: $3\\cdot 2=6$ osób."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6
+          ],
+          "blad": "Traktowanie tej samej odpowiedzi jako dwóch kategorii (np. „pies” i „Pies”).",
+          "poprawnie": "To jedna kategoria. Przed liczeniem ujednolicamy nazwy."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Rozpoczęcie osi pionowej od $5$ zamiast od $0$.",
+          "poprawnie": "Oś zaczyna się od $0$. Inaczej słupki wyglądają na bardzo różne, choć liczby są zbliżone."
+        }
+      ],
+      "prerekwizyty": [
+        "dane.odczytywanie-danych"
       ]
     }
   ]

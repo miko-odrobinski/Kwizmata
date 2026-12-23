@@ -186,12 +186,16 @@ export function zbudujKatalog(program, zrodlo = KATALOG) {
 
 // Publiczny plan haseł (public/data/encyklopedia/plan.json): tylko to, czego potrzebuje interfejs, by uczciwie oznaczać
 // hasła jeszcze niegotowe, wymagające grafiki lub z planowanymi wymaganiami. Powstaje z katalogu, więc nie rozjeżdża się z planem.
+const NAJWYZSZA_KLASA_Z_TRESCIA = 6;
 export function planPubliczny(katalog) {
   const hasla = {};
   for (const h of katalog.hasla) {
     hasla[h.id] = {
       tytul: h.tytul, klasy: h.klasy, zagadnienia: h.zagadnienia, grafika: h.grafika ?? null,
-      planowane: h.planowane.map((p) => ({ zagadnienie: p.zagadnienie, klasy: p.klasy })),
+      // Klasy IV–VI mają pełną treść (Q12h): gotowe hasło nie jest już „planowane” dla tych klas, oznaczenie dotyczy klas VII–VIII.
+      planowane: h.planowane
+        .map((p) => ({ zagadnienie: p.zagadnienie, klasy: h.status === 'gotowe' ? p.klasy.filter((k) => k > NAJWYZSZA_KLASA_Z_TRESCIA) : p.klasy }))
+        .filter((p) => p.klasy.length),
     };
   }
   return { wersja: katalog.wersja, hasla };

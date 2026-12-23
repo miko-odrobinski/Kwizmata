@@ -3,6 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { widokDoKlasy } from './pomocnik-widok-klas.js';
 import { zbuduj } from '../narzedzia/encyklopedia/narzedzie.js';
 import { serializuj } from '../narzedzia/encyklopedia/generator.js';
 import { zbudujKatalog } from '../narzedzia/encyklopedia/katalog.js';
@@ -12,7 +13,7 @@ const wczytaj = (s) => readFileSync(new URL(s, import.meta.url), 'utf8');
 const program = JSON.parse(wczytaj('../public/data/program.json'));
 const { katalog } = zbudujKatalog(program);
 const plan = katalog.hasla.filter((h) => h.klasy.includes(4));
-const wynik = zbuduj({ program });
+const wynik = widokDoKlasy(zbuduj({ program }));
 // Widok klasy IV: Q12g dodaje hasła klasy V i warianty klasy V w hasłach IV, więc elementy z filtrem klas bez IV odpadają.
 const widokIV = (h) => {
   const dla = (l) => l?.filter((e) => !e.klasy || e.klasy.includes(4)).map(({ klasy, ...e }) => e);
@@ -32,7 +33,7 @@ test('walidator Q12a: brak błędów, 28 haseł', () => {
 test('pliki publiczne indeks.json i mapa.json są aktualne', () => {
   assert.equal(wczytaj('../public/data/encyklopedia/indeks.json'), serializuj(wynik.indeks));
   assert.equal(wczytaj('../public/data/encyklopedia/mapa.json'), serializuj(wynik.mapa));
-  assert.equal(wynik.indeks.liczbaHasel, 43);
+  assert.equal(wynik.indeks.liczbaHasel, 54); // Q12h: 43 hasła klas IV–V + 11 nowych haseł klasy VI
 });
 
 test('hasła zgodne z katalogiem Q12d: id, tytuł, temat, typ, wymagania, prerekwizyty', () => {

@@ -1,14 +1,77 @@
 {
   "wersja": 1,
-  "liczbaHasel": 43,
+  "liczbaHasel": 54,
   "hasla": [
+    {
+      "id": "algebra.wyrazenia-algebraiczne",
+      "tytul": "Wyrażenia algebraiczne i wzory z literami",
+      "temat": "algebra",
+      "typ": "pojecie",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.wyrazenia-algebraiczne",
+        "kl6.wzory"
+      ],
+      "synonimy": [
+        "wzór literowy",
+        "wyrażenie z literą",
+        "litera zamiast liczby",
+        "oznaczenia literowe",
+        "wartość wyrażenia",
+        "podstawianie liczby",
+        "wyrazy podobne",
+        "upraszczanie wyrażeń",
+        "zapisywanie wyrażeń"
+      ],
+      "frazy": [
+        "litera zamiast liczby",
+        "oznaczenia literowe",
+        "podstawianie liczby",
+        "upraszczanie wyrazen",
+        "wartosc wyrazenia",
+        "wyrazenia algebraiczne i wzory z literami",
+        "wyrazenie z litera",
+        "wyrazy podobne",
+        "wzor literowy",
+        "zapisywanie wyrazen"
+      ],
+      "szukaj": [
+        "algebraiczne",
+        "algebraicznych",
+        "i",
+        "liczby",
+        "litera",
+        "literami",
+        "literowe",
+        "literowy",
+        "literowymi",
+        "oznaczenia",
+        "oznaczeniami",
+        "podobne",
+        "podstawianie",
+        "upraszczanie",
+        "wartosc",
+        "wyrazen",
+        "wyrazenia",
+        "wyrazenie",
+        "wyrazy",
+        "wzor",
+        "wzory",
+        "z",
+        "zamiast",
+        "zapisywanie"
+      ]
+    },
     {
       "id": "bryly.objetosc-prostopadloscianu",
       "tytul": "Objętość prostopadłościanu",
       "temat": "bryly",
       "typ": "wzor",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.objetosc"
@@ -43,7 +106,8 @@
       "typ": "pojecie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.prostopadloscian",
@@ -106,6 +170,13 @@
           "stozek",
           "szescian",
           "walec"
+        ],
+        "6": [
+          "graniastoslup",
+          "prostopadloscian",
+          "prostopadloscian i rozpoznawanie bryl",
+          "sciany, krawedzie, wierzcholki",
+          "szescian"
         ]
       },
       "szukajKlasowe": {
@@ -135,6 +206,17 @@
           "szescian",
           "walec",
           "wierzcholki"
+        ],
+        "6": [
+          "bryl",
+          "graniastoslup",
+          "i",
+          "krawedzie",
+          "prostopadloscian",
+          "rozpoznawanie",
+          "sciany",
+          "szescian",
+          "wierzcholki"
         ]
       }
     },
@@ -144,10 +226,12 @@
       "temat": "bryly",
       "typ": "pojecie",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
-        "kl5.siatki"
+        "kl5.siatki",
+        "kl6.siatki"
       ],
       "synonimy": [
         "siatka prostopadłościanu",
@@ -157,24 +241,88 @@
         "rozkładanie bryły"
       ],
       "frazy": [
+        "czy rysunek jest siatka",
+        "pole powierzchni z siatki",
         "rozkladanie bryly",
+        "rysowanie siatki prostopadloscianu",
         "siatka graniastoslupa",
         "siatka ostroslupa",
         "siatka prostopadloscianu",
         "siatka szescianu",
-        "siatki bryl"
+        "siatki bryl",
+        "siatki szescianu"
       ],
       "szukaj": [
         "bryl",
         "bryly",
+        "czy",
         "graniastoslupa",
+        "jest",
         "ostroslupa",
+        "pole",
+        "powierzchni",
         "prostopadloscianu",
         "rozkladanie",
+        "rysowanie",
+        "rysunek",
         "siatka",
         "siatki",
-        "szescianu"
-      ]
+        "szescianu",
+        "z"
+      ],
+      "frazyKlasowe": {
+        "5": [
+          "rozkladanie bryly",
+          "siatka graniastoslupa",
+          "siatka ostroslupa",
+          "siatka prostopadloscianu",
+          "siatka szescianu",
+          "siatki bryl"
+        ],
+        "6": [
+          "czy rysunek jest siatka",
+          "pole powierzchni z siatki",
+          "rozkladanie bryly",
+          "rysowanie siatki prostopadloscianu",
+          "siatka graniastoslupa",
+          "siatka ostroslupa",
+          "siatka prostopadloscianu",
+          "siatka szescianu",
+          "siatki bryl",
+          "siatki szescianu"
+        ]
+      },
+      "szukajKlasowe": {
+        "5": [
+          "bryl",
+          "bryly",
+          "graniastoslupa",
+          "ostroslupa",
+          "prostopadloscianu",
+          "rozkladanie",
+          "siatka",
+          "siatki",
+          "szescianu"
+        ],
+        "6": [
+          "bryl",
+          "bryly",
+          "czy",
+          "graniastoslupa",
+          "jest",
+          "ostroslupa",
+          "pole",
+          "powierzchni",
+          "prostopadloscianu",
+          "rozkladanie",
+          "rysowanie",
+          "rysunek",
+          "siatka",
+          "siatki",
+          "szescianu",
+          "z"
+        ]
+      }
     },
     {
       "id": "calkowite.dzialania-calkowite",
@@ -182,7 +330,8 @@
       "temat": "calkowite",
       "typ": "metoda",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.dzialania-calkowite"
@@ -230,7 +379,8 @@
       "temat": "calkowite",
       "typ": "pojecie",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.liczby-ujemne",
@@ -273,7 +423,8 @@
       "temat": "calkowite",
       "typ": "pojecie",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.wartosc-bezwzgledna"
@@ -304,11 +455,13 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.tabela",
-        "kl5.diagramy"
+        "kl5.diagramy",
+        "kl6.wykresy"
       ],
       "synonimy": [
         "odczytywanie tabel",
@@ -316,15 +469,22 @@
         "interpretacja danych"
       ],
       "frazy": [
+        "diagram kolowy",
         "diagram obrazkowy",
+        "diagram slupkowy",
         "interpretacja danych",
         "legenda diagramu",
         "odczytywanie danych z tabel, diagramow i wykresow",
         "odczytywanie tabel",
+        "odczytywanie wykresu",
         "piktogram",
-        "tabela danych"
+        "podzialka osi",
+        "tabela danych",
+        "wykres liniowy",
+        "zmiany w czasie"
       ],
       "szukaj": [
+        "czasie",
         "danych",
         "diagram",
         "diagramow",
@@ -332,19 +492,30 @@
         "diagramy",
         "i",
         "interpretacja",
+        "kolowy",
         "legenda",
+        "liniowy",
         "obrazkowe",
         "obrazkowy",
         "odczytywanie",
+        "osi",
         "piktogram",
+        "podzialka",
+        "slupkowy",
         "tabel",
         "tabela",
+        "w",
+        "wykres",
         "wykresow",
-        "z"
+        "wykresu",
+        "wykresy",
+        "z",
+        "zmiany"
       ],
       "tytulyKlasowe": {
         "4": "Odczytywanie danych z tekstu i tabel",
-        "5": "Odczytywanie danych z tabel i diagramów obrazkowych"
+        "5": "Odczytywanie danych z tabel i diagramów obrazkowych",
+        "6": "Odczytywanie danych z tabel, diagramów słupkowych i wykresów"
       },
       "frazyKlasowe": {
         "4": [
@@ -361,6 +532,18 @@
           "odczytywanie tabel",
           "piktogram",
           "tabela danych"
+        ],
+        "6": [
+          "diagram kolowy",
+          "diagram slupkowy",
+          "interpretacja danych",
+          "odczytywanie danych z tabel, diagramow slupkowych i wykresow",
+          "odczytywanie tabel",
+          "odczytywanie wykresu",
+          "podzialka osi",
+          "tabela danych",
+          "wykres liniowy",
+          "zmiany w czasie"
         ]
       },
       "szukajKlasowe": {
@@ -391,6 +574,119 @@
           "tabel",
           "tabela",
           "z"
+        ],
+        "6": [
+          "czasie",
+          "danych",
+          "diagram",
+          "diagramow",
+          "diagramy",
+          "i",
+          "interpretacja",
+          "kolowy",
+          "liniowy",
+          "obrazkowe",
+          "odczytywanie",
+          "osi",
+          "podzialka",
+          "slupkowy",
+          "slupkowych",
+          "tabel",
+          "tabela",
+          "w",
+          "wykres",
+          "wykresow",
+          "wykresu",
+          "wykresy",
+          "z",
+          "zmiany"
+        ]
+      }
+    },
+    {
+      "id": "dane.zbieranie-i-diagramy",
+      "tytul": "Gromadzenie danych i tworzenie diagramów",
+      "temat": "dane",
+      "typ": "metoda",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.zbieranie-danych"
+      ],
+      "synonimy": [
+        "ankieta",
+        "zbieranie danych",
+        "porządkowanie danych",
+        "tabela z kreskami",
+        "liczenie kreskami",
+        "diagram słupkowy",
+        "rysowanie diagramu",
+        "zestawienie danych"
+      ],
+      "frazy": [
+        "ankieta",
+        "diagram slupkowy",
+        "gromadzenie danych i tworzenie diagramow",
+        "liczenie kreskami",
+        "porzadkowanie danych",
+        "rysowanie diagramu",
+        "tabela z kreskami",
+        "zbieranie danych",
+        "zestawienie danych"
+      ],
+      "szukaj": [
+        "ankieta",
+        "danych",
+        "diagram",
+        "diagramow",
+        "diagramu",
+        "gromadzenie",
+        "i",
+        "kreskami",
+        "liczenie",
+        "porzadkowanie",
+        "rysowanie",
+        "slupkowy",
+        "tabela",
+        "tworzenie",
+        "z",
+        "zbieranie",
+        "zestawienie"
+      ],
+      "tytulyKlasowe": {
+        "6": "Gromadzenie i porządkowanie danych"
+      },
+      "frazyKlasowe": {
+        "6": [
+          "ankieta",
+          "diagram slupkowy",
+          "gromadzenie i porzadkowanie danych",
+          "liczenie kreskami",
+          "porzadkowanie danych",
+          "rysowanie diagramu",
+          "tabela z kreskami",
+          "zbieranie danych",
+          "zestawienie danych"
+        ]
+      },
+      "szukajKlasowe": {
+        "6": [
+          "ankieta",
+          "danych",
+          "diagram",
+          "diagramu",
+          "gromadzenie",
+          "i",
+          "kreskami",
+          "liczenie",
+          "porzadkowanie",
+          "rysowanie",
+          "slupkowy",
+          "tabela",
+          "z",
+          "zbieranie",
+          "zestawienie"
         ]
       }
     },
@@ -400,7 +696,8 @@
       "temat": "geometria",
       "typ": "zestawienie",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.czworokaty"
@@ -446,10 +743,12 @@
       "typ": "pojecie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
-        "kl4.katy"
+        "kl4.katy",
+        "kl6.mierzenie-katow"
       ],
       "synonimy": [
         "kąt ostry",
@@ -464,24 +763,40 @@
         "kat polpelny",
         "kat prosty",
         "kat rozwarty",
-        "katy: rodzaje, mierzenie i porownywanie"
+        "katomierz",
+        "katy: rodzaje, mierzenie i porownywanie",
+        "miara kata w stopniach",
+        "mierzenie katow",
+        "porownywanie katow",
+        "ramiona i wierzcholek kata",
+        "rysowanie katow"
       ],
       "szukaj": [
         "i",
         "kat",
+        "kata",
+        "katomierz",
         "katow",
         "katy",
+        "miara",
         "mierzenie",
         "ostry",
         "pelny",
         "polpelny",
         "porownywanie",
         "prosty",
+        "ramiona",
         "rodzaje",
-        "rozwarty"
+        "rozpoznawanie",
+        "rozwarty",
+        "rysowanie",
+        "stopniach",
+        "w",
+        "wierzcholek"
       ],
       "tytulyKlasowe": {
-        "4": "Rodzaje kątów"
+        "4": "Rodzaje kątów",
+        "6": "Kąty: mierzenie, rysowanie i porównywanie"
       },
       "frazyKlasowe": {
         "4": [
@@ -491,6 +806,28 @@
           "kat prosty",
           "kat rozwarty",
           "rodzaje katow"
+        ],
+        "5": [
+          "kat ostry",
+          "kat pelny",
+          "kat polpelny",
+          "kat prosty",
+          "kat rozwarty",
+          "katy: rodzaje, mierzenie i porownywanie"
+        ],
+        "6": [
+          "kat ostry",
+          "kat pelny",
+          "kat polpelny",
+          "kat prosty",
+          "kat rozwarty",
+          "katomierz",
+          "katy: mierzenie, rysowanie i porownywanie",
+          "miara kata w stopniach",
+          "mierzenie katow",
+          "porownywanie katow",
+          "ramiona i wierzcholek kata",
+          "rysowanie katow"
         ]
       },
       "szukajKlasowe": {
@@ -503,6 +840,43 @@
           "prosty",
           "rodzaje",
           "rozwarty"
+        ],
+        "5": [
+          "i",
+          "kat",
+          "katow",
+          "katy",
+          "mierzenie",
+          "ostry",
+          "pelny",
+          "polpelny",
+          "porownywanie",
+          "prosty",
+          "rodzaje",
+          "rozwarty"
+        ],
+        "6": [
+          "i",
+          "kat",
+          "kata",
+          "katomierz",
+          "katow",
+          "katy",
+          "miara",
+          "mierzenie",
+          "ostry",
+          "pelny",
+          "polpelny",
+          "porownywanie",
+          "prosty",
+          "ramiona",
+          "rodzaje",
+          "rozpoznawanie",
+          "rozwarty",
+          "rysowanie",
+          "stopniach",
+          "w",
+          "wierzcholek"
         ]
       }
     },
@@ -512,7 +886,8 @@
       "temat": "geometria",
       "typ": "twierdzenie",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.katy-przylegle"
@@ -575,7 +950,8 @@
       "typ": "wzor",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.obwod"
@@ -606,10 +982,12 @@
       "typ": "pojecie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
-        "kl4.okrag"
+        "kl4.okrag",
+        "kl6.rysowanie-okregu"
       ],
       "synonimy": [
         "okrąg",
@@ -619,20 +997,161 @@
         "cyrkiel"
       ],
       "frazy": [
+        "cieciwa",
         "cyrkiel",
         "kolo",
         "kolo i okrag",
+        "luk okregu",
         "okrag",
         "promien",
+        "rozstaw cyrkla",
+        "rysowanie cieciwy",
+        "rysowanie okregu",
+        "rysowanie srednicy",
         "srednica"
       ],
       "szukaj": [
+        "cieciwa",
+        "cieciwy",
         "cyrkiel",
+        "cyrkla",
         "i",
         "kolo",
+        "luk",
+        "na",
         "okrag",
+        "okregu",
         "promien",
-        "srednica"
+        "promienie",
+        "rozstaw",
+        "rysowanie",
+        "rysunku",
+        "srednica",
+        "srednicy"
+      ],
+      "tytulyKlasowe": {
+        "6": "Koło i okrąg: promień, średnica, cięciwa i łuk"
+      },
+      "frazyKlasowe": {
+        "4": [
+          "cyrkiel",
+          "kolo",
+          "kolo i okrag",
+          "okrag",
+          "promien",
+          "srednica"
+        ],
+        "5": [
+          "cyrkiel",
+          "kolo",
+          "kolo i okrag",
+          "okrag",
+          "promien",
+          "srednica"
+        ],
+        "6": [
+          "cieciwa",
+          "cyrkiel",
+          "kolo",
+          "kolo i okrag: promien, srednica, cieciwa i luk",
+          "luk okregu",
+          "okrag",
+          "promien",
+          "rozstaw cyrkla",
+          "rysowanie cieciwy",
+          "rysowanie okregu",
+          "rysowanie srednicy",
+          "srednica"
+        ]
+      },
+      "szukajKlasowe": {
+        "4": [
+          "cyrkiel",
+          "i",
+          "kolo",
+          "okrag",
+          "promien",
+          "srednica"
+        ],
+        "5": [
+          "cyrkiel",
+          "i",
+          "kolo",
+          "okrag",
+          "promien",
+          "srednica"
+        ],
+        "6": [
+          "cieciwa",
+          "cieciwy",
+          "cyrkiel",
+          "cyrkla",
+          "i",
+          "kolo",
+          "luk",
+          "na",
+          "okrag",
+          "okregu",
+          "promien",
+          "promienie",
+          "rozstaw",
+          "rysowanie",
+          "rysunku",
+          "srednica",
+          "srednicy"
+        ]
+      }
+    },
+    {
+      "id": "geometria.pola-figur-zlozonych",
+      "tytul": "Pola wielokątów złożonych",
+      "temat": "geometria",
+      "typ": "metoda",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.pola-zlozone"
+      ],
+      "synonimy": [
+        "pole figury złożonej",
+        "podział figury na prostokąty",
+        "uzupełnianie figury",
+        "pole wielokąta",
+        "pole figury z wycięciem",
+        "pole ścieżki",
+        "figura w kształcie litery L"
+      ],
+      "frazy": [
+        "figura w ksztalcie litery l",
+        "podzial figury na prostokaty",
+        "pola wielokatow zlozonych",
+        "pole figury z wycieciem",
+        "pole figury zlozonej",
+        "pole sciezki",
+        "pole wielokata",
+        "uzupelnianie figury"
+      ],
+      "szukaj": [
+        "figura",
+        "figury",
+        "ksztalcie",
+        "l",
+        "litery",
+        "na",
+        "podzial",
+        "pola",
+        "pole",
+        "prostokaty",
+        "sciezki",
+        "uzupelnianie",
+        "w",
+        "wielokata",
+        "wielokatow",
+        "wycieciem",
+        "z",
+        "zlozonej",
+        "zlozonych"
       ]
     },
     {
@@ -642,7 +1161,8 @@
       "typ": "wzor",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.pole-prostokata",
@@ -687,6 +1207,20 @@
           "pola prostokata i kwadratu",
           "pole kwadratu",
           "pole prostokata"
+        ],
+        "5": [
+          "cm kwadratowe",
+          "jednostki pola",
+          "pola prostokata, rownolegloboku, trojkata i trapezu",
+          "pole kwadratu",
+          "pole prostokata"
+        ],
+        "6": [
+          "cm kwadratowe",
+          "jednostki pola",
+          "pola prostokata, rownolegloboku, trojkata i trapezu",
+          "pole kwadratu",
+          "pole prostokata"
         ]
       },
       "szukajKlasowe": {
@@ -699,6 +1233,34 @@
           "pola",
           "pole",
           "prostokata"
+        ],
+        "5": [
+          "cm",
+          "i",
+          "jednostki",
+          "kwadratowe",
+          "kwadratu",
+          "pola",
+          "pole",
+          "prostokata",
+          "rombu",
+          "rownolegloboku",
+          "trapezu",
+          "trojkata"
+        ],
+        "6": [
+          "cm",
+          "i",
+          "jednostki",
+          "kwadratowe",
+          "kwadratu",
+          "pola",
+          "pole",
+          "prostokata",
+          "rombu",
+          "rownolegloboku",
+          "trapezu",
+          "trojkata"
         ]
       }
     },
@@ -709,10 +1271,12 @@
       "typ": "pojecie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
-        "kl4.proste"
+        "kl4.proste",
+        "kl6.punkty-i-odcinki"
       ],
       "synonimy": [
         "proste równoległe",
@@ -721,22 +1285,121 @@
         "prosta"
       ],
       "frazy": [
+        "ekierka i linijka",
+        "mierzenie odcinka",
         "odcinek",
+        "odleglosc punktu od prostej",
+        "polprosta",
         "prosta",
         "proste prostopadle",
         "proste rownolegle",
-        "punkty, proste i odcinki"
+        "punkty, proste i odcinki",
+        "rysowanie prostej rownoleglej",
+        "rysowanie prostopadlej",
+        "srodek odcinka"
       ],
       "szukaj": [
+        "ekierka",
         "i",
+        "linijka",
+        "mierzenie",
+        "od",
         "odcinek",
+        "odcinka",
         "odcinki",
+        "odleglosc",
+        "polprosta",
         "prosta",
         "proste",
+        "prostej",
         "prostopadle",
+        "prostopadlej",
+        "punktu",
         "punkty",
-        "rownolegle"
-      ]
+        "rownolegle",
+        "rownoleglej",
+        "rysowanie",
+        "srodek"
+      ],
+      "tytulyKlasowe": {
+        "6": "Punkty, proste, półproste i odcinki"
+      },
+      "frazyKlasowe": {
+        "4": [
+          "odcinek",
+          "prosta",
+          "proste prostopadle",
+          "proste rownolegle",
+          "punkty, proste i odcinki"
+        ],
+        "5": [
+          "odcinek",
+          "prosta",
+          "proste prostopadle",
+          "proste rownolegle",
+          "punkty, proste i odcinki"
+        ],
+        "6": [
+          "ekierka i linijka",
+          "mierzenie odcinka",
+          "odcinek",
+          "odleglosc punktu od prostej",
+          "polprosta",
+          "prosta",
+          "proste prostopadle",
+          "proste rownolegle",
+          "punkty, proste, polproste i odcinki",
+          "rysowanie prostej rownoleglej",
+          "rysowanie prostopadlej",
+          "srodek odcinka"
+        ]
+      },
+      "szukajKlasowe": {
+        "4": [
+          "i",
+          "odcinek",
+          "odcinki",
+          "prosta",
+          "proste",
+          "prostopadle",
+          "punkty",
+          "rownolegle"
+        ],
+        "5": [
+          "i",
+          "odcinek",
+          "odcinki",
+          "prosta",
+          "proste",
+          "prostopadle",
+          "punkty",
+          "rownolegle"
+        ],
+        "6": [
+          "ekierka",
+          "i",
+          "linijka",
+          "mierzenie",
+          "od",
+          "odcinek",
+          "odcinka",
+          "odcinki",
+          "odleglosc",
+          "polprosta",
+          "polproste",
+          "prosta",
+          "proste",
+          "prostej",
+          "prostopadle",
+          "prostopadlej",
+          "punktu",
+          "punkty",
+          "rownolegle",
+          "rownoleglej",
+          "rysowanie",
+          "srodek"
+        ]
+      }
     },
     {
       "id": "geometria.trojkaty",
@@ -744,7 +1407,8 @@
       "temat": "geometria",
       "typ": "twierdzenie",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.katy-trojkata",
@@ -856,11 +1520,13 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.dodawanie-odejmowanie",
-        "kl4.mnozenie-dzielenie"
+        "kl4.mnozenie-dzielenie",
+        "kl6.dzialania-pisemne"
       ],
       "synonimy": [
         "dodawanie pisemne",
@@ -872,21 +1538,121 @@
         "dodawanie pisemne",
         "dzialania na liczbach naturalnych",
         "dzielenie pisemne",
+        "lacznosc dodawania",
         "mnozenie pisemne",
-        "odejmowanie pisemne"
+        "obliczenia na kalkulatorze",
+        "odejmowanie pisemne",
+        "pisemne dzielenie przez liczby dwucyfrowe",
+        "pisemne mnozenie przez liczby wielocyfrowe",
+        "rozdzielnosc mnozenia",
+        "wygodne sposoby obliczen"
       ],
       "szukaj": [
+        "dodawania",
         "dodawanie",
+        "dwucyfrowe",
         "dzialania",
         "dzielenie",
         "i",
+        "kalkulatorze",
+        "lacznosc",
         "liczbach",
+        "liczby",
+        "mnozenia",
         "mnozenie",
         "na",
         "naturalnych",
+        "obliczen",
+        "obliczenia",
         "odejmowanie",
-        "pisemne"
-      ]
+        "pisemne",
+        "przez",
+        "rozdzielnosc",
+        "sposoby",
+        "wielocyfrowe",
+        "wygodne"
+      ],
+      "tytulyKlasowe": {
+        "6": "Działania pisemne i wygodne sposoby obliczeń"
+      },
+      "frazyKlasowe": {
+        "4": [
+          "dodawanie pisemne",
+          "dzialania na liczbach naturalnych",
+          "dzielenie pisemne",
+          "mnozenie pisemne",
+          "odejmowanie pisemne"
+        ],
+        "5": [
+          "dodawanie pisemne",
+          "dzialania na liczbach naturalnych",
+          "dzielenie pisemne",
+          "mnozenie pisemne",
+          "odejmowanie pisemne"
+        ],
+        "6": [
+          "dodawanie pisemne",
+          "dzialania pisemne i wygodne sposoby obliczen",
+          "dzielenie pisemne",
+          "lacznosc dodawania",
+          "mnozenie pisemne",
+          "obliczenia na kalkulatorze",
+          "odejmowanie pisemne",
+          "pisemne dzielenie przez liczby dwucyfrowe",
+          "pisemne mnozenie przez liczby wielocyfrowe",
+          "rozdzielnosc mnozenia",
+          "wygodne sposoby obliczen"
+        ]
+      },
+      "szukajKlasowe": {
+        "4": [
+          "dodawanie",
+          "dzialania",
+          "dzielenie",
+          "i",
+          "liczbach",
+          "mnozenie",
+          "na",
+          "naturalnych",
+          "odejmowanie",
+          "pisemne"
+        ],
+        "5": [
+          "dodawanie",
+          "dzialania",
+          "dzielenie",
+          "i",
+          "liczbach",
+          "mnozenie",
+          "na",
+          "naturalnych",
+          "odejmowanie",
+          "pisemne"
+        ],
+        "6": [
+          "dodawania",
+          "dodawanie",
+          "dwucyfrowe",
+          "dzialania",
+          "dzielenie",
+          "i",
+          "kalkulatorze",
+          "lacznosc",
+          "liczby",
+          "mnozenia",
+          "mnozenie",
+          "na",
+          "obliczen",
+          "obliczenia",
+          "odejmowanie",
+          "pisemne",
+          "przez",
+          "rozdzielnosc",
+          "sposoby",
+          "wielocyfrowe",
+          "wygodne"
+        ]
+      }
     },
     {
       "id": "liczby.dzielenie-z-reszta",
@@ -895,7 +1661,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.dzielenie-z-reszta"
@@ -922,39 +1689,76 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
-        "kl4.kolejnosc-dzialan"
+        "kl4.kolejnosc-dzialan",
+        "kl6.wyrazenia-arytmetyczne"
       ],
       "synonimy": [
         "kolejność wykonywania działań",
         "nawiasy w działaniach"
       ],
       "frazy": [
+        "dzialania na ulamkach zwyklych i dziesietnych",
+        "dzielenie przez ulamek",
         "kolejnosc dzialan i wyrazenia arytmetyczne",
         "kolejnosc wykonywania dzialan",
-        "nawiasy w dzialaniach"
+        "nawiasy w dzialaniach",
+        "wyrazenia z liczbami ujemnymi",
+        "wyrazenia z nawiasami",
+        "wyrazenia z ulamkami"
       ],
       "szukaj": [
         "arytmetyczne",
         "dzialan",
+        "dzialania",
         "dzialaniach",
+        "dzielenie",
+        "dziesietnych",
         "i",
         "kolejnosc",
+        "liczbami",
+        "na",
+        "nawiasami",
         "nawiasy",
+        "przez",
+        "ujemnymi",
+        "ulamek",
+        "ulamkach",
+        "ulamkami",
         "w",
         "wykonywania",
-        "wyrazenia"
+        "wymiernymi",
+        "wyrazenia",
+        "z",
+        "zwyklych"
       ],
       "tytulyKlasowe": {
-        "4": "Kolejność działań"
+        "4": "Kolejność działań",
+        "6": "Wyrażenia arytmetyczne z ułamkami i liczbami całkowitymi"
       },
       "frazyKlasowe": {
         "4": [
           "kolejnosc dzialan",
           "kolejnosc wykonywania dzialan",
           "nawiasy w dzialaniach"
+        ],
+        "5": [
+          "kolejnosc dzialan i wyrazenia arytmetyczne",
+          "kolejnosc wykonywania dzialan",
+          "nawiasy w dzialaniach"
+        ],
+        "6": [
+          "dzialania na ulamkach zwyklych i dziesietnych",
+          "dzielenie przez ulamek",
+          "kolejnosc wykonywania dzialan",
+          "nawiasy w dzialaniach",
+          "wyrazenia arytmetyczne z ulamkami i liczbami calkowitymi",
+          "wyrazenia z liczbami ujemnymi",
+          "wyrazenia z nawiasami",
+          "wyrazenia z ulamkami"
         ]
       },
       "szukajKlasowe": {
@@ -965,6 +1769,126 @@
           "nawiasy",
           "w",
           "wykonywania"
+        ],
+        "5": [
+          "arytmetyczne",
+          "dzialan",
+          "dzialaniach",
+          "i",
+          "kolejnosc",
+          "nawiasy",
+          "w",
+          "wykonywania",
+          "wyrazenia"
+        ],
+        "6": [
+          "arytmetyczne",
+          "calkowitymi",
+          "dzialan",
+          "dzialania",
+          "dzialaniach",
+          "dzielenie",
+          "dziesietnych",
+          "i",
+          "kolejnosc",
+          "liczbami",
+          "na",
+          "nawiasami",
+          "nawiasy",
+          "przez",
+          "ujemnymi",
+          "ulamek",
+          "ulamkach",
+          "ulamkami",
+          "w",
+          "wykonywania",
+          "wymiernymi",
+          "wyrazenia",
+          "z",
+          "zwyklych"
+        ]
+      }
+    },
+    {
+      "id": "liczby.liczby-wymierne",
+      "tytul": "Liczby wymierne i ich rozwinięcia dziesiętne",
+      "temat": "liczby",
+      "typ": "pojecie",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.rozwiniecia"
+      ],
+      "synonimy": [
+        "zamiana ułamka na dziesiętny",
+        "rozwinięcie dziesiętne",
+        "rozwinięcie nieskończone",
+        "ułamek okresowy",
+        "okres rozwinięcia",
+        "ułamek dziesiętny nieskończony",
+        "zamiana ułamka zwykłego na dziesiętny"
+      ],
+      "frazy": [
+        "liczby wymierne i ich rozwiniecia dziesietne",
+        "okres rozwiniecia",
+        "rozwiniecie dziesietne",
+        "rozwiniecie nieskonczone",
+        "ulamek dziesietny nieskonczony",
+        "ulamek okresowy",
+        "zamiana ulamka na dziesietny",
+        "zamiana ulamka zwyklego na dziesietny"
+      ],
+      "szukaj": [
+        "dziesietne",
+        "dziesietny",
+        "i",
+        "ich",
+        "liczby",
+        "na",
+        "nieskonczone",
+        "nieskonczony",
+        "okres",
+        "okresowy",
+        "rozwiniecia",
+        "rozwiniecie",
+        "ulamek",
+        "ulamka",
+        "wymierne",
+        "zamiana",
+        "zwyklego"
+      ],
+      "tytulyKlasowe": {
+        "6": "Rozwinięcia dziesiętne ułamków"
+      },
+      "frazyKlasowe": {
+        "6": [
+          "okres rozwiniecia",
+          "rozwiniecia dziesietne ulamkow",
+          "rozwiniecie dziesietne",
+          "rozwiniecie nieskonczone",
+          "ulamek dziesietny nieskonczony",
+          "ulamek okresowy",
+          "zamiana ulamka na dziesietny",
+          "zamiana ulamka zwyklego na dziesietny"
+        ]
+      },
+      "szukajKlasowe": {
+        "6": [
+          "dziesietne",
+          "dziesietny",
+          "na",
+          "nieskonczone",
+          "nieskonczony",
+          "okres",
+          "okresowy",
+          "rozwiniecia",
+          "rozwiniecie",
+          "ulamek",
+          "ulamka",
+          "ulamkow",
+          "zamiana",
+          "zwyklego"
         ]
       }
     },
@@ -974,7 +1898,8 @@
       "temat": "liczby",
       "typ": "pojecie",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.os-liczbowa",
@@ -1017,7 +1942,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.porownywanie",
@@ -1054,7 +1980,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.szacowanie",
@@ -1089,7 +2016,77 @@
         "ulamkow",
         "wynikow",
         "zaokraglanie"
-      ]
+      ],
+      "frazyKlasowe": {
+        "4": [
+          "przyblizanie",
+          "szacowanie wynikow",
+          "zaokraglanie do czesci dziesiatych i setnych",
+          "zaokraglanie i szacowanie",
+          "zaokraglanie liczb",
+          "zaokraglanie ulamkow dziesietnych"
+        ],
+        "5": [
+          "przyblizanie",
+          "szacowanie wynikow",
+          "zaokraglanie do czesci dziesiatych i setnych",
+          "zaokraglanie i szacowanie",
+          "zaokraglanie liczb",
+          "zaokraglanie ulamkow dziesietnych"
+        ],
+        "6": [
+          "przyblizanie",
+          "szacowanie wynikow",
+          "zaokraglanie do czesci dziesiatych i setnych",
+          "zaokraglanie i szacowanie",
+          "zaokraglanie liczb",
+          "zaokraglanie ulamkow dziesietnych"
+        ]
+      },
+      "szukajKlasowe": {
+        "4": [
+          "czesci",
+          "do",
+          "dziesiatych",
+          "dziesietnych",
+          "i",
+          "liczb",
+          "przyblizanie",
+          "setnych",
+          "szacowanie",
+          "ulamkow",
+          "wynikow",
+          "zaokraglanie"
+        ],
+        "5": [
+          "czesci",
+          "do",
+          "dziesiatych",
+          "dziesietnych",
+          "i",
+          "liczb",
+          "przyblizanie",
+          "setnych",
+          "szacowanie",
+          "ulamkow",
+          "wynikow",
+          "zaokraglanie"
+        ],
+        "6": [
+          "czesci",
+          "do",
+          "dziesiatych",
+          "dziesietnych",
+          "i",
+          "liczb",
+          "przyblizanie",
+          "setnych",
+          "szacowanie",
+          "ulamkow",
+          "wynikow",
+          "zaokraglanie"
+        ]
+      }
     },
     {
       "id": "liczby.zapis-liczb",
@@ -1098,10 +2095,12 @@
       "typ": "pojecie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
-        "kl4.rzymskie"
+        "kl4.rzymskie",
+        "kl6.zapis-liczb"
       ],
       "synonimy": [
         "system dziesiątkowy",
@@ -1111,21 +2110,198 @@
       "frazy": [
         "cyfry rzymskie",
         "liczby rzymskie",
+        "liczby wielocyfrowe",
+        "miliony i miliardy",
+        "odczytywanie liczb",
+        "rzedy i klasy liczb",
         "system dziesiatkowy",
-        "zapis liczb: dziesietny i rzymski"
+        "wartosc cyfry w liczbie",
+        "zapis liczb: dziesietny i rzymski",
+        "zapis slowny liczby"
       ],
       "szukaj": [
         "cyfry",
         "dziesiatkowy",
         "dziesietny",
         "i",
+        "klasy",
         "liczb",
+        "liczbie",
         "liczby",
+        "miliardy",
+        "miliony",
+        "odczytywanie",
+        "rzedy",
         "rzymski",
         "rzymskie",
+        "slowny",
         "system",
+        "w",
+        "wartosc",
+        "wielocyfrowe",
+        "wielocyfrowych",
         "zapis"
-      ]
+      ],
+      "tytulyKlasowe": {
+        "6": "Zapis i odczytywanie liczb wielocyfrowych"
+      },
+      "frazyKlasowe": {
+        "4": [
+          "cyfry rzymskie",
+          "liczby rzymskie",
+          "system dziesiatkowy",
+          "zapis liczb: dziesietny i rzymski"
+        ],
+        "5": [
+          "cyfry rzymskie",
+          "liczby rzymskie",
+          "system dziesiatkowy",
+          "zapis liczb: dziesietny i rzymski"
+        ],
+        "6": [
+          "cyfry rzymskie",
+          "liczby rzymskie",
+          "liczby wielocyfrowe",
+          "miliony i miliardy",
+          "odczytywanie liczb",
+          "rzedy i klasy liczb",
+          "system dziesiatkowy",
+          "wartosc cyfry w liczbie",
+          "zapis i odczytywanie liczb wielocyfrowych",
+          "zapis slowny liczby"
+        ]
+      },
+      "szukajKlasowe": {
+        "4": [
+          "cyfry",
+          "dziesiatkowy",
+          "dziesietny",
+          "i",
+          "liczb",
+          "liczby",
+          "rzymski",
+          "rzymskie",
+          "system",
+          "zapis"
+        ],
+        "5": [
+          "cyfry",
+          "dziesiatkowy",
+          "dziesietny",
+          "i",
+          "liczb",
+          "liczby",
+          "rzymski",
+          "rzymskie",
+          "system",
+          "zapis"
+        ],
+        "6": [
+          "cyfry",
+          "dziesiatkowy",
+          "i",
+          "klasy",
+          "liczb",
+          "liczbie",
+          "liczby",
+          "miliardy",
+          "miliony",
+          "odczytywanie",
+          "rzedy",
+          "rzymskie",
+          "slowny",
+          "system",
+          "w",
+          "wartosc",
+          "wielocyfrowe",
+          "wielocyfrowych",
+          "zapis"
+        ]
+      }
+    },
+    {
+      "id": "liczby.zbiory-liczb",
+      "tytul": "Zbiory liczb na osi i ich liczebność",
+      "temat": "liczby",
+      "typ": "pojecie",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.liczebnosc-zbiorow"
+      ],
+      "synonimy": [
+        "liczebność zbioru",
+        "ile jest liczb",
+        "ile liczb od do",
+        "zbiór liczb naturalnych",
+        "liczby między dwiema liczbami",
+        "ile liczb podzielnych"
+      ],
+      "frazy": [
+        "ile jest liczb",
+        "ile liczb od do",
+        "ile liczb podzielnych",
+        "liczby miedzy dwiema liczbami",
+        "liczebnosc zbioru",
+        "zbior liczb naturalnych",
+        "zbiory liczb na osi i ich liczebnosc"
+      ],
+      "szukaj": [
+        "do",
+        "dwiema",
+        "i",
+        "ich",
+        "ile",
+        "jest",
+        "liczb",
+        "liczbami",
+        "liczby",
+        "liczebnosc",
+        "miedzy",
+        "na",
+        "naturalnych",
+        "od",
+        "osi",
+        "podzielnych",
+        "zbior",
+        "zbiorow",
+        "zbioru",
+        "zbiory"
+      ],
+      "tytulyKlasowe": {
+        "6": "Liczebność zbiorów liczb"
+      },
+      "frazyKlasowe": {
+        "6": [
+          "ile jest liczb",
+          "ile liczb od do",
+          "ile liczb podzielnych",
+          "liczby miedzy dwiema liczbami",
+          "liczebnosc zbiorow liczb",
+          "liczebnosc zbioru",
+          "zbior liczb naturalnych"
+        ]
+      },
+      "szukajKlasowe": {
+        "6": [
+          "do",
+          "dwiema",
+          "ile",
+          "jest",
+          "liczb",
+          "liczbami",
+          "liczby",
+          "liczebnosc",
+          "miedzy",
+          "naturalnych",
+          "od",
+          "podzielnych",
+          "zbior",
+          "zbiorow",
+          "zbioru"
+        ]
+      }
     },
     {
       "id": "miary.czas",
@@ -1134,7 +2310,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.kalendarz",
@@ -1174,7 +2351,8 @@
       "typ": "zestawienie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.dlugosc",
@@ -1212,7 +2390,8 @@
       "temat": "miary",
       "typ": "zestawienie",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.jednostki-objetosci",
@@ -1265,7 +2444,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.dwumianowane"
@@ -1297,7 +2477,8 @@
       "temat": "podzielnosc",
       "typ": "twierdzenie",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.cechy-podzielnosci"
@@ -1354,7 +2535,8 @@
       "temat": "podzielnosc",
       "typ": "metoda",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.liczby-pierwsze",
@@ -1398,7 +2580,8 @@
       "temat": "podzielnosc",
       "typ": "metoda",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.nwd-nww"
@@ -1447,10 +2630,12 @@
       "typ": "pojecie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
-        "kl4.potegi"
+        "kl4.potegi",
+        "kl6.potegi-ulamkow"
       ],
       "synonimy": [
         "kwadrat liczby",
@@ -1459,23 +2644,124 @@
       ],
       "frazy": [
         "kwadrat liczby",
+        "kwadrat liczby mieszanej",
+        "kwadrat ulamka",
+        "objetosc szescianu o krawedzi ulamkowej",
+        "pole kwadratu o boku ulamkowym",
         "potega liczby naturalnej",
+        "potega ulamka zwyklego",
         "potegi: kwadraty, szesciany i zapis potegowy",
-        "szescian liczby"
+        "szescian liczby",
+        "szescian ulamka"
       ],
       "szukaj": [
+        "boku",
         "i",
+        "krawedzi",
         "kwadrat",
+        "kwadratu",
         "kwadraty",
         "liczby",
+        "mieszanej",
         "naturalnej",
+        "o",
+        "objetosc",
+        "pole",
         "potega",
         "potegi",
         "potegowy",
         "szescian",
+        "szescianu",
         "szesciany",
-        "zapis"
-      ]
+        "ulamka",
+        "ulamkow",
+        "ulamkowej",
+        "ulamkowym",
+        "zapis",
+        "zwyklego"
+      ],
+      "tytulyKlasowe": {
+        "6": "Kwadraty i sześciany ułamków i liczb mieszanych"
+      },
+      "frazyKlasowe": {
+        "4": [
+          "kwadrat liczby",
+          "potega liczby naturalnej",
+          "potegi: kwadraty, szesciany i zapis potegowy",
+          "szescian liczby"
+        ],
+        "5": [
+          "kwadrat liczby",
+          "potega liczby naturalnej",
+          "potegi: kwadraty, szesciany i zapis potegowy",
+          "szescian liczby"
+        ],
+        "6": [
+          "kwadrat liczby",
+          "kwadrat liczby mieszanej",
+          "kwadrat ulamka",
+          "kwadraty i szesciany ulamkow i liczb mieszanych",
+          "objetosc szescianu o krawedzi ulamkowej",
+          "pole kwadratu o boku ulamkowym",
+          "potega liczby naturalnej",
+          "potega ulamka zwyklego",
+          "szescian liczby",
+          "szescian ulamka"
+        ]
+      },
+      "szukajKlasowe": {
+        "4": [
+          "i",
+          "kwadrat",
+          "kwadraty",
+          "liczby",
+          "naturalnej",
+          "potega",
+          "potegi",
+          "potegowy",
+          "szescian",
+          "szesciany",
+          "zapis"
+        ],
+        "5": [
+          "i",
+          "kwadrat",
+          "kwadraty",
+          "liczby",
+          "naturalnej",
+          "potega",
+          "potegi",
+          "potegowy",
+          "szescian",
+          "szesciany",
+          "zapis"
+        ],
+        "6": [
+          "boku",
+          "i",
+          "krawedzi",
+          "kwadrat",
+          "kwadratu",
+          "kwadraty",
+          "liczb",
+          "liczby",
+          "mieszanej",
+          "mieszanych",
+          "naturalnej",
+          "o",
+          "objetosc",
+          "pole",
+          "potega",
+          "szescian",
+          "szescianu",
+          "szesciany",
+          "ulamka",
+          "ulamkow",
+          "ulamkowej",
+          "ulamkowym",
+          "zwyklego"
+        ]
+      }
     },
     {
       "id": "praktyczne.oszczedzanie",
@@ -1484,7 +2770,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.oszczedzanie"
@@ -1509,13 +2796,98 @@
       ]
     },
     {
+      "id": "praktyczne.zadania-wieloetapowe",
+      "tytul": "Zadania wieloetapowe i otwarte",
+      "temat": "praktyczne",
+      "typ": "metoda",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.zadania-wieloetapowe"
+      ],
+      "synonimy": [
+        "zadanie tekstowe",
+        "zadania z treścią",
+        "zadania wieloetapowe",
+        "plan rozwiązania zadania",
+        "układanie zadań",
+        "łamigłówki",
+        "sprawdzanie rozwiązania zadania",
+        "kwadrat magiczny"
+      ],
+      "frazy": [
+        "kwadrat magiczny",
+        "lamiglowki",
+        "plan rozwiazania zadania",
+        "sprawdzanie rozwiazania zadania",
+        "ukladanie zadan",
+        "zadania wieloetapowe",
+        "zadania wieloetapowe i otwarte",
+        "zadania z trescia",
+        "zadanie tekstowe"
+      ],
+      "szukaj": [
+        "i",
+        "kwadrat",
+        "lamiglowki",
+        "magiczny",
+        "otwarte",
+        "plan",
+        "rozwiazania",
+        "sprawdzanie",
+        "tekstowe",
+        "trescia",
+        "ukladanie",
+        "wieloetapowe",
+        "z",
+        "zadan",
+        "zadania",
+        "zadanie"
+      ],
+      "tytulyKlasowe": {
+        "6": "Zadania wieloetapowe"
+      },
+      "frazyKlasowe": {
+        "6": [
+          "kwadrat magiczny",
+          "lamiglowki",
+          "plan rozwiazania zadania",
+          "sprawdzanie rozwiazania zadania",
+          "ukladanie zadan",
+          "zadania wieloetapowe",
+          "zadania z trescia",
+          "zadanie tekstowe"
+        ]
+      },
+      "szukajKlasowe": {
+        "6": [
+          "kwadrat",
+          "lamiglowki",
+          "magiczny",
+          "plan",
+          "rozwiazania",
+          "sprawdzanie",
+          "tekstowe",
+          "trescia",
+          "ukladanie",
+          "wieloetapowe",
+          "z",
+          "zadan",
+          "zadania",
+          "zadanie"
+        ]
+      }
+    },
+    {
       "id": "praktyczne.zakupy-cennik",
       "tytul": "Zakupy i cenniki",
       "temat": "praktyczne",
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.cennik",
@@ -1547,13 +2919,232 @@
       ]
     },
     {
+      "id": "procenty.procent-i-obliczanie",
+      "tytul": "Procent i obliczanie procentu wielkości",
+      "temat": "procenty",
+      "typ": "metoda",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.procent-jako-czesc",
+        "kl6.procent-wielkosci"
+      ],
+      "synonimy": [
+        "procenty",
+        "procent z liczby",
+        "procent wielkości",
+        "obliczanie procentów",
+        "ile to procent",
+        "50 procent",
+        "10 procent",
+        "20 procent",
+        "25 procent",
+        "jeden procent",
+        "połowa ćwierć"
+      ],
+      "frazy": [
+        "10 procent",
+        "20 procent",
+        "25 procent",
+        "50 procent",
+        "ile to procent",
+        "jeden procent",
+        "obliczanie procentow",
+        "polowa cwierc",
+        "procent i obliczanie procentu wielkosci",
+        "procent wielkosci",
+        "procent z liczby",
+        "procenty"
+      ],
+      "szukaj": [
+        "10",
+        "20",
+        "25",
+        "50",
+        "calosci",
+        "cwierc",
+        "czesc",
+        "i",
+        "ile",
+        "jako",
+        "jeden",
+        "liczby",
+        "obliczanie",
+        "polowa",
+        "procent",
+        "procentow",
+        "procentu",
+        "procenty",
+        "to",
+        "wielkosci",
+        "z"
+      ]
+    },
+    {
+      "id": "procenty.zmiana-procentowa",
+      "tytul": "Obniżki, podwyżki i inne zadania procentowe",
+      "temat": "procenty",
+      "typ": "metoda",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.inne-procenty"
+      ],
+      "synonimy": [
+        "obniżka",
+        "podwyżka",
+        "rabat",
+        "zniżka",
+        "cena po obniżce",
+        "cena po podwyżce",
+        "o ile procent",
+        "całość z procentu"
+      ],
+      "frazy": [
+        "calosc z procentu",
+        "cena po obnizce",
+        "cena po podwyzce",
+        "o ile procent",
+        "obnizka",
+        "obnizki, podwyzki i inne zadania procentowe",
+        "podwyzka",
+        "rabat",
+        "znizka"
+      ],
+      "szukaj": [
+        "calosc",
+        "cena",
+        "i",
+        "ile",
+        "inne",
+        "o",
+        "obnizce",
+        "obnizka",
+        "obnizki",
+        "po",
+        "podwyzce",
+        "podwyzka",
+        "podwyzki",
+        "procent",
+        "procentowe",
+        "procentu",
+        "procenty",
+        "rabat",
+        "z",
+        "zadania",
+        "znizka"
+      ]
+    },
+    {
+      "id": "proporcje.droga-predkosc-czas",
+      "tytul": "Droga, prędkość i czas",
+      "temat": "proporcje",
+      "typ": "wzor",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.droga-predkosc-czas"
+      ],
+      "synonimy": [
+        "prędkość",
+        "droga",
+        "czas jazdy",
+        "km/h",
+        "m/s",
+        "prędkość średnia",
+        "zamiana km/h na m/s",
+        "obliczanie prędkości",
+        "obliczanie czasu"
+      ],
+      "frazy": [
+        "czas jazdy",
+        "droga",
+        "droga, predkosc i czas",
+        "km/h",
+        "m/s",
+        "obliczanie czasu",
+        "obliczanie predkosci",
+        "predkosc",
+        "predkosc srednia",
+        "zamiana km/h na m/s"
+      ],
+      "szukaj": [
+        "czas",
+        "czasu",
+        "droga",
+        "h",
+        "i",
+        "jazdy",
+        "km",
+        "m",
+        "na",
+        "obliczanie",
+        "predkosc",
+        "predkosci",
+        "s",
+        "srednia",
+        "zamiana"
+      ]
+    },
+    {
+      "id": "proporcje.proporcjonalnosc",
+      "tytul": "Proporcjonalność i podział w danym stosunku",
+      "temat": "proporcje",
+      "typ": "metoda",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.proporcjonalnosc"
+      ],
+      "synonimy": [
+        "stosunek",
+        "podział w stosunku",
+        "skracanie stosunku",
+        "proporcjonalność prosta",
+        "proporcjonalność odwrotna",
+        "wielkości proporcjonalne",
+        "stosunek dwóch liczb"
+      ],
+      "frazy": [
+        "podzial w stosunku",
+        "proporcjonalnosc i podzial w danym stosunku",
+        "proporcjonalnosc odwrotna",
+        "proporcjonalnosc prosta",
+        "skracanie stosunku",
+        "stosunek",
+        "stosunek dwoch liczb",
+        "wielkosci proporcjonalne"
+      ],
+      "szukaj": [
+        "danym",
+        "dwoch",
+        "i",
+        "liczb",
+        "odwrotna",
+        "podzial",
+        "proporcjonalne",
+        "proporcjonalnosc",
+        "prosta",
+        "skracanie",
+        "stosunek",
+        "stosunku",
+        "w",
+        "wielkosci"
+      ]
+    },
+    {
       "id": "proporcje.skala",
       "tytul": "Skala",
       "temat": "proporcje",
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.skala"
@@ -1582,13 +3173,60 @@
       ]
     },
     {
+      "id": "rownania.proste-rownania",
+      "tytul": "Proste równania",
+      "temat": "rownania",
+      "typ": "metoda",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.rownania"
+      ],
+      "synonimy": [
+        "równanie",
+        "niewiadoma",
+        "rozwiązanie równania",
+        "rozwiązywanie równań",
+        "równanie z jedną niewiadomą",
+        "sprawdzanie rozwiązania",
+        "działania odwrotne"
+      ],
+      "frazy": [
+        "dzialania odwrotne",
+        "niewiadoma",
+        "proste rownania",
+        "rownanie",
+        "rownanie z jedna niewiadoma",
+        "rozwiazanie rownania",
+        "rozwiazywanie rownan",
+        "sprawdzanie rozwiazania"
+      ],
+      "szukaj": [
+        "dzialania",
+        "jedna",
+        "niewiadoma",
+        "odwrotne",
+        "proste",
+        "rownan",
+        "rownania",
+        "rownanie",
+        "rozwiazania",
+        "rozwiazanie",
+        "rozwiazywanie",
+        "sprawdzanie",
+        "z"
+      ]
+    },
+    {
       "id": "ulamki.dodawanie-odejmowanie",
       "tytul": "Dodawanie i odejmowanie ułamków zwykłych",
       "temat": "ulamki",
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.dodawanie-ulamkow",
@@ -1635,6 +3273,22 @@
           "odejmowanie liczb mieszanych",
           "odejmowanie ulamkow",
           "rozne mianowniki"
+        ],
+        "5": [
+          "dodawanie i odejmowanie ulamkow zwyklych",
+          "dodawanie liczb mieszanych",
+          "dodawanie ulamkow",
+          "odejmowanie liczb mieszanych",
+          "odejmowanie ulamkow",
+          "rozne mianowniki"
+        ],
+        "6": [
+          "dodawanie i odejmowanie ulamkow zwyklych",
+          "dodawanie liczb mieszanych",
+          "dodawanie ulamkow",
+          "odejmowanie liczb mieszanych",
+          "odejmowanie ulamkow",
+          "rozne mianowniki"
         ]
       },
       "szukajKlasowe": {
@@ -1650,6 +3304,36 @@
           "odejmowanie",
           "rozne",
           "ulamkow"
+        ],
+        "5": [
+          "dodawanie",
+          "i",
+          "jednakowych",
+          "liczb",
+          "mianownikach",
+          "mianowniki",
+          "mieszanych",
+          "o",
+          "odejmowanie",
+          "rozne",
+          "roznych",
+          "ulamkow",
+          "zwyklych"
+        ],
+        "6": [
+          "dodawanie",
+          "i",
+          "jednakowych",
+          "liczb",
+          "mianownikach",
+          "mianowniki",
+          "mieszanych",
+          "o",
+          "odejmowanie",
+          "rozne",
+          "roznych",
+          "ulamkow",
+          "zwyklych"
         ]
       }
     },
@@ -1660,7 +3344,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.dzialania-dziesietne",
@@ -1705,6 +3390,20 @@
           "mnozenie przez 10, 100, 1000",
           "mnozenie ulamkow dziesietnych",
           "odejmowanie ulamkow dziesietnych"
+        ],
+        "5": [
+          "dodawanie ulamkow dziesietnych",
+          "dzialania na ulamkach dziesietnych",
+          "mnozenie przez 10, 100, 1000",
+          "mnozenie ulamkow dziesietnych",
+          "odejmowanie ulamkow dziesietnych"
+        ],
+        "6": [
+          "dodawanie ulamkow dziesietnych",
+          "dzialania na ulamkach dziesietnych",
+          "mnozenie przez 10, 100, 1000",
+          "mnozenie ulamkow dziesietnych",
+          "odejmowanie ulamkow dziesietnych"
         ]
       },
       "szukajKlasowe": {
@@ -1719,6 +3418,38 @@
           "odejmowanie",
           "przez",
           "ulamkow"
+        ],
+        "5": [
+          "10",
+          "100",
+          "1000",
+          "dodawanie",
+          "dzialania",
+          "dzielenie",
+          "dziesietnych",
+          "i",
+          "mnozenie",
+          "na",
+          "odejmowanie",
+          "przez",
+          "ulamkach",
+          "ulamkow"
+        ],
+        "6": [
+          "10",
+          "100",
+          "1000",
+          "dodawanie",
+          "dzialania",
+          "dzielenie",
+          "dziesietnych",
+          "i",
+          "mnozenie",
+          "na",
+          "odejmowanie",
+          "przez",
+          "ulamkach",
+          "ulamkow"
         ]
       }
     },
@@ -1729,7 +3460,8 @@
       "typ": "pojecie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.liczby-mieszane"
@@ -1761,7 +3493,8 @@
       "temat": "ulamki",
       "typ": "metoda",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.mnozenie-ulamkow"
@@ -1800,23 +3533,91 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
-        "kl4.porownywanie-ulamkow"
+        "kl4.porownywanie-ulamkow",
+        "kl6.roznica-ulamkow"
       ],
       "synonimy": [
         "porównywanie ułamków"
       ],
       "frazy": [
+        "ktory ulamek blizej",
+        "o ile wiekszy ulamek",
+        "porownywanie roznicowe ulamkow",
         "porownywanie ulamkow",
-        "porownywanie ulamkow zwyklych"
+        "porownywanie ulamkow zwyklych",
+        "roznica ulamkow",
+        "ulamek zwykly i dziesietny"
       ],
       "szukaj": [
+        "blizej",
+        "dziesietny",
+        "i",
+        "ile",
+        "ktory",
+        "o",
         "porownywanie",
+        "roznica",
+        "roznicowe",
+        "ulamek",
         "ulamkow",
+        "wiekszy",
+        "zwykly",
         "zwyklych"
-      ]
+      ],
+      "tytulyKlasowe": {
+        "6": "Porównywanie ułamków i różnica ułamków"
+      },
+      "frazyKlasowe": {
+        "4": [
+          "porownywanie ulamkow",
+          "porownywanie ulamkow zwyklych"
+        ],
+        "5": [
+          "porownywanie ulamkow",
+          "porownywanie ulamkow zwyklych"
+        ],
+        "6": [
+          "ktory ulamek blizej",
+          "o ile wiekszy ulamek",
+          "porownywanie roznicowe ulamkow",
+          "porownywanie ulamkow",
+          "porownywanie ulamkow i roznica ulamkow",
+          "roznica ulamkow",
+          "ulamek zwykly i dziesietny"
+        ]
+      },
+      "szukajKlasowe": {
+        "4": [
+          "porownywanie",
+          "ulamkow",
+          "zwyklych"
+        ],
+        "5": [
+          "porownywanie",
+          "ulamkow",
+          "zwyklych"
+        ],
+        "6": [
+          "blizej",
+          "dziesietny",
+          "i",
+          "ile",
+          "ktory",
+          "o",
+          "porownywanie",
+          "roznica",
+          "roznicowe",
+          "ulamek",
+          "ulamkow",
+          "wiekszy",
+          "zwykly",
+          "zwyklych"
+        ]
+      }
     },
     {
       "id": "ulamki.skracanie-rozszerzanie",
@@ -1825,7 +3626,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.skracanie-rozszerzanie",
@@ -1871,10 +3673,54 @@
           "sprowadzanie do wspolnego mianownika",
           "ulamki rowne",
           "wspolny mianownik"
+        ],
+        "5": [
+          "rozszerzanie ulamkow",
+          "skracanie i rozszerzanie ulamkow, wspolny mianownik",
+          "skracanie ulamkow",
+          "sprowadzanie do wspolnego mianownika",
+          "ulamki rowne",
+          "wspolny mianownik"
+        ],
+        "6": [
+          "rozszerzanie ulamkow",
+          "skracanie i rozszerzanie ulamkow, wspolny mianownik",
+          "skracanie ulamkow",
+          "sprowadzanie do wspolnego mianownika",
+          "ulamki rowne",
+          "wspolny mianownik"
         ]
       },
       "szukajKlasowe": {
         "4": [
+          "do",
+          "i",
+          "mianownik",
+          "mianownika",
+          "rowne",
+          "rozszerzanie",
+          "skracanie",
+          "sprowadzanie",
+          "ulamki",
+          "ulamkow",
+          "wspolnego",
+          "wspolny"
+        ],
+        "5": [
+          "do",
+          "i",
+          "mianownik",
+          "mianownika",
+          "rowne",
+          "rozszerzanie",
+          "skracanie",
+          "sprowadzanie",
+          "ulamki",
+          "ulamkow",
+          "wspolnego",
+          "wspolny"
+        ],
+        "6": [
           "do",
           "i",
           "mianownik",
@@ -1897,7 +3743,8 @@
       "typ": "pojecie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.czesc-calosci",
@@ -1932,10 +3779,13 @@
       "temat": "ulamki",
       "typ": "metoda",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
-        "kl5.ulamek-liczby"
+        "kl5.ulamek-liczby",
+        "kl6.liczba-z-czesci",
+        "kl6.zmiana-o-czesc"
       ],
       "synonimy": [
         "ułamek danej liczby",
@@ -1945,12 +3795,19 @@
       ],
       "frazy": [
         "czesc liczby",
+        "liczba na podstawie czesci",
+        "obliczanie calosci z czesci",
         "obliczanie ulamka liczby",
+        "obnizka o ulamek ceny",
+        "pomniejszanie o ulamek liczby",
+        "powiekszanie o ulamek liczby",
         "ulamek danej liczby",
         "ulamek liczby i liczba na podstawie jej czesci",
         "ulamek z liczby"
       ],
       "szukaj": [
+        "calosci",
+        "ceny",
         "czesc",
         "czesci",
         "danej",
@@ -1959,19 +3816,36 @@
         "liczba",
         "liczby",
         "na",
+        "o",
         "obliczanie",
+        "obnizka",
         "podstawie",
+        "pomniejszanie",
+        "powiekszanie",
         "ulamek",
         "ulamka",
         "z"
       ],
       "tytulyKlasowe": {
-        "5": "Ułamek danej liczby"
+        "5": "Ułamek danej liczby",
+        "6": "Liczba na podstawie jej części i zmiana o część"
       },
       "frazyKlasowe": {
         "5": [
           "czesc liczby",
           "obliczanie ulamka liczby",
+          "ulamek danej liczby",
+          "ulamek z liczby"
+        ],
+        "6": [
+          "czesc liczby",
+          "liczba na podstawie czesci",
+          "liczba na podstawie jej czesci i zmiana o czesc",
+          "obliczanie calosci z czesci",
+          "obliczanie ulamka liczby",
+          "obnizka o ulamek ceny",
+          "pomniejszanie o ulamek liczby",
+          "powiekszanie o ulamek liczby",
           "ulamek danej liczby",
           "ulamek z liczby"
         ]
@@ -1985,6 +3859,28 @@
           "ulamek",
           "ulamka",
           "z"
+        ],
+        "6": [
+          "calosci",
+          "ceny",
+          "czesc",
+          "czesci",
+          "danej",
+          "i",
+          "jej",
+          "liczba",
+          "liczby",
+          "na",
+          "o",
+          "obliczanie",
+          "obnizka",
+          "podstawie",
+          "pomniejszanie",
+          "powiekszanie",
+          "ulamek",
+          "ulamka",
+          "z",
+          "zmiana"
         ]
       }
     },
@@ -1995,7 +3891,8 @@
       "typ": "pojecie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.porownywanie-dziesietnych",

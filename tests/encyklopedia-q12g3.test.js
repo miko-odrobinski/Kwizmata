@@ -3,12 +3,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { widokDoKlasy } from './pomocnik-widok-klas.js';
 import { zbuduj } from '../narzedzia/encyklopedia/narzedzie.js';
 import { zbudujKatalog } from '../narzedzia/encyklopedia/katalog.js';
 
 const program = JSON.parse(readFileSync(new URL('../public/data/program.json', import.meta.url)));
 const { katalog } = zbudujKatalog(program);
-const wynik = zbuduj({ program });
+const wynik = widokDoKlasy(zbuduj({ program }));
 
 const NOWE = ['ulamki.mnozenie-dzielenie', 'ulamki.ulamek-liczby'];
 const ROZSZERZONE = ['ulamki.dodawanie-odejmowanie', 'ulamki.skracanie-rozszerzanie', 'ulamki.dzialania-dziesietne', 'liczby.zaokraglanie-szacowanie'];
@@ -168,8 +169,8 @@ test('G3: zakres wyłącznie klasy V – bez treści klas VI–VIII', () => {
 });
 
 test('G3: status katalogu – „gotowe” dokładnie dla haseł z treścią', () => {
-  const zTrescia = new Set(wynik.hasla.map((h) => h.id));
-  assert.equal(zTrescia.size, 43);
+  const zTrescia = new Set(wynik.wszystkie.map((h) => h.id));
+  assert.equal(zTrescia.size, 54);
   for (const h of katalog.hasla) assert.equal(h.status, zTrescia.has(h.id) ? 'gotowe' : 'do-napisania', h.id);
-  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 43);
+  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 54);
 });

@@ -3,12 +3,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { widokDoKlasy } from './pomocnik-widok-klas.js';
 import { zbuduj } from '../narzedzia/encyklopedia/narzedzie.js';
 import { zbudujKatalog } from '../narzedzia/encyklopedia/katalog.js';
 
 const program = JSON.parse(readFileSync(new URL('../public/data/program.json', import.meta.url)));
 const { katalog } = zbudujKatalog(program);
-const wynik = zbuduj({ program });
+const wynik = widokDoKlasy(zbuduj({ program }));
 
 const IDY = ['podzielnosc.cechy-podzielnosci', 'podzielnosc.liczby-pierwsze-rozklad', 'podzielnosc.nwd-nww'];
 const hasla = wynik.hasla.filter((h) => h.temat === 'podzielnosc');

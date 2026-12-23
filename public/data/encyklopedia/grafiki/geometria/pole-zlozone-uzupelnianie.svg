@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" role="img">
+<title>Pole figury L metodą uzupełniania</title>
+<desc>Ta sama figura L wpisana w prostokąt 9 na 7 cm o polu 63 centymetry kwadratowe. Przerywany prostokąt 5 na 4 cm w prawym górnym rogu to brakująca część o polu 20. Pole figury L to 63 minus 20, czyli 43 centymetry kwadratowe.</desc>
+<rect x="40" y="22" width="162" height="126" fill="#cfe0f5" stroke="none" stroke-width="0"/>
+<rect x="112" y="22" width="90" height="72" fill="#f6d4d1" stroke="none" stroke-width="0"/>
+<polygon points="40,22 112,22 112,94 202,94 202,148 40,148" fill="none" stroke="#222222" stroke-width="2.5"/>
+<polyline points="112,22 202,22 202,94" fill="none" stroke="#b3261e" stroke-width="2"/>
+<text x="76" y="94" font-size="14" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">L</text>
+<text x="76" y="111" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">szukane</text>
+<text x="157" y="54" font-size="11" text-anchor="middle" fill="#b3261e" font-family="Arial, Helvetica, sans-serif">brakuje</text>
+<text x="157" y="70" font-size="12" text-anchor="middle" fill="#b3261e" font-weight="bold" font-family="Arial, Helvetica, sans-serif">5·4 = 20</text>
+<text x="121" y="164" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">9 cm</text>
+<text x="32" y="89" font-size="12" text-anchor="end" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">7 cm</text>
+<text x="160" y="192" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">P = 9·7 − 5·4 = 63 − 20 = 43 cm²</text>
+</svg>

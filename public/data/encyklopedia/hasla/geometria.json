@@ -7,7 +7,8 @@
       "temat": "geometria",
       "typ": "zestawienie",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.czworokaty"
@@ -25,6 +26,9 @@
         "osie symetrii",
         "przekątne"
       ],
+      "streszczenie": {
+        "6": "W klasie VI czworokąty utrwalasz przy polach figur złożonych i rysowaniu prostych równoległych i prostopadłych; treść jest taka jak w klasie V."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -60,20 +64,6 @@
           "id": "b7",
           "rodzaj": "tekst",
           "tekst": "Sumę kątów czworokąta obliczamy, dzieląc go przekątną na dwa trójkąty: $2\\cdot 180^{\\circ}=360^{\\circ}$."
-        }
-      ],
-      "grafiki": [
-        {
-          "id": "rodzina",
-          "plik": "geometria/rodzina-czworokatow.svg",
-          "opis": "Pięć czworokątów. Kwadrat ma cztery boki równe i cztery kąty proste. Prostokąt ma cztery kąty proste, a przeciwległe boki równe. Romb ma cztery boki równe. Równoległobok ma dwie pary boków równoległych i równych. Trapez ma co najmniej jedną parę boków równoległych, czyli podstawy.",
-          "podpis": "Kwadrat, prostokąt, romb, równoległobok i trapez. Kreski oznaczają boki równej długości, a kwadraciki – kąty proste."
-        },
-        {
-          "id": "osie",
-          "plik": "geometria/osie-symetrii-czworokatow.svg",
-          "opis": "Cztery czworokąty z zaznaczonymi przerywaną linią osiami symetrii. Kwadrat ma cztery osie: dwie przechodzące przez środki przeciwległych boków i dwie przekątne. Prostokąt, który nie jest kwadratem, ma dwie osie przechodzące przez środki przeciwległych boków. Romb ma dwie osie, którymi są jego przekątne. Równoległobok, który nie jest prostokątem ani rombem, nie ma osi symetrii.",
-          "podpis": "Osie symetrii kwadratu, prostokąta i rombu. Równoległobok nie ma osi symetrii."
         }
       ],
       "wzory": [
@@ -217,6 +207,20 @@
           "odpowiedz": "Tak, każdy kwadrat jest rombem (ale nie każdy romb jest kwadratem)."
         }
       ],
+      "grafiki": [
+        {
+          "id": "rodzina",
+          "plik": "geometria/rodzina-czworokatow.svg",
+          "opis": "Pięć czworokątów. Kwadrat ma cztery boki równe i cztery kąty proste. Prostokąt ma cztery kąty proste, a przeciwległe boki równe. Romb ma cztery boki równe. Równoległobok ma dwie pary boków równoległych i równych. Trapez ma co najmniej jedną parę boków równoległych, czyli podstawy.",
+          "podpis": "Kwadrat, prostokąt, romb, równoległobok i trapez. Kreski oznaczają boki równej długości, a kwadraciki – kąty proste."
+        },
+        {
+          "id": "osie",
+          "plik": "geometria/osie-symetrii-czworokatow.svg",
+          "opis": "Cztery czworokąty z zaznaczonymi przerywaną linią osiami symetrii. Kwadrat ma cztery osie: dwie przechodzące przez środki przeciwległych boków i dwie przekątne. Prostokąt, który nie jest kwadratem, ma dwie osie przechodzące przez środki przeciwległych boków. Romb ma dwie osie, którymi są jego przekątne. Równoległobok, który nie jest prostokątem ani rombem, nie ma osi symetrii.",
+          "podpis": "Osie symetrii kwadratu, prostokąta i rombu. Równoległobok nie ma osi symetrii."
+        }
+      ],
       "typoweBledy": [
         {
           "id": "e1",
@@ -255,20 +259,27 @@
       "id": "geometria.katy",
       "tytul": "Kąty: rodzaje, mierzenie i porównywanie",
       "tytulyKlasowe": {
-        "4": "Rodzaje kątów"
+        "4": "Rodzaje kątów",
+        "6": "Kąty: mierzenie, rysowanie i porównywanie"
       },
       "temat": "geometria",
       "typ": "pojecie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
-        "kl4.katy"
+        "kl4.katy",
+        "kl6.mierzenie-katow"
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.4.2",
-        "M.IV-VI.VIII.4"
+        "M.IV-VI.VIII.1",
+        "M.IV-VI.VIII.2",
+        "M.IV-VI.VIII.3",
+        "M.IV-VI.VIII.4",
+        "M.IV-VI.VIII.5"
       ],
       "synonimy": [
         "kąt ostry",
@@ -277,6 +288,16 @@
         "kąt półpełny",
         "kąt pełny"
       ],
+      "synonimyKlasowe": {
+        "6": [
+          "kątomierz",
+          "mierzenie kątów",
+          "rysowanie kątów",
+          "miara kąta w stopniach",
+          "porównywanie kątów",
+          "ramiona i wierzchołek kąta"
+        ]
+      },
       "streszczenie": {
         "5": "W klasie V kąty utrwalasz przy kątach przyległych i wierzchołkowych oraz w sumie kątów trójkąta."
       },
@@ -295,6 +316,38 @@
           "id": "b3",
           "rodzaj": "uwaga",
           "tekst": "Rodzaj kąta nie zależy od długości narysowanych ramion, tylko od ich rozwarcia."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Miarę kąta podajemy w stopniach ($^\\circ$) i mierzymy kątomierzem. Kąt pełny ma $360^\\circ$, półpełny $180^\\circ$, a prosty $90^\\circ$. Jeden stopień to $\\frac{1}{360}$ kąta pełnego. Kąty o równych miarach są równe niezależnie od długości narysowanych ramion."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Mierzenie kąta: umieść środek kątomierza w wierzchołku kąta, ustaw podstawę kątomierza wzdłuż jednego ramienia tak, aby ramię przechodziło przez $0^\\circ$, i odczytaj miarę w miejscu, w którym przechodzi drugie ramię. Odczytuj z tej podziałki, na której zero leży na ramieniu. Sprawdź wynik rodzajem kąta: kąt ostry ma miarę mniejszą od $90^\\circ$."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Rysowanie kąta o danej mierze, np. $70^\\circ$: narysuj ramię z wierzchołka, przyłóż kątomierz środkiem do wierzchołka, a zero do ramienia, zaznacz punkt przy kresce $70^\\circ$ (na właściwej podziałce) i poprowadź drugie ramię z wierzchołka przez zaznaczony punkt."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Kąty porównujemy po miarach: większa miara oznacza większy kąt. Gdy dwie miary są powiązane („kąt $β$ jest o $25^\\circ$ większy od $α$”), stosujemy dodawanie lub odejmowanie. Na tarczy zegara godzina oznacza $\\frac{360^\\circ}{12}=30^\\circ$, więc o $4\\!:\\!00$ wskazówki tworzą kąt $4\\cdot 30^\\circ=120^\\circ$."
         }
       ],
       "przyklady": [
@@ -328,6 +381,102 @@
             }
           ],
           "odpowiedz": "Wskazówki tworzą kąt rozwarty o mierze $120^\\circ$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            6
+          ],
+          "tresc": "Wierzchołek kąta leży w środku kątomierza, jedno ramię biegnie przez $0^\\circ$, a drugie przechodzi przez kreskę $50^\\circ$ na tej samej podziałce. Jaką miarę ma kąt i jakiego jest rodzaju?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Odczytujemy podziałkę, na której ramię przechodzi przez zero.",
+              "zapis": "50^\\circ"
+            },
+            {
+              "id": "s2",
+              "tekst": "Porównujemy z $90^\\circ$.",
+              "zapis": "50^\\circ\\lt 90^\\circ"
+            }
+          ],
+          "odpowiedz": "Kąt ma $50^\\circ$ i jest ostry."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            6
+          ],
+          "tresc": "Opisz, jak narysować kąt o mierze $70^\\circ$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Rysujemy ramię i zaznaczamy wierzchołek."
+            },
+            {
+              "id": "s2",
+              "tekst": "Przykładamy kątomierz środkiem do wierzchołka, a zero do ramienia."
+            },
+            {
+              "id": "s3",
+              "tekst": "Zaznaczamy punkt przy kresce $70^\\circ$ i łączymy go z wierzchołkiem."
+            }
+          ],
+          "odpowiedz": "Powstaje kąt ostry o mierze $70^\\circ$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            6
+          ],
+          "tresc": "Uporządkuj kąty $α=48^\\circ$, $β=120^\\circ$, $γ=84^\\circ$ od najmniejszego do największego i podaj ich rodzaje.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Porównujemy miary.",
+              "zapis": "48^\\circ\\lt 84^\\circ\\lt 120^\\circ"
+            },
+            {
+              "id": "s2",
+              "tekst": "$48^\\circ$ i $84^\\circ$ są mniejsze od $90^\\circ$ (ostre), a $120^\\circ$ jest większe od $90^\\circ$ i mniejsze od $180^\\circ$ (rozwarty)."
+            }
+          ],
+          "odpowiedz": "Kolejność: $α\\ltγ\\ltβ$; kąty $α$ i $γ$ są ostre, a $β$ rozwarty."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            6
+          ],
+          "tresc": "Jaki kąt tworzą wskazówki zegara o godzinie $5\\!:\\!00$ i o $3\\!:\\!00$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Godzina na tarczy to $30^\\circ$.",
+              "zapis": "5\\cdot 30^\\circ=150^\\circ"
+            },
+            {
+              "id": "s2",
+              "tekst": "O $3\\!:\\!00$:",
+              "zapis": "3\\cdot 30^\\circ=90^\\circ"
+            }
+          ],
+          "odpowiedz": "O $5\\!:\\!00$ kąt ma $150^\\circ$ (rozwarty), a o $3\\!:\\!00$ ma $90^\\circ$ (prosty)."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            6
+          ],
+          "tresc": "Kąt $α$ ma $40^\\circ$, a kąt $β$ jest o $25^\\circ$ większy. Jaką miarę ma $β$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Do miary $α$ dodajemy $25^\\circ$.",
+              "zapis": "40^\\circ+25^\\circ=65^\\circ"
+            }
+          ],
+          "odpowiedz": "Kąt $β$ ma $65^\\circ$."
         }
       ],
       "typoweBledy": [
@@ -340,10 +489,61 @@
           "id": "e2",
           "blad": "Mylenie kąta rozwartego i ostrego.",
           "poprawnie": "Ostry jest „ostry jak czubek” – mniejszy od kąta prostego. Rozwarty jest większy od prostego, ale mniejszy od półpełnego."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6
+          ],
+          "blad": "Odczyt z niewłaściwej podziałki: kąt ostry odczytany jako $130^\\circ$ zamiast $50^\\circ$.",
+          "poprawnie": "Odczytuj podziałkę, na której ramię przechodzi przez $0^\\circ$. Kąt ostry nie może mieć $130^\\circ$."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6
+          ],
+          "blad": "Środek kątomierza poza wierzchołkiem albo ramię nieprzechodzące przez zero.",
+          "poprawnie": "Środek kątomierza kładziemy dokładnie w wierzchołku, a jedno ramię ustawiamy wzdłuż zera."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Porównanie kątów po długości narysowanych ramion.",
+          "poprawnie": "O wielkości kąta decyduje miara (rozwarcie ramion), a nie ich długość."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            6
+          ],
+          "blad": "Pomylenie kątów: kąt półpełny ma $90^\\circ$.",
+          "poprawnie": "Kąt prosty ma $90^\\circ$, półpełny $180^\\circ$, pełny $360^\\circ$."
+        },
+        {
+          "id": "e7",
+          "klasy": [
+            6
+          ],
+          "blad": "Zaznaczanie kąta od złego zera przy rysowaniu: $70^\\circ$ odmierzone od $180^\\circ$.",
+          "poprawnie": "Zero przykładamy do ramienia, od którego odmierzasz, i odczytujemy z tej samej podziałki."
         }
       ],
       "prerekwizyty": [
         "geometria.proste-odcinki"
+      ],
+      "grafiki": [
+        {
+          "id": "katomierz",
+          "plik": "geometria/katomierz.svg",
+          "opis": "Kątomierz w kształcie półkola z podziałką od 0 do 180 stopni. Jego środek leży w wierzchołku kąta, a jedno ramię kąta biegnie wzdłuż poziomej podstawy kątomierza przez zero. Drugie ramię przechodzi przez kreskę 50 stopni, więc miara zaznaczonego kąta wynosi 50 stopni i jest to kąt ostry.",
+          "podpis": "Mierzenie kąta kątomierzem: środek w wierzchołku, ramię na $0^\\circ$, odczyt $50^\\circ$.",
+          "klasy": [
+            6
+          ]
+        }
       ]
     },
     {
@@ -355,13 +555,15 @@
       "temat": "geometria",
       "typ": "twierdzenie",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.katy-przylegle"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.VIII.6"
+        "M.IV-VI.VIII.6",
+        "M.IV-VI.XI.1"
       ],
       "synonimy": [
         "kąty przyległe",
@@ -369,6 +571,9 @@
         "kąty naprzeciwległe",
         "suma kątów przyległych"
       ],
+      "streszczenie": {
+        "6": "W klasie VI kąty przyległe i wierzchołkowe utrwalasz przy mierzeniu i obliczaniu miar kątów; treść jest taka jak w klasie V."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -394,20 +599,6 @@
           "id": "b5",
           "rodzaj": "wskazowka",
           "tekst": "Narysuj szkic. Znane kąty zaznacz łukami, a szukany kąt literą. Zastanów się, czy szukany kąt leży naprzeciw znanego (wierzchołkowy), czy obok niego (przyległy)."
-        }
-      ],
-      "grafiki": [
-        {
-          "id": "przylegle",
-          "plik": "geometria/katy-przylegle.svg",
-          "opis": "Prosta i półprosta wychodząca z punktu leżącego na tej prostej tworzą dwa kąty przyległe: kąt α równy 60 stopni i kąt β równy 120 stopni. Razem tworzą kąt półpełny, więc ich suma wynosi 180 stopni.",
-          "podpis": "Kąty przyległe: $60^{\\circ}+120^{\\circ}=180^{\\circ}$."
-        },
-        {
-          "id": "wierzcholkowe",
-          "plik": "geometria/katy-wierzcholkowe.svg",
-          "opis": "Dwie przecinające się proste tworzą cztery kąty. Kąty leżące naprzeciw siebie, oznaczone α, mają równe miary. Pozostałe dwa kąty, oznaczone β, też mają równe miary. Kąty leżące obok siebie są przyległe, więc α plus β daje 180 stopni.",
-          "podpis": "Kąty wierzchołkowe są równe, a kąty przyległe dają razem $180^{\\circ}$."
         }
       ],
       "wzory": [
@@ -550,6 +741,20 @@
           "odpowiedz": "Każdy z kątów wierzchołkowych ma $50^{\\circ}$, a kąt przyległy ma $130^{\\circ}$."
         }
       ],
+      "grafiki": [
+        {
+          "id": "przylegle",
+          "plik": "geometria/katy-przylegle.svg",
+          "opis": "Prosta i półprosta wychodząca z punktu leżącego na tej prostej tworzą dwa kąty przyległe: kąt α równy 60 stopni i kąt β równy 120 stopni. Razem tworzą kąt półpełny, więc ich suma wynosi 180 stopni.",
+          "podpis": "Kąty przyległe: $60^{\\circ}+120^{\\circ}=180^{\\circ}$."
+        },
+        {
+          "id": "wierzcholkowe",
+          "plik": "geometria/katy-wierzcholkowe.svg",
+          "opis": "Dwie przecinające się proste tworzą cztery kąty. Kąty leżące naprzeciw siebie, oznaczone α, mają równe miary. Pozostałe dwa kąty, oznaczone β, też mają równe miary. Kąty leżące obok siebie są przyległe, więc α plus β daje 180 stopni.",
+          "podpis": "Kąty wierzchołkowe są równe, a kąty przyległe dają razem $180^{\\circ}$."
+        }
+      ],
       "typoweBledy": [
         {
           "id": "e1",
@@ -583,7 +788,8 @@
       "typ": "wzor",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.obwod"
@@ -598,7 +804,8 @@
         "obwód trójkąta"
       ],
       "streszczenie": {
-        "5": "W klasie V obwód liczysz także dla trójkątów i czworokątów, obok ich pól."
+        "5": "W klasie V obwód liczysz także dla trójkątów i czworokątów, obok ich pól.",
+        "6": "W klasie VI obwody wielokątów utrwalasz przy wzorach z literami, polach figur złożonych i zadaniach praktycznych; treść jest taka jak w klasach IV–V."
       },
       "bloki": [
         {
@@ -709,18 +916,24 @@
     {
       "id": "geometria.okrag-kolo",
       "tytul": "Koło i okrąg",
+      "tytulyKlasowe": {
+        "6": "Koło i okrąg: promień, średnica, cięciwa i łuk"
+      },
       "temat": "geometria",
       "typ": "pojecie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
-        "kl4.okrag"
+        "kl4.okrag",
+        "kl6.rysowanie-okregu"
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.4.6",
-        "M.IV-VI.IX.6"
+        "M.IV-VI.IX.6",
+        "M.IV-VI.IX.7"
       ],
       "synonimy": [
         "okrąg",
@@ -729,6 +942,16 @@
         "średnica",
         "cyrkiel"
       ],
+      "synonimyKlasowe": {
+        "6": [
+          "cięciwa",
+          "łuk okręgu",
+          "rysowanie okręgu",
+          "rysowanie średnicy",
+          "rysowanie cięciwy",
+          "rozstaw cyrkla"
+        ]
+      },
       "streszczenie": {
         "5": "W klasie V utrwalasz pojęcia środka, promienia i średnicy okręgu; treść jest taka jak w klasie IV."
       },
@@ -747,6 +970,30 @@
           "id": "b3",
           "rodzaj": "tekst",
           "tekst": "Okręgi rysujemy cyrklem: ostrze stawiamy w środku, a rozstaw cyrkla ustawiamy na długość promienia."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Cięciwa to odcinek łączący dwa punkty okręgu. Średnica to cięciwa przechodząca przez środek okręgu; jest najdłuższą cięciwą i ma długość $d=2r$. Łuk to część okręgu zawarta między dwoma jego punktami."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Rysowanie: okrąg o promieniu $r$ rysujemy cyrklem, ustawiając rozstaw cyrkla na $r$ (nie na średnicę). Promień rysujemy jako odcinek od środka do punktu okręgu i mierzymy linijką ($r$). Średnicę rysujemy jako odcinek przez środek, łączący dwa punkty okręgu; jej długość to $2r$. Cięciwę rysujemy jako odcinek łączący dowolne dwa punkty okręgu, który nie musi przechodzić przez środek."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Własności: wszystkie promienie jednego okręgu mają tę samą długość; każda cięciwa jest nie dłuższa od średnicy; cięciwa równa średnicy musi przechodzić przez środek. Punkt $A$ leży na okręgu o środku $O$ i promieniu $r$, gdy $OA=r$, wewnątrz koła, gdy $OA\\lt r$, a na zewnątrz, gdy $OA\\gt r$."
         }
       ],
       "przyklady": [
@@ -780,6 +1027,81 @@
             }
           ],
           "odpowiedz": "Otrzymany okrąg ma promień $3\\text{ cm}$ i średnicę $6\\text{ cm}$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            6
+          ],
+          "tresc": "Narysuj okrąg o promieniu $3$ cm, jego średnicę $AB$ i cięciwę $CD$, która nie przechodzi przez środek. Jaką długość ma średnica $AB$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Ustawiamy rozstaw cyrkla na $3$ cm i rysujemy okrąg."
+            },
+            {
+              "id": "s2",
+              "tekst": "Rysujemy linijką odcinek $AB$ przez środek $O$, między punktami okręgu.",
+              "zapis": "AB=2\\cdot 3=6\\text{ cm}"
+            },
+            {
+              "id": "s3",
+              "tekst": "Zaznaczamy dowolne dwa punkty okręgu $C$ i $D$ (nie na jednej średnicy) i łączymy je odcinkiem."
+            }
+          ],
+          "odpowiedz": "Średnica $AB$ ma $6$ cm, a cięciwa $CD$ jest od niej krótsza."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            6
+          ],
+          "tresc": "W okręgu o promieniu $5$ cm narysowano cięciwę długości $12$ cm. Czy to możliwe? A cięciwa długości $9$ cm?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Najdłuższą cięciwą jest średnica.",
+              "zapis": "d=2\\cdot 5=10\\text{ cm}"
+            },
+            {
+              "id": "s2",
+              "tekst": "$12\\gt 10$, więc taka cięciwa nie istnieje. $9\\lt 10$, więc istnieje, ale nie jest średnicą."
+            }
+          ],
+          "odpowiedz": "Cięciwa $12$ cm jest niemożliwa; cięciwa $9$ cm jest możliwa (krótsza od średnicy)."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            6
+          ],
+          "tresc": "Okrąg ma promień $4$ cm i środek $O$. Gdzie leżą punkty $A$, $B$, $C$, jeśli $OA=3{,}5$ cm, $OB=4$ cm i $OC=5$ cm?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Porównujemy odległość od środka z promieniem."
+            },
+            {
+              "id": "s2",
+              "tekst": "$3{,}5\\lt 4$ – wewnątrz koła; $4=4$ – na okręgu; $5\\gt 4$ – na zewnątrz."
+            }
+          ],
+          "odpowiedz": "$A$ leży wewnątrz koła, $B$ na okręgu, $C$ na zewnątrz koła."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            6
+          ],
+          "tresc": "Chcesz narysować okrąg o średnicy $9$ cm. Jaki rozstaw cyrkla ustawisz?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Rozstaw cyrkla to promień, czyli połowa średnicy.",
+              "zapis": "9:2=4{,}5"
+            }
+          ],
+          "odpowiedz": "Rozstaw cyrkla to $4{,}5$ cm."
         }
       ],
       "typoweBledy": [
@@ -792,10 +1114,53 @@
           "id": "e2",
           "blad": "Uznanie, że średnica jest równa promieniowi albo połowie promienia.",
           "poprawnie": "Średnica jest dwa razy dłuższa od promienia: $d=2r$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6
+          ],
+          "blad": "Uznanie każdej cięciwy za średnicę.",
+          "poprawnie": "Średnica to tylko ta cięciwa, która przechodzi przez środek okręgu."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6
+          ],
+          "blad": "Ustawienie rozstawu cyrkla na długość średnicy.",
+          "poprawnie": "Rozstaw cyrkla jest równy promieniowi, czyli połowie średnicy."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Cięciwa dłuższa od średnicy: w okręgu o promieniu $5$ cm cięciwa $12$ cm.",
+          "poprawnie": "Żadna cięciwa nie jest dłuższa od średnicy ($10$ cm)."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            6
+          ],
+          "blad": "Narysowanie promienia z punktu wewnątrz koła do okręgu (zamiast ze środka).",
+          "poprawnie": "Promień łączy środek okręgu z punktem okręgu."
         }
       ],
       "prerekwizyty": [
         "geometria.proste-odcinki"
+      ],
+      "grafiki": [
+        {
+          "id": "elementy",
+          "plik": "geometria/okrag-elementy.svg",
+          "opis": "Okrąg o środku O. Niebieski odcinek od środka do punktu okręgu to promień r. Zielony odcinek przez środek, łączący dwa punkty okręgu, to średnica d równa dwóm promieniom. Pomarańczowy odcinek AB łączący dwa punkty okręgu, ale niebiegnący przez środek, to cięciwa. Czerwona część okręgu to łuk.",
+          "podpis": "Okrąg o środku $O$: promień $r$, średnica $d=2r$, cięciwa $AB$ i łuk.",
+          "klasy": [
+            6
+          ]
+        }
       ]
     },
     {
@@ -808,7 +1173,8 @@
       "typ": "wzor",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.pole-prostokata",
@@ -826,6 +1192,9 @@
         "jednostki pola",
         "cm kwadratowe"
       ],
+      "streszczenie": {
+        "6": "W klasie VI wzory na pola prostokąta, równoległoboku, trójkąta i trapezu stosujesz do figur złożonych; treść jest taka jak w klasie V."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -870,17 +1239,6 @@
           "id": "b7",
           "rodzaj": "uwaga",
           "tekst": "W obliczeniach używaj wysokości opuszczonej na wybraną podstawę. Ta sama figura ma kilka par (podstawa, wysokość), a każda para daje to samo pole.",
-          "klasy": [
-            5
-          ]
-        }
-      ],
-      "grafiki": [
-        {
-          "id": "wysokosci",
-          "plik": "geometria/wysokosci-figur.svg",
-          "opis": "Trzy figury z zaznaczoną podstawą a i wysokością h. W równoległoboku i w trójkącie wysokość to odcinek prostopadły do podstawy poprowadzony z przeciwległego boku lub wierzchołka. W trapezie z dwiema podstawami a i b wysokość h jest odcinkiem prostopadłym do obu podstaw. Wysokość zaznaczono przerywaną czerwoną linią z kwadracikiem kąta prostego.",
-          "podpis": "Podstawa $a$ i wysokość $h$ w równoległoboku, trójkącie i trapezie.",
           "klasy": [
             5
           ]
@@ -1097,6 +1455,17 @@
           ]
         }
       ],
+      "grafiki": [
+        {
+          "id": "wysokosci",
+          "plik": "geometria/wysokosci-figur.svg",
+          "opis": "Trzy figury z zaznaczoną podstawą a i wysokością h. W równoległoboku i w trójkącie wysokość to odcinek prostopadły do podstawy poprowadzony z przeciwległego boku lub wierzchołka. W trapezie z dwiema podstawami a i b wysokość h jest odcinkiem prostopadłym do obu podstaw. Wysokość zaznaczono przerywaną czerwoną linią z kwadracikiem kąta prostego.",
+          "podpis": "Podstawa $a$ i wysokość $h$ w równoległoboku, trójkącie i trapezie.",
+          "klasy": [
+            5
+          ]
+        }
+      ],
       "typoweBledy": [
         {
           "id": "e1",
@@ -1153,18 +1522,27 @@
     {
       "id": "geometria.proste-odcinki",
       "tytul": "Punkty, proste i odcinki",
+      "tytulyKlasowe": {
+        "6": "Punkty, proste, półproste i odcinki"
+      },
       "temat": "geometria",
       "typ": "pojecie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
-        "kl4.proste"
+        "kl4.proste",
+        "kl6.punkty-i-odcinki"
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.4.3",
-        "M.IV-VI.VII.2"
+        "M.IV-VI.VII.1",
+        "M.IV-VI.VII.2",
+        "M.IV-VI.VII.3",
+        "M.IV-VI.VII.4",
+        "M.IV-VI.VII.5"
       ],
       "synonimy": [
         "proste równoległe",
@@ -1172,6 +1550,17 @@
         "odcinek",
         "prosta"
       ],
+      "synonimyKlasowe": {
+        "6": [
+          "półprosta",
+          "odległość punktu od prostej",
+          "mierzenie odcinka",
+          "rysowanie prostopadłej",
+          "rysowanie prostej równoległej",
+          "środek odcinka",
+          "ekierka i linijka"
+        ]
+      },
       "streszczenie": {
         "5": "W klasie V proste prostopadłe i równoległe wykorzystujesz przy wysokościach figur i bokach równoległych czworokątów."
       },
@@ -1195,6 +1584,46 @@
           "id": "b4",
           "rodzaj": "uwaga",
           "tekst": "Odcinki są równoległe lub prostopadłe, jeśli takie są proste, na których leżą. Odcinki prostopadłe nie muszą się stykać na rysunku – wystarczy, że po przedłużeniu przecięłyby się pod kątem prostym."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Prosta nie ma początku ani końca. Półprosta ma początek i biegnie bez końca w jedną stronę (półprosta $AB$ zaczyna się w $A$ i przechodzi przez $B$). Odcinek $AB$ ma początek $A$ i koniec $B$, więc można zmierzyć jego długość. Dwa punkty wyznaczają jedną prostą, jeden odcinek i dwie różne półproste: $AB$ i $BA$."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Mierzenie odcinka linijką: przyłóż zero skali do jednego końca odcinka (nie do początku linijki) i odczytaj liczbę przy drugim końcu z dokładnością do $1$ mm, np. $4{,}7\\text{ cm}=47\\text{ mm}$. Rysując odcinek o danej długości, zaznacz punkt $A$, przyłóż zero linijki do $A$, zaznacz drugi punkt przy odpowiedniej kresce i połącz punkty."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Rysowanie prostej prostopadłej do prostej $k$ przez punkt $P$: przyłóż ekierkę jednym bokiem kąta prostego do prostej $k$, przesuń ją tak, aby drugi bok kąta prostego przeszedł przez $P$, i narysuj wzdłuż niego prostą. Rysowanie prostej równoległej do $k$ przez $P$: przyłóż linijkę do prostej $k$, przyłóż do niej ekierkę, przesuwaj ekierkę wzdłuż linijki do punktu $P$ i narysuj prostą wzdłuż drugiego boku ekierki."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Odległość punktu od prostej to długość odcinka prostopadłego poprowadzonego z tego punktu do prostej. Jest to najkrótsza ze wszystkich dróg z punktu do prostej. Proste równoległe są wszędzie tak samo od siebie oddalone, a ich odległość to długość odcinka prostopadłego do obu."
+        },
+        {
+          "id": "b9",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Odcinki na prostej liczymy systematycznie: dla punktów $A,B,C,D$ leżących na prostej w tej kolejności odcinkami są $AB$, $AC$, $AD$, $BC$, $BD$, $CD$, czyli $6$. Odcinek $AB$ i odcinek $BA$ to ten sam odcinek. Środek odcinka to punkt dzielący go na dwie równe części."
         }
       ],
       "przyklady": [
@@ -1233,6 +1662,104 @@
             }
           ],
           "odpowiedz": "Narysowana prosta przez $P$ jest prostopadła do $k$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            6
+          ],
+          "tresc": "Na prostej zaznaczono kolejno punkty $A$, $B$, $C$, $D$. Ile odcinków wyznaczają te punkty? Wypisz je.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wypisujemy odcinki, zaczynając od $A$: $AB$, $AC$, $AD$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Potem od $B$ (bez powtórzeń): $BC$, $BD$, a na końcu $CD$.",
+              "zapis": "3+2+1=6"
+            }
+          ],
+          "odpowiedz": "Punkty wyznaczają $6$ odcinków: $AB$, $AC$, $AD$, $BC$, $BD$, $CD$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            6
+          ],
+          "tresc": "Odcinek $AB$ ma długość $7{,}2$ cm, a punkt $S$ jest jego środkiem. Jaką długość ma odcinek $AS$? Podaj w milimetrach.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Środek dzieli odcinek na dwie równe części.",
+              "zapis": "AS=7{,}2:2=3{,}6\\text{ cm}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Zamieniamy na milimetry.",
+              "zapis": "3{,}6\\text{ cm}=36\\text{ mm}"
+            }
+          ],
+          "odpowiedz": "$AS=3{,}6$ cm $=36$ mm."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            6
+          ],
+          "tresc": "Punkt $P$ leży w odległości $5$ cm od prostej $k$. Odcinek $PR$ łączy $P$ z punktem $R$ prostej $k$ i ma $6$ cm. Czy odcinek $PR$ jest prostopadły do $k$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Odległość punktu od prostej to długość odcinka prostopadłego, najkrótszego ze wszystkich.",
+              "zapis": "5\\lt 6"
+            },
+            {
+              "id": "s2",
+              "tekst": "Odcinek $PR$ jest dłuższy od odległości, więc nie jest prostopadły."
+            }
+          ],
+          "odpowiedz": "Nie, odcinek $PR$ nie jest prostopadły do $k$ (odległość wynosi $5$ cm)."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            6
+          ],
+          "tresc": "Opisz, jak narysować prostą równoległą do prostej $k$ przez punkt $P$ leżący poza nią.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Przykładamy linijkę do prostej $k$, a do linijki ekierkę."
+            },
+            {
+              "id": "s2",
+              "tekst": "Przesuwamy ekierkę wzdłuż linijki, aż jej bok dojdzie do punktu $P$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Rysujemy prostą wzdłuż tego boku ekierki."
+            }
+          ],
+          "odpowiedz": "Narysowana prosta jest równoległa do $k$ i przechodzi przez $P$."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            6
+          ],
+          "tresc": "Ile różnych półprostych wyznaczają dwa punkty $A$ i $B$, jeśli początkiem półprostej jest jeden z tych punktów, a drugi leży na półprostej?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Półprosta o początku $A$ przechodząca przez $B$ to półprosta $AB$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Półprosta o początku $B$ przechodząca przez $A$ to półprosta $BA$ – jest inna, bo biegnie w przeciwną stronę."
+            }
+          ],
+          "odpowiedz": "Są $2$ takie półproste."
         }
       ],
       "typoweBledy": [
@@ -1245,6 +1772,66 @@
           "id": "e2",
           "blad": "Nazwanie równoległymi prostych, które są tylko „blisko siebie”.",
           "poprawnie": "Proste równoległe nigdy się nie przecinają i mają stałą odległość."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6
+          ],
+          "blad": "Mierzenie odcinka od kreski $1$ cm linijki, a nie od zera.",
+          "poprawnie": "Zero skali przykładamy do końca odcinka. Gdy zaczynasz od $1$ cm, odejmij $1$ cm od odczytu."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6
+          ],
+          "blad": "Uznanie dowolnego odcinka z punktu $P$ do prostej za odległość.",
+          "poprawnie": "Odległość to długość odcinka prostopadłego do prostej, najkrótszego ze wszystkich."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Uznanie półprostych $AB$ i $BA$ za tę samą półprostą.",
+          "poprawnie": "Półprosta $AB$ zaczyna się w $A$, a $BA$ w $B$. Biegną w przeciwne strony."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            6
+          ],
+          "blad": "Policzenie odcinków $AB$ i $BA$ jako dwóch różnych.",
+          "poprawnie": "To ten sam odcinek. Wypisuj odcinki systematycznie, bez powtórzeń."
+        },
+        {
+          "id": "e7",
+          "klasy": [
+            6
+          ],
+          "blad": "Pomylenie prostych równoległych i prostopadłych przy rysowaniu: rysowanie prostopadłej zamiast równoległej.",
+          "poprawnie": "Równoległe nie przecinają się, a prostopadłe przecinają się pod kątem prostym. Sprawdź kątem ekierki."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "punkt-prosta",
+          "plik": "geometria/punkt-prosta-polprosta-odcinek.svg",
+          "opis": "Cztery rysunki jeden pod drugim. Punkt A jest kropką. Prosta k ma strzałki na obu końcach i nie ma początku ani końca. Półprosta AB ma początek w punkcie A, przechodzi przez punkt B i ma strzałkę tylko z jednej strony. Odcinek AB ma początek w A i koniec w B, więc można zmierzyć jego długość.",
+          "podpis": "Punkt, prosta, półprosta $AB$ i odcinek $AB$.",
+          "klasy": [
+            6
+          ]
+        },
+        {
+          "id": "odleglosc",
+          "plik": "geometria/prostopadla-rownolegla-odleglosc.svg",
+          "opis": "Prosta k poziomo na dole i prosta l równoległa do niej nad nią. Punkt P leży na prostej l. Pionowy odcinek PF łączy punkt P z prostą k i jest prostopadły do niej, co oznacza mały kwadracik przy punkcie F. Jego długość d to odległość punktu P od prostej k. Przerywany odcinek PR jest dłuższy od PF.",
+          "podpis": "Odległość punktu $P$ od prostej $k$ to długość odcinka prostopadłego $PF$; prosta $l$ jest równoległa do $k$.",
+          "klasy": [
+            6
+          ]
         }
       ]
     },
@@ -1254,7 +1841,8 @@
       "temat": "geometria",
       "typ": "twierdzenie",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.trojkaty",
@@ -1263,7 +1851,9 @@
       "wymaganiaPodstawy": [
         "M.IV-VI.IX.1",
         "M.IV-VI.IX.2",
-        "M.IV-VI.IX.3"
+        "M.IV-VI.IX.3",
+        "M.IV-VI.IX.8",
+        "M.IV-VI.XI.1"
       ],
       "synonimy": [
         "trójkąt równoramienny",
@@ -1273,6 +1863,9 @@
         "nierówność trójkąta",
         "wysokość trójkąta"
       ],
+      "streszczenie": {
+        "6": "W klasie VI trójkąty utrwalasz przy polach figur złożonych i mierzeniu kątów; treść jest taka jak w klasie V."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -1308,20 +1901,6 @@
           "id": "b7",
           "rodzaj": "wskazowka",
           "tekst": "Aby sprawdzić, czy da się zbudować trójkąt, nie porównuj wszystkich par: wystarczy dodać dwa krótsze boki i porównać sumę z najdłuższym."
-        }
-      ],
-      "grafiki": [
-        {
-          "id": "rodzaje",
-          "plik": "geometria/rodzaje-trojkatow.svg",
-          "opis": "Sześć trójkątów. Górny rząd, według kątów: ostrokątny ma trzy kąty ostre, prostokątny ma jeden kąt prosty oznaczony kwadracikiem, rozwartokątny ma jeden kąt rozwarty oznaczony łukiem. Dolny rząd, według boków: różnoboczny ma boki różnej długości, równoramienny ma dwa boki równe oznaczone takimi samymi kreskami, równoboczny ma trzy boki równe.",
-          "podpis": "Rodzaje trójkątów według kątów i według boków. Takie same kreski oznaczają boki równej długości."
-        },
-        {
-          "id": "suma-katow",
-          "plik": "geometria/suma-katow-trojkata.svg",
-          "opis": "Trójkąt ABC z kątami 50 stopni przy wierzchołku A, 70 stopni przy wierzchołku B i 60 stopni przy wierzchołku C. Suma miar kątów trójkąta jest równa 180 stopni.",
-          "podpis": "Suma kątów trójkąta: $50^{\\circ}+70^{\\circ}+60^{\\circ}=180^{\\circ}$."
         }
       ],
       "wzory": [
@@ -1503,6 +2082,20 @@
           "odpowiedz": "Trójkąt jest równoramienny, a jego obwód wynosi $19\\text{ cm}$."
         }
       ],
+      "grafiki": [
+        {
+          "id": "rodzaje",
+          "plik": "geometria/rodzaje-trojkatow.svg",
+          "opis": "Sześć trójkątów. Górny rząd, według kątów: ostrokątny ma trzy kąty ostre, prostokątny ma jeden kąt prosty oznaczony kwadracikiem, rozwartokątny ma jeden kąt rozwarty oznaczony łukiem. Dolny rząd, według boków: różnoboczny ma boki różnej długości, równoramienny ma dwa boki równe oznaczone takimi samymi kreskami, równoboczny ma trzy boki równe.",
+          "podpis": "Rodzaje trójkątów według kątów i według boków. Takie same kreski oznaczają boki równej długości."
+        },
+        {
+          "id": "suma-katow",
+          "plik": "geometria/suma-katow-trojkata.svg",
+          "opis": "Trójkąt ABC z kątami 50 stopni przy wierzchołku A, 70 stopni przy wierzchołku B i 60 stopni przy wierzchołku C. Suma miar kątów trójkąta jest równa 180 stopni.",
+          "podpis": "Suma kątów trójkąta: $50^{\\circ}+70^{\\circ}+60^{\\circ}=180^{\\circ}$."
+        }
+      ],
       "typoweBledy": [
         {
           "id": "e1",
@@ -1622,6 +2215,340 @@
       ],
       "prerekwizyty": [
         "geometria.katy"
+      ]
+    },
+    {
+      "id": "geometria.pola-figur-zlozonych",
+      "tytul": "Pola wielokątów złożonych",
+      "temat": "geometria",
+      "typ": "metoda",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.pola-zlozone"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.XI.5"
+      ],
+      "synonimy": [
+        "pole figury złożonej",
+        "podział figury na prostokąty",
+        "uzupełnianie figury",
+        "pole wielokąta",
+        "pole figury z wycięciem",
+        "pole ścieżki",
+        "figura w kształcie litery L"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Wielokąt złożony to wielokąt, którego pola nie obliczamy jednym wzorem, tylko dzielimy go na prostsze figury (prostokąty, trójkąty, trapezy) albo uzupełniamy do prostszej figury. Jego pole jest sumą pól części albo różnicą pól."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Metoda podziału: prowadzimy odcinki dzielące figurę na części, których pola znamy ($P=a\\cdot b$ dla prostokąta, $P=\\frac{a\\cdot h}{2}$ dla trójkąta, $P=\\frac{(a+b)\\cdot h}{2}$ dla trapezu), i dodajemy: $P=P_1+P_2+\\ldots$. Części nie mogą na siebie zachodzić ani zostawiać luk."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Metoda uzupełniania: dorysowujemy brakujący fragment, aby otrzymać prostą figurę (zwykle prostokąt), obliczamy jej pole i odejmujemy pole dorysowanego fragmentu: $P=P_{\\text{duża}}-P_{\\text{brakująca}}$. Tak liczymy figury z wycięciem oraz ramki i ścieżki wokół prostokąta."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Brakujące wymiary odczytujemy z innych boków. Gdy figura ma tylko kąty proste, długość boku często jest sumą albo różnicą innych boków, np. jeśli cała wysokość to $8$ cm, a jedna część ma $3$ cm, to druga ma $8-3=5$ cm."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Pole podłogi lub ściany pozwala obliczyć, ile płytek, farby lub tapety potrzeba. Gdy pytamy o liczbę opakowań lub płytek, dzielimy pole przez pole jednej sztuki i zaokrąglamy wynik w górę do całości."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Wszystkie wymiary muszą być w tej samej jednostce. Przy zamianie jednostek pola pamiętaj, że $1\\text{ m}^2=10\\,000\\text{ cm}^2$, a nie $100\\text{ cm}^2$."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Jeśli masz czas, policz pole drugim sposobem (np. podziałem, a potem uzupełnianiem). Dwa różne wyniki oznaczają błąd w wymiarach."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "klasy": [
+            6
+          ],
+          "tekst": "Przepisz lub dorysuj figurę i zapisz na rysunku wszystkie znane wymiary w jednej jednostce."
+        },
+        {
+          "id": "k2",
+          "klasy": [
+            6
+          ],
+          "tekst": "Wybierz metodę: podział na części albo uzupełnienie do prostokąta."
+        },
+        {
+          "id": "k3",
+          "klasy": [
+            6
+          ],
+          "tekst": "Wyznacz brakujące wymiary z różnic i sum znanych boków."
+        },
+        {
+          "id": "k4",
+          "klasy": [
+            6
+          ],
+          "tekst": "Oblicz pola części (albo pola dużej figury i brakującego fragmentu) i dodaj albo odejmij."
+        },
+        {
+          "id": "k5",
+          "klasy": [
+            6
+          ],
+          "tekst": "Zapisz wynik z jednostką pola i sprawdź drugim sposobem lub szacowaniem."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            6
+          ],
+          "tresc": "Figura w kształcie litery L ma szerokość $9$ cm i wysokość $7$ cm. Z jej prawego górnego rogu wycięto prostokąt $5\\text{ cm}\\times 4\\text{ cm}$. Oblicz pole figury metodą podziału i metodą uzupełniania.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Podział pionową linią: lewy prostokąt ma wymiary $4\\text{ cm}\\times 7\\text{ cm}$ ($9-5=4$), a prawy dolny $5\\text{ cm}\\times 3\\text{ cm}$ ($7-4=3$).",
+              "zapis": "P=4\\cdot 7+5\\cdot 3=28+15=43"
+            },
+            {
+              "id": "s2",
+              "tekst": "Uzupełnianie do prostokąta $9\\text{ cm}\\times 7\\text{ cm}$ i odjęcie wyciętej części.",
+              "zapis": "P=9\\cdot 7-5\\cdot 4=63-20=43"
+            }
+          ],
+          "odpowiedz": "Pole figury wynosi $43\\text{ cm}^2$ (oba sposoby dają ten sam wynik)."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            6
+          ],
+          "tresc": "Ogród ma kształt prostokąta $12\\text{ m}\\times 8\\text{ m}$. Wokół ogrodu, na zewnątrz, biegnie ścieżka szerokości $1$ m. Jakie pole ma ścieżka?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Ścieżka dodaje $1$ m z każdej strony, więc zewnętrzny prostokąt ma wymiary $14\\text{ m}\\times 10\\text{ m}$.",
+              "zapis": "14\\cdot 10=140"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pole ogrodu:",
+              "zapis": "12\\cdot 8=96"
+            },
+            {
+              "id": "s3",
+              "tekst": "Pole ścieżki to różnica.",
+              "zapis": "140-96=44"
+            }
+          ],
+          "odpowiedz": "Ścieżka ma pole $44\\text{ m}^2$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            6
+          ],
+          "tresc": "Domek na rysunku składa się z prostokąta $6\\text{ cm}\\times 4\\text{ cm}$ i trójkąta (dachu) o podstawie $6$ cm i wysokości $2$ cm. Oblicz pole domku.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pole prostokąta:",
+              "zapis": "6\\cdot 4=24"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pole trójkąta:",
+              "zapis": "\\frac{6\\cdot 2}{2}=6"
+            },
+            {
+              "id": "s3",
+              "tekst": "Suma pól:",
+              "zapis": "24+6=30"
+            }
+          ],
+          "odpowiedz": "Pole domku to $30\\text{ cm}^2$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            6
+          ],
+          "tresc": "Figura w kształcie litery L ma największą szerokość $10$ cm i największą wysokość $8$ cm. Krótszy z poziomych odcinków u góry ma $4$ cm, a prawy pionowy bok ma $3$ cm. Oblicz pole.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Brakujący (wycięty) prostokąt ma szerokość $10-4=6$ cm i wysokość $8-3=5$ cm.",
+              "zapis": "6\\cdot 5=30"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pole dużego prostokąta:",
+              "zapis": "10\\cdot 8=80"
+            },
+            {
+              "id": "s3",
+              "tekst": "Pole figury:",
+              "zapis": "80-30=50"
+            }
+          ],
+          "odpowiedz": "Pole figury to $50\\text{ cm}^2$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            6
+          ],
+          "tresc": "Z kwadratu o boku $8$ cm odcięto w rogu trójkąt prostokątny o przyprostokątnych $3$ cm i $4$ cm. Jakie pole ma pozostała figura?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pole kwadratu:",
+              "zapis": "8\\cdot 8=64"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pole odciętego trójkąta:",
+              "zapis": "\\frac{3\\cdot 4}{2}=6"
+            },
+            {
+              "id": "s3",
+              "tekst": "Pole pozostałej figury:",
+              "zapis": "64-6=58"
+            }
+          ],
+          "odpowiedz": "Pole figury to $58\\text{ cm}^2$."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            6
+          ],
+          "tresc": "Podłoga ma kształt litery L o polu $43\\text{ m}^2$. Ile płytek kwadratowych o boku $50$ cm trzeba kupić, aby ją pokryć (bez zapasu)?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pole jednej płytki: $50\\text{ cm}=0{,}5\\text{ m}$.",
+              "zapis": "0{,}5\\cdot 0{,}5=0{,}25"
+            },
+            {
+              "id": "s2",
+              "tekst": "Liczba płytek:",
+              "zapis": "43:0{,}25=172"
+            }
+          ],
+          "odpowiedz": "Trzeba kupić $172$ płytki."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "podzial",
+          "plik": "geometria/pole-zlozone-podzial.svg",
+          "opis": "Figura w kształcie litery L ma szerokość 9 cm i wysokość 7 cm. Brakuje jej prostokąta 5 na 4 cm w prawym górnym rogu. Przerywana pionowa linia dzieli figurę na lewy prostokąt 4 na 7 cm o polu 28 i prawy dolny prostokąt 5 na 3 cm o polu 15. Pole figury to 28 plus 15, czyli 43 centymetry kwadratowe.",
+          "podpis": "Podział figury L na dwa prostokąty: $P=4\\cdot 7+5\\cdot 3=28+15=43\\text{ cm}^2$.",
+          "klasy": [
+            6
+          ]
+        },
+        {
+          "id": "uzupelnianie",
+          "plik": "geometria/pole-zlozone-uzupelnianie.svg",
+          "opis": "Ta sama figura L wpisana w prostokąt 9 na 7 cm o polu 63 centymetry kwadratowe. Przerywany prostokąt 5 na 4 cm w prawym górnym rogu to brakująca część o polu 20. Pole figury L to 63 minus 20, czyli 43 centymetry kwadratowe.",
+          "podpis": "Uzupełnienie figury L do prostokąta: $P=9\\cdot 7-5\\cdot 4=63-20=43\\text{ cm}^2$.",
+          "klasy": [
+            6
+          ]
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            6
+          ],
+          "blad": "Dodanie pola wyciętej części zamiast odjęcia: $P=63+20=83$.",
+          "poprawnie": "Wycięty fragment nie należy do figury, więc go odejmujemy: $63-20=43$."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            6
+          ],
+          "blad": "Pominięcie wycięcia: pole figury L jako $9\\cdot 7=63$.",
+          "poprawnie": "$9\\cdot 7$ to pole prostokąta, w który figura jest wpisana. Trzeba odjąć wycięcie $5\\cdot 4=20$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6
+          ],
+          "blad": "Podwójne liczenie wspólnej części przy nakładających się prostokątach: $4\\cdot 7+9\\cdot 3=28+27=55$.",
+          "poprawnie": "Prostokąty $4\\times 7$ i $9\\times 3$ mają wspólny kwadrat $4\\times 3$, liczony dwa razy. Dzielimy figurę tak, aby części się nie nakładały: $28+15=43$."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6
+          ],
+          "blad": "Użycie boku ukośnego zamiast wysokości w trójkącie: pole dachu to $\\frac{6\\cdot 2{,}5}{2}$, gdzie $2{,}5$ cm to długość ramienia.",
+          "poprawnie": "W polu trójkąta używamy wysokości (odcinka prostopadłego do podstawy), czyli $2$ cm: $\\frac{6\\cdot 2}{2}=6$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Brak dzielenia przez $2$ w polu trójkąta: $P=6\\cdot 2=12$.",
+          "poprawnie": "Pole trójkąta to połowa iloczynu podstawy i wysokości: $\\frac{6\\cdot 2}{2}=6$."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            6
+          ],
+          "blad": "Mieszanie jednostek: pokój $4$ m na $300$ cm ma pole $4\\cdot 300=1200$.",
+          "poprawnie": "Zamieniamy na tę samą jednostkę: $4\\text{ m}\\cdot 3\\text{ m}=12\\text{ m}^2$."
+        }
+      ],
+      "prerekwizyty": [
+        "geometria.pola-wielokatow"
       ]
     }
   ]

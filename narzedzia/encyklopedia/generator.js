@@ -25,10 +25,13 @@ export function zbudujIndeks(hasla, program) {
     };
     // Tytuły klasowe: wyszukiwanie w klasie używa jej tytułu zamiast globalnego (synonimy i zagadnienia bez zmian).
     // Synonimy klasowe (synonimyKlasowe): synonim działa tylko w wymienionej klasie, więc takie hasło dostaje wpisy klasowe dla wszystkich swoich klas.
-    if (h.tytulyKlasowe || h.synonimyKlasowe) {
+    // Zagadnienia różnicujące klasy (Q12h): gdy któreś zagadnienie nie występuje we wszystkich klasach hasła, nazwy zagadnień klasy VI nie mogą
+    // przeciekać do wyszukiwania w klasach IV–V, więc takie hasło też dostaje wpisy klasowe dla wszystkich swoich klas.
+    const roznicuje = h.zagadnienia.some((z) => { const k = zag.get(z)?.klasy; return k && h.klasy.some((kl) => !k.has(kl)); });
+    if (h.tytulyKlasowe || h.synonimyKlasowe || roznicuje) {
       if (h.tytulyKlasowe) wpis.tytulyKlasowe = { ...h.tytulyKlasowe };
       wpis.frazyKlasowe = {}; wpis.szukajKlasowe = {};
-      const klasyWpisow = h.synonimyKlasowe ? h.klasy.map(String) : Object.keys(h.tytulyKlasowe);
+      const klasyWpisow = h.synonimyKlasowe || roznicuje ? h.klasy.map(String) : Object.keys(h.tytulyKlasowe);
       for (const kl of klasyWpisow) {
         const t = h.tytulyKlasowe?.[kl] ?? h.tytul;
         const n = [t, ...(h.synonimy ?? []), ...(h.synonimyKlasowe?.[kl] ?? [])];

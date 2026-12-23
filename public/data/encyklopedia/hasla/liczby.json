@@ -4,21 +4,28 @@
     {
       "id": "liczby.dzialania-na-naturalnych",
       "tytul": "Działania na liczbach naturalnych",
+      "tytulyKlasowe": {
+        "6": "Działania pisemne i wygodne sposoby obliczeń"
+      },
       "temat": "liczby",
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.dodawanie-odejmowanie",
-        "kl4.mnozenie-dzielenie"
+        "kl4.mnozenie-dzielenie",
+        "kl6.dzialania-pisemne"
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.1.10",
         "M.IV-VI.1.9",
         "M.IV-VI.II.1",
-        "M.IV-VI.II.3"
+        "M.IV-VI.II.2",
+        "M.IV-VI.II.3",
+        "M.IV-VI.II.4"
       ],
       "synonimy": [
         "dodawanie pisemne",
@@ -26,6 +33,16 @@
         "mnożenie pisemne",
         "dzielenie pisemne"
       ],
+      "synonimyKlasowe": {
+        "6": [
+          "pisemne mnożenie przez liczby wielocyfrowe",
+          "pisemne dzielenie przez liczby dwucyfrowe",
+          "wygodne sposoby obliczeń",
+          "rozdzielność mnożenia",
+          "łączność dodawania",
+          "obliczenia na kalkulatorze"
+        ]
+      },
       "streszczenie": {
         "5": "W klasie V działania na liczbach naturalnych utrwalasz, bo są podstawą ułamków i podzielności."
       },
@@ -49,6 +66,46 @@
           "id": "b4",
           "rodzaj": "tekst",
           "tekst": "W klasie IV liczymy pisemnie: dodajemy i odejmujemy liczby do miliona, mnożymy przez liczby jedno- i dwucyfrowe oraz dzielimy przez liczby jednocyfrowe."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "W klasie VI wykonujesz pisemnie wszystkie cztery działania na liczbach wielocyfrowych: dodawanie i odejmowanie (także z pożyczaniem przez zera), mnożenie przez liczby dwucyfrowe i trzycyfrowe oraz dzielenie przez liczby jednocyfrowe i dwucyfrowe."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Mnożenie pisemne przez liczbę wielocyfrową: mnożymy dzielną kolejno przez cyfrę jedności, dziesiątek, setek mnożnika i zapisujemy iloczyny cząstkowe, każdy kolejny przesunięty o jedno miejsce w lewo (bo mnożymy przez dziesiątki, setki). Iloczyny cząstkowe dodajemy. Gdy cyfra mnożnika jest zerem, jej iloczyn cząstkowy to $0$, ale przesunięcie zostaje."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Dzielenie pisemne przez liczbę dwucyfrową: bierzemy z dzielnej tyle pierwszych cyfr, aby utworzona liczba była nie mniejsza od dzielnika, szacujemy, ile razy dzielnik mieści się w tej liczbie, zapisujemy cyfrę ilorazu, odejmujemy i znosimy kolejną cyfrę. Wynik sprawdzamy mnożeniem: iloraz razy dzielnik plus reszta daje dzielną."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Wygodne sposoby obliczeń opierają się na prawach działań: przemienność ($a+b=b+a$, $a\\cdot b=b\\cdot a$), łączność ($(a+b)+c=a+(b+c)$) i rozdzielność ($a\\cdot(b+c)=a\\cdot b+a\\cdot c$, $a\\cdot(b-c)=a\\cdot b-a\\cdot c$). Np. $25\\cdot 36\\cdot 4=(25\\cdot 4)\\cdot 36=3600$, $98\\cdot 7=(100-2)\\cdot 7=686$, $12\\cdot 53=12\\cdot 50+12\\cdot 3=636$."
+        },
+        {
+          "id": "b9",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Kalkulatora używamy do kontroli i dużych liczb, ale zawsze oszacuj wynik: przy $758\\cdot 306$ wynik powinien być bliski $750\\cdot 300=225\\,000$. Wynik daleki od oszacowania świadczy o pomyłce w naciśnięciu klawiszy."
         }
       ],
       "kroki": [
@@ -139,6 +196,126 @@
             }
           ],
           "odpowiedz": "$1848:6=308$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            6
+          ],
+          "tresc": "Oblicz pisemnie $758\\cdot 306$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy przez cyfrę jedności ($6$).",
+              "zapis": "758\\cdot 6=4548"
+            },
+            {
+              "id": "s2",
+              "tekst": "Cyfra dziesiątek to $0$, więc iloczyn cząstkowy to $0$ (przesuwamy o jedno miejsce)."
+            },
+            {
+              "id": "s3",
+              "tekst": "Mnożymy przez cyfrę setek ($3$) i przesuwamy o dwa miejsca.",
+              "zapis": "758\\cdot 3=2274\\ \\rightarrow\\ 227\\,400"
+            },
+            {
+              "id": "s4",
+              "tekst": "Dodajemy iloczyny cząstkowe.",
+              "zapis": "4548+227\\,400=231\\,948"
+            }
+          ],
+          "odpowiedz": "$758\\cdot 306=231\\,948$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            6
+          ],
+          "tresc": "Oblicz pisemnie $8352:24$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$83:24=3$, reszta $83-72=11$. Znosimy $5$."
+            },
+            {
+              "id": "s2",
+              "tekst": "$115:24=4$, reszta $115-96=19$. Znosimy $2$."
+            },
+            {
+              "id": "s3",
+              "tekst": "$192:24=8$, reszta $0$."
+            },
+            {
+              "id": "s4",
+              "tekst": "Sprawdzenie mnożeniem.",
+              "zapis": "348\\cdot 24=8352"
+            }
+          ],
+          "odpowiedz": "$8352:24=348$."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            6
+          ],
+          "tresc": "Oblicz pisemnie $6\\,500\\,004-2\\,718\\,359$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Odejmujemy od prawej. Ponieważ w liczbie $6\\,500\\,004$ są zera, pożyczamy z rzędu setek tysięcy, a pożyczka \"przechodzi\" przez kolejne zera, które zamieniają się w cyfry $9$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Po wykonaniu odejmowania kolumn od prawej:",
+              "zapis": "6\\,500\\,004-2\\,718\\,359=3\\,781\\,645"
+            },
+            {
+              "id": "s3",
+              "tekst": "Sprawdzenie dodawaniem.",
+              "zapis": "3\\,781\\,645+2\\,718\\,359=6\\,500\\,004"
+            }
+          ],
+          "odpowiedz": "Różnica to $3\\,781\\,645$."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            6
+          ],
+          "tresc": "Oblicz wygodnie: a) $25\\cdot 36\\cdot 4$, b) $98\\cdot 7$, c) $12\\cdot 53$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zmieniamy kolejność: $25\\cdot 4=100$.",
+              "zapis": "25\\cdot 36\\cdot 4=(25\\cdot 4)\\cdot 36=100\\cdot 36=3600"
+            },
+            {
+              "id": "s2",
+              "tekst": "Zapisujemy $98$ jako $100-2$.",
+              "zapis": "98\\cdot 7=700-14=686"
+            },
+            {
+              "id": "s3",
+              "tekst": "Rozdzielamy $53$ na $50+3$.",
+              "zapis": "12\\cdot 53=600+36=636"
+            }
+          ],
+          "odpowiedz": "a) $3600$, b) $686$, c) $636$."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            6
+          ],
+          "tresc": "Bilet do kina kosztuje $24$ zł. Ile zapłacono za $148$ biletów?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy pisemnie lub rozdzielnie.",
+              "zapis": "148\\cdot 24=148\\cdot 20+148\\cdot 4=2960+592=3552"
+            }
+          ],
+          "odpowiedz": "Zapłacono $3552$ zł."
         }
       ],
       "typoweBledy": [
@@ -151,6 +328,46 @@
           "id": "e2",
           "blad": "W mnożeniu przez cyfrę dziesiątek nie przesunięto wyniku o jedno miejsce w lewo.",
           "poprawnie": "Mnożymy przez $20$, a nie przez $2$, więc wynik cząstkowy kończy się zerem."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6
+          ],
+          "blad": "Brak przesunięcia iloczynu cząstkowego: w mnożeniu $758\\cdot 306$ dodano $4548+2274$ bez przesunięcia.",
+          "poprawnie": "Cyfra setek mnożnika oznacza $300$, więc iloczyn $2274$ przesuwamy o dwa miejsca ($227\\,400$)."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6
+          ],
+          "blad": "Pominięcie zera w ilorazie: $8160:8=102$.",
+          "poprawnie": "Dzielimy cyfra po cyfrze: $8:8=1$, potem $1:8=0$ (zapisujemy $0$), $16:8=2$, $0:8=0$. Iloraz to $1020$, bo $1020\\cdot 8=8160$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Odjęcie mniejszej cyfry od większej niezależnie od miejsca: w kolumnie jedności $4-9$ policzono jako $9-4=5$.",
+          "poprawnie": "Gdy cyfra odjemnika jest większa, pożyczamy z wyższego rzędu: $14-9=5$ i zmniejszamy sąsiednią cyfrę."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            6
+          ],
+          "blad": "Błędne użycie rozdzielności: $98\\cdot 7=700+14=714$.",
+          "poprawnie": "$98=100-2$, więc $98\\cdot 7=100\\cdot 7-2\\cdot 7=700-14=686$."
+        },
+        {
+          "id": "e7",
+          "klasy": [
+            6
+          ],
+          "blad": "Przyjęcie wyniku z kalkulatora bez oszacowania.",
+          "poprawnie": "Oszacuj wynik przed obliczeniem (np. $758\\cdot 306\\approx 750\\cdot 300=225\\,000$) i porównaj z odpowiedzią."
         }
       ],
       "prerekwizyty": [
@@ -164,7 +381,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.dzielenie-z-reszta"
@@ -178,7 +396,8 @@
         "dzielenie z resztą"
       ],
       "streszczenie": {
-        "5": "W klasie V dzielenie z resztą wykorzystujesz przy cechach podzielności i liczbach pierwszych."
+        "5": "W klasie V dzielenie z resztą wykorzystujesz przy cechach podzielności i liczbach pierwszych.",
+        "6": "W klasie VI dzielenie z resztą utrwalasz przy podzielności i rozwinięciach dziesiętnych ułamków; treść jest taka jak w klasach IV–V."
       },
       "bloki": [
         {
@@ -268,25 +487,39 @@
       "id": "liczby.kolejnosc-dzialan",
       "tytul": "Kolejność działań i wyrażenia arytmetyczne",
       "tytulyKlasowe": {
-        "4": "Kolejność działań"
+        "4": "Kolejność działań",
+        "6": "Wyrażenia arytmetyczne z ułamkami i liczbami całkowitymi"
       },
       "temat": "liczby",
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
-        "kl4.kolejnosc-dzialan"
+        "kl4.kolejnosc-dzialan",
+        "kl6.wyrazenia-arytmetyczne"
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.1.36",
-        "M.IV-VI.II.9"
+        "M.IV-VI.II.9",
+        "M.IV-VI.V.6",
+        "M.IV-VI.V.7"
       ],
       "synonimy": [
         "kolejność wykonywania działań",
         "nawiasy w działaniach"
       ],
+      "synonimyKlasowe": {
+        "6": [
+          "wyrażenia z ułamkami",
+          "działania na ułamkach zwykłych i dziesiętnych",
+          "wyrażenia z liczbami ujemnymi",
+          "dzielenie przez ułamek",
+          "wyrażenia z nawiasami"
+        ]
+      },
       "streszczenie": {
         "5": "W klasie V kolejność działań obowiązuje także w działaniach na ułamkach i liczbach całkowitych."
       },
@@ -300,6 +533,46 @@
           "id": "b2",
           "rodzaj": "tekst",
           "tekst": "Najpierw wykonujemy działania w nawiasach. Potem mnożenie i dzielenie, a na końcu dodawanie i odejmowanie. Działania tego samego rodzaju wykonujemy od lewej do prawej."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "W klasie VI obliczasz wyrażenia, w których występują ułamki zwykłe, ułamki dziesiętne, liczby mieszane, liczby ujemne oraz kwadraty i sześciany. Kolejność działań jest ta sama: nawiasy, potem potęgi (kwadraty i sześciany), potem mnożenie i dzielenie od lewej, na końcu dodawanie i odejmowanie od lewej."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Gdy w jednym działaniu są ułamki zwykłe i dziesiętne, ujednolicamy ich postać: zamieniamy na zwykłe albo na dziesiętne, zależnie od tego, co jest wygodniejsze. Np. $0{,}5+\\frac{1}{4}=\\frac{1}{2}+\\frac{1}{4}=\\frac{3}{4}$, ale $\\frac{3}{4}+0{,}25=0{,}75+0{,}25=1$."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Dzielenie przez ułamek zastępujemy mnożeniem przez odwrotność: $3:\\frac{3}{4}=3\\cdot\\frac{4}{3}=4$. Liczbę mieszaną przed działaniem zamieniamy na ułamek niewłaściwy: $2\\frac{1}{4}=\\frac{9}{4}$."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Przy liczbach ujemnych pamiętamy o znakach: $5-(-2)=5+2=7$, $(-2)\\cdot(-3)=6$, $8:(-4)=-2$, $-\\frac{1}{2}+\\frac{3}{4}=\\frac{1}{4}$. Iloczyn i iloraz liczb o różnych znakach są ujemne, a o jednakowych znakach – dodatnie."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Zapisuj obliczenia linijka pod linijką, wykonując po jednym działaniu i przepisując resztę wyrażenia. Najłatwiej zgubić znak minus albo nawias, gdy robisz kilka działań naraz."
         }
       ],
       "kroki": [
@@ -376,6 +649,129 @@
             }
           ],
           "odpowiedz": "Wynik to $25$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            6
+          ],
+          "tresc": "Oblicz $\\frac{2}{3}+\\frac{1}{2}\\cdot\\frac{3}{4}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Najpierw mnożenie.",
+              "zapis": "\\frac{1}{2}\\cdot\\frac{3}{4}=\\frac{3}{8}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Potem dodawanie przy wspólnym mianowniku $24$.",
+              "zapis": "\\frac{2}{3}+\\frac{3}{8}=\\frac{16}{24}+\\frac{9}{24}=\\frac{25}{24}"
+            },
+            {
+              "id": "s3",
+              "tekst": "Zamieniamy na liczbę mieszaną.",
+              "zapis": "\\frac{25}{24}=1\\frac{1}{24}"
+            }
+          ],
+          "odpowiedz": "Wynik to $1\\frac{1}{24}$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            6
+          ],
+          "tresc": "Oblicz $\\frac{1}{2}+0{,}25\\cdot 6$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Najpierw mnożenie: $0{,}25\\cdot 6=1{,}5$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Zamieniamy $\\frac{1}{2}$ na ułamek dziesiętny i dodajemy.",
+              "zapis": "0{,}5+1{,}5=2"
+            }
+          ],
+          "odpowiedz": "Wynik to $2$."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            6
+          ],
+          "tresc": "Oblicz $(3-7{,}5):1{,}5$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Najpierw nawias.",
+              "zapis": "3-7{,}5=-4{,}5"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy: $-4{,}5:1{,}5=-3$."
+            }
+          ],
+          "odpowiedz": "Wynik to $-3$."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            6
+          ],
+          "tresc": "Oblicz $2\\frac{1}{4}:\\left(\\frac{1}{2}+\\frac{1}{4}\\right)$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Nawias.",
+              "zapis": "\\frac{1}{2}+\\frac{1}{4}=\\frac{3}{4}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Zamieniamy liczbę mieszaną i dzielimy przez ułamek.",
+              "zapis": "\\frac{9}{4}:\\frac{3}{4}=\\frac{9}{4}\\cdot\\frac{4}{3}=3"
+            }
+          ],
+          "odpowiedz": "Wynik to $3$."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            6
+          ],
+          "tresc": "Oblicz $(-2)\\cdot(-3)-8:(-4)$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożenie i dzielenie.",
+              "zapis": "(-2)\\cdot(-3)=6,\\quad 8:(-4)=-2"
+            },
+            {
+              "id": "s2",
+              "tekst": "Odejmowanie liczby ujemnej to dodawanie.",
+              "zapis": "6-(-2)=6+2=8"
+            }
+          ],
+          "odpowiedz": "Wynik to $8$."
+        },
+        {
+          "id": "p9",
+          "klasy": [
+            6
+          ],
+          "tresc": "Oblicz $\\left(\\frac{3}{2}\\right)^2-1\\frac{1}{4}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Najpierw kwadrat.",
+              "zapis": "\\left(\\frac{3}{2}\\right)^2=\\frac{9}{4}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Liczba mieszana $1\\frac{1}{4}=\\frac{5}{4}$.",
+              "zapis": "\\frac{9}{4}-\\frac{5}{4}=\\frac{4}{4}=1"
+            }
+          ],
+          "odpowiedz": "Wynik to $1$."
         }
       ],
       "typoweBledy": [
@@ -388,6 +784,46 @@
           "id": "e2",
           "blad": "W wyrażeniu $20-4+3$ najpierw dodano $4+3$.",
           "poprawnie": "Odejmowanie i dodawanie wykonujemy od lewej: $16+3=19$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6
+          ],
+          "blad": "Dodawanie przed mnożeniem: $\\frac{2}{3}+\\frac{1}{2}\\cdot\\frac{3}{4}=\\left(\\frac{2}{3}+\\frac{1}{2}\\right)\\cdot\\frac{3}{4}$.",
+          "poprawnie": "Mnożenie wykonujemy przed dodawaniem, jeśli nie ma nawiasu: $\\frac{2}{3}+\\frac{3}{8}$."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6
+          ],
+          "blad": "Dzielenie przez ułamek jak mnożenie przez ten sam ułamek: $3:\\frac{3}{4}=3\\cdot\\frac{3}{4}$.",
+          "poprawnie": "Mnożymy przez odwrotność: $3\\cdot\\frac{4}{3}=4$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Błąd znaku: $5-(-2)=3$.",
+          "poprawnie": "Odjęcie liczby ujemnej to dodanie liczby przeciwnej: $5+2=7$."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            6
+          ],
+          "blad": "Dodawanie liczników i mianowników: $\\frac{1}{2}+\\frac{1}{4}=\\frac{2}{6}$.",
+          "poprawnie": "Najpierw wspólny mianownik: $\\frac{2}{4}+\\frac{1}{4}=\\frac{3}{4}$."
+        },
+        {
+          "id": "e7",
+          "klasy": [
+            6
+          ],
+          "blad": "Mnożenie kwadratu tylko przez licznik: $\\left(\\frac{2}{3}\\right)^2=\\frac{4}{3}$.",
+          "poprawnie": "Podnosimy do kwadratu licznik i mianownik: $\\frac{4}{9}$."
         }
       ],
       "prerekwizyty": [
@@ -400,7 +836,8 @@
       "temat": "liczby",
       "typ": "pojecie",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.os-liczbowa",
@@ -416,6 +853,9 @@
         "zaznaczanie liczb na osi",
         "jednostka na osi"
       ],
+      "streszczenie": {
+        "6": "W klasie VI oś liczbowa pomaga zaznaczać liczby naturalne i ułamki oraz liczyć liczby w zbiorach; treść jest taka jak w klasie V."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -436,14 +876,6 @@
           "id": "b4",
           "rodzaj": "uwaga",
           "tekst": "Licz odstępy, nie kreski. Od kreski $2$ do kreski $5$ jest $3$ odstępy jednostkowe, choć kresek (z oboma końcami) jest $4$."
-        }
-      ],
-      "grafiki": [
-        {
-          "id": "os-ulamki",
-          "plik": "liczby/os-liczbowa.svg",
-          "opis": "Oś liczbowa od 0 do 3, w której każda jednostka jest podzielona na 4 równe części. Punkt A leży w 3/4, punkt B w 1 1/2, a punkt C w 2 1/4.",
-          "podpis": "Oś liczbowa z jednostką podzieloną na $4$ równe części: $A=\\frac{3}{4}$, $B=1\\frac{1}{2}$, $C=2\\frac{1}{4}$."
         }
       ],
       "przyklady": [
@@ -509,6 +941,14 @@
           "odpowiedz": "Punkt $0{,}3$ leży na trzeciej kresce na prawo od zera."
         }
       ],
+      "grafiki": [
+        {
+          "id": "os-ulamki",
+          "plik": "liczby/os-liczbowa.svg",
+          "opis": "Oś liczbowa od 0 do 3, w której każda jednostka jest podzielona na 4 równe części. Punkt A leży w 3/4, punkt B w 1 1/2, a punkt C w 2 1/4.",
+          "podpis": "Oś liczbowa z jednostką podzieloną na $4$ równe części: $A=\\frac{3}{4}$, $B=1\\frac{1}{2}$, $C=2\\frac{1}{4}$."
+        }
+      ],
       "typoweBledy": [
         {
           "id": "e1",
@@ -537,7 +977,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.porownywanie",
@@ -555,7 +996,8 @@
         "ile razy więcej"
       ],
       "streszczenie": {
-        "5": "W klasie V porównywanie liczb utrwalasz m.in. na osi liczbowej i przy ułamkach."
+        "5": "W klasie V porównywanie liczb utrwalasz m.in. na osi liczbowej i przy ułamkach.",
+        "6": "W klasie VI porównujesz liczby także przy liczbach wielocyfrowych i ułamkach; treść jest taka jak w klasach IV–V."
       },
       "bloki": [
         {
@@ -656,7 +1098,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.szacowanie",
@@ -677,6 +1120,9 @@
         "zaokrąglanie ułamków dziesiętnych",
         "zaokrąglanie do części dziesiątych i setnych"
       ],
+      "streszczenie": {
+        "6": "W klasie VI zaokrąglasz i szacujesz wyniki także przy obliczeniach pisemnych i na ułamkach dziesiętnych; treść jest taka jak w klasach IV–V."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -938,17 +1384,23 @@
     {
       "id": "liczby.zapis-liczb",
       "tytul": "Zapis liczb: dziesiętny i rzymski",
+      "tytulyKlasowe": {
+        "6": "Zapis i odczytywanie liczb wielocyfrowych"
+      },
       "temat": "liczby",
       "typ": "pojecie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
-        "kl4.rzymskie"
+        "kl4.rzymskie",
+        "kl6.zapis-liczb"
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.1.2",
+        "M.IV-VI.I.1",
         "M.IV-VI.I.5"
       ],
       "synonimy": [
@@ -956,6 +1408,16 @@
         "cyfry rzymskie",
         "liczby rzymskie"
       ],
+      "synonimyKlasowe": {
+        "6": [
+          "liczby wielocyfrowe",
+          "miliony i miliardy",
+          "zapis słowny liczby",
+          "odczytywanie liczb",
+          "rzędy i klasy liczb",
+          "wartość cyfry w liczbie"
+        ]
+      },
       "streszczenie": {
         "5": "W klasie V utrwalasz zapis rzymski liczb; treść jest taka jak w klasie IV."
       },
@@ -984,6 +1446,38 @@
           "id": "b5",
           "rodzaj": "wskazowka",
           "tekst": "Liczbę rzymską zapisuj rozkładając ją na tysiące, setki, dziesiątki i jedności, np. $1949=1000+900+40+9$. Każdy składnik zapisz osobno i połącz zapisy od lewej do prawej."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Liczbę wielocyfrową zapisujemy, dzieląc jej cyfry od prawej strony na grupy po trzy (klasy): jedności, tysięcy, milionów i miliardów. W każdej grupie są setki, dziesiątki i jedności tej grupy. Np. w liczbie $5\\,308\\,047\\,291$ jest $5$ miliardów, $308$ milionów, $47$ tysięcy i $291$ jedności."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Czytamy grupy od lewej: $5\\,308\\,047\\,291$ to „pięć miliardów trzysta osiem milionów czterdzieści siedem tysięcy dwieście dziewięćdziesiąt jeden”. Aby zapisać liczbę cyframi, wpisujemy po kolei grupy, a grupę, której nie wymieniono, zapisujemy jako $000$: „dwa miliony czterdzieści tysięcy pięćset” to $2\\,040\\,500$ ($2$ | $040$ | $500$)."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Wartość cyfry zależy od miejsca (rzędu), na którym stoi. W liczbie $5\\,308\\,047\\,291$ cyfra $3$ stoi w rzędzie setek milionów i oznacza $300\\,000\\,000$, a cyfra $4$ stoi w rzędzie dziesiątek tysięcy i oznacza $40\\,000$. Cyfra $0$ zajmuje miejsce, które nie ma wartości, ale jest potrzebna: $3\\,000\\,405$ to nie to samo co $3405$."
+        },
+        {
+          "id": "b9",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Nazwy rzędów rosną co trzy cyfry: tysiąc to $1\\,000$ ($3$ zera), milion to $1\\,000\\,000$ ($6$ zer), miliard to $1\\,000\\,000\\,000$ ($9$ zer). Z dwóch liczb naturalnych większa jest ta, która ma więcej cyfr; gdy cyfr jest tyle samo, porównujemy cyfry kolejno od lewej."
         }
       ],
       "przyklady": [
@@ -1026,6 +1520,99 @@
             }
           ],
           "odpowiedz": "MMDCCXLVI to $2746$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            6
+          ],
+          "tresc": "Zapisz cyframi liczbę: dwa miliony czterdzieści tysięcy pięćset.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wyróżniamy grupy: miliony $2$, tysiące $40$, jedności $500$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Zapisujemy każdą grupę po trzy cyfry (oprócz pierwszej).",
+              "zapis": "2\\,|\\,040\\,|\\,500"
+            }
+          ],
+          "odpowiedz": "Liczba to $2\\,040\\,500$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            6
+          ],
+          "tresc": "Odczytaj liczbę $5\\,308\\,047\\,291$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dzielimy na grupy po trzy cyfry od prawej: $5$ | $308$ | $047$ | $291$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Czytamy od lewej, nazywając grupy."
+            }
+          ],
+          "odpowiedz": "Pięć miliardów trzysta osiem milionów czterdzieści siedem tysięcy dwieście dziewięćdziesiąt jeden."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            6
+          ],
+          "tresc": "Jaką wartość ma cyfra $7$ w liczbie $4\\,072\\,560\\,003$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Grupy: $4$ | $072$ | $560$ | $003$, czyli $4$ miliardy i $72$ miliony."
+            },
+            {
+              "id": "s2",
+              "tekst": "Cyfra $7$ stoi w grupie milionów na miejscu dziesiątek.",
+              "zapis": "7\\cdot 10\\,000\\,000=70\\,000\\,000"
+            }
+          ],
+          "odpowiedz": "Cyfra $7$ oznacza $70\\,000\\,000$ (siedemdziesiąt milionów)."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            6
+          ],
+          "tresc": "Zapisz słowami liczbę $3\\,100\\,000\\,000$ i podaj, ile ma cyfr.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Grupy: $3$ | $100$ | $000$ | $000$: trzy miliardy i sto milionów."
+            },
+            {
+              "id": "s2",
+              "tekst": "Liczymy cyfry: jedna w grupie miliardów i po trzy w pozostałych trzech grupach.",
+              "zapis": "1+3\\cdot 3=10"
+            }
+          ],
+          "odpowiedz": "Trzy miliardy sto milionów; liczba ma $10$ cyfr."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            6
+          ],
+          "tresc": "Która liczba jest większa: $98\\,765\\,432$ czy $100\\,000\\,000$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pierwsza liczba ma $8$ cyfr, a druga $9$ cyfr."
+            },
+            {
+              "id": "s2",
+              "tekst": "Liczba z większą liczbą cyfr jest większa."
+            }
+          ],
+          "odpowiedz": "Większa jest liczba $100\\,000\\,000$."
         }
       ],
       "typoweBledy": [
@@ -1038,10 +1625,646 @@
           "id": "e2",
           "blad": "Zapis liczby $40$ jako XXXX.",
           "poprawnie": "Litery można powtarzać najwyżej trzy razy z rzędu, więc $40$ to XL."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6
+          ],
+          "blad": "Zapis „dwa miliony czterdzieści tysięcy pięćset” jako $2\\,400\\,500$ lub $2\\,40\\,500$.",
+          "poprawnie": "Grupa tysięcy ma zawsze trzy cyfry: $040$. Poprawnie $2\\,040\\,500$."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6
+          ],
+          "blad": "Pominięcie grupy zer: „trzy miliony dwieście” zapisane jako $3\\,200$.",
+          "poprawnie": "Brakujące grupy zapisujemy jako $000$: $3\\,000\\,200$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Pomylenie rzędów: wartość cyfry $7$ w $4\\,072\\,560\\,003$ podana jako $7000$.",
+          "poprawnie": "Cyfra $7$ stoi w rzędzie dziesiątek milionów, więc oznacza $70\\,000\\,000$."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            6
+          ],
+          "blad": "Liczenie cyfr bez zer: liczba $3\\,100\\,000\\,000$ „ma $2$ cyfry”.",
+          "poprawnie": "Zera też są cyframi. Ta liczba ma $10$ cyfr."
         }
       ],
       "powiazane": [
         "liczby.porownywanie"
+      ]
+    },
+    {
+      "id": "liczby.zbiory-liczb",
+      "tytul": "Zbiory liczb na osi i ich liczebność",
+      "tytulyKlasowe": {
+        "6": "Liczebność zbiorów liczb"
+      },
+      "temat": "liczby",
+      "typ": "pojecie",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.liczebnosc-zbiorow"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.II.13"
+      ],
+      "synonimy": [
+        "liczebność zbioru",
+        "ile jest liczb",
+        "ile liczb od do",
+        "zbiór liczb naturalnych",
+        "liczby między dwiema liczbami",
+        "ile liczb podzielnych"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Zbiór liczb to grupa liczb spełniających wspólny warunek, np. „liczby naturalne od $4$ do $11$” albo „liczby parzyste mniejsze od $20$”. Liczby w zbiorze nazywamy jego elementami, a ich liczbę – liczebnością zbioru. Na osi liczbowej każdej liczbie odpowiada jeden punkt, więc elementy zbioru możemy zaznaczyć punktami i policzyć."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Liczby naturalne od $a$ do $b$ włącznie (oba końce należą do zbioru) policzysz ze wzoru $b-a+1$. Dodajemy $1$, bo różnica $b-a$ liczy odstępy między liczbami, a liczb jest o jedną więcej. Np. od $4$ do $11$ jest $11-4+1=8$ liczb: $4,5,6,7,8,9,10,11$."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Jeśli końce nie należą do zbioru („większe od $a$ i mniejsze od $b$”, „między $a$ i $b$”), jest $b-a-1$ liczb. Jeśli należy tylko jeden koniec, jest ich $b-a$. Zawsze sprawdź w treści zadania słowa „włącznie”, „od … do”, „między”."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Liczby dwucyfrowe to liczby od $10$ do $99$, więc jest ich $99-10+1=90$. Liczb trzycyfrowych (od $100$ do $999$) jest $900$."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Aby policzyć wielokrotności liczby $k$ w zakresie od $1$ do $n$, dzielimy $n$ przez $k$ i bierzemy część całkowitą ilorazu: wielokrotności liczby $7$ do $100$ to $7,14,\\ldots,98$, a $100:7=14$ reszty $2$, więc jest ich $14$. Gdy zakres zaczyna się od innej liczby, znajdujemy pierwszą i ostatnią wielokrotność w zakresie, a potem liczymy $(\\text{ostatnia}-\\text{pierwsza}):k+1$."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Gdy warunek dotyczy cyfr (np. „suma cyfr równa $5$”), wypisujemy elementy systematycznie, od najmniejszego, i niczego nie pomijamy: dwucyfrowe liczby o sumie cyfr $5$ to $14,23,32,41,50$."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Liczba $0$ nie jest liczbą dwucyfrową ani trzycyfrową, a liczba $05$ nie jest zapisem liczby dwucyfrowej. Przy liczbach o danej sumie cyfr cyfra dziesiątek nie może być zerem."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Gdy wzór budzi wątpliwość, sprawdź go na małym zbiorze: liczb naturalnych od $3$ do $5$ są trzy ($3,4,5$), a wzór daje $5-3+1=3$."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            6
+          ],
+          "tresc": "Ile jest liczb naturalnych od $17$ do $40$ włącznie?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Oba końce należą do zbioru, więc używamy wzoru $b-a+1$.",
+              "zapis": "40-17+1=23+1=24"
+            }
+          ],
+          "odpowiedz": "Jest $24$ liczby."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            6
+          ],
+          "tresc": "Ile jest liczb naturalnych większych od $25$ i mniejszych od $61$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Końce nie należą do zbioru, więc odejmujemy jeszcze $1$.",
+              "zapis": "61-25-1=36-1=35"
+            },
+            {
+              "id": "s2",
+              "tekst": "Sprawdzenie: to liczby od $26$ do $60$.",
+              "zapis": "60-26+1=35"
+            }
+          ],
+          "odpowiedz": "Jest $35$ liczb."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            6
+          ],
+          "tresc": "Na osi zaznaczono wszystkie liczby naturalne od $4$ do $11$. Ile punktów zaznaczono?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Liczymy wszystkie punkty od $4$ do $11$ włącznie.",
+              "zapis": "11-4+1=8"
+            }
+          ],
+          "odpowiedz": "Zaznaczono $8$ punktów."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            6
+          ],
+          "tresc": "Ile jest liczb trzycyfrowych?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Najmniejsza trzycyfrowa to $100$, największa to $999$.",
+              "zapis": "999-100+1=900"
+            }
+          ],
+          "odpowiedz": "Jest $900$ liczb trzycyfrowych."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            6
+          ],
+          "tresc": "Ile jest liczb parzystych od $1$ do $100$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Liczby parzyste to wielokrotności liczby $2$: $2,4,\\ldots,100$.",
+              "zapis": "100:2=50"
+            }
+          ],
+          "odpowiedz": "Jest $50$ liczb parzystych."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            6
+          ],
+          "tresc": "Ile liczb podzielnych przez $7$ jest wśród liczb od $1$ do $100$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dzielimy $100$ przez $7$.",
+              "zapis": "100:7=14\\text{ r. }2"
+            },
+            {
+              "id": "s2",
+              "tekst": "Ostatnia wielokrotność to $7\\cdot 14=98$, a następna, $105$, jest już poza zakresem."
+            }
+          ],
+          "odpowiedz": "Jest $14$ takich liczb."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            6
+          ],
+          "tresc": "Ile liczb podzielnych przez $5$ jest wśród liczb od $23$ do $98$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pierwsza wielokrotność liczby $5$ w zakresie to $25$, ostatnia to $95$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Liczymy odstępy i dodajemy $1$.",
+              "zapis": "(95-25):5+1=14+1=15"
+            }
+          ],
+          "odpowiedz": "Jest $15$ takich liczb."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            6
+          ],
+          "tresc": "Ile liczb dwucyfrowych ma sumę cyfr równą $6$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wypisujemy systematycznie, zaczynając od cyfry dziesiątek $1$.",
+              "zapis": "15,\\ 24,\\ 33,\\ 42,\\ 51,\\ 60"
+            },
+            {
+              "id": "s2",
+              "tekst": "Cyfra dziesiątek nie może być zerem, więc liczby $06$ nie liczymy."
+            }
+          ],
+          "odpowiedz": "Są $6$ takich liczb."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "zbior-na-osi",
+          "plik": "liczby/zbior-na-osi.svg",
+          "opis": "Oś liczbowa z podziałką od 2 do 13. Niebieskimi punktami zaznaczono wszystkie liczby naturalne od 4 do 11. Nad osią nawias obejmuje te punkty, a pod osią zapisano, że liczb jest 11 minus 4 plus 1, czyli 8.",
+          "podpis": "Liczby naturalne od $4$ do $11$: $11-4+1=8$ punktów.",
+          "klasy": [
+            6
+          ]
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            6
+          ],
+          "blad": "Pominięcie dodawania $1$: liczb od $17$ do $40$ jest $40-17=23$.",
+          "poprawnie": "Oba końce należą do zbioru, więc $40-17+1=24$. Różnica liczy odstępy, a nie liczby."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            6
+          ],
+          "blad": "Dodanie $1$ mimo wykluczonych końców: liczb między $25$ i $61$ jest $61-25+1=37$.",
+          "poprawnie": "Gdy końce nie należą do zbioru, odejmujemy $1$: $61-25-1=35$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6
+          ],
+          "blad": "Zaokrąglenie wyniku w górę przy wielokrotnościach: $100:7\\approx 14{,}3$, więc $15$ liczb podzielnych przez $7$.",
+          "poprawnie": "Liczymy tylko pełne wielokrotności: $7\\cdot 15=105$ przekracza $100$, więc jest $14$ liczb."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6
+          ],
+          "blad": "Uznanie, że liczb dwucyfrowych jest $99$, bo największa to $99$.",
+          "poprawnie": "Liczby dwucyfrowe zaczynają się od $10$, więc jest ich $99-10+1=90$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Wypisanie liczb o sumie cyfr $6$ razem z $06$.",
+          "poprawnie": "Liczba $06$ nie jest dwucyfrowa. Cyfra dziesiątek musi być większa od $0$."
+        }
+      ],
+      "prerekwizyty": [
+        "liczby.os-liczbowa"
+      ]
+    },
+    {
+      "id": "liczby.liczby-wymierne",
+      "tytul": "Liczby wymierne i ich rozwinięcia dziesiętne",
+      "tytulyKlasowe": {
+        "6": "Rozwinięcia dziesiętne ułamków"
+      },
+      "temat": "liczby",
+      "typ": "pojecie",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.rozwiniecia"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.IV.10",
+        "M.IV-VI.IV.9"
+      ],
+      "synonimy": [
+        "zamiana ułamka na dziesiętny",
+        "rozwinięcie dziesiętne",
+        "rozwinięcie nieskończone",
+        "ułamek okresowy",
+        "okres rozwinięcia",
+        "ułamek dziesiętny nieskończony",
+        "zamiana ułamka zwykłego na dziesiętny"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Rozwinięcie dziesiętne ułamka zwykłego $\\frac{a}{b}$ to wynik dzielenia $a:b$ zapisany z przecinkiem. Kreska ułamkowa oznacza dzielenie, więc aby zamienić ułamek zwykły na dziesiętny, dzielimy licznik przez mianownik."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Gdy mianownik jest dzielnikiem liczby $10$, $100$ lub $1000$ (np. $2$, $4$, $5$, $8$, $20$, $25$, $50$, $125$), rozszerzamy ułamek do mianownika $10$, $100$ lub $1000$ i zapisujemy go dziesiętnie: $\\frac{3}{4}=\\frac{75}{100}=0{,}75$, $\\frac{7}{8}=\\frac{875}{1000}=0{,}875$, $\\frac{9}{25}=\\frac{36}{100}=0{,}36$."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "W pozostałych przypadkach dzielimy pisemnie, dopisując zera po przecinku. Jeśli po którymś kroku reszta wynosi $0$, rozwinięcie jest skończone. Jeśli reszty zaczynają się powtarzać, rozwinięcie jest nieskończone, a powtarzające się cyfry tworzą okres."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Okres rozwinięcia to najkrótszy powtarzający się ciąg cyfr po przecinku. Zapisujemy go w nawiasie: $\\frac{1}{3}=0{,}333\\ldots=0{,}(3)$, $\\frac{5}{6}=0{,}8333\\ldots=0{,}8(3)$, $\\frac{4}{11}=0{,}3636\\ldots=0{,}(36)$. Cyfry przed okresem (tu $8$) nie należą do okresu."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Kiedy rozwinięcie jest skończone? Ułamek nieskracalny ma rozwinięcie skończone wtedy, gdy w rozkładzie jego mianownika na czynniki pierwsze występują tylko $2$ i $5$ (np. $8=2\\cdot2\\cdot2$, $20=2\\cdot2\\cdot5$, $125=5\\cdot5\\cdot5$). Gdy w mianowniku pojawia się inny czynnik, np. $3$ w mianownikach $3$, $6$, $9$, $12$, $15$ albo $11$ i $37$, rozwinięcie jest nieskończone okresowe."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Ułamek dziesiętny skończony zamieniamy na zwykły, zapisując go z mianownikiem $10$, $100$ lub $1000$ i skracając: $0{,}35=\\frac{35}{100}=\\frac{7}{20}$, $2{,}4=2\\frac{4}{10}=2\\frac{2}{5}$."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Przed oceną rozwinięcia skróć ułamek. Ułamek $\\frac{3}{6}$ ma rozwinięcie skończone ($0{,}5$), choć w mianowniku jest $6=2\\cdot3$, bo $\\frac{3}{6}=\\frac{1}{2}$."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Zapamiętaj kilka rozwinięć: $\\frac{1}{2}=0{,}5$, $\\frac{1}{4}=0{,}25$, $\\frac{3}{4}=0{,}75$, $\\frac{1}{5}=0{,}2$, $\\frac{1}{8}=0{,}125$, $\\frac{1}{3}=0{,}(3)$, $\\frac{2}{3}=0{,}(6)$."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            6
+          ],
+          "tresc": "Zapisz ułamek $\\frac{3}{4}$ w postaci dziesiętnej.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Rozszerzamy ułamek przez $25$, aby mianownik wyniósł $100$.",
+              "zapis": "\\frac{3}{4}=\\frac{3\\cdot 25}{4\\cdot 25}=\\frac{75}{100}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Zapisujemy dziesiętnie.",
+              "zapis": "\\frac{75}{100}=0{,}75"
+            }
+          ],
+          "odpowiedz": "$\\frac{3}{4}=0{,}75$."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            6
+          ],
+          "tresc": "Zapisz ułamek $\\frac{7}{8}$ w postaci dziesiętnej.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mianownik $8$ dzieli $1000$, bo $8\\cdot 125=1000$. Rozszerzamy przez $125$.",
+              "zapis": "\\frac{7}{8}=\\frac{7\\cdot 125}{8\\cdot 125}=\\frac{875}{1000}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Zapisujemy dziesiętnie.",
+              "zapis": "\\frac{875}{1000}=0{,}875"
+            }
+          ],
+          "odpowiedz": "$\\frac{7}{8}=0{,}875$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            6
+          ],
+          "tresc": "Zapisz w postaci dziesiętnej liczby $\\frac{9}{20}$ i $2\\frac{3}{5}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Rozszerzamy $\\frac{9}{20}$ przez $5$.",
+              "zapis": "\\frac{9}{20}=\\frac{45}{100}=0{,}45"
+            },
+            {
+              "id": "s2",
+              "tekst": "Ułamkową część liczby mieszanej rozszerzamy przez $2$.",
+              "zapis": "2\\frac{3}{5}=2\\frac{6}{10}=2{,}6"
+            }
+          ],
+          "odpowiedz": "$\\frac{9}{20}=0{,}45$ oraz $2\\frac{3}{5}=2{,}6$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            6
+          ],
+          "tresc": "Znajdź rozwinięcie dziesiętne ułamka $\\frac{5}{6}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dzielimy $5$ przez $6$ i dopisujemy zera: $50:6=8$ reszty $2$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Dopisujemy zero do reszty: $20:6=3$ reszty $2$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Reszta $2$ powtórzyła się, więc cyfra $3$ będzie się powtarzać. Cyfra $8$ stoi przed okresem.",
+              "zapis": "\\frac{5}{6}=0{,}8333\\ldots=0{,}8(3)"
+            }
+          ],
+          "odpowiedz": "$\\frac{5}{6}=0{,}8(3)$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            6
+          ],
+          "tresc": "Znajdź rozwinięcie dziesiętne ułamka $\\frac{4}{11}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dzielimy: $40:11=3$ reszty $7$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Dalej: $70:11=6$ reszty $4$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Reszta $4$ wróciła (zaczynaliśmy od $4$), więc cyfry $3$ i $6$ powtarzają się na przemian.",
+              "zapis": "\\frac{4}{11}=0{,}3636\\ldots=0{,}(36)"
+            }
+          ],
+          "odpowiedz": "$\\frac{4}{11}=0{,}(36)$."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            6
+          ],
+          "tresc": "Które z ułamków $\\frac{7}{20}$, $\\frac{5}{12}$, $\\frac{9}{15}$, $\\frac{4}{9}$ mają rozwinięcie dziesiętne skończone?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$20=2\\cdot2\\cdot5$ – same czynniki $2$ i $5$, więc rozwinięcie jest skończone ($0{,}35$)."
+            },
+            {
+              "id": "s2",
+              "tekst": "$12=2\\cdot2\\cdot3$ – jest czynnik $3$, więc rozwinięcie jest nieskończone."
+            },
+            {
+              "id": "s3",
+              "tekst": "$\\frac{9}{15}=\\frac{3}{5}$, a $5$ to czynnik $5$ – rozwinięcie skończone ($0{,}6$)."
+            },
+            {
+              "id": "s4",
+              "tekst": "$9=3\\cdot3$ – rozwinięcie nieskończone ($0{,}(4)$)."
+            }
+          ],
+          "odpowiedz": "Rozwinięcie skończone mają $\\frac{7}{20}$ i $\\frac{9}{15}$."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            6
+          ],
+          "tresc": "Zapisz liczbę $0{,}375$ jako ułamek zwykły nieskracalny.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zapisujemy ułamek z mianownikiem $1000$.",
+              "zapis": "0{,}375=\\frac{375}{1000}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Skracamy przez $125$.",
+              "zapis": "\\frac{375}{1000}=\\frac{3}{8}"
+            }
+          ],
+          "odpowiedz": "$0{,}375=\\frac{3}{8}$."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            6
+          ],
+          "tresc": "Jaka cyfra stoi na $20.$ miejscu po przecinku w rozwinięciu ułamka $\\frac{2}{11}$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wyznaczamy rozwinięcie: $2:11$ daje",
+              "zapis": "\\frac{2}{11}=0{,}1818\\ldots=0{,}(18)"
+            },
+            {
+              "id": "s2",
+              "tekst": "Cyfry na miejscach nieparzystych to $1$, na parzystych to $8$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Miejsce $20$ jest parzyste."
+            }
+          ],
+          "odpowiedz": "Na $20.$ miejscu stoi cyfra $8$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            6
+          ],
+          "blad": "Zapisanie licznika i mianownika po obu stronach przecinka: $\\frac{3}{4}=3{,}4$.",
+          "poprawnie": "Ułamek to iloraz, więc $\\frac{3}{4}=3:4=0{,}75$."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            6
+          ],
+          "blad": "Uznanie ułamka za skończony po dwóch cyfrach: $\\frac{1}{3}=0{,}33$.",
+          "poprawnie": "Dzielenie $1:3$ nigdy się nie kończy: $\\frac{1}{3}=0{,}333\\ldots=0{,}(3)$. Liczba $0{,}33$ to $\\frac{33}{100}$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6
+          ],
+          "blad": "Ocena rozwinięcia bez skracania: „$\\frac{3}{6}$ ma rozwinięcie nieskończone, bo w mianowniku jest $3$”.",
+          "poprawnie": "Najpierw skracamy: $\\frac{3}{6}=\\frac{1}{2}=0{,}5$."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6
+          ],
+          "blad": "Błędny okres: $\\frac{5}{6}=0{,}(83)$.",
+          "poprawnie": "Cyfra $8$ nie powtarza się, więc stoi przed okresem: $\\frac{5}{6}=0{,}8(3)$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Zapis $0{,}45=\\frac{45}{10}$.",
+          "poprawnie": "Dwie cyfry po przecinku oznaczają mianownik $100$: $0{,}45=\\frac{45}{100}=\\frac{9}{20}$."
+        }
+      ],
+      "prerekwizyty": [
+        "calkowite.liczby-calkowite",
+        "ulamki.ulamek-jako-czesc"
       ]
     }
   ]

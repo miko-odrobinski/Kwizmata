@@ -232,14 +232,7 @@
         "kl6.mierzenie-katow"
       ],
       "grafika": "kąty ostre, proste, rozwarte; kątomierz",
-      "planowane": [
-        {
-          "zagadnienie": "kl6.mierzenie-katow",
-          "klasy": [
-            6
-          ]
-        }
-      ]
+      "planowane": []
     },
     "geometria.katy-przy-prostych": {
       "tytul": "Kąty wierzchołkowe, przyległe i przy prostych równoległych",
@@ -372,12 +365,6 @@
           "klasy": [
             7,
             8
-          ]
-        },
-        {
-          "zagadnienie": "kl6.punkty-i-odcinki",
-          "klasy": [
-            6
           ]
         }
       ]
@@ -772,14 +759,7 @@
         "kl8.zadania-otwarte"
       ],
       "grafika": null,
-      "planowane": [
-        {
-          "zagadnienie": "kl6.zadania-wieloetapowe",
-          "klasy": [
-            6
-          ]
-        }
-      ]
+      "planowane": []
     },
     "praktyczne.zakupy-cennik": {
       "tytul": "Zakupy i cenniki",

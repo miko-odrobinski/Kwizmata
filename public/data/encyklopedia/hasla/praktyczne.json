@@ -8,7 +8,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.oszczedzanie"
@@ -23,7 +24,8 @@
         "budżet"
       ],
       "streszczenie": {
-        "5": "W klasie V zadania o oszczędzaniu rozwiązujesz także na ułamkach dziesiętnych."
+        "5": "W klasie V zadania o oszczędzaniu rozwiązujesz także na ułamkach dziesiętnych.",
+        "6": "W klasie VI oszczędzanie utrwalasz w zadaniach wieloetapowych, także z ułamkami i procentami; treść jest taka jak w klasach IV–V."
       },
       "bloki": [
         {
@@ -114,7 +116,8 @@
       "typ": "metoda",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.cennik",
@@ -132,7 +135,8 @@
         "cennik"
       ],
       "streszczenie": {
-        "5": "W klasie V zadania o zakupach i cennikach rozwiązujesz także na ułamkach dziesiętnych."
+        "5": "W klasie V zadania o zakupach i cennikach rozwiązujesz także na ułamkach dziesiętnych.",
+        "6": "W klasie VI zakupy i cenniki utrwalasz w zadaniach wieloetapowych i przy obniżkach; treść jest taka jak w klasach IV–V."
       },
       "bloki": [
         {
@@ -250,6 +254,382 @@
       ],
       "prerekwizyty": [
         "liczby.dzialania-na-naturalnych"
+      ]
+    },
+    {
+      "id": "praktyczne.zadania-wieloetapowe",
+      "tytul": "Zadania wieloetapowe i otwarte",
+      "tytulyKlasowe": {
+        "6": "Zadania wieloetapowe"
+      },
+      "temat": "praktyczne",
+      "typ": "metoda",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.zadania-wieloetapowe"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.XIV.1",
+        "M.IV-VI.XIV.2",
+        "M.IV-VI.XIV.3",
+        "M.IV-VI.XIV.4",
+        "M.IV-VI.XIV.5",
+        "M.IV-VI.XIV.6",
+        "M.IV-VI.XIV.7"
+      ],
+      "synonimy": [
+        "zadanie tekstowe",
+        "zadania z treścią",
+        "zadania wieloetapowe",
+        "plan rozwiązania zadania",
+        "układanie zadań",
+        "łamigłówki",
+        "sprawdzanie rozwiązania zadania",
+        "kwadrat magiczny"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Zadanie wieloetapowe to zadanie, w którym odpowiedź wymaga kilku obliczeń: wynik jednego działania jest daną do następnego. Rozwiązanie dzielimy na etapy i zapisujemy je po kolei."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Plan rozwiązania: (1) przeczytaj zadanie ze zrozumieniem i podkreśl liczby oraz pytanie; (2) wypisz dane i to, czego szukasz – nie wszystkie dane muszą być potrzebne; (3) wykonaj czynności pomocnicze: rysunek, schemat, tabelę; (4) ułóż plan, zadając sobie pytania pomocnicze („co mogę obliczyć z tych danych?”); (5) wykonaj obliczenia, zapisując je z jednostkami; (6) sprawdź wynik i napisz odpowiedź zdaniem."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zależności w treści: słowa „o $15$ zł więcej”, „dwa razy tyle”, „reszta”, „razem” mówią, jakie działanie wykonać. Ustal, co jest całością, a co częścią, i które wielkości są od siebie zależne. Nadmiarowe dane (informacje niepotrzebne do odpowiedzi) pomijamy."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Sprawdzanie wyniku: oceń, czy wynik ma sens (cena nie może być ujemna, liczba osób musi być całkowita), oszacuj wynik, wykonaj działanie odwrotne albo sprawdź wynik w treści zadania. Gdy oceniasz cudze rozwiązanie, sprawdzaj kolejno każdy etap: czy odpowiada na pytanie pomocnicze, czy dane zostały przepisane poprawnie, czy działanie i jednostka są właściwe."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "W zadaniach z geometrią liczymy pole podłogi lub ścian i na tej podstawie liczbę płytek, litrów farby albo rolek tapety. Gdy pytamy o liczbę opakowań, wynik zaokrąglamy w górę do całości."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Układanie zadań: aby ułożyć zadanie do działania, np. $3\\cdot 12+5$, wybierz sytuację (zakupy), nadaj liczbom znaczenie (trzy zeszyty po $12$ zł i długopis za $5$ zł), sformułuj pytanie („ile zapłacono?”) i sprawdź, że zadanie ma jedno sensowne rozwiązanie. Do łamigłówek należą np. kwadraty magiczne, w których sumy w każdym wierszu, kolumnie i na przekątnych są równe."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Nie zaczynaj od działania, tylko od pytania. Zadanie „$3$ zeszyty po $4$ zł i długopis za $5$ zł; ile reszty z $20$ zł?” wymaga najpierw obliczenia kosztu, a dopiero potem reszty. Odpowiedź musi zawierać jednostkę i odpowiadać na pytanie z treści."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "klasy": [
+            6
+          ],
+          "tekst": "Przeczytaj zadanie i ustal, o co pytają."
+        },
+        {
+          "id": "k2",
+          "klasy": [
+            6
+          ],
+          "tekst": "Wypisz dane, oznacz te potrzebne i pomiń niepotrzebne."
+        },
+        {
+          "id": "k3",
+          "klasy": [
+            6
+          ],
+          "tekst": "Wykonaj rysunek, schemat lub tabelę, jeśli to pomaga."
+        },
+        {
+          "id": "k4",
+          "klasy": [
+            6
+          ],
+          "tekst": "Ułóż plan: jakie pytania pomocnicze prowadzą do odpowiedzi?"
+        },
+        {
+          "id": "k5",
+          "klasy": [
+            6
+          ],
+          "tekst": "Wykonaj obliczenia etap po etapie, zapisując jednostki."
+        },
+        {
+          "id": "k6",
+          "klasy": [
+            6
+          ],
+          "tekst": "Sprawdź wynik (szacowanie, działanie odwrotne, sens) i napisz odpowiedź zdaniem."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            6
+          ],
+          "tresc": "Ola kupiła $3$ zeszyty po $4$ zł i długopis za $5$ zł, a zapłaciła banknotem $20$ zł. Ile reszty dostała?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Koszt zeszytów:",
+              "zapis": "3\\cdot 4=12"
+            },
+            {
+              "id": "s2",
+              "tekst": "Koszt zakupów:",
+              "zapis": "12+5=17"
+            },
+            {
+              "id": "s3",
+              "tekst": "Reszta:",
+              "zapis": "20-17=3"
+            }
+          ],
+          "odpowiedz": "Ola dostała $3$ zł reszty."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            6
+          ],
+          "tresc": "Pokój ma kształt prostokąta $5\\text{ m}\\times 4\\text{ m}$. Podłogę pokryto panelami po $20$ zł za $1\\text{ m}^2$, a do kupna dochodzi listwa za $30$ zł. Ile zapłacono razem?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pole podłogi:",
+              "zapis": "5\\cdot 4=20"
+            },
+            {
+              "id": "s2",
+              "tekst": "Koszt paneli:",
+              "zapis": "20\\cdot 20=400"
+            },
+            {
+              "id": "s3",
+              "tekst": "Razem z listwą:",
+              "zapis": "400+30=430"
+            }
+          ],
+          "odpowiedz": "Zapłacono $430$ zł."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            6
+          ],
+          "tresc": "W klasie jest $28$ uczniów. $\\frac{3}{7}$ z nich jeździ do szkoły rowerem, a połowa pozostałych idzie pieszo. Ilu uczniów idzie pieszo?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Rowerzyści:",
+              "zapis": "28:7\\cdot 3=12"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pozostali:",
+              "zapis": "28-12=16"
+            },
+            {
+              "id": "s3",
+              "tekst": "Pieszo idzie połowa pozostałych.",
+              "zapis": "16:2=8"
+            }
+          ],
+          "odpowiedz": "Pieszo idzie $8$ uczniów."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            6
+          ],
+          "tresc": "Pani Anna ma $200$ zł. Wydała $50\\%$ tej kwoty na książki, a $10\\%$ tego, co jej zostało, na zakładki. Ile pieniędzy zostało?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Po wydatku na książki została połowa.",
+              "zapis": "200:2=100"
+            },
+            {
+              "id": "s2",
+              "tekst": "Zakładki kosztują $10\\%$ ze $100$ zł.",
+              "zapis": "100:10=10"
+            },
+            {
+              "id": "s3",
+              "tekst": "Zostało:",
+              "zapis": "100-10=90"
+            }
+          ],
+          "odpowiedz": "Zostało $90$ zł."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            6
+          ],
+          "tresc": "Czy w tym zadaniu są dane niepotrzebne? „Rowerzysta jechał $2$ godziny z prędkością $15\\text{ km/h}$, a potem odpoczywał $30$ minut. Jaką drogę przejechał?”",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Do obliczenia drogi potrzebne są prędkość i czas jazdy.",
+              "zapis": "s=15\\cdot 2=30"
+            },
+            {
+              "id": "s2",
+              "tekst": "Czas odpoczynku ($30$ minut) nie wpływa na przejechaną drogę."
+            }
+          ],
+          "odpowiedz": "Rowerzysta przejechał $30$ km; informacja o odpoczynku jest niepotrzebna."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            6
+          ],
+          "tresc": "Uczeń rozwiązał zadanie: „Kupiono $4$ długopisy po $3$ zł i zeszyt za $6$ zł. Ile reszty z $20$ zł?” i zapisał: $4\\cdot 3=12$, $12-6=6$, $20-6=14$. Gdzie jest błąd?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Koszt długopisów $12$ zł jest poprawny."
+            },
+            {
+              "id": "s2",
+              "tekst": "Zeszyt kosztuje $6$ zł i trzeba go dodać do kosztu długopisów, a nie odjąć.",
+              "zapis": "12+6=18"
+            },
+            {
+              "id": "s3",
+              "tekst": "Reszta:",
+              "zapis": "20-18=2"
+            }
+          ],
+          "odpowiedz": "Błąd jest w drugim etapie (odjęto zamiast dodać). Poprawna reszta to $2$ zł."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            6
+          ],
+          "tresc": "Ułóż zadanie tekstowe do działania $3\\cdot 12+5$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wybieramy sytuację: zakupy, a liczbom nadajemy znaczenie."
+            },
+            {
+              "id": "s2",
+              "tekst": "Tworzymy treść i pytanie."
+            }
+          ],
+          "odpowiedz": "Np. „Trzy zeszyty kosztują po $12$ zł, a długopis $5$ zł. Ile zapłacono za zakupy?” Rozwiązanie: $3\\cdot 12+5=41$ zł."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            6
+          ],
+          "tresc": "Uzupełnij kwadrat magiczny $3\\times 3$ z liczb od $1$ do $9$, jeśli w środku stoi $5$, a w pierwszym wierszu są liczby $2$, $7$, $6$. Sumy w wierszach, kolumnach i na przekątnych mają być równe.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Suma w pierwszym wierszu:",
+              "zapis": "2+7+6=15"
+            },
+            {
+              "id": "s2",
+              "tekst": "Środkowy wiersz: $9$, $5$, $1$ ($9+5+1=15$), dolny wiersz: $4$, $3$, $8$ ($4+3+8=15$)."
+            },
+            {
+              "id": "s3",
+              "tekst": "Sprawdzenie kolumn: $2+9+4=15$, $7+5+3=15$, $6+1+8=15$ oraz przekątnych: $2+5+8=15$, $6+5+4=15$."
+            }
+          ],
+          "odpowiedz": "Kwadrat: $2\\,7\\,6$ / $9\\,5\\,1$ / $4\\,3\\,8$; wszystkie sumy są równe $15$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            6
+          ],
+          "blad": "Rozwiązywanie od razu jednym działaniem bez planu: $3\\cdot 4+5-20$ w zadaniu o reszcie.",
+          "poprawnie": "Najpierw ustal pytania pomocnicze: koszt zakupów, potem reszta ($20-17=3$ zł). Wynik ujemny sygnalizuje błąd w planie."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            6
+          ],
+          "blad": "Użycie wszystkich danych z treści, także niepotrzebnych: do drogi rowerzysty dodano czas odpoczynku.",
+          "poprawnie": "Droga zależy od prędkości i czasu jazdy. Dane o odpoczynku pomijamy."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6
+          ],
+          "blad": "Przeniesienie wyniku z błędną jednostką: koszt paneli $400$ zamiast $400$ zł lub pole zapisane w metrach.",
+          "poprawnie": "Każdy wynik zapisujemy z jednostką ($400$ zł, $20\\text{ m}^2$) i sprawdzamy, czy pasuje do pytania."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6
+          ],
+          "blad": "Brak sprawdzenia sensu: wynik „$3{,}5$ ucznia”.",
+          "poprawnie": "Liczba osób jest całkowita. Wynik ułamkowy oznacza błąd w obliczeniach albo w planie."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Zaokrąglenie liczby opakowań w dół: $43$ m² podłogi i płytki po $0{,}25\\text{ m}^2$ dają $172{,}4$, więc kupujemy $172$ płytki.",
+          "poprawnie": "Przy liczbie sztuk, które trzeba kupić, zaokrąglamy w górę: $173$ płytki."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            6
+          ],
+          "blad": "Ułożone zadanie do działania, które nie ma sensownej odpowiedzi (np. $-3$ zeszyty).",
+          "poprawnie": "Zadanie ma opisywać realną sytuację, a wynik musi być sensowny i jednoznaczny."
+        }
+      ],
+      "prerekwizyty": [
+        "liczby.kolejnosc-dzialan",
+        "praktyczne.zakupy-cennik"
       ]
     }
   ]

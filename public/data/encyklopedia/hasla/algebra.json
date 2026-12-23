@@ -1,0 +1,343 @@
+{
+  "temat": "algebra",
+  "hasla": [
+    {
+      "id": "algebra.wyrazenia-algebraiczne",
+      "tytul": "Wyrażenia algebraiczne i wzory z literami",
+      "temat": "algebra",
+      "typ": "pojecie",
+      "klasy": [
+        6
+      ],
+      "zagadnienia": [
+        "kl6.wyrazenia-algebraiczne",
+        "kl6.wzory"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.VI.1",
+        "M.IV-VI.VI.2"
+      ],
+      "synonimy": [
+        "wzór literowy",
+        "wyrażenie z literą",
+        "litera zamiast liczby",
+        "oznaczenia literowe",
+        "wartość wyrażenia",
+        "podstawianie liczby",
+        "wyrazy podobne",
+        "upraszczanie wyrażeń",
+        "zapisywanie wyrażeń"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Wyrażenie algebraiczne to zapis, w którym obok liczb i znaków działań występują litery oznaczające liczby, np. $x+5$, $3a$, $2\\cdot(n-1)$. Litera zastępuje liczbę, której jeszcze nie znamy albo która może być różna w różnych sytuacjach."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zapis: znak mnożenia między liczbą a literą oraz między literami pomijamy: $3\\cdot x=3x$, $a\\cdot b=ab$. Między liczbami znaku mnożenia nie pomijamy. Dzielenie zapisujemy dwukropkiem lub kreską ułamkową: $x:2$ albo $\\frac{x}{2}$. Zapis $2x$ oznacza $2\\cdot x$, a nie liczbę dwucyfrową."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Słowa i działania: „o $5$ większa od $x$” to $x+5$; „o $5$ mniejsza od $x$” to $x-5$; „$5$ razy większa od $x$” to $5x$; „$5$ razy mniejsza od $x$” to $x:5$; „suma $a$ i $b$” to $a+b$; „różnica $a$ i $b$” to $a-b$ (kolejność jak w słowach); „iloczyn” to $ab$; „iloraz $a$ przez $b$” to $a:b$. Gdy działanie ma być wykonane najpierw, bierzemy je w nawias: „iloczyn liczby $5$ i sumy $a$ oraz $2$” to $5\\cdot(a+2)$."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Wartość wyrażenia: w miejsce litery wstawiamy podaną liczbę i obliczamy, zachowując kolejność działań. Dla $x=4$ wyrażenie $3x+5$ ma wartość $3\\cdot 4+5=17$. Ta sama litera zawsze oznacza w jednym zadaniu tę samą liczbę."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Wzór to zapis zależności między wielkościami za pomocą liter. Najczęściej używane wzory: obwód prostokąta $O=2a+2b$, pole prostokąta $P=a\\cdot b$, pole kwadratu $P=a\\cdot a$, droga $s=v\\cdot t$ (prędkość razy czas), koszt zakupu $K=n\\cdot c$ (liczba sztuk razy cena). Aby skorzystać ze wzoru, podstawiamy liczby w miejsce liter i obliczamy. Gdy znamy wynik, a nie znamy jednej wielkości (np. $P=48$, $a=6$), szukamy jej działaniem odwrotnym: $b=48:6=8$."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Wyrazy podobne to wyrazy z tą samą literą, np. $5x$ i $3x$. Dodajemy lub odejmujemy ich liczby: $5x+3x=8x$, $7x-2x=5x$. Liczby bez litery łączymy osobno: $5x+3+2x+4=7x+7$. Wyrazów z literą i bez litery nie łączymy: $5x+3$ nie jest równe $8x$. Przypominamy też, że $x+x=2x$."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Mnożenie przez nawias: liczbę pomnożoną przez nawias mnożymy przez każdy składnik: $3(x+4)=3x+12$, $2(x-5)=2x-10$. Jest to rozdzielność mnożenia względem dodawania i odejmowania, którą znasz z liczb: $3\\cdot(10+4)=3\\cdot10+3\\cdot4$."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Litera nie jest cyfrą. Dla $x=5$ wyrażenie $2x$ ma wartość $10$ (a nie $25$), a wyrażenie $x+2$ – wartość $7$. Wyrażenia $2x$ i $x+2$ mają różne wartości dla większości liczb."
+        },
+        {
+          "id": "b9",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Zapisując wyrażenie z treści, najpierw ustal, co oznacza litera, np. „$x$ – cena zeszytu w zł”. Potem zapisz po kolei każde działanie i sprawdź je na liczbach, np. dla $x=4$."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            6
+          ],
+          "tresc": "Zapisz wyrażeniami: a) liczba o $7$ większa od $x$, b) liczba $4$ razy mniejsza od $a$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zwrot „o $7$ większa” oznacza dodawanie.",
+              "zapis": "x+7"
+            },
+            {
+              "id": "s2",
+              "tekst": "Zwrot „$4$ razy mniejsza” oznacza dzielenie przez $4$.",
+              "zapis": "a:4"
+            }
+          ],
+          "odpowiedz": "a) $x+7$, b) $a:4$ (lub $\\frac{a}{4}$)."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            6
+          ],
+          "tresc": "Zapisz wyrażeniami: a) suma liczby $3$ razy większej od $n$ i liczby $8$, b) iloczyn liczby $5$ i sumy $a$ oraz $2$, c) różnica liczby $y$ i $6$, podzielona przez $2$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Liczba $3$ razy większa od $n$ to $3n$.",
+              "zapis": "3n+8"
+            },
+            {
+              "id": "s2",
+              "tekst": "Suma $a+2$ ma być pomnożona przez $5$, więc potrzebny jest nawias.",
+              "zapis": "5(a+2)"
+            },
+            {
+              "id": "s3",
+              "tekst": "Najpierw różnica (nawias), potem dzielenie.",
+              "zapis": "(y-6):2"
+            }
+          ],
+          "odpowiedz": "a) $3n+8$, b) $5(a+2)$, c) $(y-6):2$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            6
+          ],
+          "tresc": "Bok kwadratu ma długość $x$ cm. Zapisz wyrażeniem obwód kwadratu i oblicz go dla $x=7$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kwadrat ma cztery równe boki.",
+              "zapis": "O=4x"
+            },
+            {
+              "id": "s2",
+              "tekst": "Podstawiamy $x=7$.",
+              "zapis": "4\\cdot 7=28"
+            }
+          ],
+          "odpowiedz": "Obwód wynosi $4x$ cm, a dla $x=7$ jest równy $28$ cm."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            6
+          ],
+          "tresc": "Oblicz wartość wyrażenia $3x+5$ dla $x=4$ oraz dla $x=10$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dla $x=4$:",
+              "zapis": "3\\cdot 4+5=12+5=17"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dla $x=10$:",
+              "zapis": "3\\cdot 10+5=30+5=35"
+            }
+          ],
+          "odpowiedz": "Wartości wyrażenia to $17$ i $35$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            6
+          ],
+          "tresc": "Kupiono $3$ zeszyty po $x$ zł i $2$ długopisy po $y$ zł. Zapisz łączny koszt oraz resztę z $50$ zł. Oblicz je dla $x=4$ i $y=3$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Każdą cenę mnożymy przez liczbę sztuk i dodajemy.",
+              "zapis": "K=3x+2y"
+            },
+            {
+              "id": "s2",
+              "tekst": "Reszta to $50$ zł minus cały koszt, więc koszt bierzemy w nawias.",
+              "zapis": "50-(3x+2y)"
+            },
+            {
+              "id": "s3",
+              "tekst": "Podstawiamy $x=4$ i $y=3$.",
+              "zapis": "3\\cdot 4+2\\cdot 3=18,\\quad 50-18=32"
+            }
+          ],
+          "odpowiedz": "Koszt to $3x+2y$ zł, reszta to $50-(3x+2y)$ zł; dla $x=4$ i $y=3$ koszt jest równy $18$ zł, a reszta $32$ zł."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            6
+          ],
+          "tresc": "Pole prostokąta wynosi $48\\text{ cm}^2$, a jeden bok ma $6$ cm. Jaką długość ma drugi bok?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Ze wzoru $P=a\\cdot b$ po podstawieniu otrzymujemy",
+              "zapis": "48=6\\cdot b"
+            },
+            {
+              "id": "s2",
+              "tekst": "Szukaną liczbę znajdujemy działaniem odwrotnym.",
+              "zapis": "b=48:6=8"
+            }
+          ],
+          "odpowiedz": "Drugi bok ma $8$ cm."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            6
+          ],
+          "tresc": "Uprość wyrażenie $5x+3+2x+4$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Łączymy wyrazy z literą $x$ i osobno liczby.",
+              "zapis": "(5x+2x)+(3+4)"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dodajemy.",
+              "zapis": "7x+7"
+            }
+          ],
+          "odpowiedz": "$5x+3+2x+4=7x+7$."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            6
+          ],
+          "tresc": "Opuść nawias i uprość wyrażenie $3(x+4)+2x$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy $3$ przez każdy składnik nawiasu.",
+              "zapis": "3x+12+2x"
+            },
+            {
+              "id": "s2",
+              "tekst": "Łączymy wyrazy podobne.",
+              "zapis": "5x+12"
+            }
+          ],
+          "odpowiedz": "$3(x+4)+2x=5x+12$."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "wzory-prostokata",
+          "plik": "algebra/wzory-prostokata.svg",
+          "opis": "Prostokąt o bokach oznaczonych literami a i b: bok poziomy ma długość a równą 6 cm, a bok pionowy b równą 4 cm. Pod rysunkiem zapisano wzór na obwód O równy 2a plus 2b, czyli 20 cm, oraz wzór na pole P równe a razy b, czyli 24 centymetry kwadratowe.",
+          "podpis": "Wzory $O=2a+2b$ i $P=a\\cdot b$ dla prostokąta o bokach $a=6$ cm i $b=4$ cm.",
+          "klasy": [
+            6
+          ]
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            6
+          ],
+          "blad": "Zapisanie „liczba $3$ razy mniejsza od $x$” jako $3x$.",
+          "poprawnie": "„Razy mniejsza” oznacza dzielenie: $x:3$. Wyrażenie $3x$ to liczba $3$ razy większa od $x$."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            6
+          ],
+          "blad": "Traktowanie $2x$ jak liczby dwucyfrowej: dla $x=5$ wartość $2x$ to $25$.",
+          "poprawnie": "$2x=2\\cdot x=2\\cdot 5=10$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6
+          ],
+          "blad": "Łączenie wyrazów niepodobnych: $5x+3=8x$.",
+          "poprawnie": "Wyraz z literą i liczba nie są podobne. Wyrażenie $5x+3$ pozostaje bez zmian."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6
+          ],
+          "blad": "Pomnożenie tylko pierwszego składnika nawiasu: $3(x+4)=3x+4$.",
+          "poprawnie": "Mnożymy każdy składnik: $3(x+4)=3x+12$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Zamiana kolejności w różnicy: „różnica $y$ i $6$” zapisana jako $6-y$.",
+          "poprawnie": "Kolejność jak w słowach: $y-6$."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            6
+          ],
+          "blad": "Pominięcie nawiasu: „iloczyn $5$ i sumy $a$ oraz $2$” zapisany jako $5a+2$.",
+          "poprawnie": "Suma ma być pomnożona przez $5$, więc $5(a+2)=5a+10$. Zapis $5a+2$ to zupełnie inne wyrażenie."
+        }
+      ],
+      "prerekwizyty": [
+        "liczby.kolejnosc-dzialan"
+      ]
+    }
+  ]
+}

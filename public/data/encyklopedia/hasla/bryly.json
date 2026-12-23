@@ -7,7 +7,8 @@
       "temat": "bryly",
       "typ": "wzor",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl5.objetosc"
@@ -21,6 +22,9 @@
         "pole powierzchni sześcianu",
         "pojemność akwarium"
       ],
+      "streszczenie": {
+        "6": "W klasie VI objętość i pole powierzchni prostopadłościanu utrwalasz przy polach siatek i zadaniach wieloetapowych; treść jest taka jak w klasie V."
+      },
       "bloki": [
         {
           "id": "b1",
@@ -46,14 +50,6 @@
           "id": "b5",
           "rodzaj": "uwaga",
           "tekst": "Przed obliczeniem zamień wymiary na tę samą jednostkę. Wynik zapisuj w jednostce sześciennej (objętość) albo kwadratowej (pole)."
-        }
-      ],
-      "grafiki": [
-        {
-          "id": "kostki",
-          "plik": "bryly/prostopadloscian-kostki.svg",
-          "opis": "Prostopadłościan o wymiarach 4 na 3 na 2 centymetry podzielony na sześcianiki o krawędzi 1 centymetr. Jedna warstwa ma 4 razy 3, czyli 12 sześcianików, a warstwy są dwie, więc wszystkich sześcianików jest 24.",
-          "podpis": "Prostopadłościan $4\\text{ cm}\\times 3\\text{ cm}\\times 2\\text{ cm}$: $4\\cdot 3\\cdot 2=24$ sześcianiki, czyli $24\\text{ cm}^3$."
         }
       ],
       "wzory": [
@@ -209,6 +205,14 @@
           "odpowiedz": "W pudełku zmieści się $30$ sześcianów."
         }
       ],
+      "grafiki": [
+        {
+          "id": "kostki",
+          "plik": "bryly/prostopadloscian-kostki.svg",
+          "opis": "Prostopadłościan o wymiarach 4 na 3 na 2 centymetry podzielony na sześcianiki o krawędzi 1 centymetr. Jedna warstwa ma 4 razy 3, czyli 12 sześcianików, a warstwy są dwie, więc wszystkich sześcianików jest 24.",
+          "podpis": "Prostopadłościan $4\\text{ cm}\\times 3\\text{ cm}\\times 2\\text{ cm}$: $4\\cdot 3\\cdot 2=24$ sześcianiki, czyli $24\\text{ cm}^3$."
+        }
+      ],
       "typoweBledy": [
         {
           "id": "e1",
@@ -255,7 +259,8 @@
       "typ": "pojecie",
       "klasy": [
         4,
-        5
+        5,
+        6
       ],
       "zagadnienia": [
         "kl4.prostopadloscian",
@@ -265,6 +270,7 @@
         "M.IV-VI.4.19",
         "M.IV-VI.X.1",
         "M.IV-VI.X.2",
+        "M.IV-VI.X.5",
         "M.IV-VI.XI.6"
       ],
       "synonimy": [
@@ -281,6 +287,9 @@
           "kula",
           "bryły obrotowe"
         ]
+      },
+      "streszczenie": {
+        "6": "W klasie VI rozpoznawanie brył utrwalasz przy siatkach graniastosłupów i ostrosłupów; treść jest taka jak w klasach IV–V."
       },
       "bloki": [
         {
@@ -326,17 +335,6 @@
           "id": "b7",
           "rodzaj": "wskazowka",
           "tekst": "Rozpoznając bryłę, sprawdź: czy ściany są płaskie, ile jest podstaw i jaki kształt mają ściany boczne (prostokąty – graniastosłup, trójkąty – ostrosłup).",
-          "klasy": [
-            5
-          ]
-        }
-      ],
-      "grafiki": [
-        {
-          "id": "bryly",
-          "plik": "bryly/bryly-rozne.svg",
-          "opis": "Sześć brył: prostopadłościan, graniastosłup trójkątny, ostrosłup czworokątny, walec, stożek i kula. Prostopadłościan, graniastosłup i ostrosłup mają płaskie ściany, a walec, stożek i kula mają powierzchnie zakrzywione.",
-          "podpis": "Wybrane bryły: trzy wielościany i trzy bryły obrotowe.",
           "klasy": [
             5
           ]
@@ -469,6 +467,17 @@
           ]
         }
       ],
+      "grafiki": [
+        {
+          "id": "bryly",
+          "plik": "bryly/bryly-rozne.svg",
+          "opis": "Sześć brył: prostopadłościan, graniastosłup trójkątny, ostrosłup czworokątny, walec, stożek i kula. Prostopadłościan, graniastosłup i ostrosłup mają płaskie ściany, a walec, stożek i kula mają powierzchnie zakrzywione.",
+          "podpis": "Wybrane bryły: trzy wielościany i trzy bryły obrotowe.",
+          "klasy": [
+            5
+          ]
+        }
+      ],
       "typoweBledy": [
         {
           "id": "e1",
@@ -515,10 +524,12 @@
       "temat": "bryly",
       "typ": "pojecie",
       "klasy": [
-        5
+        5,
+        6
       ],
       "zagadnienia": [
-        "kl5.siatki"
+        "kl5.siatki",
+        "kl6.siatki"
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.X.3",
@@ -531,6 +542,14 @@
         "siatka ostrosłupa",
         "rozkładanie bryły"
       ],
+      "synonimyKlasowe": {
+        "6": [
+          "rysowanie siatki prostopadłościanu",
+          "pole powierzchni z siatki",
+          "czy rysunek jest siatką",
+          "siatki sześcianu"
+        ]
+      },
       "bloki": [
         {
           "id": "b1",
@@ -556,20 +575,38 @@
           "id": "b5",
           "rodzaj": "wskazowka",
           "tekst": "Aby sprawdzić, czy rysunek jest siatką: policz ściany, sprawdź, czy sklejane krawędzie mają równe długości, i wyobraź sobie zginanie – żadne dwie ściany nie mogą się nakładać."
-        }
-      ],
-      "grafiki": [
-        {
-          "id": "prostopadloscian",
-          "plik": "bryly/siatka-prostopadloscianu.svg",
-          "opis": "Siatka prostopadłościanu o wymiarach 4, 2 i 3 centymetry. W jednym rzędzie leżą cztery prostokąty: 4 na 3, 2 na 3, 4 na 3 i 2 na 3. Nad pierwszym i pod pierwszym prostokątem są dwa prostokąty 4 na 2. Razem jest sześć prostokątów, po dwa jednakowe.",
-          "podpis": "Siatka prostopadłościanu $4\\text{ cm}\\times 2\\text{ cm}\\times 3\\text{ cm}$."
         },
         {
-          "id": "graniastoslup-ostroslup",
-          "plik": "bryly/siatki-graniastoslupa-ostroslupa.svg",
-          "opis": "Po lewej siatka graniastosłupa prostego o podstawie trójkąta równobocznego: trzy prostokąty w rzędzie oraz dwa trójkąty przy górnej i dolnej krawędzi pierwszego prostokąta. Po prawej siatka ostrosłupa o podstawie kwadratu: kwadrat w środku i cztery trójkąty przy jego bokach.",
-          "podpis": "Siatki graniastosłupa trójkątnego i ostrosłupa czworokątnego."
+          "id": "b6",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "W klasie VI rysujesz siatki prostopadłościanów na papierze w kratkę, rozpoznajesz siatki graniastosłupów i ostrosłupów oraz liczysz pola siatek. Pole powierzchni bryły jest równe polu jej siatki."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Rysowanie siatki prostopadłościanu o wymiarach $a$, $b$, $c$: w jednym rzędzie rysujemy cztery prostokąty o wysokości $c$ i szerokościach $a$, $b$, $a$, $b$ (to ściany boczne), a przy górnym i dolnym brzegu jednego prostokąta o szerokości $a$ dorysowujemy dwa prostokąty $a\\times b$ (podstawy). Pole siatki to $2(ab+ac+bc)$. Siatek jednej bryły jest wiele."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Siatki sześcianu (sześć jednakowych kwadratów) muszą mieć takie ułożenie, aby po złożeniu żadne dwie ściany się nie nakładały. Rząd sześciu kwadratów oraz prostokąt dwa na trzy nie są siatkami sześcianu; krzyż (rząd czterech kwadratów z jednym kwadratem nad i jednym pod) oraz „schodki” są siatkami."
+        },
+        {
+          "id": "b9",
+          "klasy": [
+            6
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Które bryły powstają z siatki, rozpoznajemy po podstawach i ścianach bocznych: dwie takie same podstawy ($n$-kąty) i $n$ prostokątów to graniastosłup prosty o $n$ ścianach bocznych; jedna podstawa ($n$-kąt) i $n$ trójkątów to ostrosłup. Sklejane krawędzie siatki muszą mieć jednakowe długości."
         }
       ],
       "przyklady": [
@@ -657,6 +694,129 @@
             }
           ],
           "odpowiedz": "Nie, to nie jest siatka sześcianu."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            6
+          ],
+          "tresc": "Narysuj siatkę prostopadłościanu o wymiarach $a=4$ cm, $b=2$ cm, $c=3$ cm i oblicz jej pole.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "W jednym rzędzie rysujemy prostokąty o wysokości $3$ cm i szerokościach $4$, $2$, $4$, $2$ cm."
+            },
+            {
+              "id": "s2",
+              "tekst": "Przy górnym i dolnym brzegu pierwszego prostokąta szerokości $4$ cm dorysowujemy prostokąty $4\\text{ cm}\\times 2\\text{ cm}$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Pole siatki to suma pól sześciu ścian.",
+              "zapis": "2\\cdot(4\\cdot 2+4\\cdot 3+2\\cdot 3)=2\\cdot 26=52"
+            }
+          ],
+          "odpowiedz": "Siatka ma pole $52\\text{ cm}^2$."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            6
+          ],
+          "tresc": "Siatka składa się z dwóch sześciokątów foremnych i sześciu prostokątów. Jaką bryłę można z niej zbudować i ile ma ścian?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dwie sześciokątne podstawy i sześć prostokątów to graniastosłup prosty sześciokątny.",
+              "zapis": "2+6=8"
+            }
+          ],
+          "odpowiedz": "Powstaje graniastosłup sześciokątny, który ma $8$ ścian."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            6
+          ],
+          "tresc": "Siatka składa się z ośmiokąta i ośmiu trójkątów. Jaka to bryła i ile ma ścian?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Jedna podstawa i trójkąty boczne to ostrosłup. Liczba trójkątów równa się liczbie boków podstawy.",
+              "zapis": "1+8=9"
+            }
+          ],
+          "odpowiedz": "To ostrosłup ośmiokątny o $9$ ścianach."
+        },
+        {
+          "id": "p9",
+          "klasy": [
+            6
+          ],
+          "tresc": "Które z układów sześciu kwadratów na rysunku są siatkami sześcianu: krzyż, schodki, sześć w jednym rzędzie, prostokąt dwa na trzy?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Krzyż i schodki: po złożeniu ściany się nie nakładają."
+            },
+            {
+              "id": "s2",
+              "tekst": "Sześć w rzędzie: skrajne kwadraty nałożyłyby się na siebie. Prostokąt $2\\times 3$: nie da się złożyć sześcianu bez nakładania ścian."
+            }
+          ],
+          "odpowiedz": "Siatkami sześcianu są krzyż i schodki."
+        },
+        {
+          "id": "p10",
+          "klasy": [
+            6
+          ],
+          "tresc": "Pas boczny siatki prostopadłościanu ma wysokość $3$ cm i długość $24$ cm. Jeden bok podstawy ma $7$ cm. Jaki jest drugi bok podstawy?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pas boczny ma długość równą obwodowi podstawy.",
+              "zapis": "2\\cdot(7+b)=24"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy przez $2$ i odejmujemy.",
+              "zapis": "7+b=12,\\quad b=5"
+            }
+          ],
+          "odpowiedz": "Drugi bok podstawy ma $5$ cm."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "prostopadloscian",
+          "plik": "bryly/siatka-prostopadloscianu.svg",
+          "opis": "Siatka prostopadłościanu o wymiarach 4, 2 i 3 centymetry. W jednym rzędzie leżą cztery prostokąty: 4 na 3, 2 na 3, 4 na 3 i 2 na 3. Nad pierwszym i pod pierwszym prostokątem są dwa prostokąty 4 na 2. Razem jest sześć prostokątów, po dwa jednakowe.",
+          "podpis": "Siatka prostopadłościanu $4\\text{ cm}\\times 2\\text{ cm}\\times 3\\text{ cm}$."
+        },
+        {
+          "id": "graniastoslup-ostroslup",
+          "plik": "bryly/siatki-graniastoslupa-ostroslupa.svg",
+          "opis": "Po lewej siatka graniastosłupa prostego o podstawie trójkąta równobocznego: trzy prostokąty w rzędzie oraz dwa trójkąty przy górnej i dolnej krawędzi pierwszego prostokąta. Po prawej siatka ostrosłupa o podstawie kwadratu: kwadrat w środku i cztery trójkąty przy jego bokach.",
+          "podpis": "Siatki graniastosłupa trójkątnego i ostrosłupa czworokątnego."
+        },
+        {
+          "id": "rysowanie",
+          "plik": "bryly/siatka-prostopadloscianu-wymiary.svg",
+          "opis": "Siatka prostopadłościanu o wymiarach 4, 2 i 3 centymetry. W środkowym rzędzie cztery prostokąty o wysokości 3 i szerokościach 4, 2, 4, 2. Nad pierwszym i pod pierwszym prostokątem szerokości 4 doklejono po prostokącie 4 na 2. Siatka ma sześć ścian, a jej pole to 2 razy 8 plus 12 plus 6, czyli 52 centymetry kwadratowe.",
+          "podpis": "Siatka prostopadłościanu $4\\times 2\\times 3$ cm: pole $2\\cdot(8+12+6)=52\\text{ cm}^2$.",
+          "klasy": [
+            6
+          ]
+        },
+        {
+          "id": "tak-nie",
+          "plik": "bryly/siatki-szescianu-tak-nie.svg",
+          "opis": "Cztery układy sześciu kwadratów. Dwa pierwsze to poprawne siatki sześcianu: krzyż z rzędem czterech kwadratów oraz schodki z trzech par kwadratów. Dwa kolejne nie są siatkami: sześć kwadratów w jednym rzędzie oraz blok dwa na trzy, bo po złożeniu niektóre ściany by się nakładały.",
+          "podpis": "Dwa układy są siatkami sześcianu (krzyż, schodki), a dwa nie są (rząd sześciu kwadratów, blok $2\\times 3$).",
+          "klasy": [
+            6
+          ]
         }
       ],
       "typoweBledy": [
@@ -679,6 +839,38 @@
           "id": "e4",
           "blad": "Przyjęcie, że każda bryła ma tylko jedną siatkę.",
           "poprawnie": "Ta sama bryła ma wiele różnych siatek, np. sześcian aż $11$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6
+          ],
+          "blad": "Sklejanie w siatce krawędzi o różnych długościach.",
+          "poprawnie": "Krawędzie, które mają się zetknąć po złożeniu, muszą mieć jednakową długość."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            6
+          ],
+          "blad": "Narysowanie w siatce ostrosłupa prostokątnych ścian bocznych albo innej liczby trójkątów niż boków podstawy.",
+          "poprawnie": "Ściany boczne ostrosłupa są trójkątami, a ich liczba jest równa liczbie boków podstawy."
+        },
+        {
+          "id": "e7",
+          "klasy": [
+            6
+          ],
+          "blad": "Uznanie, że sześć kwadratów w jednym rzędzie to siatka sześcianu.",
+          "poprawnie": "Po złożeniu pierwszy i piąty kwadrat nałożyłyby się. To nie jest siatka."
+        },
+        {
+          "id": "e8",
+          "klasy": [
+            6
+          ],
+          "blad": "Liczenie pola siatki prostopadłościanu jako sumy trzech różnych ścian.",
+          "poprawnie": "Prostopadłościan ma sześć ścian: trzy pary jednakowych. Pole to $2(ab+ac+bc)$."
         }
       ],
       "prerekwizyty": [

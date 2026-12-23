@@ -3,6 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { widokDoKlasy } from './pomocnik-widok-klas.js';
 import { zbuduj } from '../narzedzia/encyklopedia/narzedzie.js';
 import { zbudujKatalog } from '../narzedzia/encyklopedia/katalog.js';
 import { sprawdzSvg } from '../narzedzia/encyklopedia/grafiki.js';
@@ -10,7 +11,7 @@ import { sprawdzSvg } from '../narzedzia/encyklopedia/grafiki.js';
 const wczytaj = (s) => readFileSync(new URL(s, import.meta.url));
 const program = JSON.parse(wczytaj('../public/data/program.json'));
 const { katalog } = zbudujKatalog(program);
-const wynik = zbuduj({ program });
+const wynik = widokDoKlasy(zbuduj({ program }));
 
 const IDY = ['liczby.os-liczbowa', 'calkowite.liczby-calkowite', 'calkowite.wartosc-bezwzgledna', 'calkowite.dzialania-calkowite'];
 const hasla5 = wynik.hasla.filter((h) => IDY.includes(h.id));
@@ -73,10 +74,10 @@ test('G1: zakres wyłącznie klasy V – bez treści klas VI–VIII', () => {
 });
 
 test('G1: status katalogu – „gotowe” dokładnie dla haseł z treścią (klasy IV i V), reszta „do-napisania”', () => {
-  const zTrescia = new Set(wynik.hasla.map((h) => h.id));
-  assert.equal(zTrescia.size, 43);
+  const zTrescia = new Set(wynik.wszystkie.map((h) => h.id));
+  assert.equal(zTrescia.size, 54);
   for (const h of katalog.hasla) assert.equal(h.status, zTrescia.has(h.id) ? 'gotowe' : 'do-napisania', h.id);
-  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 43);
+  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 54);
 });
 
 test('G1: działania całkowite obejmują mnożenie, dzielenie, reguły znaków i kolejność działań', () => {
