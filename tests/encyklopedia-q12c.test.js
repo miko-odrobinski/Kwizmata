@@ -435,9 +435,10 @@ test('CSS: przyciski dotykowe ≥ 48 px, brak zewnętrznych importów i poziomeg
   assert.match(css, /\.enc-wzor \{[^}]*overflow-x:\s*auto/);
 });
 
-test('rdzeń quizu i przekierowanie index.html pozostają bez zmian (public/index.html: osobny przycisk Encyklopedii, Q12k-FIX W4)', () => {
-  const lista = execFileSync('git', ['status', '--porcelain', '--', 'public/js/rdzen', 'index.html'], { cwd: sciezka('../'), encoding: 'utf8' });
+test('rdzeń quizu pozostaje bez zmian, a index.html nadal przekierowuje do public/index.html (Q12k-FIX W4; Q14: zmiana nazwy w tytule)', () => {
+  const lista = execFileSync('git', ['status', '--porcelain', '--', 'public/js/rdzen'], { cwd: sciezka('../'), encoding: 'utf8' });
   assert.equal(lista.trim(), '');
+  assert.match(tekst('../index.html'), /<meta http-equiv="refresh" content="0; url=public\/index\.html">/);
 });
 
 test('menu główne: przyciski „Quiz” i „Kompendium matematyczne” w tym samym stylu (Q12k-FIX W4)', () => {

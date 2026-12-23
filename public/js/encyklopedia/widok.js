@@ -46,6 +46,24 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
     return lista;
   };
 
+  // Separator „›” stoi przed elementem (nie zostaje na końcu wiersza), a element zaczynający nowy wiersz dostaje
+  // klasę enc-pierwszy-w-wierszu: jego separator jest niewidoczny (zajmuje miejsce, więc podział wierszy się nie zmienia).
+  const oznaczPoczatkiWierszy = (nav) => {
+    const pozycje = [...nav.querySelectorAll('li')];
+    let poprzedni = null;
+    for (const li of pozycje) {
+      const gora = li.getBoundingClientRect().top;
+      li.classList.toggle('enc-pierwszy-w-wierszu', poprzedni !== null && gora > poprzedni + 2);
+      poprzedni = gora;
+    }
+  };
+  const pilnujWierszyOkruszkow = (nav) => {
+    const okno = doc.defaultView;
+    if (!okno || typeof okno.ResizeObserver !== 'function') return;
+    const obserwator = new okno.ResizeObserver(() => oznaczPoczatkiWierszy(nav));
+    obserwator.observe(nav);
+  };
+
   const okruszki = (stan, haslo) => {
     const nav = el(doc, 'nav', { klasa: 'enc-okruszki', atr: { 'aria-label': 'Ścieżka nawigacji' } });
     const ol = el(doc, 'ol');
@@ -64,6 +82,7 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
       ol.appendChild(li);
     });
     nav.appendChild(ol);
+    pilnujWierszyOkruszkow(nav);
     return nav;
   };
 

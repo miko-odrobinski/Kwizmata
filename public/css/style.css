@@ -1,4 +1,4 @@
-/* Quizwanie — motyw „Złoty grymuar” */
+/* Kwizmata — motyw „Złoty grymuar” */
 
 /* Fonty lokalne (OFL, licencje w public/fonts) */
 @font-face {
@@ -459,6 +459,7 @@ details p {
 /* --- Quiz --- */
 
 #pasek {
+  position: -webkit-sticky;
   position: sticky;
   top: 0;
   z-index: 2;
@@ -467,8 +468,8 @@ details p {
   justify-content: space-between;
   align-items: center;
   gap: 4px 12px;
-  margin-bottom: 20px;
-  padding: 10px 0 0;
+  margin-bottom: 8px;
+  padding: 10px 0 12px; /* tło sięga poniżej linii postępu: treść nie prześwituje pod paskiem */
   background-color: var(--tlo);
   font-weight: 700;
 }
@@ -502,9 +503,12 @@ details p {
   transition: transform 180ms;
 }
 
+/* fokus z klawiatury i przewijanie do elementu nie chowają się pod paskiem czasu */
+html:has(#ekran-quiz:not([hidden])) { scroll-padding-top: 84px; }
+
 .question {
   margin-bottom: 28px;
-  scroll-margin-top: 70px;
+  scroll-margin-top: 84px; /* wysokość paska czasu + zapas */
 }
 
 .tresc {

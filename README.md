@@ -1,4 +1,4 @@
-# Quizwanie
+# Kwizmata
 
 Quiz matematyczny dla uczniów klas IV, V, VI, VII i VIII szkoły podstawowej, do ćwiczeń na telefonie i komputerze. Strona statyczna: bez serwera aplikacji, kont i zbierania danych.
 
@@ -35,7 +35,7 @@ npm test
 
 ## GitHub Pages
 
-Publikacja z gałęzi `main`, katalog `/ (root)`: https://miko-odrobinski.github.io/quizwanie/
+Publikacja z gałęzi `main`, katalog `/ (root)`: https://miko-odrobinski.github.io/Kwizmata/
 
 Plik `index.html` w katalogu głównym przekierowuje do `public/`.
 

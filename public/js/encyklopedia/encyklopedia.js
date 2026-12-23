@@ -63,7 +63,7 @@ async function start() {
   function odswiez(fokus) {
     ({ stan, uwagi } = odczytajStan(location.hash, model));
     synchronizuj();
-    doc.title = 'Kompendium matematyczne – Quizwanie';
+    doc.title = 'Kompendium matematyczne – Kwizmata';
     return widok.pokaz(stan, uwagi, { fokus, odswiez: () => odswiez(false) });
   }
 
