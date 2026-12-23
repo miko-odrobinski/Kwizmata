@@ -1,6 +1,6 @@
 {
   "wersja": 1,
-  "liczbaHasel": 28,
+  "liczbaHasel": 32,
   "hasla": [
     {
       "id": "bryly.rozpoznawanie-bryl",
@@ -61,6 +61,127 @@
           "wierzcholki"
         ]
       }
+    },
+    {
+      "id": "calkowite.dzialania-calkowite",
+      "tytul": "Działania na liczbach całkowitych",
+      "temat": "calkowite",
+      "typ": "metoda",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.dzialania-calkowite"
+      ],
+      "synonimy": [
+        "dodawanie liczb ujemnych",
+        "odejmowanie liczb ujemnych",
+        "mnożenie liczb ujemnych",
+        "dzielenie liczb ujemnych",
+        "znak iloczynu i ilorazu",
+        "znaki w działaniach"
+      ],
+      "frazy": [
+        "dodawanie liczb ujemnych",
+        "dzialania na liczbach calkowitych",
+        "dzielenie liczb ujemnych",
+        "mnozenie liczb ujemnych",
+        "odejmowanie liczb ujemnych",
+        "znak iloczynu i ilorazu",
+        "znaki w dzialaniach"
+      ],
+      "szukaj": [
+        "calkowitych",
+        "dodawanie",
+        "dzialania",
+        "dzialaniach",
+        "dzielenie",
+        "i",
+        "iloczynu",
+        "ilorazu",
+        "liczb",
+        "liczbach",
+        "mnozenie",
+        "na",
+        "odejmowanie",
+        "ujemnych",
+        "w",
+        "znak",
+        "znaki"
+      ]
+    },
+    {
+      "id": "calkowite.liczby-calkowite",
+      "tytul": "Liczby całkowite i oś liczbowa",
+      "temat": "calkowite",
+      "typ": "pojecie",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.liczby-ujemne",
+        "kl5.os-calkowite"
+      ],
+      "synonimy": [
+        "liczby ujemne",
+        "liczby przeciwne",
+        "termometr",
+        "temperatura ujemna",
+        "porównywanie liczb całkowitych"
+      ],
+      "frazy": [
+        "liczby calkowite i os liczbowa",
+        "liczby przeciwne",
+        "liczby ujemne",
+        "porownywanie liczb calkowitych",
+        "temperatura ujemna",
+        "termometr"
+      ],
+      "szukaj": [
+        "calkowite",
+        "calkowitych",
+        "i",
+        "liczb",
+        "liczbowa",
+        "liczby",
+        "os",
+        "porownywanie",
+        "przeciwne",
+        "temperatura",
+        "termometr",
+        "ujemna",
+        "ujemne"
+      ]
+    },
+    {
+      "id": "calkowite.wartosc-bezwzgledna",
+      "tytul": "Wartość bezwzględna",
+      "temat": "calkowite",
+      "typ": "pojecie",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.wartosc-bezwzgledna"
+      ],
+      "synonimy": [
+        "moduł liczby",
+        "odległość od zera"
+      ],
+      "frazy": [
+        "modul liczby",
+        "odleglosc od zera",
+        "wartosc bezwzgledna"
+      ],
+      "szukaj": [
+        "bezwzgledna",
+        "liczby",
+        "modul",
+        "od",
+        "odleglosc",
+        "wartosc",
+        "zera"
+      ]
     },
     {
       "id": "dane.odczytywanie-danych",
@@ -527,6 +648,48 @@
           "wykonywania"
         ]
       }
+    },
+    {
+      "id": "liczby.os-liczbowa",
+      "tytul": "Oś liczbowa",
+      "temat": "liczby",
+      "typ": "pojecie",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.os-liczbowa",
+        "kl5.os-ulamki"
+      ],
+      "synonimy": [
+        "skala na osi",
+        "odczytywanie liczb z osi",
+        "zaznaczanie liczb na osi",
+        "jednostka na osi"
+      ],
+      "frazy": [
+        "jednostka na osi",
+        "odczytywanie liczb z osi",
+        "os liczbowa",
+        "skala na osi",
+        "zaznaczanie liczb na osi"
+      ],
+      "szukaj": [
+        "jednostka",
+        "liczb",
+        "liczbowa",
+        "liczbowej",
+        "liczby",
+        "na",
+        "naturalne",
+        "odczytywanie",
+        "os",
+        "osi",
+        "skala",
+        "ulamki",
+        "z",
+        "zaznaczanie"
+      ]
     },
     {
       "id": "liczby.porownywanie",

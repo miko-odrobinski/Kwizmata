@@ -13,21 +13,22 @@ const program = JSON.parse(wczytaj('../public/data/program.json'));
 const { katalog } = zbudujKatalog(program);
 const plan = katalog.hasla.filter((h) => h.klasy.includes(4));
 const wynik = zbuduj({ program });
+const hasla4 = wynik.hasla.filter((h) => h.klasy.includes(4)); // Q12g-G1 dodaje hasła klasy V
 
 test('walidator Q12a: brak błędów, 28 haseł', () => {
   assert.deepEqual(wynik.bledy, []);
-  assert.equal(wynik.hasla.length, 28);
+  assert.equal(hasla4.length, 28);
   assert.equal(plan.length, 28);
 });
 
 test('pliki publiczne indeks.json i mapa.json są aktualne', () => {
   assert.equal(wczytaj('../public/data/encyklopedia/indeks.json'), serializuj(wynik.indeks));
   assert.equal(wczytaj('../public/data/encyklopedia/mapa.json'), serializuj(wynik.mapa));
-  assert.equal(wynik.indeks.liczbaHasel, 28);
+  assert.equal(wynik.indeks.liczbaHasel, 32);
 });
 
 test('hasła zgodne z katalogiem Q12d: id, tytuł, temat, typ, wymagania, prerekwizyty', () => {
-  const poId = new Map(wynik.hasla.map((h) => [h.id, h]));
+  const poId = new Map(hasla4.map((h) => [h.id, h]));
   const ids = new Set(plan.map((p) => p.id));
   assert.deepEqual([...poId.keys()].sort(), [...ids].sort());
   for (const p of plan) {
@@ -66,6 +67,6 @@ test('struktura: sekcje z katalogu, 1–3 przykłady z rozwiązaniem, typowe bł
 });
 
 test('treść klasy IV nie zawiera pojęć wyższych klas', () => {
-  const tekst = JSON.stringify(wynik.hasla.map(({ id, temat, prerekwizyty, powiazane, ...reszta }) => reszta)).toLowerCase();
+  const tekst = JSON.stringify(hasla4.map(({ id, temat, prerekwizyty, powiazane, ...reszta }) => reszta)).toLowerCase();
   for (const re of [/pierwiast/, /procent/, /(^|[^a-ząćęłńóśźż])równan/, /pitagoras/, /ujemn/, /nwd|nww/, /proporcj/]) assert.ok(!re.test(tekst), String(re));
 });

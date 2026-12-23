@@ -7,6 +7,7 @@ import { znajdzCykle } from './walidator.js';
 import { porownaj, normalizuj } from './tekst.js';
 import { KATALOG, SEKCJE_DOMYSLNE } from './katalog-zrodlo.js';
 
+const STATUSY = ['do-napisania', 'gotowe'];
 const RODZAJE = ['obowiązkowe', 'utrwalające', 'rozszerzenie'];
 const KLUCZ_RODZAJU = { 'obowiązkowe': 'obowiazkowe', 'utrwalające': 'utrwalajace', 'rozszerzenie': 'rozszerzajace' };
 const unik = (l) => [...new Set(l)].sort(porownaj);
@@ -35,6 +36,7 @@ export function zbudujKatalog(program, zrodlo = KATALOG) {
     if (!zagadnienia.length) blad('zagadnienia', id, 'hasło bez zagadnień');
     if (new Set(zagadnienia).size !== zagadnienia.length) blad('zagadnienia', id, 'powtórzone zagadnienie w haśle');
     for (const z of zagadnienia) if (!zag.has(z)) blad('osierocone', id, `zagadnienie „${z}” nie istnieje w program.json`);
+    if (opcje.status !== undefined && !STATUSY.includes(opcje.status)) blad('status', id, `status spoza listy: ${opcje.status}`);
     wpisy.set(id, { id, tytul, typ, temat: id.split('.')[0], zagadnienia: unik(zagadnienia), opcje });
   }
   const tytuly = new Map();
@@ -80,7 +82,7 @@ export function zbudujKatalog(program, zrodlo = KATALOG) {
     const sekcje = [...SEKCJE_DOMYSLNE[w.typ] ?? []];
     if (w.opcje.wzory && !sekcje.includes('wzory')) sekcje.splice(sekcje.includes('metody') ? sekcje.indexOf('metody') : 1, 0, 'wzory');
     return {
-      id: w.id, tytul: w.tytul, temat: w.temat, typ: w.typ, status: 'do-napisania',
+      id: w.id, tytul: w.tytul, temat: w.temat, typ: w.typ, status: w.opcje.status ?? 'do-napisania',
       klasy, etap: klasy[0], przypisania: przyp.length, zagadnienia: w.zagadnienia,
       rodzajePoKlasach: kolumna((k) => unik(przyp.filter((p) => p.klasa === k).map((p) => p.rodzaj))),
       zakres,

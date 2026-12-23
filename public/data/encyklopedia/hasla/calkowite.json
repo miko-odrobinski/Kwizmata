@@ -1,0 +1,493 @@
+{
+  "temat": "calkowite",
+  "hasla": [
+    {
+      "id": "calkowite.dzialania-calkowite",
+      "tytul": "Działania na liczbach całkowitych",
+      "temat": "calkowite",
+      "typ": "metoda",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.dzialania-calkowite"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.III.5"
+      ],
+      "synonimy": [
+        "dodawanie liczb ujemnych",
+        "odejmowanie liczb ujemnych",
+        "mnożenie liczb ujemnych",
+        "dzielenie liczb ujemnych",
+        "znak iloczynu i ilorazu",
+        "znaki w działaniach"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Dodawanie i odejmowanie liczb całkowitych możemy pokazać na osi liczbowej jako ruch od pierwszej liczby. Dodanie liczby dodatniej to ruch w prawo, a dodanie liczby ujemnej – ruch w lewo o jej wartość bezwzględną. Odjęcie liczby dodatniej to ruch w lewo, a odjęcie liczby ujemnej – ruch w prawo."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Odejmowanie zamieniamy na dodawanie liczby przeciwnej: $a-b=a+(-b)$. Dlatego odjęcie liczby ujemnej daje to samo, co dodanie liczby dodatniej: $5-(-3)=5+3=8$."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Dodawanie liczb o tych samych znakach: dodajemy wartości bezwzględne i zachowujemy wspólny znak, np. $-2+(-6)=-8$. Dodawanie liczb o różnych znakach: od większej wartości bezwzględnej odejmujemy mniejszą, a wynik ma znak liczby leżącej dalej od zera, np. $-9+4=-5$."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Mnożenie i dzielenie: gdy obie liczby mają jednakowe znaki, wynik jest dodatni; gdy znaki są różne – wynik jest ujemny. Najpierw ustalamy znak, potem mnożymy albo dzielimy wartości bezwzględne. Np. $-3\\cdot(-4)=12$, $-3\\cdot 4=-12$, $-12:(-4)=3$, $12:(-4)=-3$."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "tekst",
+          "tekst": "Zero: $0\\cdot a=0$ oraz $0:a=0$ dla $a\\ne 0$. Przez $0$ nie dzielimy. Mnożenie i dzielenie wykonujemy przed dodawaniem i odejmowaniem, np. $-2+3\\cdot(-4)=-2+(-12)=-14$."
+        },
+        {
+          "id": "b6",
+          "rodzaj": "wskazowka",
+          "tekst": "Brakującą liczbę znajdziesz działaniem odwrotnym: z $a+x=s$ wynika $x=s-a$, a z $x-a=s$ wynika $x=s+a$. Aby sprawdzić iloczyn lub iloraz, wykonaj działanie odwrotne: jeśli $-12:(-4)=3$, to $3\\cdot(-4)=-12$."
+        },
+        {
+          "id": "b7",
+          "rodzaj": "uwaga",
+          "tekst": "Liczby ujemne w działaniach zapisujemy w nawiasach, aby nie pomylić znaku liczby ze znakiem działania: $4+(-7)$, a nie $4+-7$."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Zapisz działanie z liczbami ujemnymi w nawiasach, np. $-2-(-5)$."
+        },
+        {
+          "id": "k2",
+          "tekst": "Jeśli w wyrażeniu jest mnożenie lub dzielenie, wykonaj je najpierw."
+        },
+        {
+          "id": "k3",
+          "tekst": "Odejmowanie zamień na dodawanie liczby przeciwnej: $a-b=a+(-b)$."
+        },
+        {
+          "id": "k4",
+          "tekst": "Dodawanie liczb o tych samych znakach: dodaj wartości bezwzględne i zachowaj znak."
+        },
+        {
+          "id": "k5",
+          "tekst": "Dodawanie liczb o różnych znakach: od większej wartości bezwzględnej odejmij mniejszą; znak wyniku to znak liczby dalszej od zera."
+        },
+        {
+          "id": "k6",
+          "tekst": "Mnożenie i dzielenie: znaki jednakowe dają wynik dodatni, różne – ujemny; potem działaj na wartościach bezwzględnych."
+        },
+        {
+          "id": "k7",
+          "tekst": "Sprawdź wynik na osi (dodawanie, odejmowanie) albo działaniem odwrotnym (mnożenie, dzielenie)."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Oblicz $-4+7$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Liczby mają różne znaki. Wartości bezwzględne: $\\left|⁠{-4}\\right|=4$ i $\\left|⁠7\\right|=7$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Odejmujemy mniejszą od większej: $7-4=3$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Dalej od zera leży $7$ (liczba dodatnia), więc wynik jest dodatni."
+            },
+            {
+              "id": "s4",
+              "tekst": "Na osi: od $-4$ idziemy $4$ jednostki w prawo do $0$ i jeszcze $3$ – do $3$."
+            }
+          ],
+          "odpowiedz": "$-4+7=3$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Oblicz $-3+(-5)$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obie liczby są ujemne. Dodajemy wartości bezwzględne: $3+5=8$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Zachowujemy znak minus."
+            },
+            {
+              "id": "s3",
+              "tekst": "Na osi: od $-3$ idziemy $5$ jednostek w lewo."
+            }
+          ],
+          "odpowiedz": "$-3+(-5)=-8$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Oblicz $2-(-6)$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Odejmowanie zamieniamy na dodawanie liczby przeciwnej: $2-(-6)=2+6$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Dodajemy: $2+6=8$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Na osi: od $2$ idziemy $6$ jednostek w prawo."
+            }
+          ],
+          "odpowiedz": "$2-(-6)=8$."
+        },
+        {
+          "id": "p4",
+          "tresc": "Oblicz $-7\\cdot(-3)$ oraz $-24:6$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "W iloczynie $-7\\cdot(-3)$ oba czynniki są ujemne, czyli mają jednakowe znaki – wynik jest dodatni. $7\\cdot 3=21$."
+            },
+            {
+              "id": "s2",
+              "tekst": "W ilorazie $-24:6$ znaki są różne – wynik jest ujemny. $24:6=4$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Sprawdzamy dzielenie: $-4\\cdot 6=-24$."
+            }
+          ],
+          "odpowiedz": "$-7\\cdot(-3)=21$ oraz $-24:6=-4$."
+        },
+        {
+          "id": "p5",
+          "tresc": "Oblicz $-5-3\\cdot(-2)$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Najpierw mnożenie: $3\\cdot(-2)=-6$, bo znaki są różne."
+            },
+            {
+              "id": "s2",
+              "tekst": "Zostaje $-5-(-6)$. Odejmowanie zamieniamy na dodawanie liczby przeciwnej: $-5+6$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Liczby mają różne znaki: $6-5=1$, a dalej od zera leży $6$, więc wynik jest dodatni."
+            }
+          ],
+          "odpowiedz": "$-5-3\\cdot(-2)=1$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "$2-(-6)=-4$ – odjęto $6$ od $2$.",
+          "poprawnie": "Odjęcie liczby ujemnej to dodanie jej przeciwnej: $2-(-6)=2+6=8$."
+        },
+        {
+          "id": "e2",
+          "blad": "$-3+(-5)=2$ – odjęto mniejszą wartość od większej.",
+          "poprawnie": "Liczby mają ten sam znak: dodajemy wartości bezwzględne i zachowujemy minus. $-3+(-5)=-8$."
+        },
+        {
+          "id": "e3",
+          "blad": "$-4+7=-3$ – znak wyniku wzięto od pierwszej liczby.",
+          "poprawnie": "Znak wyniku ma liczba leżąca dalej od zera. $7$ jest dalej niż $-4$, więc wynik jest dodatni: $-4+7=3$."
+        },
+        {
+          "id": "e4",
+          "blad": "$-7\\cdot(-3)=-21$ – „minus zostaje”.",
+          "poprawnie": "Czynniki mają jednakowe znaki, więc iloczyn jest dodatni: $-7\\cdot(-3)=21$."
+        },
+        {
+          "id": "e5",
+          "blad": "$-24:6=4$ – pominięto znak wyniku.",
+          "poprawnie": "Znaki są różne, więc iloraz jest ujemny: $-24:6=-4$. Sprawdzenie: $-4\\cdot 6=-24$."
+        },
+        {
+          "id": "e6",
+          "blad": "$-5-3\\cdot(-2)=-8\\cdot(-2)=16$ – działania wykonano od lewej do prawej.",
+          "poprawnie": "Mnożenie wykonujemy przed odejmowaniem: $-5-(-6)=1$."
+        }
+      ],
+      "prerekwizyty": [
+        "calkowite.liczby-calkowite",
+        "calkowite.wartosc-bezwzgledna"
+      ]
+    },
+    {
+      "id": "calkowite.liczby-calkowite",
+      "tytul": "Liczby całkowite i oś liczbowa",
+      "temat": "calkowite",
+      "typ": "pojecie",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.liczby-ujemne",
+        "kl5.os-calkowite"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.III.1",
+        "M.IV-VI.III.2",
+        "M.IV-VI.III.4",
+        "M.IV-VI.XII.5"
+      ],
+      "synonimy": [
+        "liczby ujemne",
+        "liczby przeciwne",
+        "termometr",
+        "temperatura ujemna",
+        "porównywanie liczb całkowitych"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Liczby całkowite to: $0$, liczby naturalne dodatnie $1, 2, 3, \\ldots$ oraz liczby ujemne $-1, -2, -3, \\ldots$. Liczby większe od $0$ nazywamy dodatnimi, a mniejsze od $0$ – ujemnymi. Zero nie jest ani dodatnie, ani ujemne."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Na osi liczbowej liczby ujemne leżą na lewo od zera, a dodatnie na prawo. Im dalej w prawo, tym liczba większa; im dalej w lewo, tym mniejsza. Np. $-3\\lt -2\\lt -1\\lt 0\\lt 1$."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Liczby przeciwne to dwie liczby leżące po przeciwnych stronach zera w tej samej odległości od niego, np. $3$ i $-3$. Różnią się tylko znakiem. Liczbą przeciwną do $0$ jest $0$."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Porównywanie: każda liczba ujemna jest mniejsza od zera i od każdej liczby dodatniej. Z dwóch liczb ujemnych większa jest ta, która leży bliżej zera, np. $-2\\gt -7$."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "tekst",
+          "tekst": "Termometr to pionowa oś liczbowa: wyżej leżą większe liczby. Temperatura $0^{\\circ}\\text{C}$ to zero skali, a $-5^{\\circ}\\text{C}$ oznacza pięć stopni poniżej zera i jest niższa niż $-2^{\\circ}\\text{C}$."
+        },
+        {
+          "id": "b6",
+          "rodzaj": "wskazowka",
+          "tekst": "Liczby ujemne opisują też poziom poniżej morza ($-30$ m), piętro podziemne windy ($-1$) czy dług na koncie ($-50$ zł). Zero jest wtedy punktem odniesienia: parterem, poziomem morza, saldem równym zero."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "os-termometr",
+          "plik": "calkowite/os-i-termometr.svg",
+          "opis": "Oś liczbowa od minus 5 do 5 z punktami A w minus 3 i B w 2 oraz pionowy termometr ze skalą od minus 10 do 10 stopni Celsjusza, na którym słupek wskazuje minus 5 stopni.",
+          "podpis": "Oś liczbowa i termometr: $A=-3$, $B=2$; słupek termometru wskazuje $-5^{\\circ}\\text{C}$."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Nurek jest $12$ m poniżej poziomu morza, a mewa $5$ m nad nim. Zapisz położenie każdego z nich liczbą (poziom morza to $0$) i wskaż, kto jest wyżej.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Poniżej zera zapisujemy liczbą ujemną: nurek jest na wysokości $-12$ m."
+            },
+            {
+              "id": "s2",
+              "tekst": "Powyżej zera zapisujemy liczbą dodatnią: mewa jest na wysokości $5$ m."
+            },
+            {
+              "id": "s3",
+              "tekst": "Liczba dodatnia jest większa od ujemnej: $5\\gt -12$."
+            }
+          ],
+          "odpowiedz": "Nurek: $-12$ m, mewa: $5$ m. Wyżej jest mewa."
+        },
+        {
+          "id": "p2",
+          "tresc": "Uporządkuj rosnąco liczby $3$, $-5$, $0$, $-1$, $2$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Ujemne: $-5$ i $-1$. Większa jest ta bliżej zera, więc $-5\\lt -1$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Następnie $0$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Dodatnie: $2\\lt 3$."
+            }
+          ],
+          "odpowiedz": "$-5\\lt -1\\lt 0\\lt 2\\lt 3$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Rano termometr pokazywał $-6^{\\circ}\\text{C}$, a w południe $-2^{\\circ}\\text{C}$. Kiedy było cieplej i o ile stopni?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Na pionowej osi $-2$ leży wyżej niż $-6$, więc $-2\\gt -6$: cieplej było w południe."
+            },
+            {
+              "id": "s2",
+              "tekst": "Od $-6$ do $-2$ jest $4$ jednostki na osi."
+            }
+          ],
+          "odpowiedz": "Cieplej było w południe, o $4$ stopnie."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uznanie, że $-7\\gt -2$, bo $7\\gt 2$.",
+          "poprawnie": "Z liczb ujemnych większa jest ta bliżej zera: $-2\\gt -7$. Na osi $-2$ leży na prawo od $-7$."
+        },
+        {
+          "id": "e2",
+          "blad": "Zapisanie temperatury „$5$ stopni poniżej zera” jako $5^{\\circ}\\text{C}$.",
+          "poprawnie": "Pięć stopni poniżej zera to $-5^{\\circ}\\text{C}$. Znak minus mówi, po której stronie zera leży liczba."
+        },
+        {
+          "id": "e3",
+          "blad": "Uznanie zera za liczbę dodatnią.",
+          "poprawnie": "Zero nie jest ani dodatnie, ani ujemne. Leży na osi między liczbami ujemnymi i dodatnimi."
+        }
+      ],
+      "prerekwizyty": [
+        "liczby.os-liczbowa"
+      ]
+    },
+    {
+      "id": "calkowite.wartosc-bezwzgledna",
+      "tytul": "Wartość bezwzględna",
+      "temat": "calkowite",
+      "typ": "pojecie",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.wartosc-bezwzgledna"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.III.3"
+      ],
+      "synonimy": [
+        "moduł liczby",
+        "odległość od zera"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Wartość bezwzględna liczby to jej odległość od zera na osi liczbowej. Wartość bezwzględną liczby $a$ zapisujemy $|a|$."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Odległość nie jest ujemna, więc wartość bezwzględna jest zawsze równa $0$ lub większa od $0$. Np. $\\left|⁠5\\right|=5$, $\\left|⁠{-5}\\right|=5$, $\\left|⁠0\\right|=0$. Liczby przeciwne leżą w tej samej odległości od zera, więc mają równe wartości bezwzględne."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "uwaga",
+          "tekst": "Wartość bezwzględna liczby dodatniej i zera jest równa tej liczbie, a wartość bezwzględna liczby ujemnej jest liczbą do niej przeciwną: $\\left|⁠{-9}\\right|=9$."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "wskazowka",
+          "tekst": "Aby porównać wartości bezwzględne, porównaj odległości od zera, a nie same liczby. Np. $\\left|⁠{-8}\\right|\\gt \\left|⁠5\\right|$, bo $8\\gt 5$, chociaż $-8\\lt 5$."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "odleglosc",
+          "plik": "calkowite/odleglosc-od-zera.svg",
+          "opis": "Oś liczbowa od minus 6 do 6. Punkty A w minus 4 i B w 4 leżą po przeciwnych stronach zera, każdy w odległości 4 od zera, więc wartość bezwzględna każdej z tych liczb jest równa 4.",
+          "podpis": "Liczby $-4$ i $4$ są w tej samej odległości od zera: $\\left|⁠{-4}\\right|=4$ i $\\left|⁠4\\right|=4$."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Oblicz $\\left|⁠{-6}\\right|$, $\\left|⁠4\\right|$ i $\\left|⁠0\\right|$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$-6$ leży $6$ jednostek od zera, więc $\\left|⁠{-6}\\right|=6$."
+            },
+            {
+              "id": "s2",
+              "tekst": "$4$ leży $4$ jednostki od zera, więc $\\left|⁠4\\right|=4$."
+            },
+            {
+              "id": "s3",
+              "tekst": "$0$ leży w zerze, więc $\\left|⁠0\\right|=0$."
+            }
+          ],
+          "odpowiedz": "$\\left|⁠{-6}\\right|=6$, $\\left|⁠4\\right|=4$, $\\left|⁠0\\right|=0$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Porównaj $\\left|⁠{-3}\\right|$ i $\\left|⁠2\\right|$ oraz same liczby $-3$ i $2$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wartości bezwzględne: $\\left|⁠{-3}\\right|=3$ i $\\left|⁠2\\right|=2$, więc $\\left|⁠{-3}\\right|\\gt \\left|⁠2\\right|$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Same liczby: $-3$ leży na lewo od $2$, więc $-3\\lt 2$."
+            }
+          ],
+          "odpowiedz": "$\\left|⁠{-3}\\right|\\gt \\left|⁠2\\right|$, ale $-3\\lt 2$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Które liczby całkowite mają wartość bezwzględną równą $4$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Szukamy liczb leżących $4$ jednostki od zera na osi (rysunek w tym haśle)."
+            },
+            {
+              "id": "s2",
+              "tekst": "Po prawej stronie zera jest to liczba $4$, po lewej – liczba $-4$."
+            }
+          ],
+          "odpowiedz": "Liczby $4$ i $-4$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Zapisanie, że $\\left|⁠{-6}\\right|=-6$.",
+          "poprawnie": "Odległość nie może być ujemna. $-6$ leży $6$ jednostek od zera, więc $\\left|⁠{-6}\\right|=6$."
+        },
+        {
+          "id": "e2",
+          "blad": "Uznanie, że $\\left|⁠{-9}\\right|\\lt \\left|⁠{-2}\\right|$, bo $-9\\lt -2$.",
+          "poprawnie": "Porównujemy odległości od zera: $\\left|⁠{-9}\\right|=9$ i $\\left|⁠{-2}\\right|=2$, więc $\\left|⁠{-9}\\right|\\gt \\left|⁠{-2}\\right|$."
+        },
+        {
+          "id": "e3",
+          "blad": "Uznanie, że tylko liczba $4$ ma wartość bezwzględną $4$.",
+          "poprawnie": "Odległość $4$ od zera mają dwie liczby: $4$ i $-4$."
+        }
+      ],
+      "prerekwizyty": [
+        "calkowite.liczby-calkowite"
+      ]
+    }
+  ]
+}

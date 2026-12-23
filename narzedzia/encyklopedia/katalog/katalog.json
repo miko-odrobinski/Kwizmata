@@ -278,7 +278,7 @@
       "tytul": "Prostopadłościan i rozpoznawanie brył",
       "temat": "bryly",
       "typ": "pojecie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -421,7 +421,7 @@
       "tytul": "Działania na liczbach całkowitych",
       "temat": "calkowite",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         5,
         6,
@@ -487,7 +487,7 @@
       "tytul": "Liczby całkowite i oś liczbowa",
       "temat": "calkowite",
       "typ": "pojecie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         5,
         6,
@@ -558,7 +558,7 @@
       "tytul": "Wartość bezwzględna",
       "temat": "calkowite",
       "typ": "pojecie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         5,
         6,
@@ -622,7 +622,7 @@
       "tytul": "Odczytywanie danych z tabel, diagramów i wykresów",
       "temat": "dane",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -1078,7 +1078,7 @@
       "tytul": "Kąty: rodzaje, mierzenie i porównywanie",
       "temat": "geometria",
       "typ": "pojecie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -1350,7 +1350,7 @@
       "tytul": "Obwód wielokąta",
       "temat": "geometria",
       "typ": "wzor",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -1419,7 +1419,7 @@
       "tytul": "Koło i okrąg",
       "temat": "geometria",
       "typ": "pojecie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -1613,7 +1613,7 @@
       "tytul": "Pola prostokąta, równoległoboku, trójkąta i trapezu",
       "temat": "geometria",
       "typ": "wzor",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -1694,7 +1694,7 @@
       "tytul": "Punkty, proste i odcinki",
       "temat": "geometria",
       "typ": "pojecie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -2058,7 +2058,7 @@
       "tytul": "Wielokąty i wielokąty foremne",
       "temat": "geometria",
       "typ": "pojecie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         7,
@@ -2123,7 +2123,7 @@
       "tytul": "Działania na liczbach naturalnych",
       "temat": "liczby",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -2199,7 +2199,7 @@
       "tytul": "Dzielenie z resztą",
       "temat": "liczby",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -2267,7 +2267,7 @@
       "tytul": "Kolejność działań i wyrażenia arytmetyczne",
       "temat": "liczby",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -2411,7 +2411,7 @@
       "tytul": "Oś liczbowa",
       "temat": "liczby",
       "typ": "pojecie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         5,
         6
@@ -2472,7 +2472,7 @@
       "tytul": "Porównywanie liczb",
       "temat": "liczby",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -2544,7 +2544,7 @@
       "tytul": "Zaokrąglanie i szacowanie",
       "temat": "liczby",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -2623,7 +2623,7 @@
       "tytul": "Zapis liczb: dziesiętny i rzymski",
       "temat": "liczby",
       "typ": "pojecie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -2760,7 +2760,7 @@
       "tytul": "Obliczenia zegarowe i kalendarzowe",
       "temat": "miary",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -2836,7 +2836,7 @@
       "tytul": "Jednostki długości i masy",
       "temat": "miary",
       "typ": "zestawienie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -2983,7 +2983,7 @@
       "tytul": "Wyrażenia dwumianowane",
       "temat": "miary",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -3494,7 +3494,7 @@
       "tytul": "Potęgi: kwadraty, sześciany i zapis potęgowy",
       "temat": "potegi-pierwiastki",
       "typ": "pojecie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -3573,7 +3573,7 @@
       "tytul": "Oszczędzanie",
       "temat": "praktyczne",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -3737,7 +3737,7 @@
       "tytul": "Zakupy i cenniki",
       "temat": "praktyczne",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -4083,7 +4083,7 @@
       "tytul": "Skala",
       "temat": "proporcje",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -4366,7 +4366,7 @@
       "tytul": "Dodawanie i odejmowanie ułamków zwykłych",
       "temat": "ulamki",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -4440,7 +4440,7 @@
       "tytul": "Działania na ułamkach dziesiętnych",
       "temat": "ulamki",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -4514,7 +4514,7 @@
       "tytul": "Liczby mieszane",
       "temat": "ulamki",
       "typ": "pojecie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -4644,7 +4644,7 @@
       "tytul": "Porównywanie ułamków zwykłych",
       "temat": "ulamki",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -4714,7 +4714,7 @@
       "tytul": "Skracanie i rozszerzanie ułamków, wspólny mianownik",
       "temat": "ulamki",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -4785,7 +4785,7 @@
       "tytul": "Ułamek jako część całości i iloraz",
       "temat": "ulamki",
       "typ": "pojecie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,
@@ -4924,7 +4924,7 @@
       "tytul": "Ułamki dziesiętne: zapis i porównywanie",
       "temat": "ulamki",
       "typ": "pojecie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         4,
         5,

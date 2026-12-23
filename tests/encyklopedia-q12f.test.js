@@ -105,7 +105,8 @@ test('haslaKlasy: tylko hasła przypisane do klasy, bez duplikatów, z tytułem 
     for (const x of lista) { assert.ok(x.haslo.klasy.includes(k)); assert.equal(x.tytul, L.tytulHasla(x.haslo, k)); }
   }
   assert.equal(L.haslaKlasy(model, stan(4)).length, 28);
-  for (const k of [5, 6, 7, 8]) assert.equal(L.haslaKlasy(model, stan(k)).length, 0, 'treści tylko dla klasy IV');
+  assert.equal(L.haslaKlasy(model, stan(5)).length, 4, 'klasa V: hasła Q12g-G1');
+  for (const k of [6, 7, 8]) assert.equal(L.haslaKlasy(model, stan(k)).length, 0, 'treści tylko dla klas IV–V');
   const bryly = L.haslaKlasy(model, stan(4)).find((x) => x.haslo.id === 'bryly.rozpoznawanie-bryl');
   assert.equal(bryly.tytul, 'Prostopadłościan i graniastosłupy');
   assert.notEqual(bryly.tytul, bryly.haslo.tytul);

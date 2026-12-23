@@ -1555,7 +1555,9 @@
       }
     },
     "kl5.dzialania-calkowite": {
-      "hasla": [],
+      "hasla": [
+        "calkowite.dzialania-calkowite"
+      ],
       "klasy": {
         "5": {
           "podstawa": "pp2017",
@@ -1563,7 +1565,9 @@
           "wymagania": [
             "M.IV-VI.III.5"
           ],
-          "hasla": []
+          "hasla": [
+            "calkowite.dzialania-calkowite"
+          ]
         },
         "6": {
           "podstawa": "pp2017",
@@ -1777,7 +1781,9 @@
       }
     },
     "kl5.liczby-ujemne": {
-      "hasla": [],
+      "hasla": [
+        "calkowite.liczby-calkowite"
+      ],
       "klasy": {
         "5": {
           "podstawa": "pp2017",
@@ -1786,7 +1792,9 @@
             "M.IV-VI.III.1",
             "M.IV-VI.XII.5"
           ],
-          "hasla": []
+          "hasla": [
+            "calkowite.liczby-calkowite"
+          ]
         },
         "6": {
           "podstawa": "pp2017",
@@ -1936,7 +1944,9 @@
       }
     },
     "kl5.os-calkowite": {
-      "hasla": [],
+      "hasla": [
+        "calkowite.liczby-calkowite"
+      ],
       "klasy": {
         "5": {
           "podstawa": "pp2017",
@@ -1945,7 +1955,9 @@
             "M.IV-VI.III.2",
             "M.IV-VI.III.4"
           ],
-          "hasla": []
+          "hasla": [
+            "calkowite.liczby-calkowite"
+          ]
         },
         "6": {
           "podstawa": "pp2017",
@@ -1977,7 +1989,9 @@
       }
     },
     "kl5.os-liczbowa": {
-      "hasla": [],
+      "hasla": [
+        "liczby.os-liczbowa"
+      ],
       "klasy": {
         "5": {
           "podstawa": "pp2017",
@@ -1985,7 +1999,9 @@
           "wymagania": [
             "M.IV-VI.I.2"
           ],
-          "hasla": []
+          "hasla": [
+            "liczby.os-liczbowa"
+          ]
         },
         "6": {
           "podstawa": "pp2017",
@@ -1998,7 +2014,9 @@
       }
     },
     "kl5.os-ulamki": {
-      "hasla": [],
+      "hasla": [
+        "liczby.os-liczbowa"
+      ],
       "klasy": {
         "5": {
           "podstawa": "pp2017",
@@ -2006,7 +2024,9 @@
           "wymagania": [
             "M.IV-VI.IV.7"
           ],
-          "hasla": []
+          "hasla": [
+            "liczby.os-liczbowa"
+          ]
         },
         "6": {
           "podstawa": "pp2017",
@@ -2321,7 +2341,9 @@
       }
     },
     "kl5.wartosc-bezwzgledna": {
-      "hasla": [],
+      "hasla": [
+        "calkowite.wartosc-bezwzgledna"
+      ],
       "klasy": {
         "5": {
           "podstawa": "pp2017",
@@ -2329,7 +2351,9 @@
           "wymagania": [
             "M.IV-VI.III.3"
           ],
-          "hasla": []
+          "hasla": [
+            "calkowite.wartosc-bezwzgledna"
+          ]
         },
         "6": {
           "podstawa": "pp2017",

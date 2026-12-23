@@ -379,6 +379,142 @@
       ]
     },
     {
+      "id": "liczby.os-liczbowa",
+      "tytul": "Oś liczbowa",
+      "temat": "liczby",
+      "typ": "pojecie",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.os-liczbowa",
+        "kl5.os-ulamki"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.I.2",
+        "M.IV-VI.IV.7"
+      ],
+      "synonimy": [
+        "skala na osi",
+        "odczytywanie liczb z osi",
+        "zaznaczanie liczb na osi",
+        "jednostka na osi"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Oś liczbowa to prosta, na której wybieramy punkt odpowiadający liczbie $0$, jednostkę (odcinek od $0$ do $1$) i kierunek rosnących liczb – zwykle w prawo. Każdej liczbie odpowiada na osi jeden punkt. Z dwóch liczb większa leży po prawej stronie."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Kreski na osi leżą w równych odstępach. Jeśli jednostkę podzielono na $4$ równe części, to jedna część ma długość $\\frac{1}{4}$. Kolejne kreski za zerem opisują więc liczby $\\frac{1}{4}$, $\\frac{2}{4}=\\frac{1}{2}$, $\\frac{3}{4}$, $1$, $1\\frac{1}{4}$ i dalej. Jeśli jednostkę podzielono na $10$ części, kreski odpowiadają liczbom $0{,}1$, $0{,}2$, $0{,}3$ itd."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "wskazowka",
+          "tekst": "Skalę osi ustalasz z dwóch opisanych kresek: odejmij ich liczby i podziel wynik przez liczbę odstępów między nimi. Odczyt: od znanej kreski przesuwaj się w prawo (liczba rośnie) lub w lewo (maleje) o tyle odstępów, ile dzieli ją od punktu. Zaznaczanie: odmierz od znanej kreski tyle odstępów, ile trzeba, i narysuj punkt dokładnie na kresce."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "uwaga",
+          "tekst": "Licz odstępy, nie kreski. Od kreski $2$ do kreski $5$ jest $3$ odstępy jednostkowe, choć kresek (z oboma końcami) jest $4$."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "os-ulamki",
+          "plik": "liczby/os-liczbowa.svg",
+          "opis": "Oś liczbowa od 0 do 3, w której każda jednostka jest podzielona na 4 równe części. Punkt A leży w 3/4, punkt B w 1 1/2, a punkt C w 2 1/4.",
+          "podpis": "Oś liczbowa z jednostką podzieloną na $4$ równe części: $A=\\frac{3}{4}$, $B=1\\frac{1}{2}$, $C=2\\frac{1}{4}$."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Punkt $A$ na osi odpowiada liczbie $20$, a punkt $B$ – liczbie $50$. Między nimi jest $5$ równych odstępów. Jaką liczbę oznacza jeden odstęp i jaką liczbę oznacza punkt leżący $2$ odstępy na prawo od $A$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Różnica liczb: $50-20=30$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Jeden odstęp: $30:5=6$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Dwa odstępy na prawo od $A$: $20+2\\cdot 6=32$."
+            }
+          ],
+          "odpowiedz": "Jeden odstęp to $6$, a szukany punkt odpowiada liczbie $32$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Na rysunku w tym haśle jednostkę podzielono na $4$ równe części. Jakie liczby oznaczają punkty $A$, $B$ i $C$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Jedna część ma długość $\\frac{1}{4}$."
+            },
+            {
+              "id": "s2",
+              "tekst": "$A$ jest $3$ części od zera, czyli $\\frac{3}{4}$."
+            },
+            {
+              "id": "s3",
+              "tekst": "$B$ jest $6$ części od zera: $\\frac{6}{4}=1\\frac{2}{4}=1\\frac{1}{2}$."
+            },
+            {
+              "id": "s4",
+              "tekst": "$C$ jest $9$ części od zera: $\\frac{9}{4}=2\\frac{1}{4}$."
+            }
+          ],
+          "odpowiedz": "$A=\\frac{3}{4}$, $B=1\\frac{1}{2}$, $C=2\\frac{1}{4}$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Jak zaznaczyć na osi liczbę $0{,}3$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dzielimy odcinek od $0$ do $1$ na $10$ równych części. Jedna część to $0{,}1=\\frac{1}{10}$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Liczba $0{,}3=\\frac{3}{10}$ to $3$ takie części."
+            },
+            {
+              "id": "s3",
+              "tekst": "Odmierzamy $3$ części w prawo od zera i rysujemy punkt na trzeciej kresce."
+            }
+          ],
+          "odpowiedz": "Punkt $0{,}3$ leży na trzeciej kresce na prawo od zera."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Przy skali z $5$ kreskami między $0$ i $10$ (razem z końcami) uznano, że jeden odstęp to $10:5=2$.",
+          "poprawnie": "Liczymy odstępy, nie kreski. Pięć kresek z końcami to $4$ odstępy, więc jeden odstęp to $10:4=2{,}5$."
+        },
+        {
+          "id": "e2",
+          "blad": "Ułamek $\\frac{1}{4}$ zaznaczono w połowie odcinka od $0$ do $1$.",
+          "poprawnie": "W połowie leży $\\frac{1}{2}$. Dla $\\frac{1}{4}$ dzielimy jednostkę na $4$ równe części i bierzemy pierwszą z nich."
+        },
+        {
+          "id": "e3",
+          "blad": "Liczby $1$, $2$ i $10$ narysowano w równych odstępach.",
+          "poprawnie": "Odległości na osi odpowiadają różnicom liczb: od $2$ do $10$ jest osiem jednostek, a od $1$ do $2$ tylko jedna."
+        }
+      ],
+      "prerekwizyty": [
+        "liczby.porownywanie"
+      ]
+    },
+    {
       "id": "liczby.porownywanie",
       "tytul": "Porównywanie liczb",
       "temat": "liczby",

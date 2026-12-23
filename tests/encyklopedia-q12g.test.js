@@ -184,7 +184,8 @@ test('walidacja zbioru: waliduj() przekazuje czytnik, a dane rzeczywiste pozosta
   const rzeczywiste = waliduj(wczytajPliki(), program, { czytajGrafike: czytnik });
   assert.deepEqual(rzeczywiste.bledy, []);
   assert.ok(rzeczywiste.hasla.length > 0);
-  assert.ok(rzeczywiste.hasla.every((h) => !('grafiki' in h)), 'Q12g-G0 nie dodaje jeszcze grafik do haseł');
+  assert.deepEqual(rzeczywiste.hasla.filter((h) => 'grafiki' in h).map((h) => h.id).sort(),
+    ['calkowite.liczby-calkowite', 'calkowite.wartosc-bezwzgledna', 'liczby.os-liczbowa'], 'grafiki dodane w Q12g-G1');
   assert.ok(zagadnieniaProgramu(program).size && kodyWymagan(program).size);
 });
 
