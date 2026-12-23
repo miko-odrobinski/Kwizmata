@@ -4,7 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "encyklopedia:waliduj": "node narzedzia/encyklopedia/narzedzie.js waliduj",
+    "encyklopedia:buduj": "node narzedzia/encyklopedia/narzedzie.js buduj",
+    "encyklopedia:sprawdz": "node narzedzia/encyklopedia/narzedzie.js sprawdz"
   },
   "engines": {
     "node": ">=18"

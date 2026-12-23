@@ -1,0 +1,35 @@
+{
+  "temat": "liczby",
+  "hasla": [
+    {
+      "id": "liczby.demo-porownywanie",
+      "tytul": "Porównywanie liczb (demo)",
+      "temat": "liczby",
+      "typ": "metoda",
+      "klasy": [4, 5, 6],
+      "zagadnienia": ["kl4.porownywanie"],
+      "synonimy": ["większa mniejsza", "znaki nierówności"],
+      "streszczenie": {
+        "4": "Porównujemy liczby naturalne cyfra po cyfrze.",
+        "5": "Porównujemy liczby naturalne i dziesiętne."
+      },
+      "bloki": [
+        { "id": "def", "rodzaj": "definicja", "tekst": "Liczba $a$ jest większa od $b$, gdy $a \\gt b$." },
+        { "id": "uw6", "klasy": [6], "rodzaj": "uwaga", "tekst": "Cena 5\\$ to nie wzór: $\\frac{1}{2} \\lt \\frac{3}{4}$." }
+      ],
+      "wzory": [
+        { "id": "w1", "nazwa": "Nierówność", "zapis": "\\frac{1}{2} \\lt 0{,}75", "opis": "Ułamek i liczba dziesiętna." }
+      ],
+      "kroki": [
+        { "id": "k1", "tekst": "Porównaj liczbę cyfr." },
+        { "id": "k2", "klasy": [5, 6], "tekst": "Wyrównaj miejsca po przecinku.", "zapis": "0{,}5 = 0{,}50" }
+      ],
+      "przyklady": [
+        { "id": "p1", "tresc": "Która liczba jest większa: $305$ czy $350$?", "kroki": [{ "id": "a", "tekst": "Setki są równe, więc patrzymy na dziesiątki.", "zapis": "0 \\lt 5" }], "odpowiedz": "$350$" }
+      ],
+      "typoweBledy": [
+        { "id": "b1", "blad": "Dłuższy zapis po przecinku zawsze oznacza większą liczbę.", "poprawnie": "$0{,}5 \\gt 0{,}45$" }
+      ]
+    }
+  ]
+}

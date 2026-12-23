@@ -186,6 +186,7 @@
             {
               "id": "kl4.porownywanie",
               "nazwa": "Porównywanie liczb",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.liczby.porownywanie"
               ],
@@ -196,6 +197,7 @@
             {
               "id": "kl4.zaokraglanie",
               "nazwa": "Zaokrąglanie liczb",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.liczby.zaokraglanie"
               ],
@@ -206,6 +208,7 @@
             {
               "id": "kl4.rzymskie",
               "nazwa": "Liczby rzymskie",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.liczby.rzymskie"
               ],
@@ -216,6 +219,7 @@
             {
               "id": "kl4.dodawanie-odejmowanie",
               "nazwa": "Dodawanie i odejmowanie",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.liczby.dodawanie-odejmowanie"
               ],
@@ -226,6 +230,7 @@
             {
               "id": "kl4.mnozenie-dzielenie",
               "nazwa": "Mnożenie i dzielenie",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.liczby.mnozenie-dzielenie"
               ],
@@ -236,6 +241,7 @@
             {
               "id": "kl4.porownywanie-roznicowe",
               "nazwa": "Porównywanie różnicowe i ilorazowe",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.liczby.porownywanie-roznicowe"
               ],
@@ -246,6 +252,7 @@
             {
               "id": "kl4.dzielenie-z-reszta",
               "nazwa": "Dzielenie z resztą",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.liczby.dzielenie-z-reszta"
               ],
@@ -256,6 +263,7 @@
             {
               "id": "kl4.kolejnosc-dzialan",
               "nazwa": "Kolejność działań",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.liczby.kolejnosc-dzialan"
               ],
@@ -266,6 +274,7 @@
             {
               "id": "kl4.potegi",
               "nazwa": "Kwadraty i sześciany",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.liczby.potegi"
               ],
@@ -276,6 +285,7 @@
             {
               "id": "kl4.szacowanie",
               "nazwa": "Szacowanie wyników",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.liczby.szacowanie"
               ],
@@ -286,6 +296,7 @@
             {
               "id": "kl4.zakupy",
               "nazwa": "Zakupy",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.liczby.zakupy"
               ],
@@ -302,6 +313,7 @@
             {
               "id": "kl4.czesc-calosci",
               "nazwa": "Ułamek jako część całości",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.ulamki.czesc-calosci"
               ],
@@ -312,6 +324,7 @@
             {
               "id": "kl4.iloraz",
               "nazwa": "Ułamek jako iloraz",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.ulamki.iloraz"
               ],
@@ -322,6 +335,7 @@
             {
               "id": "kl4.skracanie-rozszerzanie",
               "nazwa": "Skracanie i rozszerzanie",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.ulamki.skracanie-rozszerzanie"
               ],
@@ -332,6 +346,7 @@
             {
               "id": "kl4.liczby-mieszane",
               "nazwa": "Liczby mieszane",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.ulamki.liczby-mieszane"
               ],
@@ -342,6 +357,7 @@
             {
               "id": "kl4.porownywanie-ulamkow",
               "nazwa": "Porównywanie ułamków zwykłych",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.ulamki.porownywanie-ulamkow"
               ],
@@ -352,6 +368,7 @@
             {
               "id": "kl4.dodawanie-ulamkow",
               "nazwa": "Dodawanie i odejmowanie ułamków o jednakowych mianownikach",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.ulamki.dodawanie-ulamkow"
               ],
@@ -362,6 +379,7 @@
             {
               "id": "kl4.zapis-dziesietny",
               "nazwa": "Zapis dziesiętny",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.ulamki.zapis-dziesietny"
               ],
@@ -377,6 +395,7 @@
             {
               "id": "kl4.porownywanie-dziesietnych",
               "nazwa": "Porównywanie ułamków dziesiętnych",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.ulamki.porownywanie-dziesietnych"
               ],
@@ -391,6 +410,7 @@
             {
               "id": "kl4.dzialania-dziesietne",
               "nazwa": "Dodawanie i odejmowanie ułamków dziesiętnych",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.ulamki.dzialania-dziesietne"
               ],
@@ -407,6 +427,7 @@
             {
               "id": "kl4.dlugosc",
               "nazwa": "Jednostki długości",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.miary.dlugosc"
               ],
@@ -417,6 +438,7 @@
             {
               "id": "kl4.masa",
               "nazwa": "Jednostki masy",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.miary.masa"
               ],
@@ -427,6 +449,7 @@
             {
               "id": "kl4.zegar",
               "nazwa": "Obliczenia zegarowe",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.miary.zegar"
               ],
@@ -437,6 +460,7 @@
             {
               "id": "kl4.kalendarz",
               "nazwa": "Obliczenia kalendarzowe",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.miary.kalendarz"
               ],
@@ -447,6 +471,7 @@
             {
               "id": "kl4.dwumianowane",
               "nazwa": "Wyrażenia dwumianowane",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.miary.dwumianowane"
               ],
@@ -461,6 +486,7 @@
             {
               "id": "kl4.skala",
               "nazwa": "Skala",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.miary.skala"
               ],
@@ -471,6 +497,7 @@
             {
               "id": "kl4.oszczedzanie",
               "nazwa": "Oszczędzanie",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.miary.oszczedzanie"
               ],
@@ -487,6 +514,7 @@
             {
               "id": "kl4.katy",
               "nazwa": "Rodzaje kątów",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.figury.katy"
               ],
@@ -497,6 +525,7 @@
             {
               "id": "kl4.proste",
               "nazwa": "Proste równoległe i prostopadłe",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.figury.proste"
               ],
@@ -507,6 +536,7 @@
             {
               "id": "kl4.okrag",
               "nazwa": "Koło i okrąg",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.figury.okrag"
               ],
@@ -517,6 +547,7 @@
             {
               "id": "kl4.wielokaty",
               "nazwa": "Wielokąty",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.figury.wielokaty"
               ],
@@ -527,6 +558,7 @@
             {
               "id": "kl4.obwod",
               "nazwa": "Obwód wielokąta",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.figury.obwod"
               ],
@@ -537,6 +569,7 @@
             {
               "id": "kl4.pole-prostokata",
               "nazwa": "Pole prostokąta",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.figury.pole-prostokata"
               ],
@@ -547,6 +580,7 @@
             {
               "id": "kl4.prostopadloscian",
               "nazwa": "Prostopadłościan",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.figury.prostopadloscian"
               ],
@@ -567,6 +601,7 @@
             {
               "id": "kl4.tabela",
               "nazwa": "Odczytywanie danych",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.dane.tabela"
               ],
@@ -577,6 +612,7 @@
             {
               "id": "kl4.cennik",
               "nazwa": "Cennik i koszt zakupów",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.dane.cennik"
               ],
@@ -601,6 +637,7 @@
             {
               "id": "kl4.porownywanie",
               "nazwa": "Porównywanie liczb",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.liczby.porownywanie"
               ],
@@ -611,6 +648,7 @@
             {
               "id": "kl4.zaokraglanie",
               "nazwa": "Zaokrąglanie liczb",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.liczby.zaokraglanie"
               ],
@@ -621,6 +659,7 @@
             {
               "id": "kl4.rzymskie",
               "nazwa": "Liczby rzymskie",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.liczby.rzymskie"
               ],
@@ -631,6 +670,7 @@
             {
               "id": "kl4.dodawanie-odejmowanie",
               "nazwa": "Dodawanie i odejmowanie",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.liczby.dodawanie-odejmowanie"
               ],
@@ -641,6 +681,7 @@
             {
               "id": "kl4.mnozenie-dzielenie",
               "nazwa": "Mnożenie i dzielenie",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.liczby.mnozenie-dzielenie"
               ],
@@ -651,6 +692,7 @@
             {
               "id": "kl4.porownywanie-roznicowe",
               "nazwa": "Porównywanie różnicowe i ilorazowe",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.liczby.porownywanie-roznicowe"
               ],
@@ -661,6 +703,7 @@
             {
               "id": "kl4.dzielenie-z-reszta",
               "nazwa": "Dzielenie z resztą",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.liczby.dzielenie-z-reszta"
               ],
@@ -671,6 +714,7 @@
             {
               "id": "kl4.kolejnosc-dzialan",
               "nazwa": "Kolejność działań",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.liczby.kolejnosc-dzialan"
               ],
@@ -681,6 +725,7 @@
             {
               "id": "kl4.potegi",
               "nazwa": "Kwadraty i sześciany",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.liczby.potegi"
               ],
@@ -691,6 +736,7 @@
             {
               "id": "kl4.szacowanie",
               "nazwa": "Szacowanie wyników",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.liczby.szacowanie"
               ],
@@ -701,6 +747,7 @@
             {
               "id": "kl5.os-liczbowa",
               "nazwa": "Liczby naturalne na osi liczbowej",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.liczby.os-liczbowa"
               ],
@@ -717,6 +764,7 @@
             {
               "id": "kl5.cechy-podzielnosci",
               "nazwa": "Cechy podzielności",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.podzielnosc.cechy-podzielnosci"
               ],
@@ -727,6 +775,7 @@
             {
               "id": "kl5.liczby-pierwsze",
               "nazwa": "Liczby pierwsze i złożone",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.podzielnosc.liczby-pierwsze"
               ],
@@ -738,6 +787,7 @@
             {
               "id": "kl5.nwd-nww",
               "nazwa": "Wielokrotności, NWD i NWW",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.podzielnosc.nwd-nww"
               ],
@@ -749,6 +799,7 @@
             {
               "id": "kl5.rozklad-na-czynniki",
               "nazwa": "Rozkład na czynniki pierwsze",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.podzielnosc.rozklad-na-czynniki"
               ],
@@ -765,6 +816,7 @@
             {
               "id": "kl4.czesc-calosci",
               "nazwa": "Ułamek jako część całości",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.ulamki.czesc-calosci"
               ],
@@ -775,6 +827,7 @@
             {
               "id": "kl4.iloraz",
               "nazwa": "Ułamek jako iloraz",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.ulamki.iloraz"
               ],
@@ -785,6 +838,7 @@
             {
               "id": "kl4.skracanie-rozszerzanie",
               "nazwa": "Skracanie i rozszerzanie",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.ulamki.skracanie-rozszerzanie"
               ],
@@ -795,6 +849,7 @@
             {
               "id": "kl4.liczby-mieszane",
               "nazwa": "Liczby mieszane",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.ulamki.liczby-mieszane"
               ],
@@ -805,6 +860,7 @@
             {
               "id": "kl4.porownywanie-ulamkow",
               "nazwa": "Porównywanie ułamków zwykłych",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.ulamki.porownywanie-ulamkow"
               ],
@@ -815,6 +871,7 @@
             {
               "id": "kl4.dodawanie-ulamkow",
               "nazwa": "Dodawanie i odejmowanie ułamków o jednakowych mianownikach",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.ulamki.dodawanie-ulamkow"
               ],
@@ -825,6 +882,7 @@
             {
               "id": "kl5.wspolny-mianownik",
               "nazwa": "Wspólny mianownik",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.ulamki-zwykle.wspolny-mianownik"
               ],
@@ -835,6 +893,7 @@
             {
               "id": "kl5.rozne-mianowniki",
               "nazwa": "Dodawanie i odejmowanie ułamków o różnych mianownikach",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.ulamki-zwykle.rozne-mianowniki"
               ],
@@ -845,6 +904,7 @@
             {
               "id": "kl5.mnozenie-ulamkow",
               "nazwa": "Mnożenie i dzielenie ułamków zwykłych",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.ulamki-zwykle.mnozenie-ulamkow"
               ],
@@ -855,6 +915,7 @@
             {
               "id": "kl5.ulamek-liczby",
               "nazwa": "Ułamek danej liczby",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.ulamki-zwykle.ulamek-liczby"
               ],
@@ -871,6 +932,7 @@
             {
               "id": "kl4.zapis-dziesietny",
               "nazwa": "Zapis dziesiętny",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.ulamki.zapis-dziesietny"
               ],
@@ -885,6 +947,7 @@
             {
               "id": "kl4.porownywanie-dziesietnych",
               "nazwa": "Porównywanie ułamków dziesiętnych",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.ulamki.porownywanie-dziesietnych"
               ],
@@ -898,6 +961,7 @@
             {
               "id": "kl4.dzialania-dziesietne",
               "nazwa": "Dodawanie i odejmowanie ułamków dziesiętnych",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.ulamki.dzialania-dziesietne"
               ],
@@ -908,6 +972,7 @@
             {
               "id": "kl4.dwumianowane",
               "nazwa": "Wyrażenia dwumianowane",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.miary.dwumianowane"
               ],
@@ -921,6 +986,7 @@
             {
               "id": "kl5.os-ulamki",
               "nazwa": "Ułamki na osi liczbowej",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.ulamki-dziesietne.os-ulamki"
               ],
@@ -931,6 +997,7 @@
             {
               "id": "kl5.zaokraglanie-dziesietnych",
               "nazwa": "Zaokrąglanie ułamków dziesiętnych",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.ulamki-dziesietne.zaokraglanie-dziesietnych"
               ],
@@ -941,6 +1008,7 @@
             {
               "id": "kl5.mnozenie-dziesietnych",
               "nazwa": "Mnożenie i dzielenie ułamków dziesiętnych",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.ulamki-dziesietne.mnozenie-dziesietnych"
               ],
@@ -957,6 +1025,7 @@
             {
               "id": "kl4.katy",
               "nazwa": "Rodzaje kątów",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.figury.katy"
               ],
@@ -967,6 +1036,7 @@
             {
               "id": "kl4.proste",
               "nazwa": "Proste równoległe i prostopadłe",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.figury.proste"
               ],
@@ -977,6 +1047,7 @@
             {
               "id": "kl4.okrag",
               "nazwa": "Koło i okrąg",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.figury.okrag"
               ],
@@ -987,6 +1058,7 @@
             {
               "id": "kl4.obwod",
               "nazwa": "Obwód wielokąta",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.figury.obwod"
               ],
@@ -997,6 +1069,7 @@
             {
               "id": "kl5.katy-przylegle",
               "nazwa": "Kąty wierzchołkowe i przyległe",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.figury.katy-przylegle"
               ],
@@ -1007,6 +1080,7 @@
             {
               "id": "kl5.trojkaty",
               "nazwa": "Rodzaje i budowa trójkątów",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.figury.trojkaty"
               ],
@@ -1018,6 +1092,7 @@
             {
               "id": "kl5.katy-trojkata",
               "nazwa": "Suma kątów trójkąta",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.figury.katy-trojkata"
               ],
@@ -1028,6 +1103,7 @@
             {
               "id": "kl5.czworokaty",
               "nazwa": "Czworokąty i ich własności",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.figury.czworokaty"
               ],
@@ -1045,6 +1121,7 @@
             {
               "id": "kl4.pole-prostokata",
               "nazwa": "Pole prostokąta",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.figury.pole-prostokata"
               ],
@@ -1055,6 +1132,7 @@
             {
               "id": "kl5.pole-rownolegloboku",
               "nazwa": "Pole równoległoboku i rombu",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.pola.pole-rownolegloboku"
               ],
@@ -1065,6 +1143,7 @@
             {
               "id": "kl5.pole-trojkata",
               "nazwa": "Pole trójkąta",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.pola.pole-trojkata"
               ],
@@ -1075,6 +1154,7 @@
             {
               "id": "kl5.pole-trapezu",
               "nazwa": "Pole trapezu",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.pola.pole-trapezu"
               ],
@@ -1085,6 +1165,7 @@
             {
               "id": "kl5.jednostki-pola",
               "nazwa": "Jednostki pola",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.pola.jednostki-pola"
               ],
@@ -1101,6 +1182,7 @@
             {
               "id": "kl5.liczby-ujemne",
               "nazwa": "Liczby ujemne i temperatura",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.calkowite.liczby-ujemne"
               ],
@@ -1112,6 +1194,7 @@
             {
               "id": "kl5.os-calkowite",
               "nazwa": "Oś liczbowa i porównywanie liczb całkowitych",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.calkowite.os-calkowite"
               ],
@@ -1123,6 +1206,7 @@
             {
               "id": "kl5.wartosc-bezwzgledna",
               "nazwa": "Wartość bezwzględna",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.calkowite.wartosc-bezwzgledna"
               ],
@@ -1133,6 +1217,7 @@
             {
               "id": "kl5.dzialania-calkowite",
               "nazwa": "Działania na liczbach całkowitych",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.calkowite.dzialania-calkowite"
               ],
@@ -1149,6 +1234,7 @@
             {
               "id": "kl4.prostopadloscian",
               "nazwa": "Prostopadłościan",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.figury.prostopadloscian"
               ],
@@ -1162,6 +1248,7 @@
             {
               "id": "kl5.rozpoznawanie-bryl",
               "nazwa": "Rozpoznawanie brył",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.bryly.rozpoznawanie-bryl"
               ],
@@ -1173,6 +1260,7 @@
             {
               "id": "kl5.siatki",
               "nazwa": "Siatki brył",
+              "rodzaj": "obowiązkowe",
               "status": "planowane",
               "generatory": [],
               "wymagania": [
@@ -1183,6 +1271,7 @@
             {
               "id": "kl5.objetosc",
               "nazwa": "Objętość prostopadłościanu",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.bryly.objetosc"
               ],
@@ -1193,6 +1282,7 @@
             {
               "id": "kl5.jednostki-objetosci",
               "nazwa": "Jednostki objętości i pojemności",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.bryly.jednostki-objetosci"
               ],
@@ -1209,6 +1299,7 @@
             {
               "id": "kl4.tabela",
               "nazwa": "Odczytywanie danych",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.dane.tabela"
               ],
@@ -1219,6 +1310,7 @@
             {
               "id": "kl4.cennik",
               "nazwa": "Cennik i koszt zakupów",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.dane.cennik"
               ],
@@ -1229,6 +1321,7 @@
             {
               "id": "kl4.zakupy",
               "nazwa": "Zakupy",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.liczby.zakupy"
               ],
@@ -1239,6 +1332,7 @@
             {
               "id": "kl4.oszczedzanie",
               "nazwa": "Oszczędzanie",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.miary.oszczedzanie"
               ],
@@ -1249,6 +1343,7 @@
             {
               "id": "kl4.dlugosc",
               "nazwa": "Jednostki długości",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.miary.dlugosc"
               ],
@@ -1259,6 +1354,7 @@
             {
               "id": "kl4.masa",
               "nazwa": "Jednostki masy",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.miary.masa"
               ],
@@ -1269,6 +1365,7 @@
             {
               "id": "kl4.zegar",
               "nazwa": "Obliczenia zegarowe",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.miary.zegar"
               ],
@@ -1279,6 +1376,7 @@
             {
               "id": "kl4.kalendarz",
               "nazwa": "Obliczenia kalendarzowe",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.miary.kalendarz"
               ],
@@ -1289,6 +1387,7 @@
             {
               "id": "kl4.skala",
               "nazwa": "Skala",
+              "rodzaj": "utrwalające",
               "generatory": [
                 "kl4.miary.skala"
               ],
@@ -1299,6 +1398,7 @@
             {
               "id": "kl5.diagramy",
               "nazwa": "Diagramy obrazkowe",
+              "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl5.dane.diagramy"
               ],

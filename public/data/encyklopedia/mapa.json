@@ -1,0 +1,3630 @@
+{
+  "wersja": 1,
+  "zagadnienia": {
+    "kl4.cennik": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.5.1"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XIV.5"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XIV.5"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XIV.5"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XIV.5"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.czesc-calosci": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.17"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.1"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.dlugosc": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.2.2"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.6"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.6"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.6"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.6"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.dodawanie-odejmowanie": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.9"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.1"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.dodawanie-ulamkow": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.27"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.1"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.dwumianowane": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.2.10"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.6"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.6"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.dzialania-dziesietne": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.28a"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.2"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.dzielenie-z-reszta": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.13"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.15"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.15"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.15"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.iloraz": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.18"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.2"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.kalendarz": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.2.8"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.4"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.4"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.4"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.katy": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.4.2"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.VIII.4"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.VIII.4"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.VIII.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.kolejnosc-dzialan": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.36"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.9"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.9"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.9"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.liczby-mieszane": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.20"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.5"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.5"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.masa": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.2.7"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.7"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.7"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.7"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.7"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.mnozenie-dzielenie": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.10"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.3"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.obwod": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.4.15"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XI.2"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XI.2"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XI.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.okrag": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.4.6"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IX.6"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IX.6"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IX.6"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.oszczedzanie": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.2.13"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XIV.5"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XIV.5"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XIV.5"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XIV.5"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.pole-prostokata": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.4.14"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XI.3"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XI.3"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XI.3",
+            "M.VII-VIII.IX.2"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XI.3",
+            "M.VII-VIII.IX.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.porownywanie": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.1"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.I.3"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.I.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.porownywanie-dziesietnych": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.26"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.12"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.12"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.porownywanie-roznicowe": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.14"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.5"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.5"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.porownywanie-ulamkow": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.26"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.12"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.12"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.potegi": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.15"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.8"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.8"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.8"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.8"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.proste": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.4.3"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.VII.2"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.VII.2"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.VII.2"
+          ],
+          "wymaganiaPlanowane": [
+            "M.VII-VIII.VIII.2"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.VII.2"
+          ],
+          "wymaganiaPlanowane": [
+            "M.VII-VIII.VIII.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.prostopadloscian": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.4.19"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XI.6"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XI.6",
+            "M.IV-VI.X.5"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XI.6",
+            "M.IV-VI.X.5",
+            "M.VII-VIII.XI.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.rzymskie": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.2"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.I.5"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.I.5"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.I.5"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.skala": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.2.11"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.8"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.8"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.8"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.8"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.skracanie-rozszerzanie": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.19"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.3"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.szacowanie": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.37"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.10"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.10"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.10"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.tabela": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.5.1"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XIII.2"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XIII.2"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XIII.2",
+            "M.VII-VIII.XIII.1"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XIII.2",
+            "M.VII-VIII.XIII.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.wielokaty": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.4.5"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.zakupy": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.35"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XIV.5"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XIV.5"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XIV.5"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XIV.5"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.zaokraglanie": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.1"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.I.4"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.I.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.zapis-dziesietny": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.1.22",
+            "M.IV-VI.1.23"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.8",
+            "M.IV-VI.IV.9"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.8",
+            "M.IV-VI.IV.9"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl4.zegar": {
+      "hasla": [],
+      "klasy": {
+        "4": {
+          "podstawa": "pp2026",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.2.9"
+          ],
+          "hasla": []
+        },
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.3"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.3"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.3"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.cechy-podzielnosci": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.II.6"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.6"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.6"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.czworokaty": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.IX.4",
+            "M.IV-VI.IX.5"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IX.4",
+            "M.IV-VI.IX.5"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IX.4",
+            "M.IV-VI.IX.5"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IX.4",
+            "M.IV-VI.IX.5"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.diagramy": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XIII.2"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XIII.2"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XIII.2",
+            "M.VII-VIII.XIII.1"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XIII.2",
+            "M.VII-VIII.XIII.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.dzialania-calkowite": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.III.5"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.III.5"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.III.5"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.III.5"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.jednostki-objetosci": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XI.7"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XI.7"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XI.7"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.jednostki-pola": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XI.4"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XI.4"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XI.4"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XI.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.katy-przylegle": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.VIII.6"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.VIII.6",
+            "M.IV-VI.XI.1"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.VIII.6",
+            "M.IV-VI.XI.1",
+            "M.VII-VIII.VIII.1"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.VIII.6",
+            "M.IV-VI.XI.1",
+            "M.VII-VIII.VIII.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.katy-trojkata": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.IX.3"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IX.3",
+            "M.IV-VI.IX.8",
+            "M.IV-VI.XI.1"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.IX.3",
+            "M.IV-VI.IX.8",
+            "M.IV-VI.XI.1",
+            "M.VII-VIII.VIII.6"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.IX.3",
+            "M.IV-VI.IX.8",
+            "M.IV-VI.XI.1",
+            "M.VII-VIII.VIII.6"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.liczby-pierwsze": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.II.7",
+            "M.IV-VI.II.12"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.7",
+            "M.IV-VI.II.12"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.7",
+            "M.IV-VI.II.12"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.liczby-ujemne": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.III.1",
+            "M.IV-VI.XII.5"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.III.1",
+            "M.IV-VI.XII.5"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.mnozenie-dziesietnych": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.V.2"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.2"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.2"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.mnozenie-ulamkow": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.V.1"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.1"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.1"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.nwd-nww": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.II.11",
+            "M.IV-VI.II.12"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.11",
+            "M.IV-VI.II.12"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.11",
+            "M.IV-VI.II.12"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.objetosc": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XI.6"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XI.6"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XI.6",
+            "M.VII-VIII.XI.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.os-calkowite": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.III.2",
+            "M.IV-VI.III.4"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.III.2",
+            "M.IV-VI.III.4"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.III.2",
+            "M.IV-VI.III.4"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.III.2",
+            "M.IV-VI.III.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.os-liczbowa": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.I.2"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.I.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.os-ulamki": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.IV.7"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.7"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.pole-rownolegloboku": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XI.3"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XI.3"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XI.3",
+            "M.VII-VIII.IX.2"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XI.3",
+            "M.VII-VIII.IX.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.pole-trapezu": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XI.3"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XI.3"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XI.3",
+            "M.VII-VIII.IX.2"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XI.3",
+            "M.VII-VIII.IX.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.pole-trojkata": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XI.3"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XI.3"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XI.3",
+            "M.VII-VIII.IX.2"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XI.3",
+            "M.VII-VIII.IX.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.rozklad-na-czynniki": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.II.14"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.14"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.II.14"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.rozne-mianowniki": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.V.1"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.1"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.1"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.rozpoznawanie-bryl": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.X.1",
+            "M.IV-VI.X.2"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.X.1",
+            "M.IV-VI.X.2"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.X.1",
+            "M.IV-VI.X.2",
+            "M.VII-VIII.XI.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.siatki": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.X.3",
+            "M.IV-VI.X.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.trojkaty": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.IX.1",
+            "M.IV-VI.IX.2"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IX.1",
+            "M.IV-VI.IX.2"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.IX.1",
+            "M.IV-VI.IX.2",
+            "M.VII-VIII.VIII.5"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.IX.1",
+            "M.IV-VI.IX.2",
+            "M.VII-VIII.VIII.5"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.ulamek-liczby": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.V.4"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.4"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.wartosc-bezwzgledna": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.III.3"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.III.3"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.III.3"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.III.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.wspolny-mianownik": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.IV.4"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl5.zaokraglanie-dziesietnych": {
+      "hasla": [],
+      "klasy": {
+        "5": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.IV.11"
+          ],
+          "hasla": []
+        },
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.11"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.droga-predkosc-czas": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XII.9"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.9"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XII.9"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.dzialania-pisemne": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.II.2",
+            "M.IV-VI.II.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.inne-procenty": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "rozszerzenie",
+          "wymagania": [],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.V.2",
+            "M.VII-VIII.V.3",
+            "M.VII-VIII.V.4",
+            "M.VII-VIII.V.5"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.V.2",
+            "M.VII-VIII.V.3",
+            "M.VII-VIII.V.4",
+            "M.VII-VIII.V.5"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.liczba-z-czesci": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.IV.13"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.13"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.liczebnosc-zbiorow": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.II.13"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.II.13",
+            "M.VII-VIII.XII.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.mierzenie-katow": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.VIII.1",
+            "M.IV-VI.VIII.5"
+          ],
+          "wymaganiaPlanowane": [
+            "M.IV-VI.VIII.2",
+            "M.IV-VI.VIII.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.pola-zlozone": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XI.5"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XI.5"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XI.5"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.potegi-ulamkow": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.V.5"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.5"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.5"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.procent-jako-czesc": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XII.1"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XII.1",
+            "M.VII-VIII.V.1",
+            "M.VII-VIII.V.3"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XII.1",
+            "M.VII-VIII.V.1",
+            "M.VII-VIII.V.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.procent-wielkosci": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XII.2"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XII.2",
+            "M.VII-VIII.V.2"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XII.2",
+            "M.VII-VIII.V.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.proporcjonalnosc": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "rozszerzenie",
+          "wymagania": [],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.VII.2",
+            "M.VII-VIII.VII.3"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.VII.2",
+            "M.VII-VIII.VII.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.punkty-i-odcinki": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.VII.1",
+            "M.IV-VI.VII.5"
+          ],
+          "wymaganiaPlanowane": [
+            "M.IV-VI.VII.3",
+            "M.IV-VI.VII.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.rownania": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.VI.3"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.VI.3",
+            "M.VII-VIII.VI.1",
+            "M.VII-VIII.VI.2",
+            "M.VII-VIII.VI.3",
+            "M.VII-VIII.VI.4"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.VI.3",
+            "M.VII-VIII.VI.1",
+            "M.VII-VIII.VI.2",
+            "M.VII-VIII.VI.3",
+            "M.VII-VIII.VI.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.roznica-ulamkow": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.V.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.rozwiniecia": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.IV.9",
+            "M.IV-VI.IV.10"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.9",
+            "M.IV-VI.IV.10"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.9",
+            "M.IV-VI.IV.10"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.rysowanie-okregu": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.IX.7"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IX.7"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.siatki": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.X.3",
+            "M.IV-VI.X.4"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.X.3",
+            "M.IV-VI.X.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.wykresy": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XIII.2"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XIII.2",
+            "M.VII-VIII.XIII.1",
+            "M.VII-VIII.XIII.3"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XIII.2",
+            "M.VII-VIII.XIII.1",
+            "M.VII-VIII.XIII.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.wyrazenia-algebraiczne": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.VI.2"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.VI.2",
+            "M.VII-VIII.III.1",
+            "M.VII-VIII.III.3",
+            "M.VII-VIII.IV.1",
+            "M.VII-VIII.IV.2",
+            "M.VII-VIII.IV.3"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.VI.2",
+            "M.VII-VIII.III.1",
+            "M.VII-VIII.III.3",
+            "M.VII-VIII.IV.1",
+            "M.VII-VIII.IV.2",
+            "M.VII-VIII.IV.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.wyrazenia-arytmetyczne": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.V.6",
+            "M.IV-VI.V.7"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.6",
+            "M.IV-VI.V.7"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.V.6",
+            "M.IV-VI.V.7"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.wzory": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.VI.1"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.VI.1",
+            "M.VII-VIII.III.2"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.VI.1",
+            "M.VII-VIII.III.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.zadania-wieloetapowe": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XIV.1",
+            "M.IV-VI.XIV.2",
+            "M.IV-VI.XIV.3",
+            "M.IV-VI.XIV.4",
+            "M.IV-VI.XIV.5",
+            "M.IV-VI.XIV.6"
+          ],
+          "wymaganiaPlanowane": [
+            "M.IV-VI.XIV.7"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XIV.1",
+            "M.IV-VI.XIV.2",
+            "M.IV-VI.XIV.3",
+            "M.IV-VI.XIV.4",
+            "M.IV-VI.XIV.5",
+            "M.IV-VI.XIV.6",
+            "M.VII-VIII.V.5",
+            "M.VII-VIII.VI.4"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XIV.1",
+            "M.IV-VI.XIV.2",
+            "M.IV-VI.XIV.3",
+            "M.IV-VI.XIV.4",
+            "M.IV-VI.XIV.5",
+            "M.IV-VI.XIV.6",
+            "M.VII-VIII.V.5",
+            "M.VII-VIII.VI.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.zapis-liczb": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.I.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.zbieranie-danych": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.XIII.1"
+          ],
+          "hasla": []
+        },
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XIII.1"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.XIII.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl6.zmiana-o-czesc": {
+      "hasla": [],
+      "klasy": {
+        "6": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.IV-VI.IV.14"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "utrwalające",
+          "wymagania": [
+            "M.IV-VI.IV.14"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.katy-przy-prostych": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.VIII.3"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.VIII.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.liczby-wymierne": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "rozszerzenie",
+          "wymagania": [],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "rozszerzenie",
+          "wymagania": [],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.mnozenie-dwumianow": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.IV.4"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.IV.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.notacja-wykladnicza": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.I.5"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.I.5"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.pierwiastki-dzialania": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.II.4",
+            "M.VII-VIII.II.5"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.II.4",
+            "M.VII-VIII.II.5"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.pierwiastki-obliczanie": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.II.1"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.II.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.pierwiastki-szacowanie": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.II.2",
+            "M.VII-VIII.II.3"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.II.2",
+            "M.VII-VIII.II.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.pitagoras": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.VIII.7"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.VIII.7"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.potega-potegi": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.I.4"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.I.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.potega-zapis": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.I.1"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.I.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.potegi-dzialania": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.I.2",
+            "M.VII-VIII.I.3"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.I.2",
+            "M.VII-VIII.I.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.przeksztalcanie-wzorow": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.VI.5"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.VI.5"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.przystawanie": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.VIII.4"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.VIII.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.rozwiazanie-wyrazeniami": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.III.4"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.III.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.srednia-cennik": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.XIII.3"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.XIII.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.srednia-tabela": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.XIII.3"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.XIII.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.tworzenie-diagramow": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.XIII.2"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.XIII.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.uklad-odcinki": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.X.4",
+            "M.VII-VIII.X.5",
+            "M.VII-VIII.X.6",
+            "M.VII-VIII.IX.2"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.X.4",
+            "M.VII-VIII.X.5",
+            "M.VII-VIII.X.6",
+            "M.VII-VIII.IX.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.uklad-punkty": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.X.2"
+          ],
+          "wymaganiaPlanowane": [
+            "M.VII-VIII.X.3"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.X.2"
+          ],
+          "wymaganiaPlanowane": [
+            "M.VII-VIII.X.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.wielkosci-proporcjonalne": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.VII.1"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.VII.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.wielokaty-foremne": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.IX.1"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.IX.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl7.zbiory-na-osi": {
+      "hasla": [],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.X.1"
+          ],
+          "hasla": []
+        },
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.X.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl8.dlugosc-okregu": {
+      "hasla": [],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.XIV.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl8.dowody": {
+      "hasla": [],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.VIII.8"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl8.graniastoslupy": {
+      "hasla": [],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.XI.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl8.katy-w-okregu": {
+      "hasla": [],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "rozszerzenie",
+          "wymagania": [],
+          "hasla": []
+        }
+      }
+    },
+    "kl8.luk-wycinek": {
+      "hasla": [],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "rozszerzenie",
+          "wymagania": [],
+          "hasla": []
+        }
+      }
+    },
+    "kl8.ostroslupy": {
+      "hasla": [],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.XI.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl8.pierscien": {
+      "hasla": [],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "rozszerzenie",
+          "wymagania": [],
+          "hasla": []
+        }
+      }
+    },
+    "kl8.pole-kola": {
+      "hasla": [],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.XIV.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl8.prawdopodobienstwo": {
+      "hasla": [],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.XII.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl8.promien-z-dlugosci": {
+      "hasla": [],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.XIV.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl8.promien-z-pola": {
+      "hasla": [],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.XIV.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl8.styczna": {
+      "hasla": [],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "rozszerzenie",
+          "wymagania": [],
+          "hasla": []
+        }
+      }
+    },
+    "kl8.symetralna-dwusieczna": {
+      "hasla": [],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.XV.1"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl8.symetralna-wlasnosci": {
+      "hasla": [],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.XV.2"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl8.symetria-osiowa": {
+      "hasla": [],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.XV.3"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl8.symetria-srodkowa": {
+      "hasla": [],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.XV.4"
+          ],
+          "hasla": []
+        }
+      }
+    },
+    "kl8.zadania-otwarte": {
+      "hasla": [],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "M.VII-VIII.III.4",
+            "M.VII-VIII.VI.4"
+          ],
+          "hasla": []
+        }
+      }
+    }
+  }
+}
