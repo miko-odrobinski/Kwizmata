@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 178" width="320" height="178" role="img">
+<title>Proste równoległe i prostopadłe</title>
+<desc>Po lewej prostokąt ABCD: boki AB i DC są równoległe, boki AD i BC też, co zaznaczono jednakowymi strzałkami. W każdym rogu jest znak kąta prostego, więc na przykład boki AB i AD są prostopadłe. Po prawej dwie proste równoległe k i l oraz prosta m prostopadła do obu, z oznaczonymi kątami prostymi.</desc>
+<polygon points="24,118 124,118 124,58 24,58" fill="#f4f8fd" stroke="#222222" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="24,108 34,108 34,118" fill="none" stroke="#b3261e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="114,118 114,108 124,108" fill="none" stroke="#b3261e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="124,68 114,68 114,58" fill="none" stroke="#b3261e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="34,58 34,68 24,68" fill="none" stroke="#b3261e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="65,113 70,118 65,123" fill="none" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="65,53 70,58 65,63" fill="none" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="19,97 24,92 29,97" fill="none" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="19,91 24,86 29,91" fill="none" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="119,97 124,92 129,97" fill="none" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="119,91 124,86 129,91" fill="none" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="18" y="132" font-size="12" text-anchor="end" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">A</text>
+<text x="130" y="132" font-size="12" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">B</text>
+<text x="130" y="53" font-size="12" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">C</text>
+<text x="18" y="53" font-size="12" text-anchor="end" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">D</text>
+<line x1="172" y1="50" x2="306" y2="50" stroke="#222222" stroke-width="2.5"/>
+<line x1="172" y1="100" x2="306" y2="100" stroke="#222222" stroke-width="2.5"/>
+<line x1="238" y1="24" x2="238" y2="126" stroke="#2e7d32" stroke-width="2.5"/>
+<polyline points="238,42 246,42 246,50" fill="none" stroke="#b3261e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="238,92 246,92 246,100" fill="none" stroke="#b3261e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="185,45 190,50 185,55" fill="none" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="185,95 190,100 185,105" fill="none" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="312" y="44" font-size="13" text-anchor="end" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">k</text>
+<text x="312" y="94" font-size="13" text-anchor="end" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">l</text>
+<text x="246" y="28" font-size="13" text-anchor="start" fill="#2e7d32" font-weight="bold" font-family="Arial, Helvetica, sans-serif">m</text>
+<text x="24" y="150" font-size="12" text-anchor="start" fill="#222222" font-family="Arial, Helvetica, sans-serif">równoległe: AB i DC</text>
+<text x="24" y="168" font-size="12" text-anchor="start" fill="#222222" font-family="Arial, Helvetica, sans-serif">prostopadłe: AB i AD</text>
+<text x="172" y="150" font-size="12" text-anchor="start" fill="#222222" font-family="Arial, Helvetica, sans-serif">k i l są równoległe</text>
+<text x="172" y="168" font-size="12" text-anchor="start" fill="#222222" font-family="Arial, Helvetica, sans-serif">m jest prostopadła do k i l</text>
+</svg>

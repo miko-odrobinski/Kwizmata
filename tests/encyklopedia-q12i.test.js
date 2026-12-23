@@ -409,15 +409,18 @@ test('Q12i: plakietka „Grafika w przygotowaniu” znika, gdy hasło ma grafik�
   // indeks zna klasy z grafiką (element bez `klasy` dotyczy wszystkich klas hasła)
   assert.deepEqual(wpis('geometria.pitagoras').grafikiKlasy, [7, 8]); // Q12j: klasa VIII widzi tę samą grafikę
   assert.ok(wpis('geometria.przystawanie-trojkatow').grafikiKlasy.includes(7));
-  assert.equal(wpis('miary.czas').grafikiKlasy, undefined);
+  assert.deepEqual(wpis('miary.czas').grafikiKlasy, [4, 5, 6, 7, 8]); // Q12k-FIX W1: rysunek zegara i kalendarza dla wszystkich klas
   // klasa z grafiką: bez plakietki, mimo że plan nadal zawiera planowaną grafikę
   assert.ok(plan.hasla['geometria.przystawanie-trojkatow'].grafika);
   assert.equal(graf('geometria.przystawanie-trojkatow', 7), null);
   assert.equal(graf('geometria.pitagoras', 7), null);
-  // klasa bez grafiki: plakietka zostaje
+  // klasa bez grafiki: plakietka zostaje (indeks bez informacji o rysunkach hasła; po Q12k-FIX W1 żadne hasło nie jest już bez rysunku)
   assert.ok(plan.hasla['miary.czas'].grafika);
-  assert.equal(graf('miary.czas', 7), plan.hasla['miary.czas'].grafika);
-  assert.equal(graf('geometria.obwod', 6), plan.hasla['geometria.obwod'].grafika);
+  const m0 = L.zbudujModel(program, { ...wynik.indeks, hasla: wynik.indeks.hasla.map(({ grafikiKlasy, ...h }) => (['miary.czas', 'geometria.obwod'].includes(h.id) ? h : { ...h, grafikiKlasy })) }, wynik.mapa, plan);
+  assert.equal(L.oznaczeniaHasla(m0, 'miary.czas', 7).grafika, plan.hasla['miary.czas'].grafika);
+  assert.equal(L.oznaczeniaHasla(m0, 'geometria.obwod', 6).grafika, plan.hasla['geometria.obwod'].grafika);
+  assert.equal(graf('miary.czas', 7), null);
+  assert.equal(graf('geometria.obwod', 6), null);
   // grafika tylko dla innej klasy nie zdejmuje plakietki: wersja z rysunkiem tylko dla VII, oglądana jako klasa IV
   const m2 = L.zbudujModel(program, { ...wynik.indeks, hasla: wynik.indeks.hasla.map((h) => (h.id === 'miary.czas' ? { ...h, grafikiKlasy: [7] } : h)) }, wynik.mapa, plan);
   assert.equal(L.oznaczeniaHasla(m2, 'miary.czas', 7).grafika, null);

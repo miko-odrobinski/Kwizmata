@@ -11,6 +11,7 @@ import { LIMITY_GRAFIK } from '../narzedzia/encyklopedia/schemat.js';
 import { tokeny } from '../narzedzia/encyklopedia/tekst.js';
 import * as L from '../public/js/encyklopedia/logika.js';
 import { widokDoKlasy } from './pomocnik-widok-klas.js';
+import { bezQ12kVI } from './pomocnik-q12k.js';
 
 const odczyt = (s) => readFileSync(new URL(s, import.meta.url));
 const json = (s) => JSON.parse(odczyt(s));
@@ -125,7 +126,7 @@ test('Q12h: hasła utrwalające – klasa VI i jedno zdanie streszczenia, bez no
   for (const h of rozszerzone) {
     assert.ok(h.streszczenie?.[6]?.length > 40, `${h.id}: streszczenie VI`);
     assert.match(h.streszczenie[6], /klasie VI/);
-    for (const l of [h.bloki, h.wzory, h.kroki, h.przyklady, h.typoweBledy, h.grafiki]) for (const e of l ?? []) assert.ok(!e.klasy?.includes(6), `${h.id}/${e.id}`);
+    for (const l of [h.bloki, h.wzory, h.kroki, h.przyklady, h.typoweBledy, bezQ12kVI(h.grafiki)]) for (const e of l ?? []) assert.ok(!e.klasy?.includes(6), `${h.id}/${e.id}`); // Q12k-FIX W1: wspólne rysunki klas IV–VI pomijamy
   }
 });
 
@@ -206,7 +207,7 @@ test('Q12h: wyszukiwanie w interfejsie – frazy klasy VI znajdują hasła w VI,
 // ---------- grafiki ----------
 
 test('Q12h: grafiki klasy VI – pliki istnieją, są poprawne, mają opis, podpis w pliku i mieszczą się w 320 px', () => {
-  const grafiki = wynik.hasla.flatMap((h) => (h.grafiki ?? []).filter((g) => g.klasy?.includes(6)).map((g) => ({ h, g })));
+  const grafiki = wynik.hasla.flatMap((h) => bezQ12kVI(h.grafiki).filter((g) => g.klasy?.includes(6)).map((g) => ({ h, g }))); // Q12k-FIX W1: rysunki wspólne dla klas IV–VI liczy tests/encyklopedia-q12k.test.js
   assert.equal(grafiki.length, 20, 'liczba grafik klasy VI');
   const pliki = new Set();
   for (const { h, g } of grafiki) {

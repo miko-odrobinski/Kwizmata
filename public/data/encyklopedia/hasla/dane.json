@@ -658,6 +658,15 @@
       ],
       "grafiki": [
         {
+          "id": "tabela",
+          "plik": "dane/tabela-bulki.svg",
+          "opis": "Tabela z dwiema kolumnami: dzień i liczba bułek. Poniedziałek 18, wtorek 25, środa 20, czwartek 22, piątek 30. Obok obliczenie: razem 18 plus 25 plus 20 plus 22 plus 30 daje 115 bułek. Najwięcej sprzedano w piątek, 30 bułek.",
+          "podpis": "Tabela: razem sprzedano $18+25+20+22+30=115$ bułek, najwięcej w piątek ($30$).",
+          "klasy": [
+            4
+          ]
+        },
+        {
           "id": "piktogram",
           "plik": "dane/diagram-obrazkowy.svg",
           "opis": "Diagram obrazkowy. Jeden pełny krążek oznacza 10 książek, a pół krążka 5 książek. W poniedziałek 3 krążki, czyli 30 książek, we wtorek 4 i pół krążka, czyli 45 książek, w środę 2 krążki, czyli 20 książek, w czwartek 3 i pół krążka, czyli 35 książek, w piątek 5 krążków, czyli 50 książek.",
@@ -688,6 +697,10 @@
             8
           ]
         }
+      ],
+      "powiazane": [
+        "miary.jednostki-dlugosci-masy",
+        "praktyczne.zakupy-cennik"
       ]
     },
     {

@@ -78,7 +78,7 @@ export const KATALOG = [
   ['potegi-pierwiastki.dzialania-na-pierwiastkach', 'Działania na pierwiastkach', 'wzor', ['kl7.pierwiastki-dzialania'], { status: 'gotowe', pre: ['potegi-pierwiastki.pierwiastki'] }],
 
   // geometria
-  ['geometria.proste-odcinki', 'Punkty, proste i odcinki', 'pojecie', ['kl4.proste', 'kl6.punkty-i-odcinki'], { status: 'gotowe', grafika: 'proste równoległe i prostopadłe, odcinki' }],
+  ['geometria.proste-odcinki', 'Punkty, proste i odcinki', 'pojecie', ['kl4.proste', 'kl6.punkty-i-odcinki'], { status: 'gotowe', pow: ['geometria.pola-wielokatow', 'miary.jednostki-dlugosci-masy'], grafika: 'proste równoległe i prostopadłe, odcinki' }],
   ['geometria.katy', 'Kąty: rodzaje, mierzenie i porównywanie', 'pojecie', ['kl4.katy', 'kl6.mierzenie-katow'], { status: 'gotowe', pre: ['geometria.proste-odcinki'], grafika: 'kąty ostre, proste, rozwarte; kątomierz' }],
   ['geometria.katy-przy-prostych', 'Kąty wierzchołkowe, przyległe i przy prostych równoległych', 'twierdzenie', ['kl5.katy-przylegle', 'kl7.katy-przy-prostych'], { status: 'gotowe', pre: ['geometria.katy'], grafika: 'proste przecięte siecznymi z oznaczonymi kątami' }],
   ['geometria.wielokaty', 'Wielokąty i wielokąty foremne', 'pojecie', ['kl4.wielokaty', 'kl7.wielokaty-foremne'], { status: 'gotowe', pre: ['geometria.katy'], grafika: 'przykłady wielokątów i wielokątów foremnych' }],
@@ -107,7 +107,7 @@ export const KATALOG = [
   ['uklad.punkty-odcinki', 'Punkty i odcinki w układzie współrzędnych', 'metoda', ['kl7.uklad-punkty', 'kl7.uklad-odcinki'], { status: 'gotowe', pre: ['calkowite.liczby-calkowite', 'liczby.os-liczbowa'], grafika: 'układ współrzędnych z punktami i odcinkami' }],
 
   // dane
-  ['dane.odczytywanie-danych', 'Odczytywanie danych z tabel, diagramów i wykresów', 'metoda', ['kl4.tabela', 'kl5.diagramy', 'kl6.wykresy'], { status: 'gotowe', grafika: 'tabela, diagram słupkowy, wykres liniowy' }],
+  ['dane.odczytywanie-danych', 'Odczytywanie danych z tabel, diagramów i wykresów', 'metoda', ['kl4.tabela', 'kl5.diagramy', 'kl6.wykresy'], { status: 'gotowe', pow: ['praktyczne.zakupy-cennik', 'miary.jednostki-dlugosci-masy'], grafika: 'tabela, diagram słupkowy, wykres liniowy' }],
   ['dane.zbieranie-i-diagramy', 'Gromadzenie danych i tworzenie diagramów', 'metoda', ['kl6.zbieranie-danych', 'kl7.tworzenie-diagramow'], { status: 'gotowe', pre: ['dane.odczytywanie-danych'], grafika: 'diagramy tworzone krok po kroku' }],
   ['dane.srednia-arytmetyczna', 'Średnia arytmetyczna', 'wzor', ['kl7.srednia-tabela', 'kl7.srednia-cennik'], { status: 'gotowe', pre: ['dane.odczytywanie-danych', 'liczby.dzialania-na-naturalnych'] }],
   ['dane.prawdopodobienstwo', 'Doświadczenia losowe i prawdopodobieństwo', 'pojecie', ['kl8.prawdopodobienstwo'], { status: 'gotowe', pre: ['ulamki.ulamek-jako-czesc', 'dane.odczytywanie-danych'], wzory: true }],

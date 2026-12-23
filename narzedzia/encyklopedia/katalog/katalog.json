@@ -690,7 +690,10 @@
       ],
       "grafika": "tabela, diagram słupkowy, wykres liniowy",
       "prerekwizyty": [],
-      "powiazane": [],
+      "powiazane": [
+        "miary.jednostki-dlugosci-masy",
+        "praktyczne.zakupy-cennik"
+      ],
       "klasyZLukami": false,
       "kolejnosc": 26
     },
@@ -1683,6 +1686,7 @@
       ],
       "powiazane": [
         "geometria.czworokaty",
+        "geometria.proste-odcinki",
         "geometria.trojkaty",
         "miary.jednostki-pola-objetosci"
       ],
@@ -1787,7 +1791,10 @@
       ],
       "grafika": "proste równoległe i prostopadłe, odcinki",
       "prerekwizyty": [],
-      "powiazane": [],
+      "powiazane": [
+        "geometria.pola-wielokatow",
+        "miary.jednostki-dlugosci-masy"
+      ],
       "klasyZLukami": false,
       "kolejnosc": 19
     },
@@ -2902,6 +2909,8 @@
       "grafika": null,
       "prerekwizyty": [],
       "powiazane": [
+        "dane.odczytywanie-danych",
+        "geometria.proste-odcinki",
         "miary.wyrazenia-dwumianowane"
       ],
       "klasyZLukami": false,
@@ -3802,7 +3811,9 @@
       "prerekwizyty": [
         "liczby.dzialania-na-naturalnych"
       ],
-      "powiazane": [],
+      "powiazane": [
+        "dane.odczytywanie-danych"
+      ],
       "klasyZLukami": false,
       "kolejnosc": 27
     },

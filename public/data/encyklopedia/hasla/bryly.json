@@ -822,12 +822,22 @@
       ],
       "grafiki": [
         {
+          "id": "elementy",
+          "plik": "bryly/prostopadloscian-elementy.svg",
+          "opis": "Prostopadłościan narysowany z perspektywy. Niebieska ściana przednia to jedna z sześciu ścian. Gruba czerwona kreska to jedna z dwunastu krawędzi. Zielone kropki to dwa z ośmiu wierzchołków. Niewidoczne krawędzie narysowano kreskowaną linią. Poniżej napis, że sześcian to prostopadłościan, którego wszystkie ściany są kwadratami.",
+          "podpis": "Prostopadłościan ma $6$ ścian, $12$ krawędzi i $8$ wierzchołków.",
+          "klasy": [
+            4
+          ]
+        },
+        {
           "id": "bryly",
           "plik": "bryly/bryly-rozne.svg",
           "opis": "Sześć brył: prostopadłościan, graniastosłup trójkątny, ostrosłup czworokątny, walec, stożek i kula. Prostopadłościan, graniastosłup i ostrosłup mają płaskie ściany, a walec, stożek i kula mają powierzchnie zakrzywione.",
           "podpis": "Wybrane bryły: trzy wielościany i trzy bryły obrotowe.",
           "klasy": [
             5,
+            6,
             8
           ]
         }

@@ -605,7 +605,9 @@
         "wierzcholkow"
       ],
       "grafikiKlasy": [
+        4,
         5,
+        6,
         8
       ],
       "tytulyKlasowe": {
@@ -1164,6 +1166,7 @@
         "zmiany"
       ],
       "grafikiKlasy": [
+        4,
         5,
         6,
         7,
@@ -2100,6 +2103,8 @@
         "wierzcholek"
       ],
       "grafikiKlasy": [
+        4,
+        5,
         6,
         8
       ],
@@ -2527,6 +2532,12 @@
         "prostokata",
         "trojkata",
         "wielokata"
+      ],
+      "grafikiKlasy": [
+        4,
+        5,
+        6,
+        8
       ]
     },
     {
@@ -2585,6 +2596,8 @@
         "srednicy"
       ],
       "grafikiKlasy": [
+        4,
+        5,
         6,
         8
       ],
@@ -2957,7 +2970,9 @@
         "zadania"
       ],
       "grafikiKlasy": [
+        4,
         5,
+        6,
         7,
         8
       ],
@@ -3162,6 +3177,8 @@
         "tej"
       ],
       "grafikiKlasy": [
+        4,
+        5,
         6,
         7,
         8
@@ -3739,6 +3756,7 @@
         "wierzcholek"
       ],
       "grafikiKlasy": [
+        4,
         7,
         8
       ],
@@ -5097,6 +5115,13 @@
         "tydzien",
         "zegar",
         "zegarowe"
+      ],
+      "grafikiKlasy": [
+        4,
+        5,
+        6,
+        7,
+        8
       ]
     },
     {
@@ -7332,6 +7357,13 @@
         "pomniejszenie",
         "powiekszenie",
         "skala"
+      ],
+      "grafikiKlasy": [
+        4,
+        5,
+        6,
+        7,
+        8
       ]
     },
     {
@@ -8501,6 +8533,11 @@
         "mianownik",
         "ulamek",
         "zwykly"
+      ],
+      "grafikiKlasy": [
+        4,
+        5,
+        6
       ]
     },
     {

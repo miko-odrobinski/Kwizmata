@@ -138,6 +138,14 @@
           "poprawnie": "Od $25$ marca do $26$ marca mija $1$ dzień, a nie $2$."
         }
       ],
+      "grafiki": [
+        {
+          "id": "zegar-kalendarz",
+          "plik": "miary/zegar-kalendarz.svg",
+          "opis": "Po lewej tarcza zegara ze wskazówkami ustawionymi na godzinę 15:30, czyli wpół do czwartej: krótka niebieska wskazówka godzinowa jest między 3 a 4, długa czerwona minutowa wskazuje 6. Poniżej zapis, że 1 godzina to 60 minut, a 1 minuta to 60 sekund. Po prawej fragment kalendarza kwietnia, który ma 30 dni, z dniami od 1 do 19 w tygodniach po 7 dni. Weekendy mają niebieskie tło.",
+          "podpis": "Zegar pokazuje $15\\!:\\!30$. Pamiętaj: $1\\text{ h}=60\\text{ min}$, $1\\text{ min}=60\\text{ s}$, tydzień ma $7$ dni, kwiecień $30$ dni."
+        }
+      ],
       "prerekwizyty": [
         "miary.wyrazenia-dwumianowane"
       ]
@@ -280,6 +288,8 @@
         }
       ],
       "powiazane": [
+        "dane.odczytywanie-danych",
+        "geometria.proste-odcinki",
         "miary.wyrazenia-dwumianowane"
       ]
     },

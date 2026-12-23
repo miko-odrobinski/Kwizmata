@@ -18,13 +18,13 @@ function opcje(select, pozycje, pierwsza) {
 
 async function start() {
   korzen.textContent = '';
-  korzen.appendChild(el(doc, 'p', { klasa: 'enc-komunikat', tekst: 'Wczytywanie Encyklopedii…', atr: { role: 'status' } }));
+  korzen.appendChild(el(doc, 'p', { klasa: 'enc-komunikat', tekst: 'Wczytywanie Kompendium…', atr: { role: 'status' } }));
   let dane;
   try {
     dane = await wczytajPodstawy(pobierz);
   } catch {
     korzen.textContent = '';
-    korzen.appendChild(el(doc, 'p', { klasa: 'enc-komunikat enc-blad-ladowania', tekst: 'Nie udało się wczytać danych Encyklopedii (brak połączenia lub plików).', atr: { role: 'alert' } }));
+    korzen.appendChild(el(doc, 'p', { klasa: 'enc-komunikat enc-blad-ladowania', tekst: 'Nie udało się wczytać danych Kompendium (brak połączenia lub plików).', atr: { role: 'alert' } }));
     const b = el(doc, 'button', { klasa: 'enc-przycisk', tekst: 'Spróbuj ponownie', atr: { type: 'button' } });
     b.addEventListener('click', start);
     korzen.appendChild(b);
@@ -63,7 +63,7 @@ async function start() {
   function odswiez(fokus) {
     ({ stan, uwagi } = odczytajStan(location.hash, model));
     synchronizuj();
-    doc.title = 'Encyklopedia matematyczna – Quizwanie';
+    doc.title = 'Kompendium matematyczne – Quizwanie';
     return widok.pokaz(stan, uwagi, { fokus, odswiez: () => odswiez(false) });
   }
 

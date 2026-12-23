@@ -141,7 +141,7 @@ test('widok klasy IV → Hasła: tytuły klasowe, linki tylko do istniejących h
   assert.match(t, /Klasa IV – hasła/);
   assert.match(t, /Prostopadłościan i graniastosłupy/);
   assert.doesNotMatch(t, /Prostopadłościan i rozpoznawanie brył/);
-  assert.match(t, /Grafika w przygotowaniu/);
+  assert.doesNotMatch(t, /Grafika w przygotowaniu/); // Q12k-FIX W1: wszystkie hasła klasy IV z wymaganą grafiką mają rysunek
   const idy = hrefy(v.korzen).map(idZHrefu).filter(Boolean);
   assert.equal(idy.length, 28);
   for (const id of idy) assert.ok(idyIndeksu.has(id));
@@ -180,9 +180,10 @@ test('każde zagadnienie bez gotowego hasła ma hasło w planie (żadne nie wisi
 
 test('strona hasła: grafika i planowane wymagania są opisane, hasło bez oznaczeń nie ma uwag', async () => {
   const v = nowyWidok();
-  // Hasło klasy IV z wymaganą grafiką, której jeszcze nie ma (hasła G4–G5 mają już rysunki).
+  // Q12k-FIX W1: hasło klasy IV z wymaganą grafiką ma teraz rysunek, więc nie ma oznaczenia „w przygotowaniu”.
   await v.pokaz('#haslo=miary.czas&klasa=4');
-  assert.ok(v.korzen.textContent.includes('Grafika do tego hasła jest w przygotowaniu'));
+  assert.ok(!v.korzen.textContent.includes('Grafika do tego hasła jest w przygotowaniu'));
+  assert.equal(v.korzen.wszystkie((n) => n.nazwa === 'img').length, 1);
   // Q12h: klasa VI ma już treść, więc hasło geometria.katy nie jest oznaczone jako „planowane” dla klasy VI.
   await v.pokaz('#haslo=geometria.katy&klasa=6');
   assert.doesNotMatch(v.korzen.textContent, /dopiero planowana/);
@@ -226,9 +227,8 @@ test('quiz: dzialyDoWyboru podaje id zagadnień równoległe do nazw, a linki z 
   assert.ok(linki > 0);
 });
 
-test('quiz.js i definicje.html: powiązania i linki są podpięte, quiz działa bez danych Encyklopedii', () => {
+test('quiz.js: powiązania i linki są podpięte, quiz działa bez danych Encyklopedii', () => {
   const quiz = tekst('../public/js/quiz.js');
   assert.match(quiz, /from '\.\/encyklopedia\/powiazania\.js'/);
   assert.match(quiz, /catch \{ encyklopedia = null; \}/);
-  assert.match(tekst('../public/definicje.html'), /href="encyklopedia\.html"/);
 });

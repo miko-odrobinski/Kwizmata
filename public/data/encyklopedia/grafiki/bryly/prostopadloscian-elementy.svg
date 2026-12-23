@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 192" width="320" height="192" role="img">
+<title>Prostopadłościan: ściany, krawędzie i wierzchołki</title>
+<desc>Prostopadłościan narysowany z perspektywy. Niebieska ściana przednia to jedna z sześciu ścian. Gruba czerwona kreska to jedna z dwunastu krawędzi. Zielone kropki to dwa z ośmiu wierzchołków. Niewidoczne krawędzie narysowano kreskowaną linią. Poniżej napis, że sześcian to prostopadłościan, którego wszystkie ściany są kwadratami.</desc>
+<polygon points="24,82 68,48 168,48 124,82" fill="#f4f8fd" stroke="#222222" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="124,82 168,48 168,118 124,152" fill="#f4f8fd" stroke="#222222" stroke-width="2" stroke-linejoin="round"/>
+<line x1="24" y1="152" x2="68" y2="118" stroke="#767676" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="68" y1="118" x2="168" y2="118" stroke="#767676" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="68" y1="48" x2="68" y2="118" stroke="#767676" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="24" y="82" width="100" height="70" fill="#cfe0f5" stroke="#222222" stroke-width="2"/>
+<line x1="124" y1="82" x2="124" y2="152" stroke="#b3261e" stroke-width="4"/>
+<circle cx="24" cy="152" r="5" fill="#2e7d32" stroke="#2e7d32" stroke-width="1"/>
+<circle cx="168" cy="48" r="5" fill="#2e7d32" stroke="#2e7d32" stroke-width="1"/>
+<rect x="186" y="40" width="14" height="14" fill="#cfe0f5" stroke="#222222" stroke-width="1.5"/>
+<text x="208" y="52" font-size="12" text-anchor="start" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">ściana – 6</text>
+<line x1="186" y1="78" x2="200" y2="78" stroke="#b3261e" stroke-width="4"/>
+<text x="208" y="82" font-size="12" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Arial, Helvetica, sans-serif">krawędź – 12</text>
+<circle cx="193" cy="106" r="5" fill="#2e7d32" stroke="#2e7d32" stroke-width="1"/>
+<text x="208" y="110" font-size="12" text-anchor="start" fill="#2e7d32" font-weight="bold" font-family="Arial, Helvetica, sans-serif">wierzchołek – 8</text>
+<text x="160" y="182" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">sześcian: wszystkie ściany to kwadraty</text>
+</svg>

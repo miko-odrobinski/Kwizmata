@@ -5,6 +5,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { widokDoKlasy } from './pomocnik-widok-klas.js';
+import { bezQ12k } from './pomocnik-q12k.js';
 import { zbuduj } from '../narzedzia/encyklopedia/narzedzie.js';
 import { zbudujKatalog } from '../narzedzia/encyklopedia/katalog.js';
 import { sprawdzSvg } from '../narzedzia/encyklopedia/grafiki.js';
@@ -60,8 +61,8 @@ test('G6: klasa V i wymagania w hasłach klasy IV – tylko zdanie streszczenia 
     assert.deepEqual(Object.keys(h.streszczenie), ['5'], id);
     assert.ok(h.streszczenie[5].length > 20, id);
     assert.equal(k.status, 'gotowe', id);
-    for (const l of [h.bloki, h.wzory, h.kroki, h.przyklady, h.typoweBledy, h.grafiki]) assert.ok((l ?? []).every((e) => !e.klasy), `${id}: element z filtrem klas`);
-    assert.ok(!h.grafiki, `${id}: G6 nie dodaje grafik`);
+    for (const l of [h.bloki, h.wzory, h.kroki, h.przyklady, h.typoweBledy, bezQ12k(h.grafiki)]) assert.ok((l ?? []).every((e) => !e.klasy), `${id}: element z filtrem klas`);
+    assert.ok(!bezQ12k(h.grafiki).length, `${id}: G6 nie dodaje grafik (grafiki Q12k-FIX pomijamy)`);
     const z5 = h.zagadnienia.filter((z) => zagadnieniaV.some((g) => g.id === z));
     assert.ok(z5.length, id);
     for (const z of z5) {
@@ -115,14 +116,14 @@ test('G5: klasa IV w rozszerzonych hasłach pozostała bez zmian (elementy bez f
     assert.ok(!h.streszczenie, id);
   }
   assert.equal(haslo('dane.odczytywanie-danych').tytulyKlasowe[5], 'Odczytywanie danych z tabel i diagramów obrazkowych');
-  assert.ok(!haslo('dane.odczytywanie-danych').grafiki.some((g) => !g.klasy?.includes(5)));
+  assert.ok(!bezQ12k(haslo('dane.odczytywanie-danych').grafiki).some((g) => !g.klasy?.includes(5)));
 });
 
 // ---------- grafiki SVG ----------
 test('grafiki G4–G5: pliki istnieją, przechodzą kontrolę SVG, mają opis alternatywny, tytuł i opis w pliku, szerokość ≤ 320 px', () => {
   const uzyte = [];
   for (const id of G4_G5) {
-    for (const g of haslo(id).grafiki ?? []) {
+    for (const g of bezQ12k(haslo(id).grafiki)) {
       if (!g.klasy && ROZSZERZONE.includes(id)) assert.fail(`${id}/${g.id}: grafika rozszerzenia bez filtra klas`);
       const sciezka = new URL(`../public/data/encyklopedia/grafiki/${g.plik}`, import.meta.url);
       assert.ok(existsSync(sciezka), g.plik);

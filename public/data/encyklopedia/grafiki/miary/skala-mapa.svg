@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180" role="img">
+<title>Mapa ze skalą liniową</title>
+<desc>Fragment mapy z rzeką i dwoma miejscowościami A i B połączonymi pomarańczowym odcinkiem o długości 3 centymetrów na mapie. Pod mapą podziałka liniowa o trzech odcinkach opisanych 0, 1, 2 i 3 km. Skala 1 do 100 000 oznacza, że 1 centymetr na mapie to 1 kilometr w terenie, więc 3 centymetry na mapie to 3 kilometry.</desc>
+<rect x="20" y="12" width="280" height="100" fill="#f4f8fd" stroke="#222222" stroke-width="2"/>
+<polyline points="222,12 212,44 236,74 224,112" fill="none" stroke="#1f5fa8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="256" y="60" font-size="11" text-anchor="middle" fill="#1f5fa8" font-family="Arial, Helvetica, sans-serif">rzeka</text>
+<line x1="60" y1="66" x2="150" y2="66" stroke="#c25e00" stroke-width="3"/>
+<circle cx="60" cy="66" r="5" fill="#b3261e" stroke="#b3261e" stroke-width="1"/>
+<circle cx="150" cy="66" r="5" fill="#b3261e" stroke="#b3261e" stroke-width="1"/>
+<text x="60" y="88" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">A</text>
+<text x="150" y="88" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">B</text>
+<text x="105" y="56" font-size="12" text-anchor="middle" fill="#c25e00" font-weight="bold" font-family="Arial, Helvetica, sans-serif">3 cm na mapie</text>
+<rect x="20" y="126" width="30" height="8" fill="#222222" stroke="#222222" stroke-width="1.5"/>
+<rect x="50" y="126" width="30" height="8" fill="#ffffff" stroke="#222222" stroke-width="1.5"/>
+<rect x="80" y="126" width="30" height="8" fill="#222222" stroke="#222222" stroke-width="1.5"/>
+<line x1="20" y1="122" x2="20" y2="136" stroke="#222222" stroke-width="1.5"/>
+<text x="20" y="150" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">0</text>
+<line x1="50" y1="122" x2="50" y2="136" stroke="#222222" stroke-width="1.5"/>
+<text x="50" y="150" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">1</text>
+<line x1="80" y1="122" x2="80" y2="136" stroke="#222222" stroke-width="1.5"/>
+<text x="80" y="150" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">2</text>
+<line x1="110" y1="122" x2="110" y2="136" stroke="#222222" stroke-width="1.5"/>
+<text x="110" y="150" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">3 km</text>
+<text x="136" y="130" font-size="12" text-anchor="start" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">skala 1 : 100 000</text>
+<text x="136" y="146" font-size="12" text-anchor="start" fill="#222222" font-family="Arial, Helvetica, sans-serif">1 cm na mapie = 1 km</text>
+<text x="160" y="172" font-size="12" text-anchor="middle" fill="#b3261e" font-family="Arial, Helvetica, sans-serif">3 cm na mapie → 3 km w terenie</text>
+</svg>

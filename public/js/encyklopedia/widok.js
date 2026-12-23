@@ -49,7 +49,7 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
   const okruszki = (stan, haslo) => {
     const nav = el(doc, 'nav', { klasa: 'enc-okruszki', atr: { 'aria-label': 'Ścieżka nawigacji' } });
     const ol = el(doc, 'ol');
-    const pozycje = [{ tekst: 'Encyklopedia', zmiany: { klasa: null, dzial: null, zag: null, haslo: null } }];
+    const pozycje = [{ tekst: 'Kompendium', zmiany: { klasa: null, dzial: null, zag: null, haslo: null } }];
     if (stan.klasa) pozycje.push({ tekst: nazwaKlasy(stan.klasa), zmiany: { dzial: null, zag: null, haslo: null } });
     const dzial = stan.klasa && stan.dzial ? znajdzDzial(model, stan.klasa, stan.dzial) : null;
     if (dzial) pozycje.push({ tekst: dzial.nazwa, zmiany: { zag: null, haslo: null } });
@@ -112,7 +112,7 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
       }
       wrap.appendChild(ul);
     } else {
-      wrap.appendChild(komunikat('Dla tej klasy nie ma jeszcze gotowych haseł. Treść Encyklopedii jest w przygotowaniu.', { klasa: 'enc-info', rola: 'status' }));
+      wrap.appendChild(komunikat('Dla tej klasy nie ma jeszcze gotowych haseł. Treść Kompendium jest w przygotowaniu.', { klasa: 'enc-info', rola: 'status' }));
     }
     if (wPrzyg.length) {
       wrap.appendChild(el(doc, 'h3', { klasa: 'enc-grupa', tekst: `W przygotowaniu (${wPrzyg.length})` }));
@@ -208,7 +208,7 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
         ? 'To zagadnienie jest dopiero planowane – hasła pojawią się później.'
         : (planowane.length
           ? `Hasło „${planowane.join('”, „')}” jest w przygotowaniu – nie ma jeszcze treści.`
-          : 'Dla tego zagadnienia nie ma jeszcze haseł. Treść Encyklopedii jest w przygotowaniu.'), { klasa: 'enc-pusto', rola: 'status' }));
+          : 'Dla tego zagadnienia nie ma jeszcze haseł. Treść Kompendium jest w przygotowaniu.'), { klasa: 'enc-pusto', rola: 'status' }));
     } else {
       const ul = el(doc, 'ul', { klasa: 'enc-lista' });
       for (const h of hasla) {
@@ -345,8 +345,8 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
     if (!wpis) {
       wrap.appendChild(okruszki({ ...stan, klasa: null, dzial: null, zag: null }));
       wrap.appendChild(naglowek('Nie znaleziono hasła'));
-      wrap.appendChild(komunikat('Takiego hasła nie ma w Encyklopedii. Link mógł być nieaktualny.', { klasa: 'enc-pusto', rola: 'status' }));
-      wrap.appendChild(link(stan, { haslo: null, klasa: null, dzial: null, zag: null }, 'Wróć do Encyklopedii', { klasa: 'enc-przycisk' }));
+      wrap.appendChild(komunikat('Takiego hasła nie ma w Kompendium. Link mógł być nieaktualny.', { klasa: 'enc-pusto', rola: 'status' }));
+      wrap.appendChild(link(stan, { haslo: null, klasa: null, dzial: null, zag: null }, 'Wróć do Kompendium', { klasa: 'enc-przycisk' }));
       return wrap;
     }
     const tytulWpisu = tytulHasla(wpis, stan.klasa);

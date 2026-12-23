@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 192" width="320" height="192" role="img">
+<title>Zegar i fragment kalendarza</title>
+<desc>Po lewej tarcza zegara ze wskazówkami ustawionymi na godzinę 15:30, czyli wpół do czwartej: krótka niebieska wskazówka godzinowa jest między 3 a 4, długa czerwona minutowa wskazuje 6. Poniżej zapis, że 1 godzina to 60 minut, a 1 minuta to 60 sekund. Po prawej fragment kalendarza kwietnia, który ma 30 dni, z dniami od 1 do 19 w tygodniach po 7 dni. Weekendy mają niebieskie tło.</desc>
+<circle cx="80" cy="84" r="60" fill="#f4f8fd" stroke="#222222" stroke-width="2.5"/>
+<line x1="80" y1="32" x2="80" y2="25" stroke="#222222" stroke-width="1.8"/>
+<line x1="85.9" y1="28.3" x2="86.2" y2="25.3" stroke="#222222" stroke-width="0.8"/>
+<line x1="91.6" y1="29.2" x2="92.3" y2="26.3" stroke="#222222" stroke-width="0.8"/>
+<line x1="97.3" y1="30.7" x2="98.2" y2="27.9" stroke="#222222" stroke-width="0.8"/>
+<line x1="102.8" y1="32.8" x2="104" y2="30.1" stroke="#222222" stroke-width="0.8"/>
+<line x1="106" y1="39" x2="109.5" y2="32.9" stroke="#222222" stroke-width="1.8"/>
+<line x1="112.9" y1="38.7" x2="114.7" y2="36.3" stroke="#222222" stroke-width="0.8"/>
+<line x1="117.5" y1="42.4" x2="119.5" y2="40.2" stroke="#222222" stroke-width="0.8"/>
+<line x1="121.6" y1="46.5" x2="123.8" y2="44.5" stroke="#222222" stroke-width="0.8"/>
+<line x1="125.3" y1="51.1" x2="127.7" y2="49.3" stroke="#222222" stroke-width="0.8"/>
+<line x1="125" y1="58" x2="131.1" y2="54.5" stroke="#222222" stroke-width="1.8"/>
+<line x1="131.2" y1="61.2" x2="133.9" y2="60" stroke="#222222" stroke-width="0.8"/>
+<line x1="133.3" y1="66.7" x2="136.1" y2="65.8" stroke="#222222" stroke-width="0.8"/>
+<line x1="134.8" y1="72.4" x2="137.7" y2="71.7" stroke="#222222" stroke-width="0.8"/>
+<line x1="135.7" y1="78.1" x2="138.7" y2="77.8" stroke="#222222" stroke-width="0.8"/>
+<line x1="132" y1="84" x2="139" y2="84" stroke="#222222" stroke-width="1.8"/>
+<line x1="135.7" y1="89.9" x2="138.7" y2="90.2" stroke="#222222" stroke-width="0.8"/>
+<line x1="134.8" y1="95.6" x2="137.7" y2="96.3" stroke="#222222" stroke-width="0.8"/>
+<line x1="133.3" y1="101.3" x2="136.1" y2="102.2" stroke="#222222" stroke-width="0.8"/>
+<line x1="131.2" y1="106.8" x2="133.9" y2="108" stroke="#222222" stroke-width="0.8"/>
+<line x1="125" y1="110" x2="131.1" y2="113.5" stroke="#222222" stroke-width="1.8"/>
+<line x1="125.3" y1="116.9" x2="127.7" y2="118.7" stroke="#222222" stroke-width="0.8"/>
+<line x1="121.6" y1="121.5" x2="123.8" y2="123.5" stroke="#222222" stroke-width="0.8"/>
+<line x1="117.5" y1="125.6" x2="119.5" y2="127.8" stroke="#222222" stroke-width="0.8"/>
+<line x1="112.9" y1="129.3" x2="114.7" y2="131.7" stroke="#222222" stroke-width="0.8"/>
+<line x1="106" y1="129" x2="109.5" y2="135.1" stroke="#222222" stroke-width="1.8"/>
+<line x1="102.8" y1="135.2" x2="104" y2="137.9" stroke="#222222" stroke-width="0.8"/>
+<line x1="97.3" y1="137.3" x2="98.2" y2="140.1" stroke="#222222" stroke-width="0.8"/>
+<line x1="91.6" y1="138.8" x2="92.3" y2="141.7" stroke="#222222" stroke-width="0.8"/>
+<line x1="85.9" y1="139.7" x2="86.2" y2="142.7" stroke="#222222" stroke-width="0.8"/>
+<line x1="80" y1="136" x2="80" y2="143" stroke="#222222" stroke-width="1.8"/>
+<line x1="74.1" y1="139.7" x2="73.8" y2="142.7" stroke="#222222" stroke-width="0.8"/>
+<line x1="68.4" y1="138.8" x2="67.7" y2="141.7" stroke="#222222" stroke-width="0.8"/>
+<line x1="62.7" y1="137.3" x2="61.8" y2="140.1" stroke="#222222" stroke-width="0.8"/>
+<line x1="57.2" y1="135.2" x2="56" y2="137.9" stroke="#222222" stroke-width="0.8"/>
+<line x1="54" y1="129" x2="50.5" y2="135.1" stroke="#222222" stroke-width="1.8"/>
+<line x1="47.1" y1="129.3" x2="45.3" y2="131.7" stroke="#222222" stroke-width="0.8"/>
+<line x1="42.5" y1="125.6" x2="40.5" y2="127.8" stroke="#222222" stroke-width="0.8"/>
+<line x1="38.4" y1="121.5" x2="36.2" y2="123.5" stroke="#222222" stroke-width="0.8"/>
+<line x1="34.7" y1="116.9" x2="32.3" y2="118.7" stroke="#222222" stroke-width="0.8"/>
+<line x1="35" y1="110" x2="28.9" y2="113.5" stroke="#222222" stroke-width="1.8"/>
+<line x1="28.8" y1="106.8" x2="26.1" y2="108" stroke="#222222" stroke-width="0.8"/>
+<line x1="26.7" y1="101.3" x2="23.9" y2="102.2" stroke="#222222" stroke-width="0.8"/>
+<line x1="25.2" y1="95.6" x2="22.3" y2="96.3" stroke="#222222" stroke-width="0.8"/>
+<line x1="24.3" y1="89.9" x2="21.3" y2="90.2" stroke="#222222" stroke-width="0.8"/>
+<line x1="28" y1="84" x2="21" y2="84" stroke="#222222" stroke-width="1.8"/>
+<line x1="24.3" y1="78.1" x2="21.3" y2="77.8" stroke="#222222" stroke-width="0.8"/>
+<line x1="25.2" y1="72.4" x2="22.3" y2="71.7" stroke="#222222" stroke-width="0.8"/>
+<line x1="26.7" y1="66.7" x2="23.9" y2="65.8" stroke="#222222" stroke-width="0.8"/>
+<line x1="28.8" y1="61.2" x2="26.1" y2="60" stroke="#222222" stroke-width="0.8"/>
+<line x1="35" y1="58" x2="28.9" y2="54.5" stroke="#222222" stroke-width="1.8"/>
+<line x1="34.7" y1="51.1" x2="32.3" y2="49.3" stroke="#222222" stroke-width="0.8"/>
+<line x1="38.4" y1="46.5" x2="36.2" y2="44.5" stroke="#222222" stroke-width="0.8"/>
+<line x1="42.5" y1="42.4" x2="40.5" y2="40.2" stroke="#222222" stroke-width="0.8"/>
+<line x1="47.1" y1="38.7" x2="45.3" y2="36.3" stroke="#222222" stroke-width="0.8"/>
+<line x1="54" y1="39" x2="50.5" y2="32.9" stroke="#222222" stroke-width="1.8"/>
+<line x1="57.2" y1="32.8" x2="56" y2="30.1" stroke="#222222" stroke-width="0.8"/>
+<line x1="62.7" y1="30.7" x2="61.8" y2="27.9" stroke="#222222" stroke-width="0.8"/>
+<line x1="68.4" y1="29.2" x2="67.7" y2="26.3" stroke="#222222" stroke-width="0.8"/>
+<line x1="74.1" y1="28.3" x2="73.8" y2="25.3" stroke="#222222" stroke-width="0.8"/>
+<text x="101" y="51.6" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">1</text>
+<text x="116.4" y="67" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">2</text>
+<text x="122" y="88" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">3</text>
+<text x="116.4" y="109" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">4</text>
+<text x="101" y="124.4" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">5</text>
+<text x="80" y="130" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">6</text>
+<text x="59" y="124.4" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">7</text>
+<text x="43.6" y="109" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">8</text>
+<text x="38" y="88" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">9</text>
+<text x="43.6" y="67" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">10</text>
+<text x="59" y="51.6" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">11</text>
+<text x="80" y="46" font-size="11" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">12</text>
+<line x1="80" y1="84" x2="109" y2="91.8" stroke="#1f5fa8" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="80" y1="84" x2="80" y2="130" stroke="#b3261e" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="80" cy="84" r="3.5" fill="#222222" stroke="#222222" stroke-width="1"/>
+<text x="80" y="164" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">15:30 – wpół do czwartej</text>
+<text x="80" y="182" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">1 h = 60 min, 1 min = 60 s</text>
+<text x="242" y="24" font-size="12" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">kwiecień (30 dni)</text>
+<text x="182" y="50" font-size="11" text-anchor="middle" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Pn</text>
+<text x="202" y="50" font-size="11" text-anchor="middle" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Wt</text>
+<text x="222" y="50" font-size="11" text-anchor="middle" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Śr</text>
+<text x="242" y="50" font-size="11" text-anchor="middle" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Cz</text>
+<text x="262" y="50" font-size="11" text-anchor="middle" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Pt</text>
+<text x="282" y="50" font-size="11" text-anchor="middle" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">So</text>
+<text x="302" y="50" font-size="11" text-anchor="middle" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">N</text>
+<rect x="212" y="56" width="20" height="20" fill="none" stroke="#767676" stroke-width="1"/>
+<text x="222" y="70" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">1</text>
+<rect x="232" y="56" width="20" height="20" fill="none" stroke="#767676" stroke-width="1"/>
+<text x="242" y="70" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">2</text>
+<rect x="252" y="56" width="20" height="20" fill="none" stroke="#767676" stroke-width="1"/>
+<text x="262" y="70" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">3</text>
+<rect x="272" y="56" width="20" height="20" fill="#cfe0f5" stroke="#767676" stroke-width="1"/>
+<text x="282" y="70" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">4</text>
+<rect x="292" y="56" width="20" height="20" fill="#cfe0f5" stroke="#767676" stroke-width="1"/>
+<text x="302" y="70" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">5</text>
+<rect x="172" y="76" width="20" height="20" fill="none" stroke="#767676" stroke-width="1"/>
+<text x="182" y="90" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">6</text>
+<rect x="192" y="76" width="20" height="20" fill="none" stroke="#767676" stroke-width="1"/>
+<text x="202" y="90" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">7</text>
+<rect x="212" y="76" width="20" height="20" fill="none" stroke="#767676" stroke-width="1"/>
+<text x="222" y="90" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">8</text>
+<rect x="232" y="76" width="20" height="20" fill="none" stroke="#767676" stroke-width="1"/>
+<text x="242" y="90" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">9</text>
+<rect x="252" y="76" width="20" height="20" fill="none" stroke="#767676" stroke-width="1"/>
+<text x="262" y="90" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">10</text>
+<rect x="272" y="76" width="20" height="20" fill="#cfe0f5" stroke="#767676" stroke-width="1"/>
+<text x="282" y="90" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">11</text>
+<rect x="292" y="76" width="20" height="20" fill="#cfe0f5" stroke="#767676" stroke-width="1"/>
+<text x="302" y="90" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">12</text>
+<rect x="172" y="96" width="20" height="20" fill="none" stroke="#767676" stroke-width="1"/>
+<text x="182" y="110" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">13</text>
+<rect x="192" y="96" width="20" height="20" fill="none" stroke="#767676" stroke-width="1"/>
+<text x="202" y="110" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">14</text>
+<rect x="212" y="96" width="20" height="20" fill="none" stroke="#767676" stroke-width="1"/>
+<text x="222" y="110" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">15</text>
+<rect x="232" y="96" width="20" height="20" fill="none" stroke="#767676" stroke-width="1"/>
+<text x="242" y="110" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">16</text>
+<rect x="252" y="96" width="20" height="20" fill="none" stroke="#767676" stroke-width="1"/>
+<text x="262" y="110" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">17</text>
+<rect x="272" y="96" width="20" height="20" fill="#cfe0f5" stroke="#767676" stroke-width="1"/>
+<text x="282" y="110" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">18</text>
+<rect x="292" y="96" width="20" height="20" fill="#cfe0f5" stroke="#767676" stroke-width="1"/>
+<text x="302" y="110" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">19</text>
+<text x="242" y="140" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">tydzień ma 7 dni</text>
+<text x="242" y="158" font-size="11" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">niebieskie: sobota i niedziela</text>
+</svg>

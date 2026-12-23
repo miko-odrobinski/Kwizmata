@@ -435,9 +435,17 @@ test('CSS: przyciski dotykowe ≥ 48 px, brak zewnętrznych importów i poziomeg
   assert.match(css, /\.enc-wzor \{[^}]*overflow-x:\s*auto/);
 });
 
-test('index.html, quiz.html i rdzeń quizu pozostają bez zmian (quiz.js i definicje.html podpięto w Q12f)', () => {
-  const lista = execFileSync('git', ['status', '--porcelain', '--', 'public/index.html', 'public/js/rdzen', 'public/quiz.html', 'index.html'], { cwd: sciezka('../'), encoding: 'utf8' });
+test('quiz.html, rdzeń quizu i przekierowanie index.html pozostają bez zmian (public/index.html: osobny przycisk Encyklopedii, Q12k-FIX W4)', () => {
+  const lista = execFileSync('git', ['status', '--porcelain', '--', 'public/js/rdzen', 'public/quiz.html', 'index.html'], { cwd: sciezka('../'), encoding: 'utf8' });
   assert.equal(lista.trim(), '');
+});
+
+test('menu główne: przyciski „Quiz” i „Kompendium matematyczne” w tym samym stylu (Q12k-FIX W4)', () => {
+  const menu = tekst('../public/index.html');
+  assert.doesNotMatch(menu, /definicje/i);
+  assert.match(menu, /<a href="encyklopedia\.html" class="menu-button"><strong>Kompendium matematyczne<\/strong>/);
+  assert.match(menu, /<a href="quiz\.html" class="menu-button glowny">/);
+  assert.equal((menu.match(/class="menu-button[ "]/g) ?? []).length, 2);
 });
 
 // ---------- tytuły klasowe (Q12e) ----------

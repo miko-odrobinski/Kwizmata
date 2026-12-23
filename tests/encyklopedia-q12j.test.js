@@ -420,6 +420,9 @@ test('Q12j: plakietka „Grafika w przygotowaniu” w klasie VIII – znika, gdy
   const model = L.zbudujModel(program, wynik.indeks, wynik.mapa, plan);
   const graf = (id, klasa) => L.oznaczeniaHasla(model, id, klasa).grafika;
   for (const id of [...NOWE, 'uklad.punkty-odcinki', 'geometria.pitagoras', 'bryly.rozpoznawanie-bryl']) assert.equal(graf(id, 8), null, id);
-  // hasła, które w żadnej klasie nie mają jeszcze rysunku, zachowują plakietkę także w klasie VIII
-  for (const id of ['miary.czas', 'proporcje.skala', 'geometria.obwod']) assert.equal(graf(id, 8), plan.hasla[id].grafika, id);
+  // Q12k-FIX W1: hasła, które wcześniej nie miały rysunku w żadnej klasie, mają go teraz także w klasie VIII
+  for (const id of ['miary.czas', 'proporcje.skala', 'geometria.obwod']) assert.equal(graf(id, 8), null, id);
+  // plakietka zostaje tylko wtedy, gdy hasło naprawdę nie ma rysunku dla klasy
+  const m0 = L.zbudujModel(program, { ...wynik.indeks, hasla: wynik.indeks.hasla.map(({ grafikiKlasy, ...h }) => (h.id === 'miary.czas' ? h : { ...h, grafikiKlasy })) }, wynik.mapa, plan);
+  assert.equal(L.oznaczeniaHasla(m0, 'miary.czas', 8).grafika, plan.hasla['miary.czas'].grafika);
 });

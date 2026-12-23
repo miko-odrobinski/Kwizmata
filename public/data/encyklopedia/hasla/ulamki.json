@@ -1736,6 +1736,14 @@
           "poprawnie": "Ułamek ma sens tylko wtedy, gdy wszystkie części całości są równe."
         }
       ],
+      "grafiki": [
+        {
+          "id": "modele",
+          "plik": "ulamki/modele-czesci-calosci.svg",
+          "opis": "Trzy modele. Prostokąt podzielony na 4 równe części, z których 3 są zamalowane, przedstawia trzy czwarte. Koło podzielone na 5 równych wycinków, z których 2 są zamalowane, przedstawia dwie piąte. Prostokąt podzielony na 3 części o różnej szerokości, narysowany na czerwono, nie przedstawia jednej trzeciej, bo części muszą być równe. Licznik mówi, ile części zamalowano, a mianownik, na ile równych części podzielono całość.",
+          "podpis": "Ułamek $\\frac{3}{4}$ i $\\frac{2}{5}$ jako część całości; części muszą być równe."
+        }
+      ],
       "prerekwizyty": [
         "liczby.dzielenie-z-reszta"
       ]

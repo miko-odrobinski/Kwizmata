@@ -186,7 +186,7 @@ test('walidacja zbioru: waliduj() przekazuje czytnik, a dane rzeczywiste pozosta
   assert.ok(rzeczywiste.hasla.length > 0);
   // Q12h dodaje grafiki klasy VI (elementy z klasy: [6]) – tu sprawdzamy tylko grafiki klas IV–V.
   assert.deepEqual(rzeczywiste.hasla.filter((h) => h.grafiki?.some((g) => !g.klasy || g.klasy.some((k) => k <= 5))).map((h) => h.id).sort(),
-    ['bryly.objetosc-prostopadloscianu', 'bryly.rozpoznawanie-bryl', 'bryly.siatki', 'calkowite.liczby-calkowite', 'calkowite.wartosc-bezwzgledna', 'dane.odczytywanie-danych', 'geometria.czworokaty', 'geometria.katy-przy-prostych', 'geometria.pola-wielokatow', 'geometria.trojkaty', 'liczby.os-liczbowa'], 'grafiki dodane w Q12g-G1 i G4–G5');
+    ['bryly.objetosc-prostopadloscianu', 'bryly.rozpoznawanie-bryl', 'bryly.siatki', 'calkowite.liczby-calkowite', 'calkowite.wartosc-bezwzgledna', 'dane.odczytywanie-danych', 'geometria.czworokaty', 'geometria.katy', 'geometria.katy-przy-prostych', 'geometria.obwod', 'geometria.okrag-kolo', 'geometria.pola-wielokatow', 'geometria.proste-odcinki', 'geometria.trojkaty', 'geometria.wielokaty', 'liczby.os-liczbowa', 'miary.czas', 'proporcje.skala', 'ulamki.ulamek-jako-czesc'], 'grafiki dodane w Q12g-G1, G4–G5 i Q12k-FIX (W1: hasła z wymaganą grafiką bez rysunku w klasach IV–VI)');
   assert.ok(zagadnieniaProgramu(program).size && kodyWymagan(program).size);
 });
 
@@ -228,6 +228,8 @@ class Wezel {
   wszystkie(f, wynik = []) { for (const d of this.dzieci) { if (d.nazwa && f(d)) wynik.push(d); if (d.dzieci) d.wszystkie?.(f, wynik); } return wynik; }
 }
 const ID = 'geometria.katy'; // hasło z planowaną grafiką, klasa IV
+// Q12k-FIX W1: wszystkie hasła mają już rysunki, więc oznaczenie „w przygotowaniu” sprawdzamy na modelu, z którego usunięto informację o rysunkach.
+const bezRysunkow = (id) => { const w = model.hasla.get(id); const stare = w.grafikiKlasy; delete w.grafikiKlasy; return () => { if (stare) w.grafikiKlasy = stare; }; };
 const nowyWidok = (grafiki) => {
   const doc = { createElement: (n) => new Wezel(n, doc), createTextNode: (t) => ({ textContent: t }), createDocumentFragment: () => new Wezel('#frag', doc) };
   const korzen = doc.createElement('div');
@@ -270,9 +272,12 @@ test('widok: warianty klas, niepoprawne ścieżki i wpisy bez opisu nie są rend
   assert.deepEqual(obrazy(v.korzen).map((i) => i.atr.src), ['data/encyklopedia/grafiki/g/tylko-cztery.svg']);
   // Wszystkie wpisy nieprawidłowe → brak rysunków, a oznaczenie „w przygotowaniu” zostaje.
   const puste = nowyWidok([graf({ plik: '../x.svg' })]);
-  await puste.pokaz(`#haslo=${ID}&klasa=4`);
-  assert.equal(obrazy(puste.korzen).length, 0);
-  assert.ok(puste.korzen.textContent.includes('Grafika do tego hasła jest w przygotowaniu'));
+  const przywroc = bezRysunkow(ID);
+  try {
+    await puste.pokaz(`#haslo=${ID}&klasa=4`);
+    assert.equal(obrazy(puste.korzen).length, 0);
+    assert.ok(puste.korzen.textContent.includes('Grafika do tego hasła jest w przygotowaniu'));
+  } finally { przywroc(); }
 });
 
 test('widok: błąd ładowania obrazu zastępuje go komunikatem z opisem', async () => {
@@ -286,11 +291,14 @@ test('widok: błąd ładowania obrazu zastępuje go komunikatem z opisem', async
 });
 
 test('widok: hasło bez grafik wygląda jak dotąd (bez figur, z oznaczeniem planowanej grafiki)', async () => {
-  const v = nowyWidok(null);
-  await v.pokaz(`#haslo=${ID}&klasa=4`);
-  assert.equal(v.korzen.wszystkie((n) => n.nazwa === 'figure').length, 0);
-  assert.ok(v.korzen.textContent.includes('Grafika do tego hasła jest w przygotowaniu'));
-  assert.equal(v.korzen.wszystkie((n) => n.className === 'enc-grafiki').length, 0);
+  const v = nowyWidok([]);
+  const przywroc = bezRysunkow(ID);
+  try {
+    await v.pokaz(`#haslo=${ID}&klasa=4`);
+    assert.equal(v.korzen.wszystkie((n) => n.nazwa === 'figure').length, 0);
+    assert.ok(v.korzen.textContent.includes('Grafika do tego hasła jest w przygotowaniu'));
+    assert.equal(v.korzen.wszystkie((n) => n.className === 'enc-grafiki').length, 0);
+  } finally { przywroc(); }
 });
 
 // ---------- bezpieczeństwo kodu widoku i responsywność ----------

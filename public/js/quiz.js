@@ -98,9 +98,9 @@ function pokazDzialy() {
       const unikalne = linki.filter((l, i) => linki.findIndex((x) => x.id === l.id) === i); // pierwsze zagadnienie hasła
       if (unikalne.length) {
         const lista = element('ul', 'powiazania');
-        lista.setAttribute('aria-label', 'Hasła w Encyklopedii');
+        lista.setAttribute('aria-label', 'Hasła w Kompendium');
         for (const l of unikalne) {
-          const a = element('a', 'powiazanie', `Encyklopedia: ${l.tytul}`);
+          const a = element('a', 'powiazanie', `Kompendium: ${l.tytul}`);
           a.href = l.href;
           const li = element('li');
           li.append(a);

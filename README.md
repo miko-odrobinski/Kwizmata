@@ -14,7 +14,8 @@ Quiz matematyczny dla uczniów klas IV, V, VI, VII i VIII szkoły podstawowej, d
 - Limit czasu: 2 minuty na pytanie; po jego upływie quiz kończy się sam.
 - Wynik w punktach i procentach oraz ocena: 100% – 6, od 95% – 5, od 85% – 4, od 70% – 3, od 50% – 2, poniżej – 1.
 - Potwierdzenie przed zakończeniem i wyjściem z quizu (także po systemowym „Wstecz”).
-- Encyklopedia matematyczna (w menu: „Definicje”) z pojęciami, wzorami i przykładami.
+- Encyklopedia matematyczna (w menu głównym osobny przycisk „Kompendium matematyczne”, strona `public/encyklopedia.html`): 72 hasła dla klas IV–VIII, z widokiem dla wybranej klasy, wyszukiwarką i filtrami (klasa, dział, rodzaj, temat), definicjami, wzorami, przykładami krok po kroku, typowymi błędami, powiązaniami między hasłami i rysunkami SVG. Hasło wspólne dla kilku klas pokazuje w każdej klasie tylko jej zakres; w quizie przy omówieniu odpowiedzi jest link do właściwego hasła.
+- Wzory w Encyklopedii są renderowane lokalnie, własnym rendererem ograniczonego TeX-a (bez MathJax, bez CDN i bez zależności), a rysunki to lokalne pliki SVG wyświetlane jako obrazy.
 
 ## Uruchamianie lokalne
 
@@ -42,10 +43,11 @@ Plik `index.html` w katalogu głównym przekierowuje do `public/`.
 
 - Quiz obejmuje klasy IV–VIII. W klasie V nie ma jeszcze siatek brył, a w klasie VI siatek brył oraz cięciw i promieni na rysunku. W klasie VII dwa wymagania podstawy (X.3 i VIII.2) nie mają jeszcze pytań. W klasie VIII nie ma jeszcze kątów w okręgu ani zadań otwartych, a siatki brył (kl6.siatki) i rysowanie okręgu (kl6.rysowanie-okregu) są ukryte jako planowane.
 - Dostępność zagadnień zależy od poziomu: cztery (zapis dziesiętny, porównywanie ułamków dziesiętnych, wyrażenia dwumianowane, prostopadłościan) w klasie IV nie występują na poziomie trudnym, a w klasie V występują tylko na nim.
-- Encyklopedia wykracza poza materiał klasy IV.
+- Encyklopedia obejmuje klasy IV–VIII; zagadnienia, których quiz jeszcze nie sprawdza (np. kl6.siatki), są w niej oznaczone jako „planowane”.
+- Pole powierzchni prostopadłościanu jest wymaganiem dla klas IV–VI łącznie i jest realizowane od klasy V; klasa IV go nie obejmuje.
 - Wyniki nie są zapisywane i znikają po zamknięciu lub odświeżeniu strony.
 - Brak trybu offline.
-- MathJax 3.2.2 jest pobierany z CDN (jsDelivr). Bez niego ułamki w quizie wyświetlają się jako „3/4”, a wzory w encyklopedii jako zapis LaTeX.
+- MathJax 3.2.2 jest pobierany z CDN (jsDelivr) tylko w quizie. Bez niego ułamki w quizie wyświetlają się jako „3/4”. Kompendium matematyczne działa bez CDN.
 
 ## Fonty
 

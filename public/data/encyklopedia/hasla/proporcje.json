@@ -110,6 +110,14 @@
           "poprawnie": "Wynik mnożenia ma jednostkę rysunku (cm). Zamień na metry: $200\\text{ cm}=2\\text{ m}$."
         }
       ],
+      "grafiki": [
+        {
+          "id": "mapa-skala",
+          "plik": "miary/skala-mapa.svg",
+          "opis": "Fragment mapy z rzeką i dwoma miejscowościami A i B połączonymi pomarańczowym odcinkiem o długości 3 centymetrów na mapie. Pod mapą podziałka liniowa o trzech odcinkach opisanych 0, 1, 2 i 3 km. Skala 1 do 100 000 oznacza, że 1 centymetr na mapie to 1 kilometr w terenie, więc 3 centymetry na mapie to 3 kilometry.",
+          "podpis": "Skala $1:100\\,000$: $1\\text{ cm}$ na mapie to $1\\text{ km}$ w terenie, więc $3\\text{ cm}$ to $3\\text{ km}$."
+        }
+      ],
       "prerekwizyty": [
         "miary.jednostki-dlugosci-masy"
       ]

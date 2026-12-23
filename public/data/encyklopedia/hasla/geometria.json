@@ -745,6 +745,16 @@
             6,
             8
           ]
+        },
+        {
+          "id": "rodzaje",
+          "plik": "geometria/rodzaje-katow.svg",
+          "opis": "Cztery kąty narysowane z ramionami w kolorze niebieskim. Kąt ostry o mierze 40 stopni jest mniejszy niż kąt prosty. Kąt prosty ma 90 stopni i oznaczono go kwadracikiem. Kąt rozwarty o mierze 120 stopni jest większy niż 90 i mniejszy niż 180 stopni. Kąt półpełny ma 180 stopni, a jego ramiona tworzą prostą.",
+          "podpis": "Rodzaje kątów: ostry ($\\lt 90^\\circ$), prosty ($90^\\circ$), rozwarty (od $90^\\circ$ do $180^\\circ$) i półpełny ($180^\\circ$).",
+          "klasy": [
+            4,
+            5
+          ]
         }
       ],
       "prerekwizyty": [
@@ -1432,6 +1442,14 @@
           "poprawnie": "Najpierw zamień na wspólną jednostkę: $400\\text{ cm}+250\\text{ cm}=650\\text{ cm}$."
         }
       ],
+      "grafiki": [
+        {
+          "id": "wielokaty",
+          "plik": "geometria/obwod-wielokatow.svg",
+          "opis": "Trzy wielokąty z opisanymi bokami. Prostokąt o bokach 12 cm i 7 cm ma obwód 2 razy 12 plus 2 razy 7, czyli 38 cm. Kwadrat o boku 9 cm ma obwód 4 razy 9, czyli 36 cm. Trójkąt o bokach 5 cm, 6 cm i 7 cm ma obwód 5 plus 6 plus 7, czyli 18 cm. Obwód to suma długości wszystkich boków.",
+          "podpis": "Obwód to suma długości wszystkich boków: $2\\cdot 12+2\\cdot 7=38\\text{ cm}$, $4\\cdot 9=36\\text{ cm}$, $5+6+7=18\\text{ cm}$."
+        }
+      ],
       "prerekwizyty": [
         "geometria.wielokaty",
         "miary.jednostki-dlugosci-masy"
@@ -1694,6 +1712,16 @@
           "klasy": [
             6,
             8
+          ]
+        },
+        {
+          "id": "promien-srednica",
+          "plik": "geometria/okrag-promien-srednica.svg",
+          "opis": "Okrąg o środku O. Niebieski odcinek od środka do punktu okręgu to promień r. Zielony odcinek przez środek, łączący dwa punkty okręgu, to średnica d. Obok zamalowane koło, czyli okrąg razem z wnętrzem. Średnica jest dwa razy dłuższa od promienia: d równa się 2r, a r równa się d podzielone przez 2. Dla średnicy 14 cm promień wynosi 7 cm.",
+          "podpis": "Okrąg, koło, promień $r$ i średnica $d=2r$; dla $d=14\\text{ cm}$ promień to $7\\text{ cm}$.",
+          "klasy": [
+            4,
+            5
           ]
         }
       ],
@@ -2339,6 +2367,16 @@
             7,
             8
           ]
+        },
+        {
+          "id": "kratki",
+          "plik": "geometria/pole-prostokata-kratki.svg",
+          "opis": "Prostokąt o bokach 8 cm i 5 cm pokryty kwadratami jednostkowymi, z których każdy ma pole 1 centymetr kwadratowy. Widać pięć rzędów po osiem kwadratów, razem 40 kwadratów. Pole prostokąta wynosi 8 razy 5, czyli 40 centymetrów kwadratowych.",
+          "podpis": "Pole prostokąta: $8\\cdot 5=40\\text{ cm}^2$ (pięć rzędów po osiem kwadratów).",
+          "klasy": [
+            4,
+            6
+          ]
         }
       ],
       "prerekwizyty": [
@@ -2346,6 +2384,7 @@
       ],
       "powiazane": [
         "geometria.czworokaty",
+        "geometria.proste-odcinki",
         "geometria.trojkaty",
         "miary.jednostki-pola-objetosci"
       ]
@@ -2861,7 +2900,21 @@
           "plik": "geometria/polozenie-prostych.svg",
           "opis": "Trzy pary prostych. Po lewej dwie poziome proste równoległe a i b, które nigdy się nie przecinają. W środku dwie proste prostopadłe, przecinające się pod kątem prostym oznaczonym małym kwadracikiem. Po prawej dwie proste przecinające się pod kątem innym niż prosty. Pod rysunkiem zasada, że prosta prostopadła do jednej z dwóch prostych równoległych jest prostopadła także do drugiej.",
           "podpis": "Położenie prostych: równoległe, prostopadłe i przecinające się pod innym kątem."
+        },
+        {
+          "id": "rownolegle-prostopadle",
+          "plik": "geometria/rownolegle-prostopadle.svg",
+          "opis": "Po lewej prostokąt ABCD: boki AB i DC są równoległe, boki AD i BC też, co zaznaczono jednakowymi strzałkami. W każdym rogu jest znak kąta prostego, więc na przykład boki AB i AD są prostopadłe. Po prawej dwie proste równoległe k i l oraz prosta m prostopadła do obu, z oznaczonymi kątami prostymi.",
+          "podpis": "Proste równoległe ($k\\parallel l$) i prostopadłe ($m\\perp k$) oraz boki prostokąta $ABCD$.",
+          "klasy": [
+            4,
+            5
+          ]
         }
+      ],
+      "powiazane": [
+        "geometria.pola-wielokatow",
+        "miary.jednostki-dlugosci-masy"
       ]
     },
     {
@@ -3724,6 +3777,15 @@
           "plik": "geometria/wielokaty-foremne.svg",
           "opis": "Cztery wielokąty foremne obok siebie: trójkąt równoboczny z kątami 60 stopni, kwadrat z kątami 90 stopni, pięciokąt foremny z kątami 108 stopni i sześciokąt foremny z kątami 120 stopni. Wszystkie boki każdej figury mają kreski oznaczające równość. Pod rysunkiem wzór na kąt wewnętrzny: n minus 2, razy 180 stopni, podzielone przez n.",
           "podpis": "Wielokąty foremne: kąty $60^\\circ$, $90^\\circ$, $108^\\circ$, $120^\\circ$; wzór $\\frac{(n-2)\\cdot 180^\\circ}{n}$."
+        },
+        {
+          "id": "nazwy-przekatne",
+          "plik": "geometria/wielokaty-nazwy-przekatne.svg",
+          "opis": "Cztery wielokąty. Trójkąt ma 3 boki, czworokąt ABCD 4 boki, pięciokąt 5 boków i sześciokąt 6 boków. W czworokącie ABCD czerwone przerywane odcinki AC i BD są przekątnymi, bo łączą wierzchołki, które nie sąsiadują ze sobą.",
+          "podpis": "Nazwa wielokąta zależy od liczby boków; w czworokącie $ABCD$ przekątnymi są $AC$ i $BD$.",
+          "klasy": [
+            4
+          ]
         }
       ],
       "prerekwizyty": [

@@ -262,6 +262,9 @@
       ],
       "prerekwizyty": [
         "liczby.dzialania-na-naturalnych"
+      ],
+      "powiazane": [
+        "dane.odczytywanie-danych"
       ]
     },
     {
