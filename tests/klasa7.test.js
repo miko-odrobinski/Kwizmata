@@ -36,8 +36,10 @@ test('klasa VII: komplet wymagań VII–VIII, pokrycie zgodne z mapowaniem', () 
     const wpisy = zagadnienia.filter((z) => z.wymagania.includes(id));
     const zaplanowane = zagadnienia.some((z) => z.wymaganiaPlanowane?.includes(id));
     assert.ok(w.opis && (w.pokrycie === 'częściowe' ? w.pomija : ['pełne', 'brak'].includes(w.pokrycie) && !w.pomija), id);
-    assert.equal(w.pokrycie !== 'brak', wpisy.some((z) => z.generatory.length), id);
-    // Materiał klasy VIII nie ma zagadnień; pozostałe wymagania mają co najmniej jedno.
+    // Pokrycie rejestru jest wspólne dla klas VII i VIII.
+    const obuKlas = [...zagadnienia, ...zagadnieniaKlasy(8)].filter((z) => z.wymagania.includes(id));
+    assert.equal(w.pokrycie !== 'brak', obuKlas.some((z) => z.generatory.length), id);
+    // Materiał klasy VIII nie ma zagadnień w klasie VII; pozostałe wymagania mają co najmniej jedno.
     assert.equal(wpisy.length > 0 || zaplanowane, w.klasa === 7, id);
   }
 });

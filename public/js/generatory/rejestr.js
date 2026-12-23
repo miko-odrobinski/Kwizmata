@@ -31,6 +31,18 @@ import geometria7 from './geometria7.js';
 import uklad7 from './uklad7.js';
 import statystyka7 from './statystyka7.js';
 import praktyczne7 from './praktyczne7.js';
+import liczby8 from './liczby8.js';
+import potegi8 from './potegi8.js';
+import procenty8 from './procenty8.js';
+import algebra8 from './algebra8.js';
+import rownania8 from './rownania8.js';
+import figury8 from './figury8.js';
+import kola8 from './kola8.js';
+import bryly8 from './bryly8.js';
+import symetrie8 from './symetrie8.js';
+import uklad8 from './uklad8.js';
+import prawdopodobienstwo8 from './prawdopodobienstwo8.js';
+import egzamin8 from './egzamin8.js';
 
 export const GENERATORY = Object.freeze([...liczby, ...ulamki, ...miary, ...figury, ...dane, ...liczby5, ...ulamki5,
   ...figury5, ...pola5, ...bryly5, ...calkowite5, ...dane5,
@@ -39,7 +51,10 @@ export const GENERATORY = Object.freeze([...liczby, ...ulamki, ...miary, ...figu
   ...dane6, ...praktyczne6, ...SREDNIE_KLASY_VII,
   ...wymierne7, ...potegi7, ...pierwiastki7,
   ...procenty7, ...algebra7, ...rownania7, ...proporcje7,
-  ...geometria7, ...uklad7, ...statystyka7, ...praktyczne7]);
+  ...geometria7, ...uklad7, ...statystyka7, ...praktyczne7,
+  ...liczby8, ...potegi8, ...procenty8, ...algebra8, ...rownania8,
+  ...figury8, ...kola8, ...bryly8, ...symetrie8, ...uklad8,
+  ...prawdopodobienstwo8, ...egzamin8]);
 
 const WEDLUG_ID = new Map(GENERATORY.map((g) => [g.id, g]));
 

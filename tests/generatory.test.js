@@ -503,7 +503,7 @@ for (const g of KLASA_IV) {
 
 test('program.json: struktura, wymagania i mapowanie 1:1 na rejestr', () => {
   assert.equal(program.wersjaPodstawy, 'pp2026');
-  assert.deepEqual(program.klasy.map((k) => [k.klasa, k.podzial]), [[4, 'dydaktyczny'], [5, 'dydaktyczny'], [6, 'dydaktyczny'], [7, 'dydaktyczny']]);
+  assert.deepEqual(program.klasy.map((k) => [k.klasa, k.podzial]), [[4, 'dydaktyczny'], [5, 'dydaktyczny'], [6, 'dydaktyczny'], [7, 'dydaktyczny'], [8, 'dydaktyczny']]);
   const zagadnienia = program.klasy[0].dzialy.flatMap((d) => d.zagadnienia.map((z) => ({ ...z, dzial: d.id })));
   assert.equal(new Set(zagadnienia.map((z) => z.id)).size, zagadnienia.length);
   const uzyte = new Set();
@@ -606,7 +606,7 @@ test('obsługa braków: nieznany dział, nieznana klasa, brak generatora', () =>
   assert.ok(a.kompletny);
   assert.deepEqual(a.braki.dzialy, [{ dzial: 'brak', zaplanowane: 5, uzyskane: 0 }]);
 
-  const b = dobierzPytania({ ...generatoryZProgramu(program, { klasa: 8 }), liczba: 5, poziom: 1, los: utworzLosowanie(1) });
+  const b = dobierzPytania({ ...generatoryZProgramu(program, { klasa: 9 }), liczba: 5, poziom: 1, los: utworzLosowanie(1) });
   assert.deepEqual([b.pytania.length, b.braki.brakujace], [0, 5]);
 
   const zepsuty = structuredClone(program);
@@ -727,8 +727,8 @@ test('język: bez "0 min", form urzędowych i błędnej odmiany', () => {
 // W klasach IV i V litera "a" jest tylko spójnikiem albo oznaczeniem, więc nie wyłącza kontroli.
 const NIEWIADOMA = /(?<!\p{L})[abxyn](?!\p{L})[\s)²]*[·:+−=²]|[·:+−=][\s(]*(?<!\p{L})[abxyn](?!\p{L})/u;
 // Potęgi, pierwiastki, liczby ujemne i wyrażenia z literami z klasy VII sprawdzają
-// własnymi parserami klasa7-q10b.test.js i klasa7-q10c.test.js.
-const pominZdanie = (id, zdanie) => /^kl7\.(?!statystyka)/.test(id) || /\d\/\d|reszta|°|≈/.test(zdanie) || (id.startsWith('kl6.') && NIEWIADOMA.test(zdanie));
+// własnymi parserami klasa7-q10b.test.js i klasa7-q10c.test.js, a klasy VIII – klasa8-q11b.test.js.
+const pominZdanie = (id, zdanie) => /^(kl7\.(?!statystyka)|kl8\.)/.test(id) || /\d\/\d|reszta|°|≈/.test(zdanie) || (id.startsWith('kl6.') && NIEWIADOMA.test(zdanie));
 
 test('omówienia: filtr nie pomija spójnika „a” w klasach IV i V', () => {
   const zdanie = 'a 20% to dwa razy tyle: 2 · 10 = 25';
