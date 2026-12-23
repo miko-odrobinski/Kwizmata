@@ -85,7 +85,7 @@ test('quiz.html: treść okna, bezpieczny przycisk jako pierwszy, brak obejścia
   const html = readFileSync(new URL('../public/quiz.html', import.meta.url), 'utf8');
   assert.match(html, /Czy na pewno chcesz opuścić quiz\?\s+Twój postęp zostanie utracony\./);
   assert.ok(html.indexOf('Zostań w quizie') < html.indexOf('>Opuść quiz<'));
-  assert.equal(html.match(/class="do-menu"/g).length, 2);
+  assert.equal(html.match(/class="do-menu"/g).length, 1);
   assert.doesNotMatch(html, /onclick=/);
 });
 

@@ -92,22 +92,32 @@ function pokazDzialy() {
       input.addEventListener('change', odswiezWszystkie);
       etykieta.append(input, element('span', '', d.nazwa));
       const szczegoly = element('details');
-      szczegoly.append(element('summary', '', `Zagadnienia (${d.zagadnienia.length})`), element('p', '', d.zagadnienia.join(', ')));
-      // Linki do gotowych haseł Encyklopedii (tylko z mapy zagadnień; zagadnienie bez hasła nie ma linku).
-      const linki = encyklopedia ? d.zagadnieniaId.flatMap((id) => linkiZagadnienia(encyklopedia.mapa, encyklopedia.indeks, wybranaKlasa(), id)) : [];
-      const unikalne = linki.filter((l, i) => linki.findIndex((x) => x.id === l.id) === i); // pierwsze zagadnienie hasła
-      if (unikalne.length) {
-        const lista = element('ul', 'powiazania');
-        lista.setAttribute('aria-label', 'Hasła w Kompendium');
-        for (const l of unikalne) {
-          const a = element('a', 'powiazanie', `Kompendium: ${l.tytul}`);
-          a.href = l.href;
-          const li = element('li');
-          li.append(a);
-          lista.append(li);
+      szczegoly.append(element('summary', '', `Zagadnienia (${d.zagadnienia.length})`));
+      // Każde zagadnienie to osobny element z własnymi linkami do gotowych haseł Kompendium
+      // (tylko z mapy zagadnień; hasło wspólne dla kilku zagadnień jest linkowane przy pierwszym).
+      const lista = element('ul', 'zagadnienia');
+      const widziane = new Set();
+      d.zagadnienia.forEach((nazwa, i) => {
+        const li = element('li', 'zagadnienie');
+        li.append(element('span', 'zagadnienie-nazwa', nazwa));
+        const linki = encyklopedia ? linkiZagadnienia(encyklopedia.mapa, encyklopedia.indeks, wybranaKlasa(), d.zagadnieniaId[i]) : [];
+        const nowe = linki.filter((l) => !widziane.has(l.id));
+        nowe.forEach((l) => widziane.add(l.id));
+        if (nowe.length) {
+          const linkiLista = element('ul', 'powiazania');
+          linkiLista.setAttribute('aria-label', `Hasła w Kompendium: ${nazwa}`);
+          for (const l of nowe) {
+            const a = element('a', 'powiazanie', `Kompendium: ${l.tytul}`);
+            a.href = l.href;
+            const lk = element('li');
+            lk.append(a);
+            linkiLista.append(lk);
+          }
+          li.append(linkiLista);
         }
-        szczegoly.append(lista);
-      }
+        lista.append(li);
+      });
+      szczegoly.append(lista);
       pole.append(etykieta, szczegoly);
       return pole;
     }),
