@@ -11,7 +11,7 @@
       "tytul": "Mnożenie dwumianów",
       "temat": "algebra",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         7,
         8
@@ -756,7 +756,7 @@
       "tytul": "Średnia arytmetyczna",
       "temat": "dane",
       "typ": "wzor",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         7,
         8
@@ -1490,7 +1490,7 @@
       "tytul": "Twierdzenie Pitagorasa",
       "temat": "geometria",
       "typ": "twierdzenie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         7,
         8
@@ -1796,7 +1796,7 @@
       "tytul": "Cechy przystawania trójkątów",
       "temat": "geometria",
       "typ": "twierdzenie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         7,
         8
@@ -3247,7 +3247,7 @@
       "tytul": "Działania na pierwiastkach",
       "temat": "potegi-pierwiastki",
       "typ": "wzor",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         7,
         8
@@ -3308,7 +3308,7 @@
       "tytul": "Działania na potęgach",
       "temat": "potegi-pierwiastki",
       "typ": "wzor",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         7,
         8
@@ -3372,7 +3372,7 @@
       "tytul": "Notacja wykładnicza",
       "temat": "potegi-pierwiastki",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         7,
         8
@@ -3431,7 +3431,7 @@
       "tytul": "Pierwiastki: obliczanie i szacowanie",
       "temat": "potegi-pierwiastki",
       "typ": "pojecie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         7,
         8
@@ -4224,7 +4224,7 @@
       "tytul": "Przekształcanie wzorów",
       "temat": "rownania",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         7,
         8
@@ -4283,7 +4283,7 @@
       "tytul": "Punkty i odcinki w układzie współrzędnych",
       "temat": "uklad",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         7,
         8

@@ -8,7 +8,8 @@
       "typ": "zestawienie",
       "klasy": [
         5,
-        6
+        6,
+        7
       ],
       "zagadnienia": [
         "kl5.czworokaty"
@@ -27,7 +28,8 @@
         "przekątne"
       ],
       "streszczenie": {
-        "6": "W klasie VI czworokąty utrwalasz przy polach figur złożonych i rysowaniu prostych równoległych i prostopadłych; treść jest taka jak w klasie V."
+        "6": "W klasie VI czworokąty utrwalasz przy polach figur złożonych i rysowaniu prostych równoległych i prostopadłych; treść jest taka jak w klasie V.",
+        "7": "W klasie VII własności czworokątów utrwalasz przy kątach przy prostych równoległych, polach figur i przekątnych w układzie współrzędnych; treść jest taka jak w klasie V."
       },
       "bloki": [
         {
@@ -207,20 +209,6 @@
           "odpowiedz": "Tak, każdy kwadrat jest rombem (ale nie każdy romb jest kwadratem)."
         }
       ],
-      "grafiki": [
-        {
-          "id": "rodzina",
-          "plik": "geometria/rodzina-czworokatow.svg",
-          "opis": "Pięć czworokątów. Kwadrat ma cztery boki równe i cztery kąty proste. Prostokąt ma cztery kąty proste, a przeciwległe boki równe. Romb ma cztery boki równe. Równoległobok ma dwie pary boków równoległych i równych. Trapez ma co najmniej jedną parę boków równoległych, czyli podstawy.",
-          "podpis": "Kwadrat, prostokąt, romb, równoległobok i trapez. Kreski oznaczają boki równej długości, a kwadraciki – kąty proste."
-        },
-        {
-          "id": "osie",
-          "plik": "geometria/osie-symetrii-czworokatow.svg",
-          "opis": "Cztery czworokąty z zaznaczonymi przerywaną linią osiami symetrii. Kwadrat ma cztery osie: dwie przechodzące przez środki przeciwległych boków i dwie przekątne. Prostokąt, który nie jest kwadratem, ma dwie osie przechodzące przez środki przeciwległych boków. Romb ma dwie osie, którymi są jego przekątne. Równoległobok, który nie jest prostokątem ani rombem, nie ma osi symetrii.",
-          "podpis": "Osie symetrii kwadratu, prostokąta i rombu. Równoległobok nie ma osi symetrii."
-        }
-      ],
       "typoweBledy": [
         {
           "id": "e1",
@@ -253,6 +241,20 @@
       ],
       "powiazane": [
         "geometria.pola-wielokatow"
+      ],
+      "grafiki": [
+        {
+          "id": "rodzina",
+          "plik": "geometria/rodzina-czworokatow.svg",
+          "opis": "Pięć czworokątów. Kwadrat ma cztery boki równe i cztery kąty proste. Prostokąt ma cztery kąty proste, a przeciwległe boki równe. Romb ma cztery boki równe. Równoległobok ma dwie pary boków równoległych i równych. Trapez ma co najmniej jedną parę boków równoległych, czyli podstawy.",
+          "podpis": "Kwadrat, prostokąt, romb, równoległobok i trapez. Kreski oznaczają boki równej długości, a kwadraciki – kąty proste."
+        },
+        {
+          "id": "osie",
+          "plik": "geometria/osie-symetrii-czworokatow.svg",
+          "opis": "Cztery czworokąty z zaznaczonymi przerywaną linią osiami symetrii. Kwadrat ma cztery osie: dwie przechodzące przez środki przeciwległych boków i dwie przekątne. Prostokąt, który nie jest kwadratem, ma dwie osie przechodzące przez środki przeciwległych boków. Romb ma dwie osie, którymi są jego przekątne. Równoległobok, który nie jest prostokątem ani rombem, nie ma osi symetrii.",
+          "podpis": "Osie symetrii kwadratu, prostokąta i rombu. Równoległobok nie ma osi symetrii."
+        }
       ]
     },
     {
@@ -550,20 +552,25 @@
       "id": "geometria.katy-przy-prostych",
       "tytul": "Kąty wierzchołkowe, przyległe i przy prostych równoległych",
       "tytulyKlasowe": {
-        "5": "Kąty wierzchołkowe i przyległe"
+        "5": "Kąty wierzchołkowe i przyległe",
+        "6": "Kąty wierzchołkowe i przyległe"
       },
       "temat": "geometria",
       "typ": "twierdzenie",
       "klasy": [
         5,
-        6
+        6,
+        7
       ],
       "zagadnienia": [
-        "kl5.katy-przylegle"
+        "kl5.katy-przylegle",
+        "kl7.katy-przy-prostych"
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.VIII.6",
-        "M.IV-VI.XI.1"
+        "M.IV-VI.XI.1",
+        "M.VII-VIII.VIII.1",
+        "M.VII-VIII.VIII.3"
       ],
       "synonimy": [
         "kąty przyległe",
@@ -571,6 +578,17 @@
         "kąty naprzeciwległe",
         "suma kątów przyległych"
       ],
+      "synonimyKlasowe": {
+        "7": [
+          "kąty odpowiadające",
+          "kąty naprzemianległe",
+          "kąty jednostronne",
+          "sieczna",
+          "proste równoległe i sieczna",
+          "kąty przy prostych równoległych",
+          "dowód równoległości prostych"
+        ]
+      },
       "streszczenie": {
         "6": "W klasie VI kąty przyległe i wierzchołkowe utrwalasz przy mierzeniu i obliczaniu miar kątów; treść jest taka jak w klasie V."
       },
@@ -599,6 +617,54 @@
           "id": "b5",
           "rodzaj": "wskazowka",
           "tekst": "Narysuj szkic. Znane kąty zaznacz łukami, a szukany kąt literą. Zastanów się, czy szukany kąt leży naprzeciw znanego (wierzchołkowy), czy obok niego (przyległy)."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Sieczna to prosta, która przecina dwie inne proste. Dwie proste i sieczna tworzą osiem kątów. Gdy proste są równoległe, pary kątów ułożonych w tych samych miejscach mają ściśle określone miary."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Kąty odpowiadające leżą po tej samej stronie siecznej i po tej samej stronie każdej z prostych (np. oba nad prostymi i po prawej stronie siecznej). Kąty naprzemianległe wewnętrzne leżą między prostymi, po przeciwnych stronach siecznej. Kąty jednostronne wewnętrzne leżą między prostymi, po tej samej stronie siecznej. Dla prostych równoległych kąty odpowiadające są równe, kąty naprzemianległe są równe, a kąty jednostronne dają razem $180^\\circ$."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zależność działa w obie strony: jeśli sieczna tworzy z dwiema prostymi kąty odpowiadające równe albo kąty naprzemianległe równe albo kąty jednostronne o sumie $180^\\circ$, to te proste są równoległe. W ten sposób sprawdzamy równoległość na podstawie miar kątów."
+        },
+        {
+          "id": "b9",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Pozostałe kąty znajdujemy, łącząc trzy reguły: kąty wierzchołkowe są równe, kąty przyległe dają razem $180^\\circ$, a przy prostych równoległych kąty odpowiadające i naprzemianległe są równe. Jeden znany kąt wyznacza wszystkie osiem: cztery z nich mają miarę $α$, a cztery pozostałe $180^\\circ-α$."
+        },
+        {
+          "id": "b10",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "W figurach: w równoległoboku kąty przy tym samym boku sumują się do $180^\\circ$, a w trapezie kąty przy tym samym ramieniu też dają $180^\\circ$ (bo podstawy są równoległe, a ramię jest sieczną). Prosta równoległa do podstawy trójkąta, poprowadzona przez przeciwległy wierzchołek, pokazuje, że suma kątów trójkąta wynosi $180^\\circ$."
+        },
+        {
+          "id": "b11",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Własności kątów odpowiadających, naprzemianległych i jednostronnych obowiązują tylko dla prostych równoległych. Gdy proste nie są równoległe, kąty te mają różne miary i na tym polega sposób sprawdzania równoległości."
         }
       ],
       "wzory": [
@@ -619,6 +685,30 @@
           "nazwa": "Kąt przyległy do danego kąta",
           "zapis": "β=180^{\\circ}-α",
           "opis": "Odejmujemy miarę znanego kąta od $180^{\\circ}$."
+        },
+        {
+          "id": "w4",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Kąty odpowiadające (proste równoległe)",
+          "zapis": "α=β"
+        },
+        {
+          "id": "w5",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Kąty naprzemianległe (proste równoległe)",
+          "zapis": "α=γ"
+        },
+        {
+          "id": "w6",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Kąty jednostronne (proste równoległe)",
+          "zapis": "α+δ=180^\\circ"
         }
       ],
       "kroki": [
@@ -637,6 +727,34 @@
         {
           "id": "k4",
           "tekst": "Sprawdź wynik: dwa sąsiednie kąty mają dać razem $180^{\\circ}$, a wszystkie cztery kąty przy przecięciu prostych – $360^{\\circ}$."
+        },
+        {
+          "id": "k5",
+          "klasy": [
+            7
+          ],
+          "tekst": "Sprawdź, czy proste są równoległe i wskaż sieczną – tylko wtedy wolno korzystać z równości kątów."
+        },
+        {
+          "id": "k6",
+          "klasy": [
+            7
+          ],
+          "tekst": "Nazwij parę kątów: odpowiadające (równe), naprzemianległe (równe) albo jednostronne (suma $180^\\circ$)."
+        },
+        {
+          "id": "k7",
+          "klasy": [
+            7
+          ],
+          "tekst": "Ułóż równanie albo odejmij od $180^\\circ$ i oblicz szukaną miarę."
+        },
+        {
+          "id": "k8",
+          "klasy": [
+            7
+          ],
+          "tekst": "Sprawdź wynik: kąty ostre mają mniej niż $90^\\circ$, rozwarte więcej, a suma kątów przyległych wynosi $180^\\circ$."
         }
       ],
       "przyklady": [
@@ -739,20 +857,139 @@
             }
           ],
           "odpowiedz": "Każdy z kątów wierzchołkowych ma $50^{\\circ}$, a kąt przyległy ma $130^{\\circ}$."
-        }
-      ],
-      "grafiki": [
-        {
-          "id": "przylegle",
-          "plik": "geometria/katy-przylegle.svg",
-          "opis": "Prosta i półprosta wychodząca z punktu leżącego na tej prostej tworzą dwa kąty przyległe: kąt α równy 60 stopni i kąt β równy 120 stopni. Razem tworzą kąt półpełny, więc ich suma wynosi 180 stopni.",
-          "podpis": "Kąty przyległe: $60^{\\circ}+120^{\\circ}=180^{\\circ}$."
         },
         {
-          "id": "wierzcholkowe",
-          "plik": "geometria/katy-wierzcholkowe.svg",
-          "opis": "Dwie przecinające się proste tworzą cztery kąty. Kąty leżące naprzeciw siebie, oznaczone α, mają równe miary. Pozostałe dwa kąty, oznaczone β, też mają równe miary. Kąty leżące obok siebie są przyległe, więc α plus β daje 180 stopni.",
-          "podpis": "Kąty wierzchołkowe są równe, a kąty przyległe dają razem $180^{\\circ}$."
+          "id": "p7",
+          "klasy": [
+            7
+          ],
+          "tresc": "Proste $a\\parallel b$ przecięto sieczną. Jeden z kątów ma $65^\\circ$. Podaj miary wszystkich ośmiu kątów.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Cztery kąty mają miarę $65^\\circ$ (wierzchołkowe, odpowiadające, naprzemianległe), a pozostałe są do nich przyległe.",
+              "zapis": "180^\\circ-65^\\circ=115^\\circ"
+            }
+          ],
+          "odpowiedz": "Cztery kąty mają $65^\\circ$ i cztery $115^\\circ$."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            7
+          ],
+          "tresc": "Proste $a\\parallel b$ przecięte sieczną. Kąt przy prostej $a$ ma $48^\\circ$. Ile ma kąt odpowiadający przy prostej $b$ i ile kąt jednostronny?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąty odpowiadające są równe.",
+              "zapis": "48^\\circ"
+            },
+            {
+              "id": "s2",
+              "tekst": "Kąt jednostronny uzupełnia do $180^\\circ$.",
+              "zapis": "180^\\circ-48^\\circ=132^\\circ"
+            }
+          ],
+          "odpowiedz": "Kąt odpowiadający ma $48^\\circ$, a jednostronny $132^\\circ$."
+        },
+        {
+          "id": "p9",
+          "klasy": [
+            7
+          ],
+          "tresc": "Dla prostych równoległych kąty odpowiadające mają miary $(2x+10)^\\circ$ i $(3x-20)^\\circ$. Oblicz $x$ i miarę tych kątów.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąty odpowiadające są równe.",
+              "zapis": "2x+10=3x-20"
+            },
+            {
+              "id": "s2",
+              "tekst": "Rozwiązujemy.",
+              "zapis": "x=30"
+            },
+            {
+              "id": "s3",
+              "tekst": "Miara kąta.",
+              "zapis": "2\\cdot 30+10=70"
+            }
+          ],
+          "odpowiedz": "$x=30$, a każdy z kątów ma $70^\\circ$."
+        },
+        {
+          "id": "p10",
+          "klasy": [
+            7
+          ],
+          "tresc": "Kąty jednostronne przy prostych równoległych mają miary $(x+40)^\\circ$ i $(2x+20)^\\circ$. Oblicz je.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąty jednostronne sumują się do $180^\\circ$.",
+              "zapis": "(x+40)+(2x+20)=180"
+            },
+            {
+              "id": "s2",
+              "tekst": "Upraszczamy.",
+              "zapis": "3x+60=180\\Rightarrow x=40"
+            },
+            {
+              "id": "s3",
+              "tekst": "Miary kątów.",
+              "zapis": "80^\\circ\\quad 100^\\circ"
+            }
+          ],
+          "odpowiedz": "Kąty mają $80^\\circ$ i $100^\\circ$."
+        },
+        {
+          "id": "p11",
+          "klasy": [
+            7
+          ],
+          "tresc": "Sieczna tworzy z prostymi $k$ i $l$ kąty odpowiadające $72^\\circ$ i $75^\\circ$. Czy $k\\parallel l$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dla prostych równoległych kąty odpowiadające byłyby równe, a tu $72^\\circ\\ne 75^\\circ$."
+            }
+          ],
+          "odpowiedz": "Nie, proste $k$ i $l$ nie są równoległe."
+        },
+        {
+          "id": "p12",
+          "klasy": [
+            7
+          ],
+          "tresc": "W trapezie o podstawach równoległych kąt przy jednym z końców ramienia ma $70^\\circ$. Ile ma kąt przy drugim końcu tego ramienia?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Ramię jest sieczną podstaw, a kąty są jednostronne.",
+              "zapis": "180^\\circ-70^\\circ=110^\\circ"
+            }
+          ],
+          "odpowiedz": "Drugi kąt ma $110^\\circ$."
+        },
+        {
+          "id": "p13",
+          "klasy": [
+            7
+          ],
+          "tresc": "W równoległoboku jeden kąt ma $54^\\circ$. Podaj miary pozostałych kątów.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąt przeciwległy jest równy $54^\\circ$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Kąty sąsiednie dają razem $180^\\circ$.",
+              "zapis": "180^\\circ-54^\\circ=126^\\circ"
+            }
+          ],
+          "odpowiedz": "Kąty mają $54^\\circ$, $126^\\circ$, $54^\\circ$ i $126^\\circ$."
         }
       ],
       "typoweBledy": [
@@ -775,10 +1012,65 @@
           "id": "e4",
           "blad": "Przyjęcie, że kąty przyległe są zawsze równe.",
           "poprawnie": "Kąty przyległe są równe tylko wtedy, gdy oba są proste ($90^{\\circ}+90^{\\circ}=180^{\\circ}$)."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            7
+          ],
+          "blad": "Stosowanie równości kątów odpowiadających do prostych, o których nie wiadomo, że są równoległe.",
+          "poprawnie": "Najpierw sprawdź lub wykorzystaj równoległość prostych, dopiero wtedy kąty odpowiadające i naprzemianległe są równe."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            7
+          ],
+          "blad": "Uznanie kątów jednostronnych za równe.",
+          "poprawnie": "Kąty jednostronne mają razem $180^\\circ$, więc równe są tylko wtedy, gdy oba mają $90^\\circ$."
+        },
+        {
+          "id": "e7",
+          "klasy": [
+            7
+          ],
+          "blad": "Pomylenie kątów naprzemianległych z jednostronnymi: z kąta $65^\\circ$ obliczono $115^\\circ$ dla kąta naprzemianległego.",
+          "poprawnie": "Kąt naprzemianległy jest równy $65^\\circ$; $115^\\circ$ ma kąt jednostronny."
+        },
+        {
+          "id": "e8",
+          "klasy": [
+            7
+          ],
+          "blad": "Podanie, że w trapezie kąty przy jednej podstawie sumują się do $180^\\circ$.",
+          "poprawnie": "Kąty przy tym samym ramieniu sumują się do $180^\\circ$; przy jednej podstawie nie ma takiej zależności."
         }
       ],
       "prerekwizyty": [
         "geometria.katy"
+      ],
+      "grafiki": [
+        {
+          "id": "przylegle",
+          "plik": "geometria/katy-przylegle.svg",
+          "opis": "Prosta i półprosta wychodząca z punktu leżącego na tej prostej tworzą dwa kąty przyległe: kąt α równy 60 stopni i kąt β równy 120 stopni. Razem tworzą kąt półpełny, więc ich suma wynosi 180 stopni.",
+          "podpis": "Kąty przyległe: $60^{\\circ}+120^{\\circ}=180^{\\circ}$."
+        },
+        {
+          "id": "wierzcholkowe",
+          "plik": "geometria/katy-wierzcholkowe.svg",
+          "opis": "Dwie przecinające się proste tworzą cztery kąty. Kąty leżące naprzeciw siebie, oznaczone α, mają równe miary. Pozostałe dwa kąty, oznaczone β, też mają równe miary. Kąty leżące obok siebie są przyległe, więc α plus β daje 180 stopni.",
+          "podpis": "Kąty wierzchołkowe są równe, a kąty przyległe dają razem $180^{\\circ}$."
+        },
+        {
+          "id": "proste-rownolegle-katy",
+          "klasy": [
+            7
+          ],
+          "plik": "geometria/proste-rownolegle-katy.svg",
+          "opis": "Dwie poziome proste równoległe a i b przecięte ukośną sieczną c. Przy prostej a zaznaczono kąt alfa po prawej stronie siecznej pod prostą. Przy prostej b zaznaczono trzy kąty: beta po lewej stronie siecznej nad prostą, gamma po prawej stronie pod prostą oraz delta po prawej stronie nad prostą. Alfa i beta są naprzemianległe, alfa i gamma są odpowiadające, a alfa z deltą dają razem 180 stopni.",
+          "podpis": "Proste $a\\parallel b$ i sieczna $c$: kąty naprzemianległe i odpowiadające są równe, jednostronne dają $180^\\circ$."
+        }
       ]
     },
     {
@@ -1174,7 +1466,8 @@
       "klasy": [
         4,
         5,
-        6
+        6,
+        7
       ],
       "zagadnienia": [
         "kl4.pole-prostokata",
@@ -1184,7 +1477,8 @@
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.4.14",
-        "M.IV-VI.XI.3"
+        "M.IV-VI.XI.3",
+        "M.VII-VIII.IX.2"
       ],
       "synonimy": [
         "pole prostokąta",
@@ -1192,6 +1486,16 @@
         "jednostki pola",
         "cm kwadratowe"
       ],
+      "synonimyKlasowe": {
+        "7": [
+          "wyznaczanie długości z pola",
+          "podstawa z pola",
+          "wysokość z pola",
+          "pole z zadania na równanie",
+          "pole trójkąta prostokątnego",
+          "pole trapezu z równania"
+        ]
+      },
       "streszczenie": {
         "6": "W klasie VI wzory na pola prostokąta, równoległoboku, trójkąta i trapezu stosujesz do figur złożonych; treść jest taka jak w klasie V."
       },
@@ -1204,7 +1508,7 @@
         {
           "id": "b2",
           "rodzaj": "tekst",
-          "tekst": "W klasie IV obliczamy pole prostokąta i kwadratu. Prostokąt $a\\times b$ można pokryć $b$ rzędami po $a$ kwadratów, więc jego pole to $a\\cdot b$. Kwadrat jest prostokątem o równych bokach."
+          "tekst": "Pole prostokąta i kwadratu obliczamy, mnożąc długości sąsiednich boków. Prostokąt $a\\times b$ można pokryć $b$ rzędami po $a$ kwadratów, więc jego pole to $a\\cdot b$. Kwadrat jest prostokątem o równych bokach."
         },
         {
           "id": "b3",
@@ -1216,7 +1520,8 @@
           "rodzaj": "definicja",
           "tekst": "Wysokość równoległoboku, trójkąta lub trapezu to odcinek prostopadły do podstawy (albo do jej przedłużenia), który łączy ją z przeciwległym bokiem lub wierzchołkiem. Wysokość nie jest bokiem figury (poza prostokątem).",
           "klasy": [
-            5
+            5,
+            7
           ]
         },
         {
@@ -1224,7 +1529,8 @@
           "rodzaj": "tekst",
           "tekst": "Z równoległoboku można odciąć trójkąt i przyłożyć go z drugiej strony, otrzymując prostokąt o bokach $a$ i $h$. Dlatego pole równoległoboku to $a\\cdot h$. Romb jest równoległobokiem, więc też ma pole $a\\cdot h$. Można je obliczyć również z przekątnych $e$ i $f$: $\\frac{e\\cdot f}{2}$.",
           "klasy": [
-            5
+            5,
+            7
           ]
         },
         {
@@ -1232,7 +1538,8 @@
           "rodzaj": "tekst",
           "tekst": "Dwa jednakowe trójkąty tworzą równoległobok, więc pole trójkąta to połowa $a\\cdot h$. Dwa jednakowe trapezy tworzą równoległobok o podstawie $a+b$ i wysokości $h$, więc pole trapezu to połowa $(a+b)\\cdot h$.",
           "klasy": [
-            5
+            5,
+            7
           ]
         },
         {
@@ -1240,8 +1547,49 @@
           "rodzaj": "uwaga",
           "tekst": "W obliczeniach używaj wysokości opuszczonej na wybraną podstawę. Ta sama figura ma kilka par (podstawa, wysokość), a każda para daje to samo pole.",
           "klasy": [
-            5
+            5,
+            7
           ]
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "W klasie VII wzory na pola stosujemy także „od końca”, aby wyznaczyć długość boku, podstawy lub wysokości. Z wzoru $P=\\frac{a\\cdot h}{2}$ otrzymujemy $a=\\frac{2P}{h}$ oraz $h=\\frac{2P}{a}$; z $P=a\\cdot h$ mamy $a=\\frac{P}{h}$ i $h=\\frac{P}{a}$; z $P=\\frac{(a+b)\\cdot h}{2}$ mamy $a+b=\\frac{2P}{h}$. Dopiero potem odejmujemy znaną podstawę, aby znaleźć drugą."
+        },
+        {
+          "id": "b9",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Gdy w zadaniu występuje niewiadoma, zapisujemy pole wyrażeniem i układamy równanie. Trapez o wysokości $6\\text{ cm}$ i podstawach $x$ oraz $x+4$, o polu $60\\text{ cm}^2$: $\\frac{(x+x+4)\\cdot 6}{2}=60$, więc $2x+4=20$ i $x=8$."
+        },
+        {
+          "id": "b10",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "W trójkącie prostokątnym jako podstawę i wysokość możemy przyjąć przyprostokątne, więc pole to połowa ich iloczynu. To samo pole można zapisać z przeciwprostokątną $c$ i wysokością $h$ opuszczoną na nią: $\\frac{a\\cdot b}{2}=\\frac{c\\cdot h}{2}$, czyli $h=\\frac{a\\cdot b}{c}$. Dla przyprostokątnych $6$ i $8$ przeciwprostokątna wynosi $10$, a wysokość $h=\\frac{48}{10}=4{,}8$."
+        },
+        {
+          "id": "b11",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Ten sam równoległobok ma dwie wysokości: opuszczone na dwa różne boki. Iloczyn boku i opuszczonej na niego wysokości jest równy polu, więc dłuższy bok ma krótszą wysokość. Gdy znamy jedną parę, drugą wyznaczamy z równości pól."
+        },
+        {
+          "id": "b12",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Do wzoru wstawiamy wysokość, czyli odległość prostopadłą, a nie długość ramienia czy drugiego boku. Boki wyrażamy w tej samej jednostce, a pole zapisujemy w jednostkach kwadratowych."
         }
       ],
       "wzory": [
@@ -1263,7 +1611,8 @@
           "zapis": "P=a\\cdot h",
           "opis": "$a$ – podstawa, $h$ – wysokość opuszczona na tę podstawę.",
           "klasy": [
-            5
+            5,
+            7
           ]
         },
         {
@@ -1272,7 +1621,8 @@
           "zapis": "P=\\frac{a\\cdot h}{2}",
           "opis": "$a$ – podstawa, $h$ – wysokość opuszczona na tę podstawę.",
           "klasy": [
-            5
+            5,
+            7
           ]
         },
         {
@@ -1281,7 +1631,8 @@
           "zapis": "P=\\frac{(a+b)\\cdot h}{2}",
           "opis": "$a$ i $b$ – podstawy, $h$ – wysokość.",
           "klasy": [
-            5
+            5,
+            7
           ]
         },
         {
@@ -1290,8 +1641,33 @@
           "zapis": "P=\\frac{e\\cdot f}{2}",
           "opis": "$e$ i $f$ – długości przekątnych rombu.",
           "klasy": [
-            5
+            5,
+            7
           ]
+        },
+        {
+          "id": "w7",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Podstawa trójkąta z pola i wysokości",
+          "zapis": "a=\\frac{2P}{h}"
+        },
+        {
+          "id": "w8",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Wysokość równoległoboku z pola i podstawy",
+          "zapis": "h=\\frac{P}{a}"
+        },
+        {
+          "id": "w9",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Suma podstaw trapezu z pola i wysokości",
+          "zapis": "a+b=\\frac{2P}{h}"
         }
       ],
       "przyklady": [
@@ -1347,7 +1723,8 @@
           ],
           "odpowiedz": "Pole wynosi $60\\text{ cm}^2$.",
           "klasy": [
-            5
+            5,
+            7
           ]
         },
         {
@@ -1362,7 +1739,8 @@
           ],
           "odpowiedz": "Pole wynosi $30\\text{ cm}^2$.",
           "klasy": [
-            5
+            5,
+            7
           ]
         },
         {
@@ -1382,7 +1760,8 @@
           ],
           "odpowiedz": "Pole wynosi $28\\text{ cm}^2$.",
           "klasy": [
-            5
+            5,
+            7
           ]
         },
         {
@@ -1397,7 +1776,8 @@
           ],
           "odpowiedz": "Pole wynosi $24\\text{ cm}^2$.",
           "klasy": [
-            5
+            5,
+            7
           ]
         },
         {
@@ -1412,7 +1792,8 @@
           ],
           "odpowiedz": "Podstawa ma $12\\text{ cm}$.",
           "klasy": [
-            5
+            5,
+            7
           ]
         },
         {
@@ -1431,7 +1812,8 @@
           ],
           "odpowiedz": "Wysokość ma $8\\text{ cm}$.",
           "klasy": [
-            5
+            5,
+            7
           ]
         },
         {
@@ -1451,19 +1833,134 @@
           ],
           "odpowiedz": "Pole wynosi $45\\text{ cm}^2$, a druga wysokość ma $7{,}5\\text{ cm}$.",
           "klasy": [
-            5
+            5,
+            7
           ]
-        }
-      ],
-      "grafiki": [
+        },
         {
-          "id": "wysokosci",
-          "plik": "geometria/wysokosci-figur.svg",
-          "opis": "Trzy figury z zaznaczoną podstawą a i wysokością h. W równoległoboku i w trójkącie wysokość to odcinek prostopadły do podstawy poprowadzony z przeciwległego boku lub wierzchołka. W trapezie z dwiema podstawami a i b wysokość h jest odcinkiem prostopadłym do obu podstaw. Wysokość zaznaczono przerywaną czerwoną linią z kwadracikiem kąta prostego.",
-          "podpis": "Podstawa $a$ i wysokość $h$ w równoległoboku, trójkącie i trapezie.",
+          "id": "p11",
           "klasy": [
-            5
-          ]
+            7
+          ],
+          "tresc": "Pole trójkąta wynosi $36\\text{ cm}^2$, a wysokość $8\\text{ cm}$. Jaką długość ma podstawa, na którą opuszczono tę wysokość?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Ze wzoru na pole.",
+              "zapis": "a=\\frac{2P}{h}=\\frac{72}{8}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Obliczamy.",
+              "zapis": "a=9"
+            }
+          ],
+          "odpowiedz": "Podstawa ma $9\\text{ cm}$."
+        },
+        {
+          "id": "p12",
+          "klasy": [
+            7
+          ],
+          "tresc": "Pole trapezu wynosi $60\\text{ cm}^2$, wysokość $6\\text{ cm}$, a jedna podstawa $8\\text{ cm}$. Oblicz drugą podstawę.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Suma podstaw.",
+              "zapis": "a+b=\\frac{2P}{h}=\\frac{120}{6}=20"
+            },
+            {
+              "id": "s2",
+              "tekst": "Druga podstawa.",
+              "zapis": "20-8=12"
+            }
+          ],
+          "odpowiedz": "Druga podstawa ma $12\\text{ cm}$."
+        },
+        {
+          "id": "p13",
+          "klasy": [
+            7
+          ],
+          "tresc": "Trapez o wysokości $6\\text{ cm}$ ma podstawy $x$ i $x+4$ oraz pole $60\\text{ cm}^2$. Oblicz $x$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zapisujemy pole i układamy równanie.",
+              "zapis": "\\frac{(x+x+4)\\cdot 6}{2}=60"
+            },
+            {
+              "id": "s2",
+              "tekst": "Upraszczamy.",
+              "zapis": "3(2x+4)=60\\Rightarrow 2x+4=20"
+            },
+            {
+              "id": "s3",
+              "tekst": "Rozwiązujemy.",
+              "zapis": "x=8"
+            }
+          ],
+          "odpowiedz": "Podstawy mają $8\\text{ cm}$ i $12\\text{ cm}$."
+        },
+        {
+          "id": "p14",
+          "klasy": [
+            7
+          ],
+          "tresc": "Przekątne rombu mają długości $10\\text{ cm}$ i $x$, a pole rombu wynosi $35\\text{ cm}^2$. Oblicz $x$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pole rombu z przekątnych.",
+              "zapis": "\\frac{10\\cdot x}{2}=35"
+            },
+            {
+              "id": "s2",
+              "tekst": "Rozwiązujemy.",
+              "zapis": "5x=35\\Rightarrow x=7"
+            }
+          ],
+          "odpowiedz": "Druga przekątna ma $7\\text{ cm}$."
+        },
+        {
+          "id": "p15",
+          "klasy": [
+            7
+          ],
+          "tresc": "Przyprostokątne trójkąta prostokątnego mają $6\\text{ cm}$ i $8\\text{ cm}$, a przeciwprostokątna $10\\text{ cm}$. Oblicz pole i wysokość opuszczoną na przeciwprostokątną.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pole z przyprostokątnych.",
+              "zapis": "P=\\frac{6\\cdot 8}{2}=24"
+            },
+            {
+              "id": "s2",
+              "tekst": "Ta sama figura, podstawa $10$.",
+              "zapis": "\\frac{10\\cdot h}{2}=24\\Rightarrow h=4{,}8"
+            }
+          ],
+          "odpowiedz": "Pole wynosi $24\\text{ cm}^2$, a wysokość $4{,}8\\text{ cm}$."
+        },
+        {
+          "id": "p16",
+          "klasy": [
+            7
+          ],
+          "tresc": "Równoległobok ma boki $10\\text{ cm}$ i $6\\text{ cm}$, a wysokość opuszczona na bok $10\\text{ cm}$ ma $4{,}5\\text{ cm}$. Jaka jest wysokość opuszczona na bok $6\\text{ cm}$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pole równoległoboku.",
+              "zapis": "P=10\\cdot 4{,}5=45"
+            },
+            {
+              "id": "s2",
+              "tekst": "Wysokość na bok $6\\text{ cm}$.",
+              "zapis": "h=\\frac{45}{6}=7{,}5"
+            }
+          ],
+          "odpowiedz": "Wysokość ma $7{,}5\\text{ cm}$."
         }
       ],
       "typoweBledy": [
@@ -1482,7 +1979,8 @@
           "blad": "Obliczanie pola równoległoboku jako iloczynu dwóch sąsiednich boków, np. $10\\cdot 6$.",
           "poprawnie": "Do wzoru wstawiamy podstawę i wysokość (prostopadłą do podstawy), a nie bok skośny: $10\\cdot 4{,}5$.",
           "klasy": [
-            5
+            5,
+            7
           ]
         },
         {
@@ -1490,7 +1988,8 @@
           "blad": "Pominięcie dzielenia przez $2$ w polu trójkąta lub trapezu.",
           "poprawnie": "Pole trójkąta to $\\frac{a\\cdot h}{2}$, a trapezu $\\frac{(a+b)\\cdot h}{2}$.",
           "klasy": [
-            5
+            5,
+            7
           ]
         },
         {
@@ -1498,7 +1997,8 @@
           "blad": "Wstawienie do wzoru na pole trapezu tylko jednej podstawy.",
           "poprawnie": "W trapezie dodajemy obie podstawy: $(a+b)$.",
           "klasy": [
-            5
+            5,
+            7
           ]
         },
         {
@@ -1506,8 +2006,41 @@
           "blad": "Mierzenie wysokości wzdłuż ramienia zamiast prostopadle do podstawy.",
           "poprawnie": "Wysokość tworzy z podstawą kąt prosty. Ramię trapezu czy bok skośny równoległoboku zwykle nie jest wysokością.",
           "klasy": [
-            5
+            5,
+            7
           ]
+        },
+        {
+          "id": "e7",
+          "klasy": [
+            7
+          ],
+          "blad": "Wyznaczanie podstawy trójkąta przez dzielenie pola przez wysokość: $a=\\frac{36}{8}=4{,}5$.",
+          "poprawnie": "Ze wzoru $P=\\frac{a\\cdot h}{2}$ mamy $a=\\frac{2P}{h}=\\frac{72}{8}=9$."
+        },
+        {
+          "id": "e8",
+          "klasy": [
+            7
+          ],
+          "blad": "Wyznaczanie podstawy trapezu o polu $60$ i wysokości $6$ z pominięciem dzielenia przez $h$: druga podstawa $2\\cdot 60-8=112$.",
+          "poprawnie": "Najpierw $a+b=\\frac{2P}{h}=\\frac{120}{6}=20$, potem $b=20-8=12$."
+        },
+        {
+          "id": "e9",
+          "klasy": [
+            7
+          ],
+          "blad": "Uznanie, że każdy równoległobok ma jedną wysokość.",
+          "poprawnie": "Równoległobok ma dwie różne wysokości (na dwa różne boki), ale iloczyny bok$\\cdot$wysokość są równe."
+        },
+        {
+          "id": "e10",
+          "klasy": [
+            7
+          ],
+          "blad": "Wstawienie do wzoru na pole trójkąta prostokątnego przeciwprostokątnej jako wysokości razem z przyprostokątną.",
+          "poprawnie": "Para podstawa–wysokość musi być prostopadła: przyprostokątne $a,b$ albo $c$ i $h$."
         }
       ],
       "prerekwizyty": [
@@ -1517,6 +2050,18 @@
         "geometria.czworokaty",
         "geometria.trojkaty",
         "miary.jednostki-pola-objetosci"
+      ],
+      "grafiki": [
+        {
+          "id": "wysokosci",
+          "plik": "geometria/wysokosci-figur.svg",
+          "opis": "Trzy figury z zaznaczoną podstawą a i wysokością h. W równoległoboku i w trójkącie wysokość to odcinek prostopadły do podstawy poprowadzony z przeciwległego boku lub wierzchołka. W trapezie z dwiema podstawami a i b wysokość h jest odcinkiem prostopadłym do obu podstaw. Wysokość zaznaczono przerywaną czerwoną linią z kwadracikiem kąta prostego.",
+          "podpis": "Podstawa $a$ i wysokość $h$ w równoległoboku, trójkącie i trapezie.",
+          "klasy": [
+            5,
+            7
+          ]
+        }
       ]
     },
     {
@@ -1530,7 +2075,8 @@
       "klasy": [
         4,
         5,
-        6
+        6,
+        7
       ],
       "zagadnienia": [
         "kl4.proste",
@@ -1542,7 +2088,8 @@
         "M.IV-VI.VII.2",
         "M.IV-VI.VII.3",
         "M.IV-VI.VII.4",
-        "M.IV-VI.VII.5"
+        "M.IV-VI.VII.5",
+        "M.VII-VIII.VIII.2"
       ],
       "synonimy": [
         "proste równoległe",
@@ -1559,6 +2106,14 @@
           "rysowanie prostej równoległej",
           "środek odcinka",
           "ekierka i linijka"
+        ],
+        "7": [
+          "położenie prostych",
+          "proste przecinające się",
+          "proste pokrywające się",
+          "równoległość prostych",
+          "prostopadłość prostych",
+          "proste prostopadłe do tej samej prostej"
         ]
       },
       "streszczenie": {
@@ -1588,7 +2143,8 @@
         {
           "id": "b5",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "definicja",
           "tekst": "Prosta nie ma początku ani końca. Półprosta ma początek i biegnie bez końca w jedną stronę (półprosta $AB$ zaczyna się w $A$ i przechodzi przez $B$). Odcinek $AB$ ma początek $A$ i koniec $B$, więc można zmierzyć jego długość. Dwa punkty wyznaczają jedną prostą, jeden odcinek i dwie różne półproste: $AB$ i $BA$."
@@ -1612,7 +2168,8 @@
         {
           "id": "b8",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "definicja",
           "tekst": "Odległość punktu od prostej to długość odcinka prostopadłego poprowadzonego z tego punktu do prostej. Jest to najkrótsza ze wszystkich dróg z punktu do prostej. Proste równoległe są wszędzie tak samo od siebie oddalone, a ich odległość to długość odcinka prostopadłego do obu."
@@ -1624,6 +2181,46 @@
           ],
           "rodzaj": "tekst",
           "tekst": "Odcinki na prostej liczymy systematycznie: dla punktów $A,B,C,D$ leżących na prostej w tej kolejności odcinkami są $AB$, $AC$, $AD$, $BC$, $BD$, $CD$, czyli $6$. Odcinek $AB$ i odcinek $BA$ to ten sam odcinek. Środek odcinka to punkt dzielący go na dwie równe części."
+        },
+        {
+          "id": "b10",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Dwie proste na płaszczyźnie mogą leżeć na trzy sposoby: mogą się pokrywać (to jedna prosta), przecinać się w jednym punkcie albo być równoległe, czyli nie mieć punktów wspólnych. Proste prostopadłe to szczególny przypadek prostych przecinających się: przecinają się pod kątem prostym."
+        },
+        {
+          "id": "b11",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Sprawdzanie na rysunku: aby ocenić, czy proste są równoległe, mierzymy ich odległość w kilku miejscach – dla prostych równoległych jest wszędzie taka sama. Aby sprawdzić prostopadłość, przykładamy ekierkę do punktu przecięcia i patrzymy, czy kąt ma $90^\\circ$. Proste, które po przedłużeniu się przetną, nie są równoległe, nawet jeśli odcinki na rysunku się nie stykają."
+        },
+        {
+          "id": "b12",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Dwie własności ułatwiają rozumowanie: jeśli $k\\perp m$ i $l\\perp m$, to $k\\parallel l$ (dwie proste prostopadłe do tej samej prostej są równoległe); jeśli $k\\parallel l$ i $m\\perp k$, to $m\\perp l$ (prosta prostopadła do jednej z dwóch prostych równoległych jest prostopadła do drugiej). Jeśli $k\\parallel l$ i $l\\parallel m$, to $k\\parallel m$."
+        },
+        {
+          "id": "b13",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "W figurach: w prostokącie przeciwległe boki są równoległe, a sąsiednie prostopadłe. W rombie przeciwległe boki są równoległe, a przekątne prostopadłe. W trapezie równoległe są tylko dwa boki (podstawy), a w równoległoboku dwie pary boków. Odcinki leżące na prostych równoległych (prostopadłych) nazywamy odcinkami równoległymi (prostopadłymi)."
+        },
+        {
+          "id": "b14",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "„Nie przecinają się na rysunku” nie znaczy „równoległe”: na rysunku widzimy tylko fragmenty. Dwie proste nierównoległe zawsze mają punkt przecięcia, choć może on leżeć poza kartką."
         }
       ],
       "przyklady": [
@@ -1760,6 +2357,88 @@
             }
           ],
           "odpowiedz": "Są $2$ takie półproste."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            7
+          ],
+          "tresc": "Proste $k$ i $l$ są prostopadłe do prostej $m$. Jakie jest położenie $k$ i $l$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dwie proste prostopadłe do tej samej prostej są równoległe.",
+              "zapis": "k\\parallel l"
+            }
+          ],
+          "odpowiedz": "Proste $k$ i $l$ są równoległe."
+        },
+        {
+          "id": "p9",
+          "klasy": [
+            7
+          ],
+          "tresc": "Proste $k\\parallel l$ i prosta $m\\perp k$. Jak położona jest prosta $m$ względem $l$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Prosta prostopadła do jednej z prostych równoległych jest prostopadła do drugiej.",
+              "zapis": "m\\perp l"
+            }
+          ],
+          "odpowiedz": "Prosta $m$ jest prostopadła do $l$."
+        },
+        {
+          "id": "p10",
+          "klasy": [
+            7
+          ],
+          "tresc": "Które boki prostokąta $ABCD$ są równoległe, a które prostopadłe do boku $AB$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Przeciwległe boki prostokąta są równoległe: $AB\\parallel CD$ oraz $BC\\parallel AD$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Sąsiednie boki są prostopadłe do $AB$.",
+              "zapis": "BC\\perp AB\\quad AD\\perp AB"
+            }
+          ],
+          "odpowiedz": "Do $AB$ równoległy jest bok $CD$, a prostopadłe są $BC$ i $AD$."
+        },
+        {
+          "id": "p11",
+          "klasy": [
+            7
+          ],
+          "tresc": "Dane są cztery proste $a,b,c,d$, przy czym $a\\parallel b$, $b\\parallel c$ i $d\\perp a$. Jakie jest położenie prostej $d$ względem $c$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Równoległość jest przechodnia, więc $a\\parallel c$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Prosta prostopadła do $a$ jest prostopadła do $c$.",
+              "zapis": "d\\perp c"
+            }
+          ],
+          "odpowiedz": "Prosta $d$ jest prostopadła do $c$."
+        },
+        {
+          "id": "p12",
+          "klasy": [
+            7
+          ],
+          "tresc": "Czy proste narysowane tak, że odcinki na kartce się nie stykają, muszą być równoległe?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Odcinki są tylko fragmentami prostych. Gdy proste nie są równoległe, przecinają się, ale punkt przecięcia może leżeć poza kartką."
+            }
+          ],
+          "odpowiedz": "Nie, brak punktu wspólnego odcinków nie wystarcza do równoległości prostych."
         }
       ],
       "typoweBledy": [
@@ -1812,6 +2491,38 @@
           ],
           "blad": "Pomylenie prostych równoległych i prostopadłych przy rysowaniu: rysowanie prostopadłej zamiast równoległej.",
           "poprawnie": "Równoległe nie przecinają się, a prostopadłe przecinają się pod kątem prostym. Sprawdź kątem ekierki."
+        },
+        {
+          "id": "e8",
+          "klasy": [
+            7
+          ],
+          "blad": "Uznanie dwóch prostych za równoległe, bo odcinki na rysunku się nie stykają.",
+          "poprawnie": "Odległość między prostymi równoległymi jest stała; proste nierównoległe przecinają się, być może poza rysunkiem."
+        },
+        {
+          "id": "e9",
+          "klasy": [
+            7
+          ],
+          "blad": "Utożsamienie prostopadłości z przecinaniem się pod dowolnym kątem.",
+          "poprawnie": "Proste prostopadłe przecinają się pod kątem prostym ($90^\\circ$); proste przecinające się inaczej nie są prostopadłe."
+        },
+        {
+          "id": "e10",
+          "klasy": [
+            7
+          ],
+          "blad": "Twierdzenie, że dwie proste prostopadłe do trzeciej są prostopadłe do siebie.",
+          "poprawnie": "Dwie proste prostopadłe do tej samej prostej są równoległe."
+        },
+        {
+          "id": "e11",
+          "klasy": [
+            7
+          ],
+          "blad": "Uznanie przekątnych prostokąta za prostopadłe.",
+          "poprawnie": "Przekątne prostopadłe ma romb (w tym kwadrat); w prostokącie niebędącym kwadratem przekątne przecinają się pod innym kątem."
         }
       ],
       "grafiki": [
@@ -1821,7 +2532,8 @@
           "opis": "Cztery rysunki jeden pod drugim. Punkt A jest kropką. Prosta k ma strzałki na obu końcach i nie ma początku ani końca. Półprosta AB ma początek w punkcie A, przechodzi przez punkt B i ma strzałkę tylko z jednej strony. Odcinek AB ma początek w A i koniec w B, więc można zmierzyć jego długość.",
           "podpis": "Punkt, prosta, półprosta $AB$ i odcinek $AB$.",
           "klasy": [
-            6
+            6,
+            7
           ]
         },
         {
@@ -1830,8 +2542,18 @@
           "opis": "Prosta k poziomo na dole i prosta l równoległa do niej nad nią. Punkt P leży na prostej l. Pionowy odcinek PF łączy punkt P z prostą k i jest prostopadły do niej, co oznacza mały kwadracik przy punkcie F. Jego długość d to odległość punktu P od prostej k. Przerywany odcinek PR jest dłuższy od PF.",
           "podpis": "Odległość punktu $P$ od prostej $k$ to długość odcinka prostopadłego $PF$; prosta $l$ jest równoległa do $k$.",
           "klasy": [
-            6
+            6,
+            7
           ]
+        },
+        {
+          "id": "polozenie-prostych",
+          "klasy": [
+            7
+          ],
+          "plik": "geometria/polozenie-prostych.svg",
+          "opis": "Trzy pary prostych. Po lewej dwie poziome proste równoległe a i b, które nigdy się nie przecinają. W środku dwie proste prostopadłe, przecinające się pod kątem prostym oznaczonym małym kwadracikiem. Po prawej dwie proste przecinające się pod kątem innym niż prosty. Pod rysunkiem zasada, że prosta prostopadła do jednej z dwóch prostych równoległych jest prostopadła także do drugiej.",
+          "podpis": "Położenie prostych: równoległe, prostopadłe i przecinające się pod innym kątem."
         }
       ]
     },
@@ -1842,7 +2564,8 @@
       "typ": "twierdzenie",
       "klasy": [
         5,
-        6
+        6,
+        7
       ],
       "zagadnienia": [
         "kl5.trojkaty",
@@ -1853,7 +2576,9 @@
         "M.IV-VI.IX.2",
         "M.IV-VI.IX.3",
         "M.IV-VI.IX.8",
-        "M.IV-VI.XI.1"
+        "M.IV-VI.XI.1",
+        "M.VII-VIII.VIII.5",
+        "M.VII-VIII.VIII.6"
       ],
       "synonimy": [
         "trójkąt równoramienny",
@@ -1864,7 +2589,8 @@
         "wysokość trójkąta"
       ],
       "streszczenie": {
-        "6": "W klasie VI trójkąty utrwalasz przy polach figur złożonych i mierzeniu kątów; treść jest taka jak w klasie V."
+        "6": "W klasie VI trójkąty utrwalasz przy polach figur złożonych i mierzeniu kątów; treść jest taka jak w klasie V.",
+        "7": "W klasie VII trójkąty utrwalasz przy twierdzeniu Pitagorasa, cechach przystawania i wyznaczaniu długości z pola; treść jest taka jak w klasie V."
       },
       "bloki": [
         {
@@ -2082,20 +2808,6 @@
           "odpowiedz": "Trójkąt jest równoramienny, a jego obwód wynosi $19\\text{ cm}$."
         }
       ],
-      "grafiki": [
-        {
-          "id": "rodzaje",
-          "plik": "geometria/rodzaje-trojkatow.svg",
-          "opis": "Sześć trójkątów. Górny rząd, według kątów: ostrokątny ma trzy kąty ostre, prostokątny ma jeden kąt prosty oznaczony kwadracikiem, rozwartokątny ma jeden kąt rozwarty oznaczony łukiem. Dolny rząd, według boków: różnoboczny ma boki różnej długości, równoramienny ma dwa boki równe oznaczone takimi samymi kreskami, równoboczny ma trzy boki równe.",
-          "podpis": "Rodzaje trójkątów według kątów i według boków. Takie same kreski oznaczają boki równej długości."
-        },
-        {
-          "id": "suma-katow",
-          "plik": "geometria/suma-katow-trojkata.svg",
-          "opis": "Trójkąt ABC z kątami 50 stopni przy wierzchołku A, 70 stopni przy wierzchołku B i 60 stopni przy wierzchołku C. Suma miar kątów trójkąta jest równa 180 stopni.",
-          "podpis": "Suma kątów trójkąta: $50^{\\circ}+70^{\\circ}+60^{\\circ}=180^{\\circ}$."
-        }
-      ],
       "typoweBledy": [
         {
           "id": "e1",
@@ -2124,6 +2836,20 @@
       ],
       "powiazane": [
         "geometria.pola-wielokatow"
+      ],
+      "grafiki": [
+        {
+          "id": "rodzaje",
+          "plik": "geometria/rodzaje-trojkatow.svg",
+          "opis": "Sześć trójkątów. Górny rząd, według kątów: ostrokątny ma trzy kąty ostre, prostokątny ma jeden kąt prosty oznaczony kwadracikiem, rozwartokątny ma jeden kąt rozwarty oznaczony łukiem. Dolny rząd, według boków: różnoboczny ma boki różnej długości, równoramienny ma dwa boki równe oznaczone takimi samymi kreskami, równoboczny ma trzy boki równe.",
+          "podpis": "Rodzaje trójkątów według kątów i według boków. Takie same kreski oznaczają boki równej długości."
+        },
+        {
+          "id": "suma-katow",
+          "plik": "geometria/suma-katow-trojkata.svg",
+          "opis": "Trójkąt ABC z kątami 50 stopni przy wierzchołku A, 70 stopni przy wierzchołku B i 60 stopni przy wierzchołku C. Suma miar kątów trójkąta jest równa 180 stopni.",
+          "podpis": "Suma kątów trójkąta: $50^{\\circ}+70^{\\circ}+60^{\\circ}=180^{\\circ}$."
+        }
       ]
     },
     {
@@ -2135,13 +2861,16 @@
       "temat": "geometria",
       "typ": "pojecie",
       "klasy": [
-        4
+        4,
+        7
       ],
       "zagadnienia": [
-        "kl4.wielokaty"
+        "kl4.wielokaty",
+        "kl7.wielokaty-foremne"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.4.5"
+        "M.IV-VI.4.5",
+        "M.VII-VIII.IX.1"
       ],
       "synonimy": [
         "trójkąt",
@@ -2151,6 +2880,18 @@
         "wierzchołek",
         "bok"
       ],
+      "synonimyKlasowe": {
+        "7": [
+          "wielokąt foremny",
+          "suma kątów wielokąta",
+          "kąt wewnętrzny wielokąta foremnego",
+          "liczba przekątnych",
+          "osie symetrii wielokąta",
+          "sześciokąt foremny",
+          "pięciokąt foremny",
+          "ośmiokąt"
+        ]
+      },
       "bloki": [
         {
           "id": "b1",
@@ -2171,6 +2912,62 @@
           "id": "b4",
           "rodzaj": "uwaga",
           "tekst": "Koło i okrąg nie są wielokątami, bo nie mają boków będących odcinkami."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Wielokąt foremny to wielokąt, który ma wszystkie boki równej długości i wszystkie kąty równej miary. Trójkąt równoboczny i kwadrat są wielokątami foremnymi. Romb ma równe boki, ale różne kąty, a prostokąt ma równe kąty, ale różne boki, więc żaden z nich nie jest foremny (poza kwadratem)."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Suma kątów wewnętrznych dowolnego $n$-kąta wypukłego wynosi $(n-2)\\cdot 180^\\circ$. Wynika to z podziału przekątnymi poprowadzonymi z jednego wierzchołka na $n-2$ trójkątów, z których każdy ma sumę kątów $180^\\circ$. Czworokąt: $2\\cdot 180^\\circ=360^\\circ$; pięciokąt: $3\\cdot 180^\\circ=540^\\circ$; sześciokąt: $4\\cdot 180^\\circ=720^\\circ$."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Kąt wewnętrzny wielokąta foremnego o $n$ bokach to suma kątów podzielona przez $n$: $\\frac{(n-2)\\cdot 180^\\circ}{n}$. Dla $n=3$ jest to $60^\\circ$, dla $n=4$ – $90^\\circ$, dla $n=5$ – $108^\\circ$, dla $n=6$ – $120^\\circ$, dla $n=8$ – $135^\\circ$, dla $n=10$ – $144^\\circ$, dla $n=12$ – $150^\\circ$."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Obwód wielokąta foremnego o boku $a$ to $n\\cdot a$, np. sześciokąt foremny o boku $5\\text{ cm}$ ma obwód $30\\text{ cm}$. Z jednego wierzchołka $n$-kąta wychodzi $n-3$ przekątnych, a wszystkich przekątnych jest $\\frac{n(n-3)}{2}$: pięciokąt ma $5$, sześciokąt $9$, ośmiokąt $20$ przekątnych."
+        },
+        {
+          "id": "b9",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Wielokąt foremny o $n$ bokach ma $n$ osi symetrii: $3$ dla trójkąta równobocznego, $4$ dla kwadratu, $5$ dla pięciokąta foremnego, $6$ dla sześciokąta foremnego. Osie przechodzą przez środek wielokąta; w figurach o parzystej liczbie boków prowadzą przez przeciwległe wierzchołki albo przez środki przeciwległych boków."
+        },
+        {
+          "id": "b10",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Sześciokąt foremny o boku $a$ składa się z sześciu trójkątów równobocznych o boku $a$, których wspólny wierzchołek jest środkiem sześciokąta. Dlatego jego najdłuższa przekątna ma długość $2a$ (dwa boki trójkątów), a obwód wynosi $6a$."
+        },
+        {
+          "id": "b11",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Aby znaleźć liczbę boków wielokąta z miary kąta albo sumy kątów, ułóż równanie: $(n-2)\\cdot 180^\\circ=\\text{suma}$ albo $\\frac{(n-2)\\cdot 180^\\circ}{n}=\\text{kąt}$."
         }
       ],
       "przyklady": [
@@ -2199,6 +2996,160 @@
             }
           ],
           "odpowiedz": "Sześciokąt ma $6$ boków, $6$ wierzchołków i $6$ kątów."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oblicz sumę kątów wewnętrznych ośmiokąta wypukłego.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Stosujemy wzór $(n-2)\\cdot 180^\\circ$ dla $n=8$.",
+              "zapis": "(8-2)\\cdot 180^\\circ=6\\cdot 180^\\circ=1080^\\circ"
+            }
+          ],
+          "odpowiedz": "Suma kątów ośmiokąta wynosi $1080^\\circ$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oblicz miarę kąta wewnętrznego pięciokąta foremnego.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Suma kątów pięciokąta.",
+              "zapis": "(5-2)\\cdot 180^\\circ=540^\\circ"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy przez liczbę kątów.",
+              "zapis": "540^\\circ:5=108^\\circ"
+            }
+          ],
+          "odpowiedz": "Kąt wewnętrzny ma $108^\\circ$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            7
+          ],
+          "tresc": "Suma kątów wewnętrznych pewnego wielokąta wynosi $1080^\\circ$. Ile boków ma ten wielokąt?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Układamy równanie.",
+              "zapis": "(n-2)\\cdot 180=1080"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy przez $180$ i dodajemy $2$.",
+              "zapis": "n-2=6\\Rightarrow n=8"
+            }
+          ],
+          "odpowiedz": "Wielokąt ma $8$ boków."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            7
+          ],
+          "tresc": "Kąt wewnętrzny wielokąta foremnego ma $140^\\circ$. Ile ma boków?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Układamy równanie.",
+              "zapis": "\\frac{(n-2)\\cdot 180}{n}=140"
+            },
+            {
+              "id": "s2",
+              "tekst": "Mnożymy przez $n$.",
+              "zapis": "180n-360=140n"
+            },
+            {
+              "id": "s3",
+              "tekst": "Rozwiązujemy.",
+              "zapis": "40n=360\\Rightarrow n=9"
+            }
+          ],
+          "odpowiedz": "Wielokąt ma $9$ boków."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oblicz obwód sześciokąta foremnego o boku $7\\text{ cm}$ i podaj liczbę jego przekątnych.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obwód to $6$ boków.",
+              "zapis": "6\\cdot 7=42"
+            },
+            {
+              "id": "s2",
+              "tekst": "Liczba przekątnych.",
+              "zapis": "\\frac{6\\cdot(6-3)}{2}=9"
+            }
+          ],
+          "odpowiedz": "Obwód wynosi $42\\text{ cm}$, a przekątnych jest $9$."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            7
+          ],
+          "tresc": "Ile przekątnych ma ośmiokąt i ile wychodzi z jednego wierzchołka?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Z jednego wierzchołka wychodzi $n-3$ przekątnych.",
+              "zapis": "8-3=5"
+            },
+            {
+              "id": "s2",
+              "tekst": "Wszystkich przekątnych jest $\\frac{n(n-3)}{2}$.",
+              "zapis": "\\frac{8\\cdot 5}{2}=20"
+            }
+          ],
+          "odpowiedz": "Z jednego wierzchołka wychodzi $5$ przekątnych, a wszystkich jest $20$."
+        },
+        {
+          "id": "p9",
+          "klasy": [
+            7
+          ],
+          "tresc": "Ile osi symetrii ma kwadrat, a ile sześciokąt foremny?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wielokąt foremny ma tyle osi symetrii, ile boków."
+            }
+          ],
+          "odpowiedz": "Kwadrat ma $4$ osie symetrii, a sześciokąt foremny $6$."
+        },
+        {
+          "id": "p10",
+          "klasy": [
+            7
+          ],
+          "tresc": "Obwód sześciokąta foremnego wynosi $48\\text{ cm}$. Jaką długość ma jego najdłuższa przekątna?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Bok sześciokąta.",
+              "zapis": "48:6=8"
+            },
+            {
+              "id": "s2",
+              "tekst": "Najdłuższa przekątna to $2a$.",
+              "zapis": "2\\cdot 8=16"
+            }
+          ],
+          "odpowiedz": "Najdłuższa przekątna ma $16\\text{ cm}$."
         }
       ],
       "typoweBledy": [
@@ -2211,10 +3162,61 @@
           "id": "e2",
           "blad": "Zaliczenie koła do wielokątów.",
           "poprawnie": "Wielokąt ma boki będące odcinkami, a koło jest ograniczone okręgiem."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            7
+          ],
+          "blad": "Uznanie rombu za wielokąt foremny, bo ma równe boki.",
+          "poprawnie": "Wielokąt foremny ma równe boki i równe kąty. Romb z różnymi kątami nie jest foremny."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            7
+          ],
+          "blad": "Użycie wzoru na sumę kątów w postaci $n\\cdot 180^\\circ$.",
+          "poprawnie": "Suma kątów $n$-kąta to $(n-2)\\cdot 180^\\circ$; dla $n=5$ jest $540^\\circ$, a nie $900^\\circ$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            7
+          ],
+          "blad": "Podanie kąta wewnętrznego sześciokąta foremnego jako $720^\\circ$.",
+          "poprawnie": "$720^\\circ$ to suma kątów; jeden kąt ma $720^\\circ:6=120^\\circ$."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            7
+          ],
+          "blad": "Liczenie przekątnych ośmiokąta jako $8\\cdot 5=40$.",
+          "poprawnie": "Każdą przekątną policzono dwa razy; jest ich $\\frac{8\\cdot 5}{2}=20$."
+        },
+        {
+          "id": "e7",
+          "klasy": [
+            7
+          ],
+          "blad": "Przyjęcie, że z wierzchołka $n$-kąta wychodzi $n-1$ przekątnych.",
+          "poprawnie": "Przekątna nie łączy wierzchołka z sąsiednimi i z nim samym, więc wychodzi $n-3$ przekątnych."
         }
       ],
       "prerekwizyty": [
         "geometria.katy"
+      ],
+      "grafiki": [
+        {
+          "id": "wielokaty-foremne",
+          "klasy": [
+            7
+          ],
+          "plik": "geometria/wielokaty-foremne.svg",
+          "opis": "Cztery wielokąty foremne obok siebie: trójkąt równoboczny z kątami 60 stopni, kwadrat z kątami 90 stopni, pięciokąt foremny z kątami 108 stopni i sześciokąt foremny z kątami 120 stopni. Wszystkie boki każdej figury mają kreski oznaczające równość. Pod rysunkiem wzór na kąt wewnętrzny: n minus 2, razy 180 stopni, podzielone przez n.",
+          "podpis": "Wielokąty foremne: kąty $60^\\circ$, $90^\\circ$, $108^\\circ$, $120^\\circ$; wzór $\\frac{(n-2)\\cdot 180^\\circ}{n}$."
+        }
       ]
     },
     {
@@ -2223,7 +3225,8 @@
       "temat": "geometria",
       "typ": "metoda",
       "klasy": [
-        6
+        6,
+        7
       ],
       "zagadnienia": [
         "kl6.pola-zlozone"
@@ -2240,11 +3243,15 @@
         "pole ścieżki",
         "figura w kształcie litery L"
       ],
+      "streszczenie": {
+        "7": "W klasie VII pola figur złożonych utrwalasz przy zadaniach z twierdzeniem Pitagorasa i polach figur w układzie współrzędnych."
+      },
       "bloki": [
         {
           "id": "b1",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "definicja",
           "tekst": "Wielokąt złożony to wielokąt, którego pola nie obliczamy jednym wzorem, tylko dzielimy go na prostsze figury (prostokąty, trójkąty, trapezy) albo uzupełniamy do prostszej figury. Jego pole jest sumą pól części albo różnicą pól."
@@ -2252,7 +3259,8 @@
         {
           "id": "b2",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "tekst",
           "tekst": "Metoda podziału: prowadzimy odcinki dzielące figurę na części, których pola znamy ($P=a\\cdot b$ dla prostokąta, $P=\\frac{a\\cdot h}{2}$ dla trójkąta, $P=\\frac{(a+b)\\cdot h}{2}$ dla trapezu), i dodajemy: $P=P_1+P_2+\\ldots$. Części nie mogą na siebie zachodzić ani zostawiać luk."
@@ -2260,7 +3268,8 @@
         {
           "id": "b3",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "tekst",
           "tekst": "Metoda uzupełniania: dorysowujemy brakujący fragment, aby otrzymać prostą figurę (zwykle prostokąt), obliczamy jej pole i odejmujemy pole dorysowanego fragmentu: $P=P_{\\text{duża}}-P_{\\text{brakująca}}$. Tak liczymy figury z wycięciem oraz ramki i ścieżki wokół prostokąta."
@@ -2268,7 +3277,8 @@
         {
           "id": "b4",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "tekst",
           "tekst": "Brakujące wymiary odczytujemy z innych boków. Gdy figura ma tylko kąty proste, długość boku często jest sumą albo różnicą innych boków, np. jeśli cała wysokość to $8$ cm, a jedna część ma $3$ cm, to druga ma $8-3=5$ cm."
@@ -2276,7 +3286,8 @@
         {
           "id": "b5",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "tekst",
           "tekst": "Pole podłogi lub ściany pozwala obliczyć, ile płytek, farby lub tapety potrzeba. Gdy pytamy o liczbę opakowań lub płytek, dzielimy pole przez pole jednej sztuki i zaokrąglamy wynik w górę do całości."
@@ -2284,7 +3295,8 @@
         {
           "id": "b6",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "uwaga",
           "tekst": "Wszystkie wymiary muszą być w tej samej jednostce. Przy zamianie jednostek pola pamiętaj, że $1\\text{ m}^2=10\\,000\\text{ cm}^2$, a nie $100\\text{ cm}^2$."
@@ -2292,7 +3304,8 @@
         {
           "id": "b7",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "wskazowka",
           "tekst": "Jeśli masz czas, policz pole drugim sposobem (np. podziałem, a potem uzupełnianiem). Dwa różne wyniki oznaczają błąd w wymiarach."
@@ -2302,35 +3315,40 @@
         {
           "id": "k1",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tekst": "Przepisz lub dorysuj figurę i zapisz na rysunku wszystkie znane wymiary w jednej jednostce."
         },
         {
           "id": "k2",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tekst": "Wybierz metodę: podział na części albo uzupełnienie do prostokąta."
         },
         {
           "id": "k3",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tekst": "Wyznacz brakujące wymiary z różnic i sum znanych boków."
         },
         {
           "id": "k4",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tekst": "Oblicz pola części (albo pola dużej figury i brakującego fragmentu) i dodaj albo odejmij."
         },
         {
           "id": "k5",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tekst": "Zapisz wynik z jednostką pola i sprawdź drugim sposobem lub szacowaniem."
         }
@@ -2339,7 +3357,8 @@
         {
           "id": "p1",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Figura w kształcie litery L ma szerokość $9$ cm i wysokość $7$ cm. Z jej prawego górnego rogu wycięto prostokąt $5\\text{ cm}\\times 4\\text{ cm}$. Oblicz pole figury metodą podziału i metodą uzupełniania.",
           "kroki": [
@@ -2359,7 +3378,8 @@
         {
           "id": "p2",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Ogród ma kształt prostokąta $12\\text{ m}\\times 8\\text{ m}$. Wokół ogrodu, na zewnątrz, biegnie ścieżka szerokości $1$ m. Jakie pole ma ścieżka?",
           "kroki": [
@@ -2384,7 +3404,8 @@
         {
           "id": "p3",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Domek na rysunku składa się z prostokąta $6\\text{ cm}\\times 4\\text{ cm}$ i trójkąta (dachu) o podstawie $6$ cm i wysokości $2$ cm. Oblicz pole domku.",
           "kroki": [
@@ -2409,7 +3430,8 @@
         {
           "id": "p4",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Figura w kształcie litery L ma największą szerokość $10$ cm i największą wysokość $8$ cm. Krótszy z poziomych odcinków u góry ma $4$ cm, a prawy pionowy bok ma $3$ cm. Oblicz pole.",
           "kroki": [
@@ -2434,7 +3456,8 @@
         {
           "id": "p5",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Z kwadratu o boku $8$ cm odcięto w rogu trójkąt prostokątny o przyprostokątnych $3$ cm i $4$ cm. Jakie pole ma pozostała figura?",
           "kroki": [
@@ -2459,7 +3482,8 @@
         {
           "id": "p6",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Podłoga ma kształt litery L o polu $43\\text{ m}^2$. Ile płytek kwadratowych o boku $50$ cm trzeba kupić, aby ją pokryć (bez zapasu)?",
           "kroki": [
@@ -2477,6 +3501,65 @@
           "odpowiedz": "Trzeba kupić $172$ płytki."
         }
       ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            6,
+            7
+          ],
+          "blad": "Dodanie pola wyciętej części zamiast odjęcia: $P=63+20=83$.",
+          "poprawnie": "Wycięty fragment nie należy do figury, więc go odejmujemy: $63-20=43$."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            6,
+            7
+          ],
+          "blad": "Pominięcie wycięcia: pole figury L jako $9\\cdot 7=63$.",
+          "poprawnie": "$9\\cdot 7$ to pole prostokąta, w który figura jest wpisana. Trzeba odjąć wycięcie $5\\cdot 4=20$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6,
+            7
+          ],
+          "blad": "Podwójne liczenie wspólnej części przy nakładających się prostokątach: $4\\cdot 7+9\\cdot 3=28+27=55$.",
+          "poprawnie": "Prostokąty $4\\times 7$ i $9\\times 3$ mają wspólny kwadrat $4\\times 3$, liczony dwa razy. Dzielimy figurę tak, aby części się nie nakładały: $28+15=43$."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6,
+            7
+          ],
+          "blad": "Użycie boku ukośnego zamiast wysokości w trójkącie: pole dachu to $\\frac{6\\cdot 2{,}5}{2}$, gdzie $2{,}5$ cm to długość ramienia.",
+          "poprawnie": "W polu trójkąta używamy wysokości (odcinka prostopadłego do podstawy), czyli $2$ cm: $\\frac{6\\cdot 2}{2}=6$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6,
+            7
+          ],
+          "blad": "Brak dzielenia przez $2$ w polu trójkąta: $P=6\\cdot 2=12$.",
+          "poprawnie": "Pole trójkąta to połowa iloczynu podstawy i wysokości: $\\frac{6\\cdot 2}{2}=6$."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            6,
+            7
+          ],
+          "blad": "Mieszanie jednostek: pokój $4$ m na $300$ cm ma pole $4\\cdot 300=1200$.",
+          "poprawnie": "Zamieniamy na tę samą jednostkę: $4\\text{ m}\\cdot 3\\text{ m}=12\\text{ m}^2$."
+        }
+      ],
+      "prerekwizyty": [
+        "geometria.pola-wielokatow"
+      ],
       "grafiki": [
         {
           "id": "podzial",
@@ -2484,7 +3567,8 @@
           "opis": "Figura w kształcie litery L ma szerokość 9 cm i wysokość 7 cm. Brakuje jej prostokąta 5 na 4 cm w prawym górnym rogu. Przerywana pionowa linia dzieli figurę na lewy prostokąt 4 na 7 cm o polu 28 i prawy dolny prostokąt 5 na 3 cm o polu 15. Pole figury to 28 plus 15, czyli 43 centymetry kwadratowe.",
           "podpis": "Podział figury L na dwa prostokąty: $P=4\\cdot 7+5\\cdot 3=28+15=43\\text{ cm}^2$.",
           "klasy": [
-            6
+            6,
+            7
           ]
         },
         {
@@ -2493,62 +3577,780 @@
           "opis": "Ta sama figura L wpisana w prostokąt 9 na 7 cm o polu 63 centymetry kwadratowe. Przerywany prostokąt 5 na 4 cm w prawym górnym rogu to brakująca część o polu 20. Pole figury L to 63 minus 20, czyli 43 centymetry kwadratowe.",
           "podpis": "Uzupełnienie figury L do prostokąta: $P=9\\cdot 7-5\\cdot 4=63-20=43\\text{ cm}^2$.",
           "klasy": [
-            6
+            6,
+            7
           ]
+        }
+      ]
+    },
+    {
+      "id": "geometria.pitagoras",
+      "tytul": "Twierdzenie Pitagorasa",
+      "temat": "geometria",
+      "typ": "twierdzenie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "kl7.pitagoras"
+      ],
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.VIII.7"
+      ],
+      "synonimy": [
+        "przeciwprostokątna",
+        "przyprostokątna",
+        "trójkąt prostokątny",
+        "przekątna kwadratu",
+        "przekątna prostokąta",
+        "trójka pitagorejska",
+        "odwrotne twierdzenie Pitagorasa",
+        "wzór Pitagorasa"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "definicja",
+          "tekst": "W trójkącie prostokątnym boki przy kącie prostym nazywamy przyprostokątnymi, a bok leżący naprzeciw kąta prostego – przeciwprostokątną. Jest to najdłuższy bok tego trójkąta."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Twierdzenie Pitagorasa: w trójkącie prostokątnym suma kwadratów długości przyprostokątnych jest równa kwadratowi długości przeciwprostokątnej: $a^2+b^2=c^2$. Pole kwadratu zbudowanego na przeciwprostokątnej jest więc równe sumie pól kwadratów zbudowanych na przyprostokątnych."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Z twierdzenia obliczamy brakujący bok. Przeciwprostokątna: $c=\\sqrt{a^2+b^2}$. Przyprostokątna: $a=\\sqrt{c^2-b^2}$. Długości najpierw podnosimy do kwadratu, potem dodajemy (lub odejmujemy), na końcu pierwiastkujemy. Gdy wynik nie jest kwadratem liczby całkowitej, zostawiamy pierwiastek, np. $\\sqrt{29}$, i w razie potrzeby szacujemy: $5\\lt\\sqrt{29}\\lt 6$."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Twierdzenie odwrotne: jeśli w trójkącie $a^2+b^2=c^2$, gdzie $c$ jest najdłuższym bokiem, to trójkąt jest prostokątny. Dzięki temu sprawdzamy, czy trójkąt o danych bokach ma kąt prosty. Trójkąt o bokach $9$, $12$, $15$ jest prostokątny, bo $81+144=225$, a o bokach $7$, $8$, $11$ nie, bo $49+64=113\\ne 121$."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Trójki pitagorejskie to trójki liczb naturalnych spełniające $a^2+b^2=c^2$. Warto znać: $(3,4,5)$, $(5,12,13)$, $(8,15,17)$, $(7,24,25)$ i ich wielokrotności, np. $(6,8,10)$ i $(9,12,15)$."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zastosowania: przekątna prostokąta o bokach $a$ i $b$ ma długość $\\sqrt{a^2+b^2}$, a przekątna kwadratu o boku $a$ ma długość $a\\sqrt{2}$. W rombie przekątne dzielą się na połowy pod kątem prostym, więc bok rombu jest przeciwprostokątną trójkąta o przyprostokątnych równych połowom przekątnych. W trójkącie równoramiennym wysokość poprowadzona na podstawę dzieli podstawę na połowy."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Typowe sytuacje z życia: drabina oparta o ścianę, maszt złamany przez wiatr, najkrótsza trasa po przekątnej. Szukamy trójkąta prostokątnego: pion i poziom tworzą kąt prosty, a odległość „na wprost” to przeciwprostokątna."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Przeciwprostokątna jest zawsze najdłuższym bokiem trójkąta prostokątnego. Jeśli po obliczeniach jest krótsza od którejś przyprostokątnej, rachunek jest błędny (zwykle dodano zamiast odjąć albo odwrotnie)."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Twierdzenie Pitagorasa",
+          "zapis": "a^2+b^2=c^2",
+          "opis": "$a$, $b$ – przyprostokątne, $c$ – przeciwprostokątna."
+        },
+        {
+          "id": "w2",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Przeciwprostokątna",
+          "zapis": "c=\\sqrt{a^2+b^2}"
+        },
+        {
+          "id": "w3",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Przyprostokątna",
+          "zapis": "a=\\sqrt{c^2-b^2}"
+        },
+        {
+          "id": "w4",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Przekątna prostokąta",
+          "zapis": "d=\\sqrt{a^2+b^2}"
+        },
+        {
+          "id": "w5",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Przekątna kwadratu",
+          "zapis": "d=a\\sqrt{2}"
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "klasy": [
+            7
+          ],
+          "tekst": "Narysuj szkic trójkąta prostokątnego i zaznacz kąt prosty."
+        },
+        {
+          "id": "k2",
+          "klasy": [
+            7
+          ],
+          "tekst": "Wskaż przeciwprostokątną: bok naprzeciw kąta prostego, najdłuższy."
+        },
+        {
+          "id": "k3",
+          "klasy": [
+            7
+          ],
+          "tekst": "Zapisz równość $a^2+b^2=c^2$ z właściwymi literami dla tego zadania."
+        },
+        {
+          "id": "k4",
+          "klasy": [
+            7
+          ],
+          "tekst": "Wstaw znane długości (podnosząc je do kwadratu) i oblicz kwadrat szukanego boku."
+        },
+        {
+          "id": "k5",
+          "klasy": [
+            7
+          ],
+          "tekst": "Wyciągnij pierwiastek z wyniku. Gdy to nie jest liczba całkowita, zostaw pierwiastek albo oszacuj go."
+        },
+        {
+          "id": "k6",
+          "klasy": [
+            7
+          ],
+          "tekst": "Sprawdź, czy przeciwprostokątna wyszła najdłuższa, i zapisz odpowiedź z jednostką."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            7
+          ],
+          "tresc": "Przyprostokątne trójkąta prostokątnego mają $6$ cm i $8$ cm. Oblicz długość przeciwprostokątnej.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zapisujemy twierdzenie Pitagorasa.",
+              "zapis": "c^2=6^2+8^2=36+64=100"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pierwiastkujemy.",
+              "zapis": "c=\\sqrt{100}=10"
+            }
+          ],
+          "odpowiedz": "Przeciwprostokątna ma $10$ cm."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            7
+          ],
+          "tresc": "Przeciwprostokątna ma $13$ cm, a jedna przyprostokątna $5$ cm. Oblicz drugą przyprostokątną.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Z twierdzenia: $b^2=c^2-a^2$.",
+              "zapis": "b^2=13^2-5^2=169-25=144"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pierwiastkujemy.",
+              "zapis": "b=\\sqrt{144}=12"
+            }
+          ],
+          "odpowiedz": "Druga przyprostokątna ma $12$ cm."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            7
+          ],
+          "tresc": "Drabina o długości $5$ m opiera się o pionową ścianę. Jej dolny koniec stoi $3$ m od ściany. Na jakiej wysokości drabina dotyka ściany?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Drabina to przeciwprostokątna, a odległość od ściany i wysokość to przyprostokątne.",
+              "zapis": "h^2=5^2-3^2=25-9=16"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pierwiastkujemy.",
+              "zapis": "h=\\sqrt{16}=4"
+            }
+          ],
+          "odpowiedz": "Drabina dotyka ściany na wysokości $4$ m."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oblicz długość przekątnej prostokąta o bokach $12$ cm i $5$ cm oraz kwadratu o boku $7$ cm.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Przekątna prostokąta to przeciwprostokątna trójkąta o bokach $12$ i $5$.",
+              "zapis": "d=\\sqrt{12^2+5^2}=\\sqrt{169}=13"
+            },
+            {
+              "id": "s2",
+              "tekst": "Przekątna kwadratu: $d^2=7^2+7^2=2\\cdot 49$.",
+              "zapis": "d=7\\sqrt{2}"
+            }
+          ],
+          "odpowiedz": "Przekątna prostokąta ma $13$ cm, a przekątna kwadratu $7\\sqrt{2}$ cm."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            7
+          ],
+          "tresc": "Przyprostokątne trójkąta prostokątnego mają $2$ cm i $5$ cm. Ile centymetrów ma przeciwprostokątna?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obliczamy kwadrat przeciwprostokątnej.",
+              "zapis": "c^2=2^2+5^2=4+25=29"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pierwiastek z $29$ nie jest liczbą całkowitą, więc go szacujemy: $25\\lt 29\\lt 36$.",
+              "zapis": "c=\\sqrt{29}\\approx 5{,}4"
+            }
+          ],
+          "odpowiedz": "Przeciwprostokątna ma $\\sqrt{29}$ cm, czyli około $5{,}4$ cm."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            7
+          ],
+          "tresc": "Romb ma przekątne długości $10$ cm i $24$ cm. Oblicz jego bok i obwód.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Przekątne dzielą się na połowy i są prostopadłe, więc połowy przekątnych to przyprostokątne $5$ i $12$.",
+              "zapis": "a^2=5^2+12^2=169"
+            },
+            {
+              "id": "s2",
+              "tekst": "Bok rombu to przeciwprostokątna.",
+              "zapis": "a=13\\quad \\text{Ob}=4\\cdot 13=52"
+            }
+          ],
+          "odpowiedz": "Bok rombu ma $13$ cm, a obwód $52$ cm."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            7
+          ],
+          "tresc": "Trójkąt równoramienny ma ramiona po $17$ cm i podstawę $16$ cm. Oblicz wysokość opuszczoną na podstawę i pole trójkąta.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wysokość dzieli podstawę na połowy po $8$ cm. Ramię jest przeciwprostokątną.",
+              "zapis": "h^2=17^2-8^2=289-64=225"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pierwiastkujemy i liczymy pole.",
+              "zapis": "h=15\\quad P=\\frac{16\\cdot 15}{2}=120"
+            }
+          ],
+          "odpowiedz": "Wysokość ma $15$ cm, a pole to $120\\text{ cm}^2$."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            7
+          ],
+          "tresc": "Czy trójkąt o bokach $9$ cm, $12$ cm i $15$ cm jest prostokątny? A trójkąt o bokach $7$, $8$ i $11$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Sprawdzamy, czy kwadrat najdłuższego boku jest sumą kwadratów pozostałych.",
+              "zapis": "9^2+12^2=81+144=225=15^2"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dla drugiego trójkąta.",
+              "zapis": "7^2+8^2=113\\ne 121=11^2"
+            }
+          ],
+          "odpowiedz": "Pierwszy trójkąt jest prostokątny, drugi nie."
+        },
+        {
+          "id": "p9",
+          "klasy": [
+            7
+          ],
+          "tresc": "Trapez prostokątny ma podstawy $12$ cm i $7$ cm oraz wysokość $12$ cm. Oblicz długość ramienia skośnego.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Prowadzimy wysokość z końca krótszej podstawy. Poziomy odcinek to różnica podstaw: $12-7=5$.",
+              "zapis": "c^2=5^2+12^2=169"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pierwiastkujemy.",
+              "zapis": "c=13"
+            }
+          ],
+          "odpowiedz": "Ramię skośne ma $13$ cm."
         }
       ],
       "typoweBledy": [
         {
           "id": "e1",
           "klasy": [
-            6
+            7
           ],
-          "blad": "Dodanie pola wyciętej części zamiast odjęcia: $P=63+20=83$.",
-          "poprawnie": "Wycięty fragment nie należy do figury, więc go odejmujemy: $63-20=43$."
+          "blad": "Dodanie długości zamiast kwadratów: $c=a+b=6+8=14$.",
+          "poprawnie": "$c^2=a^2+b^2=100$, więc $c=10$."
         },
         {
           "id": "e2",
           "klasy": [
-            6
+            7
           ],
-          "blad": "Pominięcie wycięcia: pole figury L jako $9\\cdot 7=63$.",
-          "poprawnie": "$9\\cdot 7$ to pole prostokąta, w który figura jest wpisana. Trzeba odjąć wycięcie $5\\cdot 4=20$."
+          "blad": "Zapomnienie o pierwiastku: $c^2=100$, więc $c=100$.",
+          "poprawnie": "Trzeba wyciągnąć pierwiastek: $c=\\sqrt{100}=10$."
         },
         {
           "id": "e3",
           "klasy": [
-            6
+            7
           ],
-          "blad": "Podwójne liczenie wspólnej części przy nakładających się prostokątach: $4\\cdot 7+9\\cdot 3=28+27=55$.",
-          "poprawnie": "Prostokąty $4\\times 7$ i $9\\times 3$ mają wspólny kwadrat $4\\times 3$, liczony dwa razy. Dzielimy figurę tak, aby części się nie nakładały: $28+15=43$."
+          "blad": "Dodanie kwadratów przy szukaniu przyprostokątnej: $b^2=c^2+a^2$.",
+          "poprawnie": "Przeciwprostokątna jest największa: $b^2=c^2-a^2$."
         },
         {
           "id": "e4",
           "klasy": [
-            6
+            7
           ],
-          "blad": "Użycie boku ukośnego zamiast wysokości w trójkącie: pole dachu to $\\frac{6\\cdot 2{,}5}{2}$, gdzie $2{,}5$ cm to długość ramienia.",
-          "poprawnie": "W polu trójkąta używamy wysokości (odcinka prostopadłego do podstawy), czyli $2$ cm: $\\frac{6\\cdot 2}{2}=6$."
+          "blad": "Użycie twierdzenia w trójkącie, który nie ma kąta prostego.",
+          "poprawnie": "Twierdzenie dotyczy tylko trójkąta prostokątnego; sprawdź kąt prosty albo użyj twierdzenia odwrotnego."
         },
         {
           "id": "e5",
           "klasy": [
-            6
+            7
           ],
-          "blad": "Brak dzielenia przez $2$ w polu trójkąta: $P=6\\cdot 2=12$.",
-          "poprawnie": "Pole trójkąta to połowa iloczynu podstawy i wysokości: $\\frac{6\\cdot 2}{2}=6$."
+          "blad": "Przekątna kwadratu jako dwa boki: $d=2a$.",
+          "poprawnie": "$d^2=a^2+a^2=2a^2$, więc $d=a\\sqrt{2}$."
         },
         {
           "id": "e6",
           "klasy": [
-            6
+            7
           ],
-          "blad": "Mieszanie jednostek: pokój $4$ m na $300$ cm ma pole $4\\cdot 300=1200$.",
-          "poprawnie": "Zamieniamy na tę samą jednostkę: $4\\text{ m}\\cdot 3\\text{ m}=12\\text{ m}^2$."
+          "blad": "Wzięcie za przeciwprostokątną dowolnego boku: $a^2=b^2+c^2$ dla $c=13$ (najdłuższego).",
+          "poprawnie": "Przeciwprostokątna leży naprzeciw kąta prostego i jest najdłuższa: $c^2=a^2+b^2$."
         }
       ],
       "prerekwizyty": [
-        "geometria.pola-wielokatow"
+        "geometria.trojkaty",
+        "potegi-pierwiastki.pierwiastki"
+      ],
+      "grafiki": [
+        {
+          "id": "pitagoras-kwadraty",
+          "klasy": [
+            7
+          ],
+          "plik": "geometria/pitagoras-kwadraty.svg",
+          "opis": "Trójkąt prostokątny o przyprostokątnych 3 i 4 oraz przeciwprostokątnej 5. Na każdym boku zbudowano kwadrat na zewnątrz trójkąta: o polu 9 na krótszej przyprostokątnej, o polu 16 na dłuższej przyprostokątnej i o polu 25 na przeciwprostokątnej. Pola kwadratów spełniają równość 9 plus 16 równa się 25.",
+          "podpis": "Pole kwadratu na przeciwprostokątnej jest równe sumie pól kwadratów na przyprostokątnych: $9+16=25$."
+        }
+      ]
+    },
+    {
+      "id": "geometria.przystawanie-trojkatow",
+      "tytul": "Cechy przystawania trójkątów",
+      "temat": "geometria",
+      "typ": "twierdzenie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "kl7.przystawanie"
+      ],
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.VIII.4"
+      ],
+      "synonimy": [
+        "trójkąty przystające",
+        "figury przystające",
+        "cechy przystawania",
+        "przystawanie figur",
+        "cecha BBB",
+        "cecha BKB",
+        "cecha KBK",
+        "boki odpowiadające"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Dwie figury są przystające, gdy można je na siebie nałożyć tak, by dokładnie się pokryły (po przesunięciu, obrocie lub odwróceniu). Odpowiadające sobie boki przystających figur mają równe długości, a odpowiadające sobie kąty równe miary. Mówimy np., że trójkąt $ABC$ jest przystający do trójkąta $DEF$ (zapis: $\\triangle ABC\\text{ przystaje do }\\triangle DEF$)."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Kolejność liter w zapisie ma znaczenie: pierwszej literze odpowiada pierwsza, drugiej – druga, trzeciej – trzecia. Jeśli trójkąt $ABC$ jest przystający do trójkąta $DEF$, to $AB=DE$, $BC=EF$, $AC=DF$ oraz kąt przy $A$ jest równy kątowi przy $D$, przy $B$ – przy $E$, przy $C$ – przy $F$. Przystające trójkąty mają też równe obwody i pola."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Cechy przystawania trójkątów (wystarczy znać trzy równe elementy w odpowiednim układzie): cecha BBB – trzy pary równych boków; cecha BKB – dwie pary równych boków i równe kąty zawarte między nimi; cecha KBK – para równych boków i równe kąty leżące przy tych bokach (oba kąty przyległe do boku)."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Cechy mówią, że trójkąt jest jednoznacznie określony przez takie trzy dane. Z odcinków o długościach $3$, $4$ i $5$ zbudujemy tylko jeden kształt trójkąta; z dwóch boków i kąta między nimi też tylko jeden; z boku i dwóch kątów przy nim również."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Nie są cechami przystawania: KKK (trzy pary równych kątów) – takie trójkąty mają ten sam kształt, ale mogą mieć różne rozmiary, np. jeden jest powiększeniem drugiego; oraz „dwa boki i kąt, który nie leży między nimi”. W drugim przypadku, gdy kąt leży naprzeciw krótszego z danych boków, można zbudować dwa różne trójkąty."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Jak stosować cechy do dowodzenia równości odcinków i kątów: znajdź dwa trójkąty, wykaż ich przystawanie jedną z cech, a potem odczytaj równość pozostałych odpowiadających elementów. Np. gdy przekątne równoległoboku przecinają się w punkcie $S$, który jest środkiem każdej z nich, to trójkąty $ABS$ i $CDS$ są przystające (cecha BKB: $AS=CS$, $BS=DS$, a kąty wierzchołkowe $ASB$ i $CDS$ są równe)."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "W trójkącie równoramiennym $ABC$ o ramionach $AC=BC$ środek $D$ podstawy $AB$ połączony z wierzchołkiem $C$ tworzy dwa trójkąty $ADC$ i $BDC$. Są one przystające (cecha BBB: $AC=BC$, $AD=BD$ i wspólny bok $CD$). Stąd kąty przy podstawie $A$ i $B$ są równe, a kąty $CDA$ i $CDB$ są równe i razem dają $180^\\circ$, więc każdy ma $90^\\circ$."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Równe obwody albo równe pola nie wystarczają do przystawania. Trójkąty o bokach $3,4,5$ i $4,4,4$ mają ten sam obwód $12$, ale nie są przystające."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Cecha BBB (bok, bok, bok)",
+          "zapis": "AB=DE\\quad BC=EF\\quad AC=DF",
+          "opis": "Trzy pary równych boków dają $\\triangle ABC\\text{ przystaje do }\\triangle DEF$."
+        },
+        {
+          "id": "w2",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Cecha BKB (bok, kąt, bok)",
+          "zapis": "AB=DE\\quad AC=DF\\quad \\angle A=\\angle D",
+          "opis": "Kąt $A$ leży między bokami $AB$ i $AC$, a kąt $D$ między $DE$ i $DF$."
+        },
+        {
+          "id": "w3",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Cecha KBK (kąt, bok, kąt)",
+          "zapis": "\\angle A=\\angle D\\quad AB=DE\\quad \\angle B=\\angle E",
+          "opis": "Boki $AB$ i $DE$ leżą między równymi kątami."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "klasy": [
+            7
+          ],
+          "tekst": "Zapisz, którym wierzchołkom odpowiadają wierzchołki drugiego trójkąta (kolejność liter jest ważna)."
+        },
+        {
+          "id": "k2",
+          "klasy": [
+            7
+          ],
+          "tekst": "Zaznacz na rysunku równe boki (kreskami) i równe kąty (łukami)."
+        },
+        {
+          "id": "k3",
+          "klasy": [
+            7
+          ],
+          "tekst": "Sprawdź, czy układ równych elementów to BBB, BKB lub KBK. Dla BKB kąt musi leżeć między równymi bokami."
+        },
+        {
+          "id": "k4",
+          "klasy": [
+            7
+          ],
+          "tekst": "Jeśli któraś cecha jest spełniona, zapisz $\\triangle ABC\\text{ przystaje do }\\triangle DEF$ i wskaż użytą cechę."
+        },
+        {
+          "id": "k5",
+          "klasy": [
+            7
+          ],
+          "tekst": "Odczytaj z przystawania szukane równości: pozostałe boki, kąty, obwody lub pola."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            7
+          ],
+          "tresc": "W trójkątach $ABC$ i $DEF$ mamy $AB=DE=7$ cm, $BC=EF=9$ cm i $AC=DF=12$ cm. Czy trójkąty są przystające? Jaką cechą to uzasadnić?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mamy trzy pary równych boków.",
+              "zapis": "AB=DE\\quad BC=EF\\quad AC=DF"
+            }
+          ],
+          "odpowiedz": "Tak, trójkąty są przystające na mocy cechy BBB."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            7
+          ],
+          "tresc": "W trójkątach $ABC$ i $DEF$ jest $AB=DE=6$ cm, $AC=DF=8$ cm oraz kąt $A$ ma $50^\\circ$ i kąt $D$ ma $50^\\circ$. Czy trójkąty są przystające?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąty $A$ i $D$ leżą między równymi bokami, bo $AB$ i $AC$ tworzą kąt $A$.",
+              "zapis": "AB=DE\\quad AC=DF\\quad \\angle A=\\angle D"
+            }
+          ],
+          "odpowiedz": "Tak, cecha BKB. Stąd $BC=EF$ i pozostałe kąty są równe."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            7
+          ],
+          "tresc": "W trójkątach $ABC$ i $DEF$ kąty przy $A$ i $D$ mają po $40^\\circ$, kąty przy $B$ i $E$ po $65^\\circ$, a $AB=DE=10$ cm. Czy trójkąty są przystające? Jaki jest kąt przy $F$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Bok $AB$ leży między kątami $A$ i $B$, a bok $DE$ między $D$ i $E$, więc spełniona jest cecha KBK.",
+              "zapis": "\\angle A=\\angle D\\quad AB=DE\\quad \\angle B=\\angle E"
+            },
+            {
+              "id": "s2",
+              "tekst": "Kąt przy $C$ (a więc i przy $F$) obliczamy z sumy kątów trójkąta.",
+              "zapis": "180^\\circ-40^\\circ-65^\\circ=75^\\circ"
+            }
+          ],
+          "odpowiedz": "Trójkąty są przystające (KBK), a kąt przy $F$ ma $75^\\circ$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            7
+          ],
+          "tresc": "W trójkątach $ABC$ i $DEF$ jest $AB=DE=9$ cm, $BC=EF=7$ cm, a kąt przy $A$ i kąt przy $D$ mają po $30^\\circ$. Czy to wystarcza, aby uznać trójkąty za przystające?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kąt $30^\\circ$ nie leży między bokami $AB$ i $BC$ (leży przy $A$, naprzeciw boku $BC$)."
+            },
+            {
+              "id": "s2",
+              "tekst": "Kąt leży naprzeciw krótszego z danych boków ($7\\lt 9$), więc można zbudować dwa różne trójkąty z tymi danymi."
+            }
+          ],
+          "odpowiedz": "Nie, te dane nie wystarczają: to nie jest żadna z cech przystawania."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            7
+          ],
+          "tresc": "W dwóch trójkątach kąty mają miary $50^\\circ$, $60^\\circ$ i $70^\\circ$. Czy trójkąty muszą być przystające?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Równe kąty zapewniają ten sam kształt, ale nie rozmiar. Jeden trójkąt może mieć boki dwa razy dłuższe niż drugi."
+            }
+          ],
+          "odpowiedz": "Nie. Trzy pary równych kątów (KKK) nie są cechą przystawania."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            7
+          ],
+          "tresc": "Odcinki $AC$ i $BD$ przecinają się w punkcie $S$, który jest środkiem każdego z nich. Wiadomo, że $AS=5$ cm, $BS=4$ cm i $AB=6$ cm. Oblicz obwód trójkąta $CDS$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$S$ jest środkiem odcinków, więc $CS=AS=5$ i $DS=BS=4$. Kąty $ASB$ i $CSD$ są wierzchołkowe, więc równe.",
+              "zapis": "\\triangle ABS\\text{ przystaje do }\\triangle CDS\\ (\\text{BKB})"
+            },
+            {
+              "id": "s2",
+              "tekst": "Z przystawania: $CD=AB=6$. Obwód trójkąta $CDS$.",
+              "zapis": "5+4+6=15"
+            }
+          ],
+          "odpowiedz": "Obwód trójkąta $CDS$ wynosi $15$ cm."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            7
+          ],
+          "tresc": "Trójkąty $ABC$ i $DEF$ są przystające, przy czym wierzchołkom $A$, $B$, $C$ odpowiadają kolejno $D$, $E$, $F$. Wiadomo, że $AB=7$ cm, $BC=9$ cm i $AC=11$ cm. Który odcinek jest równy $BC$ i ile wynosi obwód trójkąta $DEF$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Odpowiadające sobie boki łączą odpowiadające sobie wierzchołki: $B\\rightarrow E$, $C\\rightarrow F$.",
+              "zapis": "BC=EF=9"
+            },
+            {
+              "id": "s2",
+              "tekst": "Obwód trójkąta $DEF$ jest równy obwodowi $ABC$.",
+              "zapis": "7+9+11=27"
+            }
+          ],
+          "odpowiedz": "Odcinek $EF$ jest równy $BC$, a obwód $DEF$ wynosi $27$ cm."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            7
+          ],
+          "blad": "Uznanie trzech par równych kątów (KKK) za cechę przystawania.",
+          "poprawnie": "Równe kąty dają ten sam kształt, ale nie rozmiar; potrzebne są równe boki."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            7
+          ],
+          "blad": "Użycie cechy BKB, gdy kąt nie leży między równymi bokami.",
+          "poprawnie": "W BKB kąt musi być zawarty między dwoma równymi bokami; inaczej cecha nie działa."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            7
+          ],
+          "blad": "Uznanie za przystające trójkątów o równych obwodach lub równych polach.",
+          "poprawnie": "Równe obwody i pola wynikają z przystawania, ale nie wystarczają do jego wykazania."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            7
+          ],
+          "blad": "Porównywanie boków bez zachowania odpowiedniości wierzchołków.",
+          "poprawnie": "Najpierw ustal, które wierzchołki sobie odpowiadają; potem porównuj boki między odpowiadającymi wierzchołkami."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            7
+          ],
+          "blad": "W cesze KBK wzięcie boku, który nie leży między danymi kątami.",
+          "poprawnie": "W KBK równe kąty muszą leżeć przy końcach równego boku."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            7
+          ],
+          "blad": "Wniosek o równości elementów przed wykazaniem przystawania.",
+          "poprawnie": "Najpierw wykaż przystawanie cechą, dopiero potem odczytuj równość pozostałych boków i kątów."
+        }
+      ],
+      "prerekwizyty": [
+        "geometria.trojkaty"
+      ],
+      "grafiki": [
+        {
+          "id": "przystawanie-cechy",
+          "klasy": [
+            7
+          ],
+          "plik": "geometria/przystawanie-cechy.svg",
+          "opis": "Dwa jednakowe trójkąty ABC i DEF obok siebie. Równe boki AB i DE mają po jednej kresce, równe boki AC i DF mają po dwie kreski, a równe kąty przy wierzchołkach A i D zaznaczono łukami. Pod rysunkiem zapisano trzy cechy przystawania: BBB, BKB i KBK.",
+          "podpis": "Trójkąty przystające mają równe odpowiadające boki i kąty. Cechy BBB, BKB i KBK wystarczają do wykazania przystawania."
+        }
       ]
     }
   ]

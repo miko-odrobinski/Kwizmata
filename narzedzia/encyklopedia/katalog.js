@@ -186,7 +186,7 @@ export function zbudujKatalog(program, zrodlo = KATALOG) {
 
 // Publiczny plan haseł (public/data/encyklopedia/plan.json): tylko to, czego potrzebuje interfejs, by uczciwie oznaczać
 // hasła jeszcze niegotowe, wymagające grafiki lub z planowanymi wymaganiami. Powstaje z katalogu, więc nie rozjeżdża się z planem.
-const NAJWYZSZA_KLASA_Z_TRESCIA = 6;
+const NAJWYZSZA_KLASA_Z_TRESCIA = 7;
 export function planPubliczny(katalog) {
   const hasla = {};
   for (const h of katalog.hasla) {

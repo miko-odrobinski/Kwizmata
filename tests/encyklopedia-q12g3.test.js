@@ -170,7 +170,7 @@ test('G3: zakres wyłącznie klasy V – bez treści klas VI–VIII', () => {
 
 test('G3: status katalogu – „gotowe” dokładnie dla haseł z treścią', () => {
   const zTrescia = new Set(wynik.wszystkie.map((h) => h.id));
-  assert.equal(zTrescia.size, 54);
+  assert.equal(zTrescia.size, 64); // Q12i: 54 hasła IV–VI + 10 nowych haseł klasy VII
   for (const h of katalog.hasla) assert.equal(h.status, zTrescia.has(h.id) ? 'gotowe' : 'do-napisania', h.id);
-  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 54);
+  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 64);
 });

@@ -61,9 +61,9 @@ export const KATALOG = [
 
   // algebra i równania
   ['algebra.wyrazenia-algebraiczne', 'Wyrażenia algebraiczne i wzory z literami', 'pojecie', ['kl6.wyrazenia-algebraiczne', 'kl6.wzory', 'kl7.rozwiazanie-wyrazeniami'], { status: 'gotowe', pre: ['liczby.kolejnosc-dzialan'] }],
-  ['algebra.mnozenie-dwumianow', 'Mnożenie dwumianów', 'metoda', ['kl7.mnozenie-dwumianow'], { pre: ['algebra.wyrazenia-algebraiczne', 'calkowite.dzialania-calkowite'] }],
+  ['algebra.mnozenie-dwumianow', 'Mnożenie dwumianów', 'metoda', ['kl7.mnozenie-dwumianow'], { status: 'gotowe', pre: ['algebra.wyrazenia-algebraiczne', 'calkowite.dzialania-calkowite'] }],
   ['rownania.proste-rownania', 'Proste równania', 'metoda', ['kl6.rownania'], { status: 'gotowe', pre: ['algebra.wyrazenia-algebraiczne'] }],
-  ['rownania.przeksztalcanie-wzorow', 'Przekształcanie wzorów', 'metoda', ['kl7.przeksztalcanie-wzorow'], { pre: ['rownania.proste-rownania'] }],
+  ['rownania.przeksztalcanie-wzorow', 'Przekształcanie wzorów', 'metoda', ['kl7.przeksztalcanie-wzorow'], { status: 'gotowe', pre: ['rownania.proste-rownania'] }],
 
   // proporcje
   ['proporcje.skala', 'Skala', 'metoda', ['kl4.skala'], { status: 'gotowe', pre: ['miary.jednostki-dlugosci-masy'], grafika: 'plan lub mapa ze skalą liniową' }],
@@ -72,10 +72,10 @@ export const KATALOG = [
 
   // potęgi i pierwiastki
   ['potegi-pierwiastki.potegi', 'Potęgi: kwadraty, sześciany i zapis potęgowy', 'pojecie', ['kl4.potegi', 'kl6.potegi-ulamkow', 'kl7.potega-zapis'], { status: 'gotowe', pre: ['liczby.dzialania-na-naturalnych'] }],
-  ['potegi-pierwiastki.dzialania-na-potegach', 'Działania na potęgach', 'wzor', ['kl7.potegi-dzialania', 'kl7.potega-potegi'], { pre: ['potegi-pierwiastki.potegi'] }],
-  ['potegi-pierwiastki.notacja-wykladnicza', 'Notacja wykładnicza', 'metoda', ['kl7.notacja-wykladnicza'], { pre: ['potegi-pierwiastki.dzialania-na-potegach'] }],
-  ['potegi-pierwiastki.pierwiastki', 'Pierwiastki: obliczanie i szacowanie', 'pojecie', ['kl7.pierwiastki-obliczanie', 'kl7.pierwiastki-szacowanie'], { pre: ['potegi-pierwiastki.potegi'] }],
-  ['potegi-pierwiastki.dzialania-na-pierwiastkach', 'Działania na pierwiastkach', 'wzor', ['kl7.pierwiastki-dzialania'], { pre: ['potegi-pierwiastki.pierwiastki'] }],
+  ['potegi-pierwiastki.dzialania-na-potegach', 'Działania na potęgach', 'wzor', ['kl7.potegi-dzialania', 'kl7.potega-potegi'], { status: 'gotowe', pre: ['potegi-pierwiastki.potegi'] }],
+  ['potegi-pierwiastki.notacja-wykladnicza', 'Notacja wykładnicza', 'metoda', ['kl7.notacja-wykladnicza'], { status: 'gotowe', pre: ['potegi-pierwiastki.dzialania-na-potegach'] }],
+  ['potegi-pierwiastki.pierwiastki', 'Pierwiastki: obliczanie i szacowanie', 'pojecie', ['kl7.pierwiastki-obliczanie', 'kl7.pierwiastki-szacowanie'], { status: 'gotowe', pre: ['potegi-pierwiastki.potegi'] }],
+  ['potegi-pierwiastki.dzialania-na-pierwiastkach', 'Działania na pierwiastkach', 'wzor', ['kl7.pierwiastki-dzialania'], { status: 'gotowe', pre: ['potegi-pierwiastki.pierwiastki'] }],
 
   // geometria
   ['geometria.proste-odcinki', 'Punkty, proste i odcinki', 'pojecie', ['kl4.proste', 'kl6.punkty-i-odcinki'], { status: 'gotowe', grafika: 'proste równoległe i prostopadłe, odcinki' }],
@@ -87,8 +87,8 @@ export const KATALOG = [
   ['geometria.czworokaty', 'Czworokąty i ich własności', 'zestawienie', ['kl5.czworokaty'], { status: 'gotowe', pre: ['geometria.wielokaty'], grafika: 'rodzina czworokątów (kwadrat, prostokąt, romb, równoległobok, trapez)' }],
   ['geometria.pola-wielokatow', 'Pola prostokąta, równoległoboku, trójkąta i trapezu', 'wzor', ['kl4.pole-prostokata', 'kl5.pole-rownolegloboku', 'kl5.pole-trojkata', 'kl5.pole-trapezu'], { status: 'gotowe', pre: ['geometria.obwod'], pow: ['geometria.trojkaty', 'geometria.czworokaty', 'miary.jednostki-pola-objetosci'], grafika: 'figury z zaznaczoną podstawą i wysokością' }],
   ['geometria.pola-figur-zlozonych', 'Pola wielokątów złożonych', 'metoda', ['kl6.pola-zlozone'], { status: 'gotowe', pre: ['geometria.pola-wielokatow'], grafika: 'figury złożone z podziałem na części' }],
-  ['geometria.przystawanie-trojkatow', 'Cechy przystawania trójkątów', 'twierdzenie', ['kl7.przystawanie'], { pre: ['geometria.trojkaty'], grafika: 'pary trójkątów przystających' }],
-  ['geometria.pitagoras', 'Twierdzenie Pitagorasa', 'twierdzenie', ['kl7.pitagoras'], { pre: ['geometria.trojkaty', 'potegi-pierwiastki.pierwiastki'], grafika: 'trójkąt prostokątny z kwadratami na bokach' }],
+  ['geometria.przystawanie-trojkatow', 'Cechy przystawania trójkątów', 'twierdzenie', ['kl7.przystawanie'], { status: 'gotowe', pre: ['geometria.trojkaty'], grafika: 'pary trójkątów przystających' }],
+  ['geometria.pitagoras', 'Twierdzenie Pitagorasa', 'twierdzenie', ['kl7.pitagoras'], { status: 'gotowe', pre: ['geometria.trojkaty', 'potegi-pierwiastki.pierwiastki'], grafika: 'trójkąt prostokątny z kwadratami na bokach' }],
   ['geometria.okrag-kolo', 'Koło i okrąg', 'pojecie', ['kl4.okrag', 'kl6.rysowanie-okregu'], { status: 'gotowe', pre: ['geometria.proste-odcinki'], grafika: 'promień, średnica, cięciwa, łuk' }],
   ['geometria.dlugosc-okregu-pole-kola', 'Długość okręgu i pole koła', 'wzor', ['kl8.dlugosc-okregu', 'kl8.promien-z-dlugosci', 'kl8.pole-kola', 'kl8.promien-z-pola'], { pre: ['geometria.okrag-kolo', 'geometria.pola-wielokatow', 'liczby.zaokraglanie-szacowanie'], grafika: 'koło z promieniem i obwodem' }],
   ['geometria.luk-wycinek-pierscien', 'Długość łuku, pole wycinka i pierścienia', 'wzor', ['kl8.luk-wycinek', 'kl8.pierscien'], { pre: ['geometria.dlugosc-okregu-pole-kola', 'geometria.katy'], grafika: 'wycinek koła i pierścień kołowy' }],
@@ -104,12 +104,12 @@ export const KATALOG = [
   ['bryly.graniastoslupy-ostroslupy', 'Objętość i pole powierzchni graniastosłupów i ostrosłupów', 'wzor', ['kl8.graniastoslupy', 'kl8.ostroslupy'], { pre: ['bryly.objetosc-prostopadloscianu', 'bryly.siatki'], grafika: 'graniastosłupy i ostrosłupy z wysokościami i siatkami' }],
 
   // układ współrzędnych
-  ['uklad.punkty-odcinki', 'Punkty i odcinki w układzie współrzędnych', 'metoda', ['kl7.uklad-punkty', 'kl7.uklad-odcinki'], { pre: ['calkowite.liczby-calkowite', 'liczby.os-liczbowa'], grafika: 'układ współrzędnych z punktami i odcinkami' }],
+  ['uklad.punkty-odcinki', 'Punkty i odcinki w układzie współrzędnych', 'metoda', ['kl7.uklad-punkty', 'kl7.uklad-odcinki'], { status: 'gotowe', pre: ['calkowite.liczby-calkowite', 'liczby.os-liczbowa'], grafika: 'układ współrzędnych z punktami i odcinkami' }],
 
   // dane
   ['dane.odczytywanie-danych', 'Odczytywanie danych z tabel, diagramów i wykresów', 'metoda', ['kl4.tabela', 'kl5.diagramy', 'kl6.wykresy'], { status: 'gotowe', grafika: 'tabela, diagram słupkowy, wykres liniowy' }],
   ['dane.zbieranie-i-diagramy', 'Gromadzenie danych i tworzenie diagramów', 'metoda', ['kl6.zbieranie-danych', 'kl7.tworzenie-diagramow'], { status: 'gotowe', pre: ['dane.odczytywanie-danych'], grafika: 'diagramy tworzone krok po kroku' }],
-  ['dane.srednia-arytmetyczna', 'Średnia arytmetyczna', 'wzor', ['kl7.srednia-tabela', 'kl7.srednia-cennik'], { pre: ['dane.odczytywanie-danych', 'liczby.dzialania-na-naturalnych'] }],
+  ['dane.srednia-arytmetyczna', 'Średnia arytmetyczna', 'wzor', ['kl7.srednia-tabela', 'kl7.srednia-cennik'], { status: 'gotowe', pre: ['dane.odczytywanie-danych', 'liczby.dzialania-na-naturalnych'] }],
   ['dane.prawdopodobienstwo', 'Doświadczenia losowe i prawdopodobieństwo', 'pojecie', ['kl8.prawdopodobienstwo'], { pre: ['ulamki.ulamek-jako-czesc', 'dane.odczytywanie-danych'], wzory: true }],
 
   // zadania praktyczne

@@ -17,7 +17,8 @@ const json = (s) => JSON.parse(odczyt(s));
 const program = json('../public/data/program.json');
 const { katalog } = zbudujKatalog(program);
 const pelny = zbuduj({ program });
-const wynik = pelny;
+// Q12i: klasa VII dodała hasła i elementy, więc test klasy VI sprawdza widok danych ograniczony do klas IV–VI.
+const wynik = widokDoKlasy(pelny, 6);
 const widokV = widokDoKlasy(pelny, 5);
 const plan = json('../public/data/encyklopedia/plan.json');
 const poId = new Map(wynik.hasla.map((h) => [h.id, h]));
@@ -67,18 +68,18 @@ test('Q12h: plan klasy VI – wszystkie hasła klasy VI z planu są gotowe, a no
   assert.deepEqual(gotowe.sort(), planVI.sort());
   assert.equal(planVI.length, 53);
   assert.deepEqual(wynik.hasla.filter((h) => h.klasy.length === 1 && h.klasy[0] === 6).map((h) => h.id).sort(), [...NOWE].sort());
-  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 54);
+  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 64); // 54 hasła IV–VI + 10 nowych haseł klasy VII
 });
 
 test('Q12h: statusy w katalogu – „gotowe” dokładnie dla haseł z treścią, pozostałe „do-napisania”', () => {
-  const z = new Set(wynik.hasla.map((h) => h.id));
+  const z = new Set(wynik.wszystkie.map((h) => h.id));
   for (const h of katalog.hasla) assert.equal(h.status, z.has(h.id) ? 'gotowe' : 'do-napisania', h.id);
 });
 
 test('Q12h: pliki publiczne (indeks, mapa, format) i plan są aktualne', () => {
   assert.equal(odczyt('../public/data/encyklopedia/indeks.json').toString('utf8'), serializuj(wynik.indeks));
   assert.equal(odczyt('../public/data/encyklopedia/mapa.json').toString('utf8'), serializuj(wynik.mapa));
-  assert.equal(wynik.indeks.liczbaHasel, 54);
+  assert.equal(wynik.indeks.liczbaHasel, 64); // Q12i: 54 hasła IV–VI + 10 nowych haseł klasy VII
   assert.equal(Object.keys(plan.hasla).length, 72);
 });
 
@@ -236,7 +237,7 @@ test('Q12h: grafiki klasy VI – pliki istnieją, są poprawne, mają opis, podp
 test('Q12h: każdy plik SVG w katalogu grafik jest używany przez hasło (brak osieroconych plików)', async () => {
   const { readdirSync } = await import('node:fs');
   const baza = new URL('../public/data/encyklopedia/grafiki/', import.meta.url);
-  const uzyte = new Set(wynik.hasla.flatMap((h) => (h.grafiki ?? []).map((g) => g.plik)));
+  const uzyte = new Set(wynik.wszystkie.flatMap((h) => (h.grafiki ?? []).map((g) => g.plik)));
   for (const kat1 of readdirSync(baza, { withFileTypes: true }).filter((d) => d.isDirectory())) {
     for (const p of readdirSync(new URL(`${kat1.name}/`, baza)).filter((n) => n.endsWith('.svg'))) assert.ok(uzyte.has(`${kat1.name}/${p}`), `${kat1.name}/${p}`);
   }

@@ -12,16 +12,19 @@
       "klasy": [
         4,
         5,
-        6
+        6,
+        7
       ],
       "zagadnienia": [
         "kl4.potegi",
-        "kl6.potegi-ulamkow"
+        "kl6.potegi-ulamkow",
+        "kl7.potega-zapis"
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.1.15",
         "M.IV-VI.II.8",
-        "M.IV-VI.V.5"
+        "M.IV-VI.V.5",
+        "M.VII-VIII.I.1"
       ],
       "synonimy": [
         "kwadrat liczby",
@@ -36,6 +39,15 @@
           "potęga ułamka zwykłego",
           "pole kwadratu o boku ułamkowym",
           "objętość sześcianu o krawędzi ułamkowej"
+        ],
+        "7": [
+          "potęga o podstawie ujemnej",
+          "znak potęgi",
+          "potęga liczby ujemnej",
+          "zapis iloczynu w postaci potęgi",
+          "potęga ułamka",
+          "wartość wyrażenia z potęgami",
+          "potęga o wykładniku naturalnym"
         ]
       },
       "streszczenie": {
@@ -65,7 +77,8 @@
         {
           "id": "b5",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "definicja",
           "tekst": "Kwadrat i sześcian ułamka obliczamy, mnożąc ułamek przez siebie dwa albo trzy razy: $\\left(\\frac{a}{b}\\right)^2=\\frac{a}{b}\\cdot\\frac{a}{b}=\\frac{a^2}{b^2}$ oraz $\\left(\\frac{a}{b}\\right)^3=\\frac{a^3}{b^3}$. Podnosimy do potęgi osobno licznik i mianownik: $\\left(\\frac{2}{3}\\right)^2=\\frac{4}{9}$, $\\left(\\frac{1}{2}\\right)^3=\\frac{1}{8}$."
@@ -73,7 +86,8 @@
         {
           "id": "b6",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "tekst",
           "tekst": "Liczbę mieszaną najpierw zamieniamy na ułamek niewłaściwy: $\\left(1\\frac{1}{2}\\right)^2=\\left(\\frac{3}{2}\\right)^2=\\frac{9}{4}=2\\frac{1}{4}$. Kwadrat liczby mieszanej to nie kwadrat jej części całkowitej i ułamkowej osobno."
@@ -81,7 +95,8 @@
         {
           "id": "b7",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "tekst",
           "tekst": "Przy ułamku dziesiętnym liczba cyfr po przecinku wyniku jest wielokrotnością: $0{,}3^2=0{,}09$ (dwie cyfry po przecinku), $0{,}2^3=0{,}008$ (trzy cyfry). Można też zamienić ułamek dziesiętny na zwykły: $0{,}3^2=\\left(\\frac{3}{10}\\right)^2=\\frac{9}{100}$."
@@ -89,7 +104,8 @@
         {
           "id": "b8",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "tekst",
           "tekst": "Pole kwadratu o boku $\\frac{2}{5}$ m to $\\left(\\frac{2}{5}\\right)^2=\\frac{4}{25}$ m², a objętość sześcianu o krawędzi $\\frac{3}{4}$ dm to $\\left(\\frac{3}{4}\\right)^3=\\frac{27}{64}$ dm³. Kwadrat ułamka mniejszego od $1$ jest mniejszy od tego ułamka: $\\frac{1}{4}\\lt\\frac{1}{2}$."
@@ -97,10 +113,59 @@
         {
           "id": "b9",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "wskazowka",
           "tekst": "Kwadraty i sześciany liczb całkowitych znasz z klasy IV: $2^2=4$, $3^2=9$, $2^3=8$, $3^3=27$, $4^3=64$. Przy ułamkach używasz ich dla licznika i mianownika."
+        },
+        {
+          "id": "b10",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Iloczyn jednakowych czynników zapisujemy jako potęgę: $a\\cdot a\\cdot a\\cdot a=a^4$, $\\left(-\\frac{1}{2}\\right)\\cdot\\left(-\\frac{1}{2}\\right)\\cdot\\left(-\\frac{1}{2}\\right)=\\left(-\\frac{1}{2}\\right)^3$. Podstawa $a$ może być dowolną liczbą wymierną, a wykładnik $n$ – liczbą naturalną większą od $1$; $a^1=a$."
+        },
+        {
+          "id": "b11",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Znak potęgi: potęga liczby dodatniej jest dodatnia. Potęga liczby ujemnej o wykładniku parzystym jest dodatnia, a o nieparzystym – ujemna: $(-2)^2=4$, $(-2)^3=-8$, $(-2)^4=16$. Podstawę ujemną zawsze piszemy w nawiasie."
+        },
+        {
+          "id": "b12",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Różnica między $(-3)^2$ a $-3^2$: w pierwszym przypadku podnosimy do kwadratu liczbę $-3$ i dostajemy $9$; w drugim podnosimy $3$ do kwadratu, a potem zmieniamy znak, więc wynik to $-9$. Potęgowanie wykonujemy przed mnożeniem i dodawaniem: $2+3^2=11$, a $2\\cdot 3^2=18$."
+        },
+        {
+          "id": "b13",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Potęgę a suma jednakowych składników łatwo pomylić: $a+a+a=3a$, ale $a\\cdot a\\cdot a=a^3$. Dla $a=4$: $3a=12$, a $a^3=64$. Podobnie $2^3=8$, a nie $2\\cdot 3=6$."
+        },
+        {
+          "id": "b14",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Potęgi liczb $2$, $3$, $5$, $10$ warto znać: $2^1,\\ldots,2^{10}=2,4,8,16,32,64,128,256,512,1024$; $3^2=9$, $3^3=27$, $3^4=81$; $5^2=25$, $5^3=125$; $10^n$ to jedynka z $n$ zerami. Potęgi o podstawie ułamkowej: $\\left(\\frac{2}{3}\\right)^3=\\frac{8}{27}$, a ułamek dziesiętny: $0{,}1^3=0{,}001$."
+        },
+        {
+          "id": "b15",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Porównywanie potęg: dla podstaw dodatnich większych od $1$ i tego samego wykładnika większa podstawa daje większą potęgę ($3^4\\gt 2^4$); przy tej samej podstawie większej od $1$ większy wykładnik daje większą potęgę ($2^5\\gt 2^3$). Dla podstawy między $0$ a $1$ jest odwrotnie: $\\left(\\frac{1}{2}\\right)^3\\lt\\frac{1}{2}$."
         }
       ],
       "przyklady": [
@@ -145,7 +210,8 @@
         {
           "id": "p3",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Oblicz $\\left(\\frac{2}{3}\\right)^2$ i $\\left(\\frac{1}{2}\\right)^3$.",
           "kroki": [
@@ -165,7 +231,8 @@
         {
           "id": "p4",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Oblicz $\\left(1\\frac{1}{2}\\right)^2$.",
           "kroki": [
@@ -185,7 +252,8 @@
         {
           "id": "p5",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Oblicz $0{,}3^2$ oraz $0{,}2^3$.",
           "kroki": [
@@ -205,7 +273,8 @@
         {
           "id": "p6",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Bok kwadratu ma długość $\\frac{2}{5}$ m. Oblicz pole tego kwadratu.",
           "kroki": [
@@ -220,7 +289,8 @@
         {
           "id": "p7",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Krawędź sześcianu ma $\\frac{3}{4}$ dm. Oblicz jego objętość.",
           "kroki": [
@@ -235,7 +305,8 @@
         {
           "id": "p8",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Oblicz $\\left(\\frac{3}{4}\\right)^2-\\left(\\frac{1}{2}\\right)^2$.",
           "kroki": [
@@ -251,6 +322,126 @@
             }
           ],
           "odpowiedz": "Wynik to $\\frac{5}{16}$."
+        },
+        {
+          "id": "p9",
+          "klasy": [
+            7
+          ],
+          "tresc": "Zapisz w postaci potęgi: $5\\cdot 5\\cdot 5\\cdot 5$ oraz $\\left(-\\frac{1}{2}\\right)\\cdot\\left(-\\frac{1}{2}\\right)\\cdot\\left(-\\frac{1}{2}\\right)$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Liczymy jednakowe czynniki.",
+              "zapis": "5^4"
+            },
+            {
+              "id": "s2",
+              "tekst": "Podstawa ujemna w nawiasie.",
+              "zapis": "\\left(-\\frac{1}{2}\\right)^3"
+            }
+          ],
+          "odpowiedz": "Zapis to $5^4$ oraz $\\left(-\\frac{1}{2}\\right)^3$."
+        },
+        {
+          "id": "p10",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oblicz $(-2)^3$, $(-2)^4$ i $-2^4$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wykładnik nieparzysty daje wynik ujemny.",
+              "zapis": "(-2)^3=-8"
+            },
+            {
+              "id": "s2",
+              "tekst": "Wykładnik parzysty daje wynik dodatni.",
+              "zapis": "(-2)^4=16"
+            },
+            {
+              "id": "s3",
+              "tekst": "Minus przed potęgą zmienia znak wyniku $2^4$.",
+              "zapis": "-2^4=-16"
+            }
+          ],
+          "odpowiedz": "Wyniki to $-8$, $16$ i $-16$."
+        },
+        {
+          "id": "p11",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oblicz $\\left(-\\frac{2}{3}\\right)^3$ i $0{,}1^3$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Podnosimy licznik i mianownik, znak jest ujemny.",
+              "zapis": "\\left(-\\frac{2}{3}\\right)^3=-\\frac{8}{27}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Trzy miejsca po przecinku.",
+              "zapis": "0{,}1^3=0{,}001"
+            }
+          ],
+          "odpowiedz": "Wyniki to $-\\frac{8}{27}$ i $0{,}001$."
+        },
+        {
+          "id": "p12",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oblicz wartość wyrażenia $2+3^2\\cdot(-1)^3$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Potęgi.",
+              "zapis": "3^2=9\\quad(-1)^3=-1"
+            },
+            {
+              "id": "s2",
+              "tekst": "Mnożenie, potem dodawanie.",
+              "zapis": "2+9\\cdot(-1)=2-9=-7"
+            }
+          ],
+          "odpowiedz": "Wartość wyrażenia to $-7$."
+        },
+        {
+          "id": "p13",
+          "klasy": [
+            7
+          ],
+          "tresc": "Która liczba jest większa: $2^5$ czy $5^2$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obliczamy obie potęgi.",
+              "zapis": "2^5=32\\quad 5^2=25"
+            }
+          ],
+          "odpowiedz": "Większa jest liczba $2^5$."
+        },
+        {
+          "id": "p14",
+          "klasy": [
+            7
+          ],
+          "tresc": "Ile wynosi $a^3$ dla $a=-\\frac{1}{3}$ oraz $3a$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Potęga.",
+              "zapis": "\\left(-\\frac{1}{3}\\right)^3=-\\frac{1}{27}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Iloczyn.",
+              "zapis": "3\\cdot\\left(-\\frac{1}{3}\\right)=-1"
+            }
+          ],
+          "odpowiedz": "$a^3=-\\frac{1}{27}$, a $3a=-1$."
         }
       ],
       "typoweBledy": [
@@ -267,7 +458,8 @@
         {
           "id": "e3",
           "klasy": [
-            6
+            6,
+            7
           ],
           "blad": "Podniesienie do kwadratu tylko licznika: $\\left(\\frac{2}{3}\\right)^2=\\frac{4}{3}$.",
           "poprawnie": "Kwadrat dotyczy całego ułamka: $\\frac{4}{9}$."
@@ -275,7 +467,8 @@
         {
           "id": "e4",
           "klasy": [
-            6
+            6,
+            7
           ],
           "blad": "Kwadrat liczby mieszanej obliczony osobno dla części: $\\left(1\\frac{1}{2}\\right)^2=1+\\frac{1}{4}=1\\frac{1}{4}$.",
           "poprawnie": "Zamieniamy na ułamek niewłaściwy: $\\left(\\frac{3}{2}\\right)^2=\\frac{9}{4}=2\\frac{1}{4}$."
@@ -283,7 +476,8 @@
         {
           "id": "e5",
           "klasy": [
-            6
+            6,
+            7
           ],
           "blad": "Mnożenie wykładnika: $\\left(\\frac{1}{2}\\right)^3=\\frac{3}{2}$.",
           "poprawnie": "Wykładnik $3$ oznacza trzy czynniki: $\\frac{1}{2}\\cdot\\frac{1}{2}\\cdot\\frac{1}{2}=\\frac{1}{8}$."
@@ -291,7 +485,8 @@
         {
           "id": "e6",
           "klasy": [
-            6
+            6,
+            7
           ],
           "blad": "Podwojenie zamiast kwadratu: $0{,}3^2=0{,}6$.",
           "poprawnie": "$0{,}3^2=0{,}3\\cdot 0{,}3=0{,}09$."
@@ -299,10 +494,43 @@
         {
           "id": "e7",
           "klasy": [
-            6
+            6,
+            7
           ],
           "blad": "Zapis pola kwadratu o boku $\\frac{2}{5}$ m w metrach, a nie w metrach kwadratowych.",
           "poprawnie": "Pole zapisujemy w jednostce pola: $\\frac{4}{25}\\text{ m}^2$."
+        },
+        {
+          "id": "e8",
+          "klasy": [
+            7
+          ],
+          "blad": "Pomnożenie podstawy przez wykładnik: $2^3=6$.",
+          "poprawnie": "$2^3=2\\cdot 2\\cdot 2=8$."
+        },
+        {
+          "id": "e9",
+          "klasy": [
+            7
+          ],
+          "blad": "Pominięcie nawiasu: $(-3)^2$ zapisano jako $-3^2$ i otrzymano $-9$.",
+          "poprawnie": "Podstawę ujemną piszemy w nawiasie: $(-3)^2=9$, a $-3^2=-9$."
+        },
+        {
+          "id": "e10",
+          "klasy": [
+            7
+          ],
+          "blad": "Uznanie potęgi liczby ujemnej o wykładniku nieparzystym za dodatnią: $(-2)^3=8$.",
+          "poprawnie": "Wykładnik nieparzysty zachowuje znak: $(-2)^3=-8$."
+        },
+        {
+          "id": "e11",
+          "klasy": [
+            7
+          ],
+          "blad": "Utożsamienie $a+a+a$ z $a^3$.",
+          "poprawnie": "$a+a+a=3a$, a $a^3=a\\cdot a\\cdot a$."
         }
       ],
       "prerekwizyty": [
@@ -315,9 +543,1330 @@
           "opis": "Kwadrat o boku 1 podzielono na dziewięć równych kwadratów, trzy w rzędzie i trzy w kolumnie. Zamalowano kwadrat o boku dwie trzecie, czyli cztery z dziewięciu małych kwadratów. Pole zamalowanej części to dwie trzecie razy dwie trzecie, czyli cztery dziewiąte.",
           "podpis": "Kwadrat o boku $\\frac{2}{3}$ ma pole $\\frac{2}{3}\\cdot\\frac{2}{3}=\\frac{4}{9}$ kwadratu jednostkowego.",
           "klasy": [
-            6
+            6,
+            7
           ]
         }
+      ]
+    },
+    {
+      "id": "potegi-pierwiastki.dzialania-na-potegach",
+      "tytul": "Działania na potęgach",
+      "temat": "potegi-pierwiastki",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "kl7.potega-potegi",
+        "kl7.potegi-dzialania"
+      ],
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.I.2",
+        "M.VII-VIII.I.3",
+        "M.VII-VIII.I.4"
+      ],
+      "synonimy": [
+        "mnożenie potęg",
+        "dzielenie potęg",
+        "potęgowanie potęgi",
+        "potęga potęgi",
+        "potęgi o tej samej podstawie",
+        "potęgi o jednakowych wykładnikach",
+        "wzory na potęgi",
+        "prawa działań na potęgach"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Działania na potęgach wynikają z tego, że potęga to skrócony zapis iloczynu. Potęgi o jednakowych podstawach mnożymy i dzielimy, działając na wykładnikach: $a^3\\cdot a^2=(a\\cdot a\\cdot a)\\cdot(a\\cdot a)=a^5$."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Mnożenie potęg o tej samej podstawie: podstawę przepisujemy, a wykładniki dodajemy: $a^m\\cdot a^n=a^{m+n}$. Np. $2^3\\cdot 2^4=2^7$. Reguła dotyczy każdej podstawy, także ujemnej i ułamkowej: $\\left(-\\frac{1}{3}\\right)^2\\cdot\\left(-\\frac{1}{3}\\right)^3=\\left(-\\frac{1}{3}\\right)^5$."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Dzielenie potęg o tej samej podstawie: podstawę przepisujemy, a od wykładnika dzielnej odejmujemy wykładnik dzielnika: $a^m:a^n=a^{m-n}$ (dla $a\\ne 0$). Np. $5^7:5^3=5^4$, bo skracamy trzy z siedmiu jednakowych czynników."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Jednakowe wykładniki, różne podstawy: $a^n\\cdot b^n=(a\\cdot b)^n$ oraz $a^n:b^n=(a:b)^n$ (dla $b\\ne 0$). Np. $2^3\\cdot 5^3=10^3=1000$, a $12^2:3^2=4^2=16$. Ten sposób często upraszcza rachunki w pamięci."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Potęgowanie potęgi: wykładniki mnożymy, $(a^m)^n=a^{m\\cdot n}$. Np. $(3^2)^4=3^8$, bo czynnik $3^2$ powtarzamy cztery razy, czyli $2\\cdot 4=8$ czynników równych $3$."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Sprowadzanie do wspólnej podstawy: zamieniamy liczby na potęgi tej samej liczby, np. $4=2^2$, $8=2^3$, $16=2^4$, $9=3^2$, $27=3^3$. Wtedy $8^2\\cdot 4^3=2^6\\cdot 2^6=2^{12}$. W ten sposób porównujemy też potęgi: $2^{12}=(2^3)^4=8^4$ i $3^8=(3^2)^4=9^4$, więc $3^8\\gt 2^{12}$."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Reguły dotyczą iloczynów i ilorazów, nie sum. $2^3+2^4=8+16=24$, a nie $2^7$. Podobnie $2^3\\cdot 3^2$ ma różne podstawy i różne wykładniki, więc nie da się go zapisać jako jednej potęgi: $8\\cdot 9=72$."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "wskazowka",
+          "tekst": "Przy zadaniach z literą $k$ w wykładniku zapisz wykładniki jako równanie. W równości $5^3\\cdot 5^k=5^9$ mamy $3+k=9$, więc $k=6$."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Mnożenie potęg o tej samej podstawie",
+          "zapis": "a^m\\cdot a^n=a^{m+n}"
+        },
+        {
+          "id": "w2",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Dzielenie potęg o tej samej podstawie",
+          "zapis": "a^m:a^n=a^{m-n}",
+          "opis": "Dla $a\\ne 0$, gdy wykładnik dzielnej jest większy od wykładnika dzielnika."
+        },
+        {
+          "id": "w3",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Mnożenie potęg o jednakowych wykładnikach",
+          "zapis": "a^n\\cdot b^n=(a\\cdot b)^n"
+        },
+        {
+          "id": "w4",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Dzielenie potęg o jednakowych wykładnikach",
+          "zapis": "a^n:b^n=(a:b)^n",
+          "opis": "Dla $b\\ne 0$."
+        },
+        {
+          "id": "w5",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Potęga potęgi",
+          "zapis": "(a^m)^n=a^{m\\cdot n}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            7
+          ],
+          "tresc": "Zapisz w postaci jednej potęgi: $3^4\\cdot 3^5$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Podstawa jest taka sama, więc dodajemy wykładniki.",
+              "zapis": "3^4\\cdot 3^5=3^{4+5}=3^9"
+            }
+          ],
+          "odpowiedz": "$3^4\\cdot 3^5=3^9$."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            7
+          ],
+          "tresc": "Zapisz w postaci potęgi: $\\left(-\\frac{2}{3}\\right)^6:\\left(-\\frac{2}{3}\\right)^2$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Podstawa jest taka sama, więc odejmujemy wykładniki.",
+              "zapis": "\\left(-\\frac{2}{3}\\right)^{6-2}=\\left(-\\frac{2}{3}\\right)^4"
+            },
+            {
+              "id": "s2",
+              "tekst": "Można policzyć wartość: wykładnik jest parzysty, więc wynik jest dodatni.",
+              "zapis": "\\frac{16}{81}"
+            }
+          ],
+          "odpowiedz": "Wynik to $\\left(-\\frac{2}{3}\\right)^4=\\frac{16}{81}$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            7
+          ],
+          "tresc": "Zapisz w postaci potęgi liczby $7$: $7^2\\cdot 7^3:7^4$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Idziemy od lewej: najpierw mnożenie, potem dzielenie.",
+              "zapis": "7^{2+3}=7^5"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy przez $7^4$.",
+              "zapis": "7^5:7^4=7^{5-4}=7^1=7"
+            }
+          ],
+          "odpowiedz": "Wynik to $7^1=7$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oblicz $2^5\\cdot 5^5$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wykładniki są jednakowe, więc mnożymy podstawy.",
+              "zapis": "2^5\\cdot 5^5=(2\\cdot 5)^5=10^5"
+            }
+          ],
+          "odpowiedz": "Wynik to $100\\,000$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oblicz $\\left(\\frac{3}{2}\\right)^3\\cdot\\left(\\frac{4}{3}\\right)^3$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wykładniki są jednakowe, więc mnożymy podstawy.",
+              "zapis": "\\left(\\frac{3}{2}\\cdot\\frac{4}{3}\\right)^3=2^3"
+            }
+          ],
+          "odpowiedz": "Wynik to $8$."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            7
+          ],
+          "tresc": "Zapisz w postaci jednej potęgi: $(3^2)^5\\cdot 3^4$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Potęga potęgi: mnożymy wykładniki.",
+              "zapis": "(3^2)^5=3^{10}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Mnożymy potęgi o tej samej podstawie.",
+              "zapis": "3^{10}\\cdot 3^4=3^{14}"
+            }
+          ],
+          "odpowiedz": "Wynik to $3^{14}$."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            7
+          ],
+          "tresc": "Zapisz $8^3\\cdot 4^2$ jako potęgę liczby $2$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zamieniamy podstawy na potęgi liczby $2$.",
+              "zapis": "8^3=(2^3)^3=2^9\\quad 4^2=(2^2)^2=2^4"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dodajemy wykładniki.",
+              "zapis": "2^9\\cdot 2^4=2^{13}"
+            }
+          ],
+          "odpowiedz": "$8^3\\cdot 4^2=2^{13}$."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            7
+          ],
+          "tresc": "Która liczba jest większa: $2^{12}$ czy $3^8$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Doprowadzamy do jednakowych wykładników: $12=3\\cdot 4$ oraz $8=2\\cdot 4$.",
+              "zapis": "2^{12}=(2^3)^4=8^4\\quad 3^8=(3^2)^4=9^4"
+            },
+            {
+              "id": "s2",
+              "tekst": "Przy jednakowych dodatnich wykładnikach większą potęgę ma większa podstawa.",
+              "zapis": "9^4\\gt 8^4"
+            }
+          ],
+          "odpowiedz": "Większa jest liczba $3^8$ ($6561$ wobec $4096$)."
+        },
+        {
+          "id": "p9",
+          "klasy": [
+            7
+          ],
+          "tresc": "Jaki wykładnik $k$ spełnia równość $5^3\\cdot 5^k=5^9$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wykładniki dodajemy.",
+              "zapis": "3+k=9"
+            }
+          ],
+          "odpowiedz": "$k=6$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            7
+          ],
+          "blad": "Mnożenie wykładników zamiast dodawania: $2^3\\cdot 2^4=2^{12}$.",
+          "poprawnie": "Przy mnożeniu potęg o tej samej podstawie wykładniki dodajemy: $2^7$."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            7
+          ],
+          "blad": "Mnożenie podstaw: $2^3\\cdot 2^4=4^7$.",
+          "poprawnie": "Podstawa się nie zmienia: $2^{3+4}=2^7$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            7
+          ],
+          "blad": "Dodawanie wykładników przy potędze potęgi: $(2^3)^4=2^7$.",
+          "poprawnie": "W potędze potęgi wykładniki mnożymy: $2^{12}$."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            7
+          ],
+          "blad": "Dzielenie wykładników: $5^8:5^2=5^4$.",
+          "poprawnie": "Wykładniki odejmujemy: $5^{8-2}=5^6$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            7
+          ],
+          "blad": "Łączenie podstaw i wykładników przy iloczynie różnych potęg: $2^3\\cdot 3^2=6^5$.",
+          "poprawnie": "Różnych podstaw i wykładników nie łączymy; liczymy $8\\cdot 9=72$."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            7
+          ],
+          "blad": "Stosowanie reguły mnożenia do dodawania: $2^3+2^4=2^7$.",
+          "poprawnie": "Sumy nie zapisujemy jako jednej potęgi: $8+16=24$."
+        }
+      ],
+      "prerekwizyty": [
+        "potegi-pierwiastki.potegi"
+      ]
+    },
+    {
+      "id": "potegi-pierwiastki.notacja-wykladnicza",
+      "tytul": "Notacja wykładnicza",
+      "temat": "potegi-pierwiastki",
+      "typ": "metoda",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "kl7.notacja-wykladnicza"
+      ],
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.I.5"
+      ],
+      "synonimy": [
+        "zapis wykładniczy",
+        "postać wykładnicza",
+        "bardzo duże liczby",
+        "bardzo małe liczby",
+        "potęgi liczby 10",
+        "zapis naukowy",
+        "przesuwanie przecinka"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Notacja wykładnicza to zapis liczby dodatniej w postaci $a\\cdot 10^k$, gdzie $1\\le a\\lt 10$, a $k$ jest liczbą całkowitą. Liczbę $a$ nazywamy mnożnikiem. Np. $5\\,300\\,000=5{,}3\\cdot 10^6$, a $0{,}00072=7{,}2\\cdot 10^{-4}$."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Potęgi liczby $10$ znamy z jedynką i zerami: $10^3=1000$ (trzy zera). Wykładnik ujemny oznacza liczby mniejsze od $1$: $10^{-1}=0{,}1$, $10^{-2}=0{,}01$, $10^{-3}=0{,}001$. Wykładnik $-k$ oznacza $k$ miejsc po przecinku, z jedynką na końcu."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Duża liczba (większa lub równa $10$): przecinek przesuwamy w lewo, tak aby przed nim stała jedna cyfra różna od zera. Wykładnik $k$ jest dodatni i równa się liczbie przesunięć. Np. $38\\,000$: przecinek stoi na końcu, po przesunięciu o $4$ miejsca w lewo mamy $3{,}8$, więc $38\\,000=3{,}8\\cdot 10^4$."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Mała liczba (mniejsza od $1$): przecinek przesuwamy w prawo, aż za pierwszą cyfrę różną od zera. Wykładnik jest ujemny, a jego wartość bezwzględna to liczba przesunięć. Np. $0{,}0006$ – przecinek przesuwamy o $4$ miejsca w prawo, więc $0{,}0006=6\\cdot 10^{-4}$."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Odczytywanie: mnożenie przez $10^k$ przesuwa przecinek o $k$ miejsc w prawo ($k\\gt 0$), a przez $10^{-k}$ o $k$ miejsc w lewo. Np. $4{,}07\\cdot 10^3=4070$, a $6{,}1\\cdot 10^{-3}=0{,}0061$. Brakujące miejsca uzupełniamy zerami."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Porównywanie liczb zapisanych w notacji wykładniczej: najpierw porównujemy wykładniki, bo większy wykładnik oznacza większą liczbę. Gdy wykładniki są takie same, porównujemy mnożniki. Np. $9{,}8\\cdot 10^4\\lt 1{,}5\\cdot 10^5$, bo $4\\lt 5$, a $3{,}2\\cdot 10^5\\gt 1{,}5\\cdot 10^5$, bo $3{,}2\\gt 1{,}5$."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Notacja wykładnicza służy do zapisu wielkości w nauce i technice: odległości w kosmosie, rozmiarów cząsteczek, mas. Np. światło przebywa w ciągu sekundy około $300\\,000\\text{ km}=3\\cdot 10^5\\text{ km}$, a grubość włosa to około $0{,}00008\\text{ m}=8\\cdot 10^{-5}\\text{ m}$."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Mnożnik $a$ musi spełniać $1\\le a\\lt 10$. Zapisy $45\\cdot 10^3$ czy $0{,}45\\cdot 10^4$ nie są notacją wykładniczą liczby $45\\,000$. Poprawnie: $4{,}5\\cdot 10^4$."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "klasy": [
+            7
+          ],
+          "tekst": "Znajdź pierwszą cyfrę różną od zera i ustaw przecinek tuż za nią, tak aby mnożnik był co najmniej $1$ i mniejszy od $10$."
+        },
+        {
+          "id": "k2",
+          "klasy": [
+            7
+          ],
+          "tekst": "Policz, o ile miejsc przesunięto przecinek."
+        },
+        {
+          "id": "k3",
+          "klasy": [
+            7
+          ],
+          "tekst": "Duża liczba: wykładnik jest dodatni. Mała liczba: wykładnik jest ujemny. Wartość bezwzględna wykładnika to liczba przesunięć."
+        },
+        {
+          "id": "k4",
+          "klasy": [
+            7
+          ],
+          "tekst": "Zapisz liczbę w postaci mnożnik $\\cdot\\, 10^k$."
+        },
+        {
+          "id": "k5",
+          "klasy": [
+            7
+          ],
+          "tekst": "Sprawdź w drugą stronę: przesuń przecinek o $k$ miejsc i porównaj z liczbą wyjściową."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            7
+          ],
+          "tresc": "Zapisz liczbę $5\\,300\\,000$ w notacji wykładniczej.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Przecinek stoi na końcu liczby. Przesuwamy go w lewo, tak aby za pierwszą cyfrą $5$ było $3$.",
+              "zapis": "5{,}3"
+            },
+            {
+              "id": "s2",
+              "tekst": "Przecinek przesunięto o $6$ miejsc w lewo, więc wykładnik to $6$.",
+              "zapis": "5\\,300\\,000=5{,}3\\cdot 10^6"
+            }
+          ],
+          "odpowiedz": "$5\\,300\\,000=5{,}3\\cdot 10^6$."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            7
+          ],
+          "tresc": "Zapisz liczbę $0{,}00072$ w notacji wykładniczej.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Przecinek przesuwamy w prawo, aż stanie za cyfrą $7$.",
+              "zapis": "7{,}2"
+            },
+            {
+              "id": "s2",
+              "tekst": "Przesunięto go o $4$ miejsca w prawo, więc wykładnik to $-4$.",
+              "zapis": "0{,}00072=7{,}2\\cdot 10^{-4}"
+            }
+          ],
+          "odpowiedz": "$0{,}00072=7{,}2\\cdot 10^{-4}$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            7
+          ],
+          "tresc": "Zapisz w notacji wykładniczej liczbę $38\\cdot 10^5$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożnik $38$ jest większy od $10$. Zapisujemy $38=3{,}8\\cdot 10$.",
+              "zapis": "38\\cdot 10^5=3{,}8\\cdot 10\\cdot 10^5"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dodajemy wykładniki.",
+              "zapis": "3{,}8\\cdot 10^6"
+            }
+          ],
+          "odpowiedz": "$38\\cdot 10^5=3{,}8\\cdot 10^6$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            7
+          ],
+          "tresc": "Zapisz bez potęg: $4{,}07\\cdot 10^3$ oraz $6{,}1\\cdot 10^{-3}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Przecinek przesuwamy o $3$ miejsca w prawo.",
+              "zapis": "4{,}07\\cdot 10^3=4070"
+            },
+            {
+              "id": "s2",
+              "tekst": "Przecinek przesuwamy o $3$ miejsca w lewo.",
+              "zapis": "6{,}1\\cdot 10^{-3}=0{,}0061"
+            }
+          ],
+          "odpowiedz": "$4{,}07\\cdot 10^3=4070$ oraz $6{,}1\\cdot 10^{-3}=0{,}0061$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            7
+          ],
+          "tresc": "Która z liczb jest największa, a która najmniejsza: $3{,}2\\cdot 10^5$, $9{,}8\\cdot 10^4$, $1{,}5\\cdot 10^5$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Porównujemy wykładniki: $5$, $4$, $5$. Najmniejszy wykładnik ma $9{,}8\\cdot 10^4$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Dwie liczby mają wykładnik $5$, więc porównujemy ich mnożniki: $3{,}2\\gt 1{,}5$.",
+              "zapis": "3{,}2\\cdot 10^5\\gt 1{,}5\\cdot 10^5\\gt 9{,}8\\cdot 10^4"
+            }
+          ],
+          "odpowiedz": "Największa jest $3{,}2\\cdot 10^5$, a najmniejsza $9{,}8\\cdot 10^4$."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            7
+          ],
+          "tresc": "Grubość włosa wynosi około $0{,}00008$ m. Zapisz tę liczbę w notacji wykładniczej.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Przecinek przesuwamy o $5$ miejsc w prawo, aż stanie za cyfrą $8$.",
+              "zapis": "0{,}00008=8\\cdot 10^{-5}"
+            }
+          ],
+          "odpowiedz": "Grubość włosa to około $8\\cdot 10^{-5}$ m."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            7
+          ],
+          "blad": "Mnożnik poza przedziałem od $1$ do $10$: $45\\,000=45\\cdot 10^3$.",
+          "poprawnie": "Mnożnik musi być mniejszy od $10$: $45\\,000=4{,}5\\cdot 10^4$."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            7
+          ],
+          "blad": "Zły znak wykładnika dla małej liczby: $0{,}0004=4\\cdot 10^4$.",
+          "poprawnie": "Dla liczby mniejszej od $1$ wykładnik jest ujemny: $4\\cdot 10^{-4}$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            7
+          ],
+          "blad": "Zła liczba przesunięć: $5\\,300\\,000=5{,}3\\cdot 10^5$.",
+          "poprawnie": "Przecinek przesuwamy o $6$ miejsc: $5{,}3\\cdot 10^6$."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            7
+          ],
+          "blad": "Zero w mnożniku: $0{,}00072=0{,}72\\cdot 10^{-3}$.",
+          "poprawnie": "Przecinek stawiamy za pierwszą cyfrą różną od zera: $7{,}2\\cdot 10^{-4}$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            7
+          ],
+          "blad": "Porównywanie samych mnożników bez wykładników: $9{,}8\\cdot 10^4\\gt 3{,}2\\cdot 10^5$, bo $9{,}8\\gt 3{,}2$.",
+          "poprawnie": "Najpierw porównujemy wykładniki: $10^5$ jest większe od $10^4$."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            7
+          ],
+          "blad": "Mnożenie przez $10^k$ jako dopisanie $k$ do liczby: $4{,}07\\cdot 10^3=4{,}073$.",
+          "poprawnie": "Przecinek przesuwamy o $3$ miejsca w prawo: $4070$."
+        }
+      ],
+      "prerekwizyty": [
+        "potegi-pierwiastki.dzialania-na-potegach"
+      ],
+      "grafiki": [
+        {
+          "id": "przesuwanie-przecinka",
+          "klasy": [
+            7
+          ],
+          "plik": "potegi/notacja-przesuwanie-przecinka.svg",
+          "opis": "Dwa przykłady zamiany na notację wykładniczą. Liczba 5 300 000 ma przecinek na końcu, który przesuwamy o 6 miejsc w lewo, aż za pierwszą cyfrę, co daje 5,3 razy 10 do potęgi 6. Liczba 0,00072 ma przecinek, który przesuwamy o 4 miejsca w prawo, aż za pierwszą cyfrę różną od zera, co daje 7,2 razy 10 do potęgi minus 4.",
+          "podpis": "Liczba duża: przecinek w lewo, wykładnik dodatni. Liczba mała: przecinek w prawo, wykładnik ujemny."
+        }
+      ]
+    },
+    {
+      "id": "potegi-pierwiastki.pierwiastki",
+      "tytul": "Pierwiastki: obliczanie i szacowanie",
+      "temat": "potegi-pierwiastki",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "kl7.pierwiastki-obliczanie",
+        "kl7.pierwiastki-szacowanie"
+      ],
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.II.1",
+        "M.VII-VIII.II.2",
+        "M.VII-VIII.II.3"
+      ],
+      "synonimy": [
+        "pierwiastek kwadratowy",
+        "pierwiastek sześcienny",
+        "pierwiastek z liczby",
+        "pierwiastkowanie",
+        "znak pierwiastka",
+        "liczba podpierwiastkowa",
+        "szacowanie pierwiastków",
+        "porównywanie pierwiastków"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Pierwiastek kwadratowy z liczby nieujemnej $a$ to taka liczba nieujemna $b$, że $b^2=a$. Zapisujemy $\\sqrt{a}=b$. Pierwiastek sześcienny z liczby $a$ to taka liczba $b$, że $b^3=a$. Zapisujemy $\\sqrt[3]{a}=b$. Np. $\\sqrt{49}=7$, bo $7^2=49$, oraz $\\sqrt[3]{-8}=-2$, bo $(-2)^3=-8$."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Pierwiastkowanie jest działaniem odwrotnym do potęgowania. Warto znać z pamięci kwadraty: $1,4,9,16,25,36,49,64,81,100,121,144,169,196,225$ oraz sześciany: $1,8,27,64,125,216,343,512,729,1000$. Wtedy np. $\\sqrt{169}=13$ i $\\sqrt[3]{343}=7$."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Pierwiastki z ułamków i liczb dziesiętnych: pierwiastkujemy osobno licznik i mianownik albo zamieniamy ułamek dziesiętny na zwykły. $\\sqrt{\\frac{9}{25}}=\\frac{3}{5}$, $\\sqrt{0{,}49}=0{,}7$, $\\sqrt[3]{0{,}008}=0{,}2$, $\\sqrt[3]{-\\frac{1}{27}}=-\\frac{1}{3}$."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Pierwiastek kwadratowy istnieje tylko z liczby nieujemnej i sam jest nieujemny. Wartością $\\sqrt{25}$ jest $5$ (a nie $\\pm 5$), a $\\sqrt{-4}$ nie istnieje w liczbach, które znasz. Pierwiastek sześcienny istnieje z każdej liczby, także ujemnej, a jego znak jest taki jak znak liczby: $\\sqrt[3]{-27}=-3$."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Pierwiastek niebędący liczbą całkowitą szacujemy między kolejnymi liczbami całkowitymi, porównując liczbę podpierwiastkową z kwadratami (lub sześcianami). Np. $\\sqrt{20}$: $16\\lt 20\\lt 25$, więc $4\\lt\\sqrt{20}\\lt 5$. Dla $\\sqrt[3]{100}$: $64\\lt 100\\lt 125$, więc $4\\lt\\sqrt[3]{100}\\lt 5$."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Dokładniej: sprawdzamy kolejne części dziesiąte. $\\sqrt{7}$ leży między $2$ a $3$; skoro $2{,}6^2=6{,}76\\lt 7$ oraz $2{,}7^2=7{,}29\\gt 7$, to $2{,}6\\lt\\sqrt{7}\\lt 2{,}7$. Takie oszacowania pozwalają ocenić wartość sum i różnic, np. $\\sqrt{7}+\\sqrt{3}$ leży między $4{,}3$ a $4{,}5$ (bo $1{,}7\\lt\\sqrt{3}\\lt 1{,}8$)."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Porównywanie liczb dodatnich: liczba większa ma większy kwadrat. Aby porównać $\\sqrt{17}$ z $4{,}2$, podnosimy do kwadratu: $17\\lt 4{,}2^2=17{,}64$, więc $\\sqrt{17}\\lt 4{,}2$. Aby porównać $3\\sqrt{5}$ z $7$, wprowadzamy liczbę pod pierwiastek: $3\\sqrt{5}=\\sqrt{9\\cdot 5}=\\sqrt{45}\\lt\\sqrt{49}=7$."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zastosowania: bok kwadratu o polu $P$ ma długość $\\sqrt{P}$, a krawędź sześcianu o objętości $V$ ma długość $\\sqrt[3]{V}$. Np. ogród w kształcie kwadratu o polu $70\\text{ m}^2$ ma bok dłuższy niż $8$ m, a krótszy niż $9$ m, bo $64\\lt 70\\lt 81$."
+        },
+        {
+          "id": "b9",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Nie dziel liczby podpierwiastkowej przez stopień pierwiastka: $\\sqrt{16}$ to nie $16:2=8$, tylko $4$, bo $4^2=16$."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oblicz $\\sqrt{121}$ oraz $\\sqrt[3]{216}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Szukamy liczby, której kwadrat to $121$.",
+              "zapis": "11^2=121\\Rightarrow\\sqrt{121}=11"
+            },
+            {
+              "id": "s2",
+              "tekst": "Szukamy liczby, której sześcian to $216$.",
+              "zapis": "6^3=216\\Rightarrow\\sqrt[3]{216}=6"
+            }
+          ],
+          "odpowiedz": "$\\sqrt{121}=11$ oraz $\\sqrt[3]{216}=6$."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oblicz $\\sqrt{\\frac{25}{36}}+\\sqrt[3]{-\\frac{1}{27}}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Pierwiastkujemy licznik i mianownik osobno.",
+              "zapis": "\\sqrt{\\frac{25}{36}}=\\frac{5}{6}\\quad\\sqrt[3]{-\\frac{1}{27}}=-\\frac{1}{3}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dodajemy ułamki o wspólnym mianowniku $6$.",
+              "zapis": "\\frac{5}{6}-\\frac{2}{6}=\\frac{3}{6}=\\frac{1}{2}"
+            }
+          ],
+          "odpowiedz": "Wynik to $\\frac{1}{2}$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oblicz $\\sqrt{0{,}64}$ oraz $\\sqrt[3]{0{,}125}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Ułamki dziesiętne zamieniamy na zwykłe: $0{,}64=\\frac{64}{100}$, $0{,}125=\\frac{125}{1000}$.",
+              "zapis": "\\sqrt{\\frac{64}{100}}=\\frac{8}{10}\\quad\\sqrt[3]{\\frac{125}{1000}}=\\frac{5}{10}"
+            }
+          ],
+          "odpowiedz": "$\\sqrt{0{,}64}=0{,}8$ oraz $\\sqrt[3]{0{,}125}=0{,}5$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oblicz $\\sqrt{81}-\\sqrt[3]{-8}\\cdot\\sqrt{\\frac{1}{4}}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obliczamy pierwiastki.",
+              "zapis": "\\sqrt{81}=9\\quad\\sqrt[3]{-8}=-2\\quad\\sqrt{\\frac{1}{4}}=\\frac{1}{2}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Najpierw mnożenie, potem odejmowanie.",
+              "zapis": "9-(-2)\\cdot\\frac{1}{2}=9+1=10"
+            }
+          ],
+          "odpowiedz": "Wynik to $10$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            7
+          ],
+          "tresc": "Między którymi kolejnymi liczbami całkowitymi leży $\\sqrt{58}$? A między którymi $\\sqrt[3]{100}$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Porównujemy $58$ z kwadratami.",
+              "zapis": "49\\lt 58\\lt 64\\Rightarrow 7\\lt\\sqrt{58}\\lt 8"
+            },
+            {
+              "id": "s2",
+              "tekst": "Porównujemy $100$ z sześcianami.",
+              "zapis": "64\\lt 100\\lt 125\\Rightarrow 4\\lt\\sqrt[3]{100}\\lt 5"
+            }
+          ],
+          "odpowiedz": "$\\sqrt{58}$ leży między $7$ a $8$, a $\\sqrt[3]{100}$ między $4$ a $5$."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            7
+          ],
+          "tresc": "Porównaj liczby $3\\sqrt{5}$ i $7$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wprowadzamy $3$ pod pierwiastek: $3=\\sqrt{9}$.",
+              "zapis": "3\\sqrt{5}=\\sqrt{9\\cdot 5}=\\sqrt{45}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Zapisujemy $7=\\sqrt{49}$ i porównujemy liczby pod pierwiastkami.",
+              "zapis": "\\sqrt{45}\\lt\\sqrt{49}"
+            }
+          ],
+          "odpowiedz": "Liczba $3\\sqrt{5}$ jest mniejsza od $7$."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            7
+          ],
+          "tresc": "Kwadratowy ogród ma pole $70\\text{ m}^2$. Między którymi całkowitymi liczbami metrów mieści się jego bok?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Bok kwadratu to pierwiastek z pola.",
+              "zapis": "a=\\sqrt{70}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Porównujemy $70$ z kwadratami.",
+              "zapis": "64\\lt 70\\lt 81\\Rightarrow 8\\lt a\\lt 9"
+            }
+          ],
+          "odpowiedz": "Bok ma więcej niż $8$ m i mniej niż $9$ m."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            7
+          ],
+          "tresc": "Sześcian ma objętość $343\\text{ cm}^3$. Oblicz sumę długości jego krawędzi i pole powierzchni.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Krawędź to pierwiastek sześcienny z objętości.",
+              "zapis": "\\sqrt[3]{343}=7"
+            },
+            {
+              "id": "s2",
+              "tekst": "Sześcian ma $12$ krawędzi i $6$ ścian.",
+              "zapis": "12\\cdot 7=84\\quad 6\\cdot 7^2=294"
+            }
+          ],
+          "odpowiedz": "Suma krawędzi to $84$ cm, a pole powierzchni $294\\text{ cm}^2$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            7
+          ],
+          "blad": "Dzielenie przez stopień pierwiastka: $\\sqrt{16}=8$.",
+          "poprawnie": "Szukamy liczby, której kwadrat to $16$: $\\sqrt{16}=4$."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            7
+          ],
+          "blad": "Pierwiastek sumy jako suma pierwiastków: $\\sqrt{9+16}=3+4=7$.",
+          "poprawnie": "Najpierw liczymy pod pierwiastkiem: $\\sqrt{25}=5$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            7
+          ],
+          "blad": "Pierwiastek kwadratowy z liczby ujemnej: $\\sqrt{-4}=-2$.",
+          "poprawnie": "Pierwiastek kwadratowy z liczby ujemnej nie istnieje; $-2$ ma sześcian, nie kwadrat równy $-4$."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            7
+          ],
+          "blad": "Dwie wartości pierwiastka kwadratowego: $\\sqrt{25}=\\pm 5$.",
+          "poprawnie": "Znak $\\sqrt{\\ }$ oznacza liczbę nieujemną: $\\sqrt{25}=5$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            7
+          ],
+          "blad": "Pierwiastek sześcienny jako dzielenie przez $3$: $\\sqrt[3]{27}=9$.",
+          "poprawnie": "$3^3=27$, więc $\\sqrt[3]{27}=3$."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            7
+          ],
+          "blad": "Oszacowanie przez dzielenie: $\\sqrt{50}\\approx 25$.",
+          "poprawnie": "$49\\lt 50\\lt 64$, więc $\\sqrt{50}$ jest nieco większy od $7$."
+        }
+      ],
+      "prerekwizyty": [
+        "potegi-pierwiastki.potegi"
+      ],
+      "grafiki": [
+        {
+          "id": "pierwiastki-na-osi",
+          "klasy": [
+            7
+          ],
+          "plik": "potegi/pierwiastki-na-osi.svg",
+          "opis": "Oś liczbowa z podziałką od 2 do 6. Zaznaczono punkty pierwiastek z 5 w przybliżeniu 2,24, pierwiastek z 10 w przybliżeniu 3,16, pierwiastek z 20 w przybliżeniu 4,47 i pierwiastek z 30 w przybliżeniu 5,48. Pod osią zapisano, że 16 jest mniejsze od 20, a 20 mniejsze od 25, więc pierwiastek z 20 leży między 4 a 5.",
+          "podpis": "Pierwiastek z liczby leżącej między $16$ a $25$ leży między $4$ a $5$."
+        }
+      ]
+    },
+    {
+      "id": "potegi-pierwiastki.dzialania-na-pierwiastkach",
+      "tytul": "Działania na pierwiastkach",
+      "temat": "potegi-pierwiastki",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "kl7.pierwiastki-dzialania"
+      ],
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.II.4",
+        "M.VII-VIII.II.5"
+      ],
+      "synonimy": [
+        "mnożenie pierwiastków",
+        "dzielenie pierwiastków",
+        "wyłączanie czynnika przed pierwiastek",
+        "włączanie czynnika pod pierwiastek",
+        "pierwiastek z iloczynu",
+        "pierwiastek z ilorazu",
+        "wzory na pierwiastki"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Pierwiastki tego samego stopnia mnożymy i dzielimy, działając na liczbach podpierwiastkowych. Pierwiastek z iloczynu to iloczyn pierwiastków, a pierwiastek z ilorazu to iloraz pierwiastków: $\\sqrt{a\\cdot b}=\\sqrt{a}\\cdot\\sqrt{b}$ oraz $\\sqrt{\\frac{a}{b}}=\\frac{\\sqrt{a}}{\\sqrt{b}}$ (dla $a\\ge 0$, $b\\gt 0$)."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Mnożenie: $\\sqrt{12}\\cdot\\sqrt{3}=\\sqrt{36}=6$. Dzielenie: $\\sqrt{72}:\\sqrt{2}=\\sqrt{36}=6$. Te same reguły działają dla pierwiastków sześciennych: $\\sqrt[3]{4}\\cdot\\sqrt[3]{16}=\\sqrt[3]{64}=4$. Reguł nie wolno stosować do pierwiastków różnych stopni."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Wyłączanie czynnika przed znak pierwiastka: rozkładamy liczbę podpierwiastkową tak, aby jeden czynnik był kwadratem (dla pierwiastka sześciennego – sześcianem) i obliczamy jego pierwiastek: $\\sqrt{48}=\\sqrt{16\\cdot 3}=\\sqrt{16}\\cdot\\sqrt{3}=4\\sqrt{3}$ oraz $\\sqrt[3]{54}=\\sqrt[3]{27\\cdot 2}=3\\sqrt[3]{2}$. Szukaj największego takiego czynnika."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Włączanie czynnika pod znak pierwiastka: liczbę przed pierwiastkiem zapisujemy jako pierwiastek tego samego stopnia, a potem mnożymy liczby podpierwiastkowe: $3\\sqrt{5}=\\sqrt{9}\\cdot\\sqrt{5}=\\sqrt{45}$. Przy pierwiastku sześciennym liczbę podnosimy do trzeciej potęgi: $2\\sqrt[3]{3}=\\sqrt[3]{8\\cdot 3}=\\sqrt[3]{24}$."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Gdy przed pierwiastkami są liczby, mnożymy osobno liczby przed pierwiastkami i osobno liczby pod pierwiastkami: $2\\sqrt{3}\\cdot 5\\sqrt{6}=10\\sqrt{18}=10\\cdot 3\\sqrt{2}=30\\sqrt{2}$. Podobnie przy dzieleniu: $12\\sqrt{10}:(3\\sqrt{5})=4\\sqrt{2}$."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Kwadrat pierwiastka: $(\\sqrt{a})^2=a$, a ogólnie $(k\\sqrt{e})^2=k^2\\cdot e$. Np. $(4\\sqrt{3})^2=16\\cdot 3=48$. Dlatego pole prostokąta o bokach $2\\sqrt{5}$ i $3\\sqrt{5}$ wynosi $6\\cdot 5=30$."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Nie ma takiej reguły dla sumy ani różnicy: $\\sqrt{9}+\\sqrt{16}=3+4=7$, ale $\\sqrt{9+16}=\\sqrt{25}=5$. Pierwiastek z sumy to nie suma pierwiastków."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Pierwiastek z iloczynu",
+          "zapis": "\\sqrt{a\\cdot b}=\\sqrt{a}\\cdot\\sqrt{b}",
+          "opis": "Dla $a\\ge 0$ i $b\\ge 0$; podobnie dla pierwiastków sześciennych."
+        },
+        {
+          "id": "w2",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Pierwiastek z ilorazu",
+          "zapis": "\\sqrt{\\frac{a}{b}}=\\frac{\\sqrt{a}}{\\sqrt{b}}",
+          "opis": "Dla $a\\ge 0$ i $b\\gt 0$."
+        },
+        {
+          "id": "w3",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Wyłączanie czynnika przed pierwiastek",
+          "zapis": "\\sqrt{a^2\\cdot b}=a\\sqrt{b}",
+          "opis": "Dla $a\\ge 0$ i $b\\ge 0$."
+        },
+        {
+          "id": "w4",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Włączanie czynnika pod pierwiastek",
+          "zapis": "a\\sqrt{b}=\\sqrt{a^2\\cdot b}",
+          "opis": "Dla $a\\ge 0$ i $b\\ge 0$."
+        },
+        {
+          "id": "w5",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Mnożenie z liczbami przed pierwiastkami",
+          "zapis": "c\\sqrt{a}\\cdot d\\sqrt{b}=c\\cdot d\\sqrt{a\\cdot b}"
+        },
+        {
+          "id": "w6",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Kwadrat pierwiastka",
+          "zapis": "(k\\sqrt{e})^2=k^2\\cdot e"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oblicz $\\sqrt{12}\\cdot\\sqrt{3}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy liczby podpierwiastkowe.",
+              "zapis": "\\sqrt{12\\cdot 3}=\\sqrt{36}"
+            }
+          ],
+          "odpowiedz": "Wynik to $6$."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oblicz $\\sqrt{72}:\\sqrt{2}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dzielimy liczby podpierwiastkowe.",
+              "zapis": "\\sqrt{72:2}=\\sqrt{36}"
+            }
+          ],
+          "odpowiedz": "Wynik to $6$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            7
+          ],
+          "tresc": "Wyłącz czynnik przed znak pierwiastka: $\\sqrt{48}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Rozkładamy: $48=16\\cdot 3$, gdzie $16$ jest kwadratem.",
+              "zapis": "\\sqrt{48}=\\sqrt{16\\cdot 3}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pierwiastkujemy czynnik $16$.",
+              "zapis": "\\sqrt{16}\\cdot\\sqrt{3}=4\\sqrt{3}"
+            }
+          ],
+          "odpowiedz": "$\\sqrt{48}=4\\sqrt{3}$."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            7
+          ],
+          "tresc": "Włącz czynnik pod znak pierwiastka: $3\\sqrt{5}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Liczbę $3$ podnosimy do kwadratu i mnożymy przez $5$.",
+              "zapis": "3\\sqrt{5}=\\sqrt{9\\cdot 5}=\\sqrt{45}"
+            }
+          ],
+          "odpowiedz": "$3\\sqrt{5}=\\sqrt{45}$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oblicz i wyłącz czynnik przed pierwiastek: $\\sqrt{6}\\cdot\\sqrt{10}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy liczby podpierwiastkowe.",
+              "zapis": "\\sqrt{60}"
+            },
+            {
+              "id": "s2",
+              "tekst": "$60=4\\cdot 15$, a $4$ jest kwadratem.",
+              "zapis": "\\sqrt{4\\cdot 15}=2\\sqrt{15}"
+            }
+          ],
+          "odpowiedz": "$\\sqrt{6}\\cdot\\sqrt{10}=2\\sqrt{15}$."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oblicz $2\\sqrt{3}\\cdot 5\\sqrt{6}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy osobno liczby przed pierwiastkami i pod pierwiastkami.",
+              "zapis": "(2\\cdot 5)\\sqrt{3\\cdot 6}=10\\sqrt{18}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Wyłączamy: $18=9\\cdot 2$.",
+              "zapis": "10\\cdot 3\\sqrt{2}=30\\sqrt{2}"
+            }
+          ],
+          "odpowiedz": "Wynik to $30\\sqrt{2}$."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            7
+          ],
+          "tresc": "Wyłącz czynnik przed pierwiastek sześcienny: $\\sqrt[3]{54}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$54=27\\cdot 2$, a $27=3^3$.",
+              "zapis": "\\sqrt[3]{54}=\\sqrt[3]{27}\\cdot\\sqrt[3]{2}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pierwiastkujemy $27$.",
+              "zapis": "3\\sqrt[3]{2}"
+            }
+          ],
+          "odpowiedz": "$\\sqrt[3]{54}=3\\sqrt[3]{2}$."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oblicz $(4\\sqrt{3})^2$ oraz pole prostokąta o bokach $2\\sqrt{5}$ cm i $3\\sqrt{5}$ cm.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Podnosimy do kwadratu oba czynniki.",
+              "zapis": "(4\\sqrt{3})^2=4^2\\cdot(\\sqrt{3})^2=16\\cdot 3=48"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pole to iloczyn boków.",
+              "zapis": "2\\sqrt{5}\\cdot 3\\sqrt{5}=6\\cdot 5=30"
+            }
+          ],
+          "odpowiedz": "$(4\\sqrt{3})^2=48$, a pole prostokąta to $30\\text{ cm}^2$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            7
+          ],
+          "blad": "Pierwiastek sumy jako suma pierwiastków: $\\sqrt{9+16}=3+4$.",
+          "poprawnie": "$\\sqrt{25}=5$; wzory dotyczą iloczynu i ilorazu, nie sumy."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            7
+          ],
+          "blad": "Dodanie liczb podpierwiastkowych zamiast pomnożenia: $\\sqrt{2}\\cdot\\sqrt{8}=\\sqrt{10}$.",
+          "poprawnie": "Mnożymy: $\\sqrt{16}=4$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            7
+          ],
+          "blad": "Wyłączenie złego czynnika: $\\sqrt{18}=9\\sqrt{2}$.",
+          "poprawnie": "Z $9$ wyłączamy pierwiastek: $\\sqrt{9\\cdot 2}=3\\sqrt{2}$."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            7
+          ],
+          "blad": "Włączenie bez podniesienia do kwadratu: $3\\sqrt{5}=\\sqrt{15}$.",
+          "poprawnie": "$3=\\sqrt{9}$, więc $3\\sqrt{5}=\\sqrt{45}$."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            7
+          ],
+          "blad": "Błędny kwadrat: $(3\\sqrt{2})^2=3\\cdot 2=6$.",
+          "poprawnie": "Podnosimy do kwadratu także liczbę $3$: $9\\cdot 2=18$."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            7
+          ],
+          "blad": "Wyłączanie z pierwiastka sześciennego jak z kwadratowego: $\\sqrt[3]{24}=2\\sqrt{3}$.",
+          "poprawnie": "Szukamy sześcianu: $24=8\\cdot 3$, więc $\\sqrt[3]{24}=2\\sqrt[3]{3}$."
+        }
+      ],
+      "prerekwizyty": [
+        "potegi-pierwiastki.pierwiastki"
       ]
     }
   ]

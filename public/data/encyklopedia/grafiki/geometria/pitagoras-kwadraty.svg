@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img">
+<title>Twierdzenie Pitagorasa: kwadraty na bokach trójkąta 3, 4, 5</title>
+<desc>Trójkąt prostokątny o przyprostokątnych 3 i 4 oraz przeciwprostokątnej 5. Na każdym boku zbudowano kwadrat na zewnątrz trójkąta: o polu 9 na krótszej przyprostokątnej, o polu 16 na dłuższej przyprostokątnej i o polu 25 na przeciwprostokątnej. Pola kwadratów spełniają równość 9 plus 16 równa się 25.</desc>
+<polygon points="60,90 120,90 120,150 60,150" fill="#e8f1fb" stroke="#1f5fa8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="120,150 200,150 200,230 120,230" fill="#e9f5ea" stroke="#2e7d32" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="200,150 120,90 180,10 260,70" fill="#fbe9e7" stroke="#b3261e" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="120,150 200,150 120,90" fill="#ffffff" stroke="#222222" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="120,140 130,140 130,150" fill="none" stroke="#222222" stroke-width="1.5"/>
+<text x="90" y="116" font-size="12" text-anchor="middle" fill="#1f5fa8" font-weight="bold" font-family="Arial, Helvetica, sans-serif">a = 3</text>
+<text x="90" y="133" font-size="12" text-anchor="middle" fill="#1f5fa8" font-family="Arial, Helvetica, sans-serif">a² = 9</text>
+<text x="160" y="192" font-size="12" text-anchor="middle" fill="#2e7d32" font-weight="bold" font-family="Arial, Helvetica, sans-serif">b = 4</text>
+<text x="160" y="209" font-size="12" text-anchor="middle" fill="#2e7d32" font-family="Arial, Helvetica, sans-serif">b² = 16</text>
+<text x="190" y="76" font-size="12" text-anchor="middle" fill="#b3261e" font-weight="bold" font-family="Arial, Helvetica, sans-serif">c = 5</text>
+<text x="190" y="93" font-size="12" text-anchor="middle" fill="#b3261e" font-family="Arial, Helvetica, sans-serif">c² = 25</text>
+<text x="62" y="30" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">a² + b² = c²</text>
+<text x="62" y="48" font-size="12" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">9 + 16 = 25</text>
+<text x="262" y="196" font-size="11" text-anchor="middle" fill="#767676" font-family="Arial, Helvetica, sans-serif">trójkąt prostokątny</text>
+<text x="262" y="211" font-size="11" text-anchor="middle" fill="#767676" font-family="Arial, Helvetica, sans-serif">o bokach 3, 4, 5</text>
+</svg>

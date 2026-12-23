@@ -8,7 +8,8 @@
       "typ": "metoda",
       "klasy": [
         5,
-        6
+        6,
+        7
       ],
       "zagadnienia": [
         "kl5.dzialania-calkowite"
@@ -25,7 +26,8 @@
         "znaki w działaniach"
       ],
       "streszczenie": {
-        "6": "W klasie VI działania na liczbach całkowitych utrwalasz w wyrażeniach arytmetycznych i przy równaniach; treść jest taka jak w klasie V."
+        "6": "W klasie VI działania na liczbach całkowitych utrwalasz w wyrażeniach arytmetycznych i przy równaniach; treść jest taka jak w klasie V.",
+        "7": "W klasie VII działania na liczbach całkowitych utrwalasz przy liczbach wymiernych, mnożeniu wyrażeń algebraicznych i równaniach; treść jest taka jak w klasie V."
       },
       "bloki": [
         {
@@ -239,7 +241,8 @@
       "typ": "pojecie",
       "klasy": [
         5,
-        6
+        6,
+        7
       ],
       "zagadnienia": [
         "kl5.liczby-ujemne",
@@ -259,7 +262,8 @@
         "porównywanie liczb całkowitych"
       ],
       "streszczenie": {
-        "6": "W klasie VI liczby całkowite utrwalasz w wyrażeniach arytmetycznych i przy odczytywaniu temperatury z wykresów; treść jest taka jak w klasie V."
+        "6": "W klasie VI liczby całkowite utrwalasz w wyrażeniach arytmetycznych i przy odczytywaniu temperatury z wykresów; treść jest taka jak w klasie V.",
+        "7": "W klasie VII liczby całkowite utrwalasz przy zbiorach liczb na osi, współrzędnych punktów w układzie i przy liczbach wymiernych; treść jest taka jak w klasie V."
       },
       "bloki": [
         {
@@ -348,14 +352,6 @@
           "odpowiedz": "Cieplej było w południe, o $4$ stopnie."
         }
       ],
-      "grafiki": [
-        {
-          "id": "os-termometr",
-          "plik": "calkowite/os-i-termometr.svg",
-          "opis": "Oś liczbowa od minus 5 do 5 z punktami A w minus 3 i B w 2 oraz pionowy termometr ze skalą od minus 10 do 10 stopni Celsjusza, na którym słupek wskazuje minus 5 stopni.",
-          "podpis": "Oś liczbowa i termometr: $A=-3$, $B=2$; słupek termometru wskazuje $-5^{\\circ}\\text{C}$."
-        }
-      ],
       "typoweBledy": [
         {
           "id": "e1",
@@ -375,6 +371,14 @@
       ],
       "prerekwizyty": [
         "liczby.os-liczbowa"
+      ],
+      "grafiki": [
+        {
+          "id": "os-termometr",
+          "plik": "calkowite/os-i-termometr.svg",
+          "opis": "Oś liczbowa od minus 5 do 5 z punktami A w minus 3 i B w 2 oraz pionowy termometr ze skalą od minus 10 do 10 stopni Celsjusza, na którym słupek wskazuje minus 5 stopni.",
+          "podpis": "Oś liczbowa i termometr: $A=-3$, $B=2$; słupek termometru wskazuje $-5^{\\circ}\\text{C}$."
+        }
       ]
     },
     {
@@ -384,7 +388,8 @@
       "typ": "pojecie",
       "klasy": [
         5,
-        6
+        6,
+        7
       ],
       "zagadnienia": [
         "kl5.wartosc-bezwzgledna"
@@ -397,7 +402,8 @@
         "odległość od zera"
       ],
       "streszczenie": {
-        "6": "W klasie VI wartość bezwzględną utrwalasz przy porównywaniu odległości na osi liczbowej; treść jest taka jak w klasie V."
+        "6": "W klasie VI wartość bezwzględną utrwalasz przy porównywaniu odległości na osi liczbowej; treść jest taka jak w klasie V.",
+        "7": "W klasie VII wartość bezwzględną utrwalasz przy odległościach na osi liczbowej i długościach odcinków w układzie współrzędnych; treść jest taka jak w klasie V."
       },
       "bloki": [
         {
@@ -472,14 +478,6 @@
           "odpowiedz": "Liczby $4$ i $-4$."
         }
       ],
-      "grafiki": [
-        {
-          "id": "odleglosc",
-          "plik": "calkowite/odleglosc-od-zera.svg",
-          "opis": "Oś liczbowa od minus 6 do 6. Punkty A w minus 4 i B w 4 leżą po przeciwnych stronach zera, każdy w odległości 4 od zera, więc wartość bezwzględna każdej z tych liczb jest równa 4.",
-          "podpis": "Liczby $-4$ i $4$ są w tej samej odległości od zera: $\\left|⁠{-4}\\right|=4$ i $\\left|⁠4\\right|=4$."
-        }
-      ],
       "typoweBledy": [
         {
           "id": "e1",
@@ -499,6 +497,14 @@
       ],
       "prerekwizyty": [
         "calkowite.liczby-calkowite"
+      ],
+      "grafiki": [
+        {
+          "id": "odleglosc",
+          "plik": "calkowite/odleglosc-od-zera.svg",
+          "opis": "Oś liczbowa od minus 6 do 6. Punkty A w minus 4 i B w 4 leżą po przeciwnych stronach zera, każdy w odległości 4 od zera, więc wartość bezwzględna każdej z tych liczb jest równa 4.",
+          "podpis": "Liczby $-4$ i $4$ są w tej samej odległości od zera: $\\left|⁠{-4}\\right|=4$ i $\\left|⁠4\\right|=4$."
+        }
       ]
     }
   ]

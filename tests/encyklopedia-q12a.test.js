@@ -255,12 +255,12 @@ test('determinizm: kolejność wejścia i powtórzenia nie zmieniają bajtów wy
 test('dane Encyklopedii: struktura katalogu, hasła klasy IV (Q12e), indeks i mapa aktualne', () => {
   const korzen = new URL('../public/data/encyklopedia/', import.meta.url);
   assert.deepEqual(readdirSync(korzen).sort(), ['format-matematyczny.json', 'grafiki', 'hasla', 'indeks.json', 'mapa.json', 'plan.json']);
-  assert.deepEqual(wczytajPliki().map((p) => p.plik), ['algebra.json', 'bryly.json', 'calkowite.json', 'dane.json', 'geometria.json', 'liczby.json', 'miary.json', 'podzielnosc.json', 'potegi-pierwiastki.json', 'praktyczne.json', 'procenty.json', 'proporcje.json', 'rownania.json', 'ulamki.json']);
+  assert.deepEqual(wczytajPliki().map((p) => p.plik), ['algebra.json', 'bryly.json', 'calkowite.json', 'dane.json', 'geometria.json', 'liczby.json', 'miary.json', 'podzielnosc.json', 'potegi-pierwiastki.json', 'praktyczne.json', 'procenty.json', 'proporcje.json', 'rownania.json', 'uklad.json', 'ulamki.json']);
   const { bledy, indeks, mapa } = zbuduj({ program });
   assert.deepEqual(bledy, []);
   assert.equal(wczytaj('../public/data/encyklopedia/indeks.json'), serializuj(indeks));
   assert.equal(wczytaj('../public/data/encyklopedia/mapa.json'), serializuj(mapa));
-  assert.equal(indeks.liczbaHasel, 54); // Q12h: 43 hasła klas IV–V + 11 nowych haseł klasy VI
+  assert.equal(indeks.liczbaHasel, 64); // Q12i: 54 hasła klas IV–VI + 10 nowych haseł klasy VII
 });
 
 test('program.json: pole rodzaj uzupełnione we wszystkich 354 wpisach, reguła spójna z klasami VI–VIII', () => {

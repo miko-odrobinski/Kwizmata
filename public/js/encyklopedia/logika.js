@@ -226,12 +226,14 @@ export function haslaWPrzygotowaniu(model, klasa, temat = null) {
     .sort((a, b) => a.tytul.localeCompare(b.tytul, 'pl'));
 }
 
-// Oznaczenia hasła dla klasy: grafika do dodania i planowane wymagania dotyczące tej klasy.
+// Oznaczenia hasła dla klasy: grafika do dodania (tylko gdy hasło nie ma jej w tej klasie) i planowane wymagania dotyczące tej klasy.
 export function oznaczeniaHasla(model, id, klasa) {
   const p = model.plan.get(id);
   if (!p) return { grafika: null, planowane: false, planowaneKlasy: [] };
   const planowaneKlasy = [...new Set(p.planowane.flatMap((x) => x.klasy))].sort((a, b) => a - b);
-  return { grafika: p.grafika, planowane: planowaneKlasy.includes(klasa), planowaneKlasy };
+  // Hasło z grafiką SVG dla tej klasy (indeks: grafikiKlasy) nie jest już „do dodania”; brak grafiki dla klasy zostawia oznaczenie.
+  const maGrafike = model.hasla.get(id)?.grafikiKlasy?.includes(klasa) ?? false;
+  return { grafika: maGrafike ? null : p.grafika, planowane: planowaneKlasy.includes(klasa), planowaneKlasy };
 }
 
 // Liczba zagadnień i haseł każdej klasy (strona startowa).

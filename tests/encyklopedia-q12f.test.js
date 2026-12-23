@@ -107,7 +107,8 @@ test('haslaKlasy: tylko hasła przypisane do klasy, bez duplikatów, z tytułem 
   assert.equal(L.haslaKlasy(model, stan(4)).length, 28);
   assert.equal(L.haslaKlasy(model, stan(5)).length, 42, 'klasa V: hasła Q12g-G1–G6 (całe pokrycie klasy V)');
   assert.equal(L.haslaKlasy(model, stan(6)).length, 53, 'klasa VI: hasła Q12h (pełne pokrycie klasy VI)');
-  for (const k of [7, 8]) assert.equal(L.haslaKlasy(model, stan(k)).length, 0, 'treści tylko dla klas IV–VI');
+  assert.equal(L.haslaKlasy(model, stan(7)).length, 42, 'klasa VII: hasła Q12i (pełne pokrycie klasy VII)');
+  assert.equal(L.haslaKlasy(model, stan(8)).length, 0, 'klasa VIII: treści jeszcze nie ma');
   const bryly = L.haslaKlasy(model, stan(4)).find((x) => x.haslo.id === 'bryly.rozpoznawanie-bryl');
   assert.equal(bryly.tytul, 'Prostopadłościan i graniastosłupy');
   assert.notEqual(bryly.tytul, bryly.haslo.tytul);
@@ -147,9 +148,9 @@ test('widok klasy IV → Hasła: tytuły klasowe, linki tylko do istniejących h
   assert.ok(hrefy(v.korzen).some((h) => h.includes('widok=hasla')), 'przełącznik widoku');
 });
 
-test('widok klasy VII → Hasła: brak martwych linków, lista „W przygotowaniu” z oznaczeniami, bez pustych elementów', async () => {
+test('widok klasy VIII → Hasła: brak martwych linków, lista „W przygotowaniu” z oznaczeniami, bez pustych elementów', async () => {
   const v = nowyWidok();
-  await v.pokaz('#klasa=7&widok=hasla');
+  await v.pokaz('#klasa=8&widok=hasla');
   const t = v.korzen.textContent;
   assert.match(t, /W przygotowaniu \(\d+\)/);
   assert.match(t, /Dla tej klasy nie ma jeszcze gotowych haseł/);
@@ -157,19 +158,19 @@ test('widok klasy VII → Hasła: brak martwych linków, lista „W przygotowani
   assert.match(t, /Grafika w przygotowaniu/);
   assert.equal(hrefy(v.korzen).map(idZHrefu).filter(Boolean).length, 0);
   const pozycje = v.korzen.wszystkie((n) => n.className === 'enc-pozycja');
-  assert.equal(pozycje.length, L.haslaWPrzygotowaniu(model, 7).length);
+  assert.equal(pozycje.length, L.haslaWPrzygotowaniu(model, 8).length);
   assert.ok(pozycje.every((p) => p.textContent.trim().length > 3));
 });
 
 test('widok działów i zagadnień: „Hasło w przygotowaniu” zamiast „Brak haseł”, tytuł z planu', async () => {
   const v = nowyWidok();
-  // Klasy V i VI mają już hasła dla wszystkich zagadnień (Q12g-G6, Q12h), więc „w przygotowaniu” sprawdzamy w klasie VII.
-  const dzialVI = L.znajdzKlase(model, 7).dzialy.find((d) => d.zagadnienia.some((x) => !x.hasla.length));
-  await v.pokaz(`#klasa=7&dzial=${dzialVI.id}`);
+  // Klasy V–VII mają już hasła dla wszystkich zagadnień (Q12g-G6, Q12h, Q12i), więc „w przygotowaniu” sprawdzamy w klasie VIII.
+  const dzialVI = L.znajdzKlase(model, 8).dzialy.find((d) => d.zagadnienia.some((x) => !x.hasla.length));
+  await v.pokaz(`#klasa=8&dzial=${dzialVI.id}`);
   assert.match(v.korzen.textContent, /Hasło w przygotowaniu/);
   assert.doesNotMatch(v.korzen.textContent, /Brak haseł/);
-  const z = L.znajdzKlase(model, 7).dzialy.flatMap((d) => d.zagadnienia).find((x) => !x.hasla.length && model.planPoZagadnieniu.has(x.id));
-  await v.pokaz(`#klasa=7&zag=${z.id}`);
+  const z = L.znajdzKlase(model, 8).dzialy.flatMap((d) => d.zagadnienia).find((x) => !x.hasla.length && model.planPoZagadnieniu.has(x.id));
+  await v.pokaz(`#klasa=8&zag=${z.id}`);
   const tytul = model.plan.get(model.planPoZagadnieniu.get(z.id)[0]).tytul;
   assert.ok(v.korzen.textContent.includes(`Hasło „${tytul}” jest w przygotowaniu`));
 });
@@ -189,7 +190,7 @@ test('strona hasła: grafika i planowane wymagania są opisane, hasło bez oznac
   await v.pokaz('#haslo=geometria.katy&klasa=6');
   assert.doesNotMatch(v.korzen.textContent, /dopiero planowana/);
   await v.pokaz('#haslo=geometria.proste-odcinki&klasa=4');
-  assert.match(v.korzen.textContent, /\(klasa VII, VIII\) jest dopiero planowana/);
+  assert.match(v.korzen.textContent, /\(klasa VIII\) jest dopiero planowana/);
   const czyste = [...idyIndeksu].find((id) => !plan.hasla[id].grafika && !plan.hasla[id].planowane.length);
   await v.pokaz(`#haslo=${czyste}&klasa=4`);
   assert.equal(v.korzen.wszystkie((n) => n.className === 'enc-uwaga').length, 0);

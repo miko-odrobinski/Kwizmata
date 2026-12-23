@@ -9,7 +9,8 @@
       "klasy": [
         4,
         5,
-        6
+        6,
+        7
       ],
       "zagadnienia": [
         "kl4.kalendarz",
@@ -29,7 +30,8 @@
       ],
       "streszczenie": {
         "5": "W klasie V obliczenia zegarowe i kalendarzowe utrwalasz w zadaniach tekstowych.",
-        "6": "W klasie VI obliczenia zegarowe i kalendarzowe utrwalasz przy zadaniach o drodze, prędkości i czasie; treść jest taka jak w klasach IV–V."
+        "6": "W klasie VI obliczenia zegarowe i kalendarzowe utrwalasz przy zadaniach o drodze, prędkości i czasie; treść jest taka jak w klasach IV–V.",
+        "7": "W klasie VII obliczenia na czasie utrwalasz w zadaniach o drodze, prędkości i czasie oraz w zadaniach wieloetapowych; treść jest taka jak w klasie V i VI."
       },
       "bloki": [
         {
@@ -146,7 +148,8 @@
       "klasy": [
         4,
         5,
-        6
+        6,
+        7
       ],
       "zagadnienia": [
         "kl4.dlugosc",
@@ -167,7 +170,8 @@
       ],
       "streszczenie": {
         "5": "W klasie V zamiany jednostek długości przydają się przed obliczaniem pól i objętości.",
-        "6": "W klasie VI jednostki długości i masy utrwalasz w zadaniach wieloetapowych i przy pomiarach odcinków; treść jest taka jak w klasach IV–V."
+        "6": "W klasie VI jednostki długości i masy utrwalasz w zadaniach wieloetapowych i przy pomiarach odcinków; treść jest taka jak w klasach IV–V.",
+        "7": "W klasie VII zamiany jednostek długości i masy utrwalasz przy proporcjach, notacji wykładniczej i zadaniach praktycznych; treść jest taka jak w klasie V i VI."
       },
       "bloki": [
         {
@@ -282,7 +286,8 @@
       "typ": "zestawienie",
       "klasy": [
         5,
-        6
+        6,
+        7
       ],
       "zagadnienia": [
         "kl5.jednostki-pola",
@@ -303,7 +308,8 @@
         "zamiana jednostek pola"
       ],
       "streszczenie": {
-        "6": "W klasie VI jednostki pola i objętości utrwalasz przy polach figur złożonych i siatkach brył; treść jest taka jak w klasie V."
+        "6": "W klasie VI jednostki pola i objętości utrwalasz przy polach figur złożonych i siatkach brył; treść jest taka jak w klasie V.",
+        "7": "W klasie VII jednostki pola utrwalasz przy polach figur i wyznaczaniu długości z pola; treść jest taka jak w klasie V i VI."
       },
       "bloki": [
         {

@@ -161,8 +161,8 @@ test('powiązania: relacje symetryczne, prerekwizyty istnieją, są z klasy nie 
 
 test('G4–G6: plik katalogu, plan i indeks zgodne (liczba haseł, status gotowe = hasła z treścią)', () => {
   const zTrescia = new Set(wynik.wszystkie.map((h) => h.id));
-  assert.equal(wynik.indeks.liczbaHasel, 54);
-  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 54);
+  assert.equal(wynik.indeks.liczbaHasel, 64); // Q12i: 54 hasła IV–VI + 10 nowych haseł klasy VII
+  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 64);
   for (const h of katalog.hasla) assert.equal(h.status, zTrescia.has(h.id) ? 'gotowe' : 'do-napisania', h.id);
   for (const id of G4_G5) assert.ok(plan.hasla[id], id);
 });

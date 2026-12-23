@@ -23,6 +23,10 @@ export function zbudujIndeks(hasla, program) {
       frazy: unikalnePosortowane(nazwy.map(normalizuj)),
       szukaj: unikalnePosortowane([...nazwy, ...nazwyZagadnien].flatMap(tokeny)),
     };
+    // Klasy, dla których hasło ma co najmniej jedną grafikę SVG (element bez `klasy` dotyczy wszystkich klas hasła).
+    // Lista widoków wie dzięki temu, że plakietka „Grafika w przygotowaniu” jest zbędna, i nie musi ładować haseł.
+    const klasyGrafik = [...new Set((h.grafiki ?? []).flatMap((x) => x.klasy ?? h.klasy))].sort((x, y) => x - y);
+    if (klasyGrafik.length) wpis.grafikiKlasy = klasyGrafik;
     // Tytuły klasowe: wyszukiwanie w klasie używa jej tytułu zamiast globalnego (synonimy i zagadnienia bez zmian).
     // Synonimy klasowe (synonimyKlasowe): synonim działa tylko w wymienionej klasie, więc takie hasło dostaje wpisy klasowe dla wszystkich swoich klas.
     // Zagadnienia różnicujące klasy (Q12h): gdy któreś zagadnienie nie występuje we wszystkich klasach hasła, nazwy zagadnień klasy VI nie mogą

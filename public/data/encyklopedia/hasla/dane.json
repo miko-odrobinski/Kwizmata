@@ -14,7 +14,8 @@
       "klasy": [
         4,
         5,
-        6
+        6,
+        7
       ],
       "zagadnienia": [
         "kl4.tabela",
@@ -23,7 +24,9 @@
       ],
       "wymaganiaPodstawy": [
         "M.IV-VI.5.1",
-        "M.IV-VI.XIII.2"
+        "M.IV-VI.XIII.2",
+        "M.VII-VIII.XIII.1",
+        "M.VII-VIII.XIII.3"
       ],
       "synonimy": [
         "odczytywanie tabel",
@@ -43,6 +46,15 @@
           "podziałka osi",
           "diagram kołowy",
           "zmiany w czasie"
+        ],
+        "7": [
+          "diagram kołowy",
+          "odczytywanie diagramu kołowego",
+          "wykres w układzie współrzędnych",
+          "interpretacja wykresu",
+          "wykres liniowy",
+          "odczytywanie procentów z diagramu",
+          "wnioski z danych"
         ]
       },
       "bloki": [
@@ -83,7 +95,8 @@
         {
           "id": "b6",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "definicja",
           "tekst": "Diagram słupkowy przedstawia liczby słupkami: każdej kategorii odpowiada słupek, którego wysokość odczytujemy na osi pionowej. Wykres liniowy pokazuje, jak wielkość zmienia się w czasie: punkty odpowiadają pomiarom i są połączone linią łamaną, a oś pozioma to czas (np. godziny)."
@@ -91,7 +104,8 @@
         {
           "id": "b7",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "tekst",
           "tekst": "Odczytywanie: przeczytaj tytuł, opisy osi i jednostki, a potem sprawdź podziałkę (ile oznacza jedna kratka lub odstęp między kreskami). Aby odczytać słupek, poprowadź wzrokiem poziomą linię od jego górnego końca do osi. Aby odczytać punkt wykresu, znajdź na osi poziomej godzinę i przejdź pionowo do punktu, a stamtąd poziomo do osi z wartościami."
@@ -99,7 +113,8 @@
         {
           "id": "b8",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "tekst",
           "tekst": "Interpretacja: porównujemy wysokości słupków (który największy, o ile większy, jaka suma), a na wykresie liniowym opisujemy przebieg zmian: wartości rosną, maleją albo są stałe. Zmiana między dwiema chwilami to późniejsza wartość minus wcześniejsza, a gdy wartość maleje – wcześniejsza minus późniejsza."
@@ -107,7 +122,8 @@
         {
           "id": "b9",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "tekst",
           "tekst": "Część całości odczytujemy jako ułamek lub procent: jeśli $6$ osób z $30$ wybrało siatkówkę, to jest to $\\frac{6}{30}=\\frac{1}{5}=20\\%$ klasy. Na diagramie kołowym całe koło to całość ($100\\%$), połowa koła to $50\\%$, a ćwiartka to $25\\%$."
@@ -115,10 +131,43 @@
         {
           "id": "b10",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "uwaga",
           "tekst": "Oś pionowa nie zawsze zaczyna się od $0$ i podziałka nie zawsze wynosi $1$. Odczytaj podziałkę, zanim policzysz wartość. Słupek kończący się między kreskami odczytujemy jako liczbę pośrednią."
+        },
+        {
+          "id": "b11",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Diagram kołowy odczytujemy jako części całości. Wycinek o kącie $α$ stanowi $\\frac{α}{360^\\circ}$ całości, a wycinek z podanym procentem $p\\%$ – ułamek $\\frac{p}{100}$. Liczbę elementów w kategorii obliczamy, mnożąc tę część przez liczbę wszystkich danych: wycinek $90^\\circ$ dla $240$ osób to $\\frac{1}{4}\\cdot 240=60$ osób."
+        },
+        {
+          "id": "b12",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Wykres w układzie współrzędnych odczytujemy punkt po punkcie: dla punktu na wykresie prowadzimy pionową kreskę do osi poziomej (czas lub argument) i poziomą do osi pionowej (wartość). Zmiana między dwoma momentami to różnica wartości; wykres rosnący oznacza wzrost, poziomy odcinek – brak zmiany, malejący – spadek."
+        },
+        {
+          "id": "b13",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Interpretacja: porównuj wartości (który największy, o ile i ile razy większy), obliczaj część całości jako procent, szukaj największej zmiany i przedziału, w którym zmiana jest najszybsza (najbardziej stroma linia). Wnioski formułuj tylko na podstawie danych: z wykresu temperatury nie wynika przyczyna zmiany."
+        },
+        {
+          "id": "b14",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "W diagramie kołowym nie ma osi ani liczb bezwzględnych, jeśli nie podano całości. Dwa diagramy o różnych całościach nie pozwalają porównywać liczb, a tylko udziały."
         }
       ],
       "kroki": [
@@ -155,28 +204,32 @@
         {
           "id": "k7",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tekst": "Przeczytaj tytuł diagramu lub wykresu, opisy osi i jednostki."
         },
         {
           "id": "k8",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tekst": "Sprawdź podziałkę osi pionowej: ile oznacza odstęp między kreskami."
         },
         {
           "id": "k9",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tekst": "Odczytaj potrzebne wartości (słupek lub punkt) i zapisz je z jednostkami."
         },
         {
           "id": "k10",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tekst": "Wykonaj działanie wynikające z pytania (różnica, suma, część całości) i opisz przebieg zmian, jeśli o to pytają."
         }
@@ -304,7 +357,8 @@
         {
           "id": "p8",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Na diagramie słupkowym uczniowie klasy VI (razem $30$) wybierali ulubiony sport. Słupek „pływanie” ma wysokość $8$. Ilu uczniów wybrało pływanie i ilu wybrało piłkę, jeśli jej słupek ma wysokość $12$?",
           "kroki": [
@@ -322,7 +376,8 @@
         {
           "id": "p9",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Na tym samym diagramie piłka ma $12$, a tenis $4$ głosy. O ile więcej uczniów wybrało piłkę niż tenis?",
           "kroki": [
@@ -337,7 +392,8 @@
         {
           "id": "p10",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Siatkówkę wybrało $6$ z $30$ uczniów. Jaką część klasy i ile procent to stanowi?",
           "kroki": [
@@ -357,7 +413,8 @@
         {
           "id": "p11",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Wykres liniowy pokazuje temperaturę powietrza: o $6\\!:\\!00$ było $8^\\circ\\text{C}$, o $12\\!:\\!00$ było $17^\\circ\\text{C}$, o $15\\!:\\!00$ było $20^\\circ\\text{C}$, o $21\\!:\\!00$ było $10^\\circ\\text{C}$. O której godzinie było najcieplej i o ile stopni wzrosła temperatura między $6\\!:\\!00$ i $12\\!:\\!00$?",
           "kroki": [
@@ -376,7 +433,8 @@
         {
           "id": "p12",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Na tym wykresie temperatura o $15\\!:\\!00$ wynosiła $20^\\circ\\text{C}$, a o $21\\!:\\!00$ – $10^\\circ\\text{C}$. Jak zmieniała się temperatura po godzinie $15\\!:\\!00$ i o ile spadła do $21\\!:\\!00$?",
           "kroki": [
@@ -395,7 +453,8 @@
         {
           "id": "p13",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Na diagramie kołowym cała klasa ($40$ uczniów) to całe koło. Wycinek „piłka” zajmuje połowę koła, a wycinek „pływanie” ćwiartkę koła. Ilu uczniów wybrało pływanie?",
           "kroki": [
@@ -410,35 +469,61 @@
             }
           ],
           "odpowiedz": "Pływanie wybrało $10$ uczniów (piłkę $20$)."
-        }
-      ],
-      "grafiki": [
-        {
-          "id": "piktogram",
-          "plik": "dane/diagram-obrazkowy.svg",
-          "opis": "Diagram obrazkowy. Jeden pełny krążek oznacza 10 książek, a pół krążka 5 książek. W poniedziałek 3 krążki, czyli 30 książek, we wtorek 4 i pół krążka, czyli 45 książek, w środę 2 krążki, czyli 20 książek, w czwartek 3 i pół krążka, czyli 35 książek, w piątek 5 krążków, czyli 50 książek.",
-          "podpis": "Diagram obrazkowy: $1$ krążek to $10$ książek, pół krążka to $5$ książek.",
-          "klasy": [
-            5
-          ]
         },
         {
-          "id": "slupkowy",
-          "plik": "dane/diagram-slupkowy.svg",
-          "opis": "Diagram słupkowy ulubionych sportów uczniów klasy szóstej, razem 30 uczniów. Oś pionowa ma podziałkę co 2 od 0 do 12. Piłka nożna ma słupek o wysokości 12, pływanie 8, siatkówka 6 i tenis 4.",
-          "podpis": "Diagram słupkowy: piłka $12$, pływanie $8$, siatkówka $6$, tenis $4$ (razem $30$ uczniów).",
+          "id": "p14",
           "klasy": [
-            6
-          ]
+            7
+          ],
+          "tresc": "Na diagramie kołowym wycinek „rower” ma kąt $90^\\circ$. Ankietowano $240$ osób. Ile osób wybrało rower?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Część całości.",
+              "zapis": "\\frac{90}{360}=\\frac{1}{4}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Liczba osób.",
+              "zapis": "\\frac{1}{4}\\cdot 240=60"
+            }
+          ],
+          "odpowiedz": "Rower wybrało $60$ osób, czyli $25\\%$."
         },
         {
-          "id": "liniowy",
-          "plik": "dane/wykres-liniowy.svg",
-          "opis": "Wykres liniowy temperatury powietrza w ciągu dnia. Oś pozioma pokazuje godziny od 6 do 21 co 3 godziny, a oś pionowa temperaturę w stopniach Celsjusza co 4 stopnie. Temperatury wynoszą 8 stopni o godzinie 6, 12 o godzinie 9, 17 o godzinie 12, 20 o godzinie 15, 15 o godzinie 18 i 10 o godzinie 21.",
-          "podpis": "Wykres liniowy: temperatura rośnie do $20^\\circ\\text{C}$ o $15\\!:\\!00$, a potem maleje do $10^\\circ\\text{C}$.",
+          "id": "p15",
           "klasy": [
-            6
-          ]
+            7
+          ],
+          "tresc": "Na diagramie kołowym wycinek „kot” stanowi $35\\%$ z $200$ ankietowanych osób. Ile to osób i jaki ma kąt?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Liczba osób.",
+              "zapis": "0{,}35\\cdot 200=70"
+            },
+            {
+              "id": "s2",
+              "tekst": "Kąt wycinka.",
+              "zapis": "0{,}35\\cdot 360^\\circ=126^\\circ"
+            }
+          ],
+          "odpowiedz": "To $70$ osób, a wycinek ma $126^\\circ$."
+        },
+        {
+          "id": "p16",
+          "klasy": [
+            7
+          ],
+          "tresc": "Na wykresie temperatury punkty to $(6;8)$, $(9;12)$, $(12;17)$, $(15;19)$, $(18;14)$ (godzina; $^\\circ$C). W którym przedziale godzin temperatura wzrosła najbardziej?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zmiany w kolejnych przedziałach.",
+              "zapis": "12-8=4\\quad 17-12=5\\quad 19-17=2\\quad 14-19=-5"
+            }
+          ],
+          "odpowiedz": "Najbardziej wzrosła między godz. $9$ a $12$ (o $5^\\circ$C)."
         }
       ],
       "typoweBledy": [
@@ -479,7 +564,8 @@
         {
           "id": "e6",
           "klasy": [
-            6
+            6,
+            7
           ],
           "blad": "Odczyt bez sprawdzenia podziałki: słupek o wysokości trzech kratek odczytany jako $3$, choć jedna kratka oznacza $2$.",
           "poprawnie": "Mnożymy liczbę kratek przez wartość kratki: $3\\cdot 2=6$."
@@ -487,7 +573,8 @@
         {
           "id": "e7",
           "klasy": [
-            6
+            6,
+            7
           ],
           "blad": "Odczyt słupka z niewłaściwej kreski (bez dokładnego poprowadzenia linii do osi).",
           "poprawnie": "Poprowadź poziomą linię od górnego końca słupka do osi i odczytaj wartość."
@@ -495,7 +582,8 @@
         {
           "id": "e8",
           "klasy": [
-            6
+            6,
+            7
           ],
           "blad": "Porównywanie słupków na osi niezaczynającej się od zera: „słupek jest dwa razy wyższy, więc wartość też”.",
           "poprawnie": "Na takiej osi różnica wysokości nie oznacza różnicy proporcjonalnej. Odczytaj liczby i dopiero je porównaj."
@@ -503,7 +591,8 @@
         {
           "id": "e9",
           "klasy": [
-            6
+            6,
+            7
           ],
           "blad": "Opisanie malejących wartości jako rosnących albo odwrotnie.",
           "poprawnie": "Wartości rosną, gdy wykres idzie w górę, a maleją, gdy idzie w dół (czytamy od lewej do prawej)."
@@ -511,10 +600,58 @@
         {
           "id": "e10",
           "klasy": [
-            6
+            6,
+            7
           ],
           "blad": "Obliczenie „o ile więcej” jako ilorazu zamiast różnicy.",
           "poprawnie": "Pytanie „o ile więcej” oznacza odejmowanie: $12-4=8$."
+        },
+        {
+          "id": "e11",
+          "klasy": [
+            7
+          ],
+          "blad": "Odczytanie z diagramu kołowego liczby osób bez uwzględnienia całości: kąt $90^\\circ$ oznacza $90$ osób.",
+          "poprawnie": "Kąt $90^\\circ$ to $\\frac{1}{4}$ całości; dla $240$ osób jest to $60$ osób."
+        },
+        {
+          "id": "e12",
+          "klasy": [
+            7
+          ],
+          "blad": "Wnioskowanie z wykresu przyczyny zmian, której dane nie podają.",
+          "poprawnie": "Z wykresu odczytujemy wartości i zmiany; przyczyn z niego nie wynika."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "piktogram",
+          "plik": "dane/diagram-obrazkowy.svg",
+          "opis": "Diagram obrazkowy. Jeden pełny krążek oznacza 10 książek, a pół krążka 5 książek. W poniedziałek 3 krążki, czyli 30 książek, we wtorek 4 i pół krążka, czyli 45 książek, w środę 2 krążki, czyli 20 książek, w czwartek 3 i pół krążka, czyli 35 książek, w piątek 5 krążków, czyli 50 książek.",
+          "podpis": "Diagram obrazkowy: $1$ krążek to $10$ książek, pół krążka to $5$ książek.",
+          "klasy": [
+            5
+          ]
+        },
+        {
+          "id": "slupkowy",
+          "plik": "dane/diagram-slupkowy.svg",
+          "opis": "Diagram słupkowy ulubionych sportów uczniów klasy szóstej, razem 30 uczniów. Oś pionowa ma podziałkę co 2 od 0 do 12. Piłka nożna ma słupek o wysokości 12, pływanie 8, siatkówka 6 i tenis 4.",
+          "podpis": "Diagram słupkowy: piłka $12$, pływanie $8$, siatkówka $6$, tenis $4$ (razem $30$ uczniów).",
+          "klasy": [
+            6,
+            7
+          ]
+        },
+        {
+          "id": "liniowy",
+          "plik": "dane/wykres-liniowy.svg",
+          "opis": "Wykres liniowy temperatury powietrza w ciągu dnia. Oś pozioma pokazuje godziny od 6 do 21 co 3 godziny, a oś pionowa temperaturę w stopniach Celsjusza co 4 stopnie. Temperatury wynoszą 8 stopni o godzinie 6, 12 o godzinie 9, 17 o godzinie 12, 20 o godzinie 15, 15 o godzinie 18 i 10 o godzinie 21.",
+          "podpis": "Wykres liniowy: temperatura rośnie do $20^\\circ\\text{C}$ o $15\\!:\\!00$, a potem maleje do $10^\\circ\\text{C}$.",
+          "klasy": [
+            6,
+            7
+          ]
         }
       ]
     },
@@ -527,13 +664,16 @@
       "temat": "dane",
       "typ": "metoda",
       "klasy": [
-        6
+        6,
+        7
       ],
       "zagadnienia": [
-        "kl6.zbieranie-danych"
+        "kl6.zbieranie-danych",
+        "kl7.tworzenie-diagramow"
       ],
       "wymaganiaPodstawy": [
-        "M.IV-VI.XIII.1"
+        "M.IV-VI.XIII.1",
+        "M.VII-VIII.XIII.2"
       ],
       "synonimy": [
         "ankieta",
@@ -545,11 +685,25 @@
         "rysowanie diagramu",
         "zestawienie danych"
       ],
+      "synonimyKlasowe": {
+        "7": [
+          "diagram kołowy",
+          "wycinek koła",
+          "kąt wycinka",
+          "rysowanie diagramu kołowego",
+          "wykres w układzie współrzędnych",
+          "wykres liniowy",
+          "dobór skali",
+          "tworzenie wykresu",
+          "procent na diagramie kołowym"
+        ]
+      },
       "bloki": [
         {
           "id": "b1",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "definicja",
           "tekst": "Dane to informacje zebrane o grupie osób lub rzeczy, np. ulubione zwierzę każdego ucznia w klasie albo wyniki sprawdzianu. Gromadzenie danych polega na zadaniu pytania (ankieta), obserwacji albo pomiarze i zapisaniu odpowiedzi. Porządkowanie danych to ułożenie ich w tabeli lub według wartości."
@@ -557,7 +711,8 @@
         {
           "id": "b2",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "tekst",
           "tekst": "Liczymy dane za pomocą kresek: za każdą odpowiedź stawiamy jedną kreskę, a piątą kreskę rysujemy ukośnie przez cztery poprzednie. Kreski grupujemy po pięć, co ułatwia liczenie ($9$ to jedna grupa piątek i cztery kreski). Liczbę kresek zapisujemy w tabeli jako liczbę wystąpień."
@@ -565,7 +720,8 @@
         {
           "id": "b3",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "tekst",
           "tekst": "Kontrola: suma liczb w tabeli musi być równa liczbie zebranych odpowiedzi. Jeśli ankietowano $20$ uczniów, a w tabeli jest razem $19$ odpowiedzi, jedną pominięto."
@@ -573,7 +729,8 @@
         {
           "id": "b4",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "tekst",
           "tekst": "Dane liczbowe (np. oceny $3,4,3,5,2,4$) porządkujemy rosnąco i zliczamy powtórzenia: ile razy wystąpiła każda wartość. Wartość występującą najczęściej to ta o największej liczbie wystąpień."
@@ -581,7 +738,8 @@
         {
           "id": "b5",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "definicja",
           "tekst": "Diagram słupkowy przedstawia liczby słupkami: każdej kategorii odpowiada jeden słupek, a jego wysokość pokazuje liczbę wystąpień. Diagram ma tytuł, opisane kategorie na osi poziomej i podziałkę na osi pionowej, która zaczyna się od $0$ i ma równe odstępy."
@@ -589,7 +747,8 @@
         {
           "id": "b6",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "tekst",
           "tekst": "Dobór podziałki: największa liczba mieści się na osi, a odstępy są równe i wygodne (co $1$, $2$ albo $5$). Jeśli jedna kratka oznacza $2$ osoby, to słupek o wysokości $3$ kratek oznacza $6$ osób."
@@ -597,7 +756,8 @@
         {
           "id": "b7",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "uwaga",
           "tekst": "Kategorie muszą być rozłączne i jednakowo nazwane: odpowiedzi „pies” i „Pies” to jedna kategoria. Przy kategorii „inne” sprawdź, czy nie ma w niej odpowiedzi, które pasują do pozostałych."
@@ -605,61 +765,167 @@
         {
           "id": "b8",
           "klasy": [
-            6
+            6,
+            7
           ],
           "rodzaj": "wskazowka",
           "tekst": "Zapisuj kreski od razu, w trakcie zbierania odpowiedzi, a nie z pamięci. Po policzeniu zawsze dodaj liczby z tabeli i porównaj z liczbą ankietowanych."
+        },
+        {
+          "id": "b9",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Diagram kołowy przedstawia części całości jako wycinki koła. Całe koło to wszystkie dane, czyli $100\\%$, a jego kąt pełny ma $360^\\circ$. Wycinek odpowiadający $p\\%$ danych ma kąt $p\\%$ z $360^\\circ$, czyli $p\\cdot 3{,}6^\\circ$; jeden procent to $3{,}6^\\circ$."
+        },
+        {
+          "id": "b10",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Rysowanie diagramu kołowego: oblicz, jaką część całości stanowi każda kategoria, zamień ją na kąt, narysuj okrąg i kątomierzem odmierzaj kolejne wycinki od jednego promienia. Kontrola: suma kątów jest równa $360^\\circ$, a suma procentów $100\\%$. Wycinki podpisujemy nazwami i procentami albo liczbami, a diagram tytułem."
+        },
+        {
+          "id": "b11",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Przykład: wśród $30$ uczniów $12$ wybiera rower, $8$ – autobus, $6$ – pieszo i $4$ – samochód. Kąty wycinków: $\\frac{12}{30}\\cdot 360^\\circ=144^\\circ$, $\\frac{8}{30}\\cdot 360^\\circ=96^\\circ$, $\\frac{6}{30}\\cdot 360^\\circ=72^\\circ$, $\\frac{4}{30}\\cdot 360^\\circ=48^\\circ$. Suma: $144+96+72+48=360$."
+        },
+        {
+          "id": "b12",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Diagram kołowy służy do porównywania części całości, a nie do pokazania zmian w czasie ani liczb bezwzględnych bez podania całości. Jeśli znamy kąt wycinka i liczbę danych, to liczbę elementów kategorii obliczamy jako $\\frac{\\text{kąt}}{360^\\circ}\\cdot\\text{całość}$."
+        },
+        {
+          "id": "b13",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Wykres w układzie współrzędnych (np. liniowy) rysujemy dla danych zmieniających się w czasie. Oś pozioma to czas, oś pionowa – mierzona wielkość. Zaznaczamy punkty $(\\text{czas};\\text{wartość})$ i łączymy je kolejno odcinkami. Skalę dobieramy tak, aby największa wartość mieściła się na rysunku, a jedna kratka miała wygodną wartość ($1$, $2$, $5$, $10$)."
+        },
+        {
+          "id": "b14",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Dobór skali: jeśli największa wartość to $45$, to oś co $5$ (jedna kratka to $5$) wymaga $9$ kratek. Skala zbyt gęsta powoduje wyjście poza kartkę, zbyt rzadka – spłaszcza różnice. Oś zaczynamy od zera, chyba że dane są duże, a różnice niewielkie; wtedy zaznaczamy to na rysunku."
+        },
+        {
+          "id": "b15",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Przy diagramie kołowym nie rysujemy wycinków „na oko”. Kąty mają być obliczone, a ich suma musi wynosić dokładnie $360^\\circ$."
         }
       ],
       "kroki": [
         {
           "id": "k1",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tekst": "Sformułuj pytanie i ustal kategorie odpowiedzi (np. pies, kot, chomik, ryba)."
         },
         {
           "id": "k2",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tekst": "Zbierz odpowiedzi i zapisz je kreskami, grupując po pięć."
         },
         {
           "id": "k3",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tekst": "Policz kreski i wpisz liczby do tabeli."
         },
         {
           "id": "k4",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tekst": "Sprawdź, czy suma liczb w tabeli równa się liczbie odpowiedzi."
         },
         {
           "id": "k5",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tekst": "Dobierz podziałkę osi pionowej i narysuj słupki o odpowiednich wysokościach."
         },
         {
           "id": "k6",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tekst": "Podpisz kategorie i dodaj tytuł diagramu."
+        },
+        {
+          "id": "k7",
+          "klasy": [
+            7
+          ],
+          "tekst": "Ustal całość (liczbę wszystkich danych) i liczbę elementów każdej kategorii."
+        },
+        {
+          "id": "k8",
+          "klasy": [
+            7
+          ],
+          "tekst": "Oblicz, jaką częścią całości jest każda kategoria: $\\frac{\\text{liczba w kategorii}}{\\text{całość}}$."
+        },
+        {
+          "id": "k9",
+          "klasy": [
+            7
+          ],
+          "tekst": "Zamień każdą część na kąt wycinka: pomnóż ją przez $360^\\circ$."
+        },
+        {
+          "id": "k10",
+          "klasy": [
+            7
+          ],
+          "tekst": "Sprawdź, czy suma kątów jest równa $360^\\circ$."
+        },
+        {
+          "id": "k11",
+          "klasy": [
+            7
+          ],
+          "tekst": "Narysuj okrąg i kątomierzem odmierz kolejne wycinki od jednego promienia."
+        },
+        {
+          "id": "k12",
+          "klasy": [
+            7
+          ],
+          "tekst": "Podpisz wycinki (kategoria i liczba lub procent) oraz nadaj diagramowi tytuł."
         }
       ],
       "przyklady": [
         {
           "id": "p1",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Zapytano $20$ uczniów o ulubione zwierzę. Odpowiedzi: pies, kot, pies, ryba, kot, pies, pies, chomik, kot, pies, kot, chomik, pies, kot, pies, ryba, pies, kot, chomik, pies. Uporządkuj dane w tabeli.",
           "kroki": [
@@ -678,7 +944,8 @@
         {
           "id": "p2",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Wyniki sprawdzianu (oceny): $3,4,3,5,2,4,3,4,4,5,3,2,4,3,5,4$. Uporządkuj dane i podaj, ilu uczniów dostało co najmniej $4$.",
           "kroki": [
@@ -702,7 +969,8 @@
         {
           "id": "p3",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "W tabeli zapisano odpowiedzi $20$ uczniów: pies $9$, kot $6$, chomik $3$, ryba $1$. Czy tabela jest poprawna?",
           "kroki": [
@@ -721,7 +989,8 @@
         {
           "id": "p4",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Dane z tabeli ($9$, $6$, $3$, $2$) mają być przedstawione na diagramie słupkowym, w którym jedna kratka na osi pionowej oznacza $2$ osoby. Ile kratek ma mieć każdy słupek?",
           "kroki": [
@@ -736,7 +1005,8 @@
         {
           "id": "p5",
           "klasy": [
-            6
+            6,
+            7
           ],
           "tresc": "Na diagramie słupkowym jedna kratka oznacza $5$ osób. Słupek o nazwie „piłka” ma $6$ kratek, a słupek „tenis” – $2$ kratki. Ile osób wybrało każdy sport i o ile więcej osób wybrało piłkę?",
           "kroki": [
@@ -757,7 +1027,192 @@
             }
           ],
           "odpowiedz": "Piłkę wybrało $30$ osób, tenis $10$ osób, czyli piłkę o $20$ osób więcej."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            7
+          ],
+          "tresc": "Ile stopni ma wycinek koła odpowiadający $25\\%$ danych, a ile odpowiadający $40\\%$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Jeden procent to $3{,}6^\\circ$.",
+              "zapis": "25\\cdot 3{,}6^\\circ=90^\\circ"
+            },
+            {
+              "id": "s2",
+              "tekst": "Drugi wycinek.",
+              "zapis": "40\\cdot 3{,}6^\\circ=144^\\circ"
+            }
+          ],
+          "odpowiedz": "Wycinki mają $90^\\circ$ i $144^\\circ$."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            7
+          ],
+          "tresc": "W ankiecie wśród $30$ uczniów $12$ wybrało rower, $8$ autobus, $6$ pieszo, a $4$ samochód. Oblicz kąty wycinków diagramu kołowego.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zamieniamy każdą liczbę na część całości i mnożymy przez $360^\\circ$.",
+              "zapis": "\\frac{12}{30}\\cdot 360^\\circ=144^\\circ"
+            },
+            {
+              "id": "s2",
+              "tekst": "Pozostałe kategorie.",
+              "zapis": "\\frac{8}{30}\\cdot 360^\\circ=96^\\circ\\quad\\frac{6}{30}\\cdot 360^\\circ=72^\\circ\\quad\\frac{4}{30}\\cdot 360^\\circ=48^\\circ"
+            },
+            {
+              "id": "s3",
+              "tekst": "Kontrola sumy.",
+              "zapis": "144+96+72+48=360"
+            }
+          ],
+          "odpowiedz": "Kąty to $144^\\circ$, $96^\\circ$, $72^\\circ$ i $48^\\circ$."
+        },
+        {
+          "id": "p8",
+          "klasy": [
+            7
+          ],
+          "tresc": "Na diagramie kołowym wycinek „kino” ma kąt $72^\\circ$. Ankietowano $150$ osób. Ile osób wybrało kino?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Jaką częścią koła jest wycinek.",
+              "zapis": "\\frac{72}{360}=\\frac{1}{5}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Liczba osób.",
+              "zapis": "\\frac{1}{5}\\cdot 150=30"
+            }
+          ],
+          "odpowiedz": "Kino wybrało $30$ osób, czyli $20\\%$ ankietowanych."
+        },
+        {
+          "id": "p9",
+          "klasy": [
+            7
+          ],
+          "tresc": "Jaką skalę osi pionowej dobierzesz dla największej wartości $45$ i ilu kratek potrzebujesz?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wybieramy wygodną podziałkę: jedna kratka to $5$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Liczba kratek.",
+              "zapis": "45:5=9"
+            }
+          ],
+          "odpowiedz": "Podziałka co $5$ wymaga $9$ kratek."
+        },
+        {
+          "id": "p10",
+          "klasy": [
+            7
+          ],
+          "tresc": "Temperatura o godz. $6,9,12,15,18$ wynosiła odpowiednio $8^\\circ$C, $12^\\circ$C, $17^\\circ$C, $19^\\circ$C, $14^\\circ$C. Jakie punkty zaznaczysz na wykresie?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Każdy pomiar to para (godzina; temperatura).",
+              "zapis": "(6;8),\\ (9;12),\\ (12;17),\\ (15;19),\\ (18;14)"
+            },
+            {
+              "id": "s2",
+              "tekst": "Punkty łączymy kolejno odcinkami."
+            }
+          ],
+          "odpowiedz": "Zaznaczamy pięć punktów i łączymy je odcinkami; najwyższą temperaturę widać o godz. $15$."
         }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "klasy": [
+            6,
+            7
+          ],
+          "blad": "Pominięcie kontroli sumy: w tabeli jest razem $19$ odpowiedzi przy $20$ ankietowanych.",
+          "poprawnie": "Suma w tabeli musi być równa liczbie odpowiedzi. Przejrzyj dane jeszcze raz i znajdź pominiętą odpowiedź."
+        },
+        {
+          "id": "e2",
+          "klasy": [
+            6,
+            7
+          ],
+          "blad": "Nierówne odstępy na osi pionowej: $0$, $2$, $5$, $6$, $10$.",
+          "poprawnie": "Podziałka musi mieć równe odstępy, np. co $2$: $0$, $2$, $4$, $6$, $8$, $10$."
+        },
+        {
+          "id": "e3",
+          "klasy": [
+            6,
+            7
+          ],
+          "blad": "Odczytanie wysokości słupka jako liczby osób bez uwzględnienia podziałki (jedna kratka to $2$ osoby): słupek o $3$ kratkach to $3$ osoby.",
+          "poprawnie": "Mnożymy przez wartość kratki: $3\\cdot 2=6$ osób."
+        },
+        {
+          "id": "e4",
+          "klasy": [
+            6,
+            7
+          ],
+          "blad": "Traktowanie tej samej odpowiedzi jako dwóch kategorii (np. „pies” i „Pies”).",
+          "poprawnie": "To jedna kategoria. Przed liczeniem ujednolicamy nazwy."
+        },
+        {
+          "id": "e5",
+          "klasy": [
+            6,
+            7
+          ],
+          "blad": "Rozpoczęcie osi pionowej od $5$ zamiast od $0$.",
+          "poprawnie": "Oś zaczyna się od $0$. Inaczej słupki wyglądają na bardzo różne, choć liczby są zbliżone."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            7
+          ],
+          "blad": "Rysowanie wycinków diagramu kołowego „na oko”, bez obliczania kątów.",
+          "poprawnie": "Oblicz kąt każdego wycinka (część całości razy $360^\\circ$) i sprawdź, że suma wynosi $360^\\circ$."
+        },
+        {
+          "id": "e7",
+          "klasy": [
+            7
+          ],
+          "blad": "Przyjęcie, że $25\\%$ danych to wycinek o kącie $25^\\circ$.",
+          "poprawnie": "Jeden procent to $3{,}6^\\circ$, więc $25\\%$ to $90^\\circ$."
+        },
+        {
+          "id": "e8",
+          "klasy": [
+            7
+          ],
+          "blad": "Zmieniająca się skala na jednej osi: odstępy kratek raz po $2$, raz po $5$.",
+          "poprawnie": "Skala na osi ma być stała; równe odstępy oznaczają równe przyrosty."
+        },
+        {
+          "id": "e9",
+          "klasy": [
+            7
+          ],
+          "blad": "Użycie diagramu kołowego do przedstawienia zmian temperatury w ciągu dnia.",
+          "poprawnie": "Zmiany w czasie pokazuje wykres liniowy; diagram kołowy przedstawia części całości."
+        }
+      ],
+      "prerekwizyty": [
+        "dane.odczytywanie-danych"
       ],
       "grafiki": [
         {
@@ -766,54 +1221,347 @@
           "opis": "Po lewej tabela kreskowa z odpowiedziami 20 uczniów na pytanie o ulubione zwierzę: pies 9 kresek, kot 6, chomik 3 i ryba 2. Piąta kreska w grupie jest przekreślona. Pod tabelą suma 9 plus 6 plus 3 plus 2 daje 20. Po prawej diagram słupkowy z słupkami o wysokościach 9, 6, 3 i 2.",
           "podpis": "Od zliczania kreskami do diagramu słupkowego: $9+6+3+2=20$ uczniów.",
           "klasy": [
-            6
+            6,
+            7
           ]
+        },
+        {
+          "id": "diagram-kolowy",
+          "klasy": [
+            7
+          ],
+          "plik": "dane/diagram-kolowy.svg",
+          "opis": "Diagram kołowy podzielony na cztery wycinki: A 40 procent o kącie 144 stopnie, B 30 procent o kącie 108 stopni, C 20 procent o kącie 72 stopnie i D 10 procent o kącie 36 stopni. Obok legenda z kolorami i zasada, że całe koło to 100 procent i 360 stopni, więc jeden procent odpowiada 3,6 stopnia.",
+          "podpis": "Diagram kołowy: $100\\%$ to $360^\\circ$, więc $1\\%$ to $3{,}6^\\circ$."
+        }
+      ]
+    },
+    {
+      "id": "dane.srednia-arytmetyczna",
+      "tytul": "Średnia arytmetyczna",
+      "temat": "dane",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "kl7.srednia-cennik",
+        "kl7.srednia-tabela"
+      ],
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.XIII.3"
+      ],
+      "synonimy": [
+        "średnia",
+        "średnia z liczb",
+        "średnia z tabeli",
+        "średnia cena",
+        "średnia ważona",
+        "średnia ocen",
+        "brakująca dana",
+        "średnia grupy"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "definicja",
+          "tekst": "Średnia arytmetyczna $n$ liczb to ich suma podzielona przez $n$: $\\bar{x}=\\frac{x_1+x_2+\\ldots+x_n}{n}$. Mówi, jaką wartość miałaby każda z danych, gdyby wszystkie były równe i ich suma pozostała taka sama."
+        },
+        {
+          "id": "b2",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Np. oceny $4,5,3,4,4$ dają sumę $20$, a średnia to $20:5=4$. Średnia leży między najmniejszą a największą daną i nie musi być jedną z danych. Dane równe $0$ też liczymy do $n$."
+        },
+        {
+          "id": "b3",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Średnia z tabeli: gdy wartość $x_i$ występuje $n_i$ razy, mnożymy wartość przez liczbę jej wystąpień, dodajemy iloczyny i dzielimy przez łączną liczbę danych: $\\bar{x}=\\frac{x_1n_1+x_2n_2+\\ldots}{n_1+n_2+\\ldots}$. Mianownik to suma liczności, a nie liczba wierszy tabeli."
+        },
+        {
+          "id": "b4",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Średnia cena (cennik): łączny koszt dzielimy przez łączną liczbę sztuk. Gdy kupiono $4$ bułki po $1{,}50$ zł i $6$ jogurtów po $2{,}50$ zł, to koszt wynosi $4\\cdot 1{,}5+6\\cdot 2{,}5=21$ zł, a średnia cena jednej sztuki to $21:10=2{,}10$ zł. Nie jest to średnia z dwóch cen: $(1{,}5+2{,}5):2=2$."
+        },
+        {
+          "id": "b5",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Brakująca dana: z definicji suma danych to średnia razy liczba danych, $x_1+\\ldots+x_n=n\\cdot\\bar{x}$. Jeśli średnia pięciu liczb to $12$, to ich suma wynosi $60$; znając cztery liczby, odejmujemy je od $60$ i otrzymujemy piątą."
+        },
+        {
+          "id": "b6",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Zmiana średniej po dopisaniu danej: liczymy nową sumę (stara suma plus nowa dana) i dzielimy przez nową liczbę danych. Jeśli średnia czterech liczb to $8$, a dopisano $18$, to nowa średnia wynosi $\\frac{4\\cdot 8+18}{5}=10$."
+        },
+        {
+          "id": "b7",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "tekst",
+          "tekst": "Łączenie grup: średnią z dwóch grup liczymy z sum, a nie ze średnich. Gdy w grupie $n_1$ osób średnia to $\\bar{x}_1$, a w grupie $n_2$ osób $\\bar{x}_2$, to średnia wspólna wynosi $\\frac{n_1\\bar{x}_1+n_2\\bar{x}_2}{n_1+n_2}$. Grupa większa ma większy wpływ na wynik."
+        },
+        {
+          "id": "b8",
+          "klasy": [
+            7
+          ],
+          "rodzaj": "uwaga",
+          "tekst": "Średnia z dwóch średnich $\\frac{\\bar{x}_1+\\bar{x}_2}{2}$ jest poprawna tylko wtedy, gdy grupy mają tyle samo elementów."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Średnia arytmetyczna",
+          "zapis": "\\bar{x}=\\frac{x_1+x_2+\\ldots+x_n}{n}"
+        },
+        {
+          "id": "w2",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Suma danych ze średniej",
+          "zapis": "x_1+x_2+\\ldots+x_n=n\\cdot\\bar{x}"
+        },
+        {
+          "id": "w3",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Średnia z tabeli",
+          "zapis": "\\bar{x}=\\frac{x_1n_1+x_2n_2+\\ldots+x_kn_k}{n_1+n_2+\\ldots+n_k}",
+          "opis": "$n_i$ – liczba wystąpień wartości $x_i$."
+        },
+        {
+          "id": "w4",
+          "klasy": [
+            7
+          ],
+          "nazwa": "Średnia z dwóch grup",
+          "zapis": "\\bar{x}=\\frac{n_1\\bar{x}_1+n_2\\bar{x}_2}{n_1+n_2}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            7
+          ],
+          "tresc": "Oceny z matematyki to $4,5,3,4,4$. Oblicz średnią.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dodajemy wszystkie oceny.",
+              "zapis": "4+5+3+4+4=20"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy przez liczbę ocen.",
+              "zapis": "20:5=4"
+            }
+          ],
+          "odpowiedz": "Średnia ocen wynosi $4$."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            7
+          ],
+          "tresc": "W tabeli podano oceny i liczby uczniów: ocena $2$ – $1$ uczeń, $3$ – $4$ uczniów, $4$ – $3$ uczniów, $5$ – $2$ uczniów. Oblicz średnią ocen.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Liczba uczniów i suma ocen.",
+              "zapis": "1+4+3+2=10\\quad 2\\cdot 1+3\\cdot 4+4\\cdot 3+5\\cdot 2=36"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy sumę ocen przez liczbę uczniów.",
+              "zapis": "36:10=3{,}6"
+            }
+          ],
+          "odpowiedz": "Średnia ocen to $3{,}6$."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            7
+          ],
+          "tresc": "Kupiono $4$ bułki po $1{,}50$ zł i $6$ jogurtów po $2{,}50$ zł. Jaka jest średnia cena jednej sztuki?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Łączny koszt.",
+              "zapis": "4\\cdot 1{,}5+6\\cdot 2{,}5=6+15=21"
+            },
+            {
+              "id": "s2",
+              "tekst": "Liczba sztuk to $10$.",
+              "zapis": "21:10=2{,}1"
+            }
+          ],
+          "odpowiedz": "Średnia cena to $2{,}10$ zł."
+        },
+        {
+          "id": "p4",
+          "klasy": [
+            7
+          ],
+          "tresc": "Średnia z pięciu liczb wynosi $12$. Cztery z nich to $10$, $14$, $9$, $13$. Jaka jest piąta?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Suma pięciu liczb.",
+              "zapis": "5\\cdot 12=60"
+            },
+            {
+              "id": "s2",
+              "tekst": "Suma czterech znanych.",
+              "zapis": "10+14+9+13=46"
+            },
+            {
+              "id": "s3",
+              "tekst": "Piąta liczba.",
+              "zapis": "60-46=14"
+            }
+          ],
+          "odpowiedz": "Piąta liczba to $14$."
+        },
+        {
+          "id": "p5",
+          "klasy": [
+            7
+          ],
+          "tresc": "Średnia czterech liczb to $8$. Dopisano liczbę $18$. Jaka jest nowa średnia?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dotychczasowa suma.",
+              "zapis": "4\\cdot 8=32"
+            },
+            {
+              "id": "s2",
+              "tekst": "Nowa suma i nowa liczba danych.",
+              "zapis": "\\frac{32+18}{5}=\\frac{50}{5}=10"
+            }
+          ],
+          "odpowiedz": "Nowa średnia to $10$."
+        },
+        {
+          "id": "p6",
+          "klasy": [
+            7
+          ],
+          "tresc": "W klasie A (20 uczniów) średnia z testu to $15$ pkt, a w klasie B (30 uczniów) $20$ pkt. Jaka jest średnia obu klas razem?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Sumy punktów w klasach.",
+              "zapis": "20\\cdot 15=300\\quad 30\\cdot 20=600"
+            },
+            {
+              "id": "s2",
+              "tekst": "Suma punktów podzielona przez liczbę uczniów.",
+              "zapis": "\\frac{300+600}{50}=18"
+            }
+          ],
+          "odpowiedz": "Średnia obu klas to $18$ pkt (nie $17{,}5$)."
+        },
+        {
+          "id": "p7",
+          "klasy": [
+            7
+          ],
+          "tresc": "Po czterech testach średnia Oli to $70$ pkt. Ile punktów musi uzyskać z piątego, aby średnia z pięciu testów wynosiła $72$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Potrzebna suma pięciu testów.",
+              "zapis": "5\\cdot 72=360"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dotychczasowa suma i brakujące punkty.",
+              "zapis": "4\\cdot 70=280\\quad 360-280=80"
+            }
+          ],
+          "odpowiedz": "Z piątego testu musi uzyskać $80$ pkt."
         }
       ],
       "typoweBledy": [
         {
           "id": "e1",
           "klasy": [
-            6
+            7
           ],
-          "blad": "Pominięcie kontroli sumy: w tabeli jest razem $19$ odpowiedzi przy $20$ ankietowanych.",
-          "poprawnie": "Suma w tabeli musi być równa liczbie odpowiedzi. Przejrzyj dane jeszcze raz i znajdź pominiętą odpowiedź."
+          "blad": "Dzielenie przez liczbę wierszy tabeli: średnia z tabeli ocen $2,3,4,5$ obliczona jako $(2+3+4+5):4$.",
+          "poprawnie": "Każdą ocenę mnożymy przez liczbę wystąpień i dzielimy przez łączną liczbę danych."
         },
         {
           "id": "e2",
           "klasy": [
-            6
+            7
           ],
-          "blad": "Nierówne odstępy na osi pionowej: $0$, $2$, $5$, $6$, $10$.",
-          "poprawnie": "Podziałka musi mieć równe odstępy, np. co $2$: $0$, $2$, $4$, $6$, $8$, $10$."
+          "blad": "Średnia z dwóch średnich: grupy po $20$ i $30$ osób, średnie $15$ i $20$ dają $(15+20):2=17{,}5$.",
+          "poprawnie": "Liczymy z sum: $\\frac{20\\cdot 15+30\\cdot 20}{50}=18$."
         },
         {
           "id": "e3",
           "klasy": [
-            6
+            7
           ],
-          "blad": "Odczytanie wysokości słupka jako liczby osób bez uwzględnienia podziałki (jedna kratka to $2$ osoby): słupek o $3$ kratkach to $3$ osoby.",
-          "poprawnie": "Mnożymy przez wartość kratki: $3\\cdot 2=6$ osób."
+          "blad": "Pominięcie danej równej $0$ przy liczeniu $n$.",
+          "poprawnie": "Zero też jest daną: zwiększa liczbę danych, a nie zmienia sumy."
         },
         {
           "id": "e4",
           "klasy": [
-            6
+            7
           ],
-          "blad": "Traktowanie tej samej odpowiedzi jako dwóch kategorii (np. „pies” i „Pies”).",
-          "poprawnie": "To jedna kategoria. Przed liczeniem ujednolicamy nazwy."
+          "blad": "Średnia cena jako średnia z cen: ceny $1{,}50$ zł i $2{,}50$ zł dają $2$ zł, mimo różnych liczb sztuk.",
+          "poprawnie": "Łączny koszt dzielimy przez łączną liczbę sztuk."
         },
         {
           "id": "e5",
           "klasy": [
-            6
+            7
           ],
-          "blad": "Rozpoczęcie osi pionowej od $5$ zamiast od $0$.",
-          "poprawnie": "Oś zaczyna się od $0$. Inaczej słupki wyglądają na bardzo różne, choć liczby są zbliżone."
+          "blad": "Średnia jako środek zakresu: dla $2,3,3,10$ średnia to $(2+10):2=6$.",
+          "poprawnie": "Dodajemy wszystkie dane: $(2+3+3+10):4=4{,}5$."
+        },
+        {
+          "id": "e6",
+          "klasy": [
+            7
+          ],
+          "blad": "Brakująca dana policzona jako różnica średniej i danych: $12-10-14-9-13$.",
+          "poprawnie": "Najpierw suma całkowita: $5\\cdot 12=60$, potem odejmujemy znane dane."
         }
       ],
       "prerekwizyty": [
-        "dane.odczytywanie-danych"
+        "dane.odczytywanie-danych",
+        "liczby.dzialania-na-naturalnych"
       ]
     }
   ]

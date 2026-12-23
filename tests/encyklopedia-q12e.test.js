@@ -33,7 +33,7 @@ test('walidator Q12a: brak błędów, 28 haseł', () => {
 test('pliki publiczne indeks.json i mapa.json są aktualne', () => {
   assert.equal(wczytaj('../public/data/encyklopedia/indeks.json'), serializuj(wynik.indeks));
   assert.equal(wczytaj('../public/data/encyklopedia/mapa.json'), serializuj(wynik.mapa));
-  assert.equal(wynik.indeks.liczbaHasel, 54); // Q12h: 43 hasła klas IV–V + 11 nowych haseł klasy VI
+  assert.equal(wynik.indeks.liczbaHasel, 64); // Q12i: 54 hasła klas IV–VI + 10 nowych haseł klasy VII
 });
 
 test('hasła zgodne z katalogiem Q12d: id, tytuł, temat, typ, wymagania, prerekwizyty', () => {
