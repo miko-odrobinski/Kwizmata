@@ -6,7 +6,7 @@ import {
   LICZBY_PYTAN, dzialyDoWyboru, przygotujQuiz, utworzSesje, formatCzasu, formatProcentu, naTex, zlaczJednostki, podzielTex,
 } from './aplikacja/logika.js';
 import { utworzWyjscie, utworzStraznika } from './aplikacja/wyjscie.js';
-import { linkiZagadnienia } from './encyklopedia/powiazania.js';
+import { pozycjeZagadnien } from './encyklopedia/powiazania.js';
 
 const LITERY = ['A', 'B', 'C', 'D'];
 const $ = (id) => document.getElementById(id);
@@ -93,30 +93,22 @@ function pokazDzialy() {
       etykieta.append(input, element('span', '', d.nazwa));
       const szczegoly = element('details');
       szczegoly.append(element('summary', '', `Zagadnienia (${d.zagadnienia.length})`));
-      // Każde zagadnienie to osobny element z własnymi linkami do gotowych haseł Kompendium
-      // (tylko z mapy zagadnień; hasło wspólne dla kilku zagadnień jest linkowane przy pierwszym).
+      // Zagadnienie z gotowym hasłem Kompendium jest jednym linkiem z samą nazwą; bez hasła – zwykły tekst.
       const lista = element('ul', 'zagadnienia');
-      const widziane = new Set();
-      d.zagadnienia.forEach((nazwa, i) => {
+      const pozycje = encyklopedia
+        ? pozycjeZagadnien(encyklopedia.mapa, encyklopedia.indeks, wybranaKlasa(), d)
+        : d.zagadnienia.map((nazwa) => ({ nazwa, href: null }));
+      for (const p of pozycje) {
         const li = element('li', 'zagadnienie');
-        li.append(element('span', 'zagadnienie-nazwa', nazwa));
-        const linki = encyklopedia ? linkiZagadnienia(encyklopedia.mapa, encyklopedia.indeks, wybranaKlasa(), d.zagadnieniaId[i]) : [];
-        const nowe = linki.filter((l) => !widziane.has(l.id));
-        nowe.forEach((l) => widziane.add(l.id));
-        if (nowe.length) {
-          const linkiLista = element('ul', 'powiazania');
-          linkiLista.setAttribute('aria-label', `Hasła w Kompendium: ${nazwa}`);
-          for (const l of nowe) {
-            const a = element('a', 'powiazanie', `Kompendium: ${l.tytul}`);
-            a.href = l.href;
-            const lk = element('li');
-            lk.append(a);
-            linkiLista.append(lk);
-          }
-          li.append(linkiLista);
+        if (p.href) {
+          const a = element('a', 'zagadnienie-link', p.nazwa);
+          a.href = p.href;
+          li.append(a);
+        } else {
+          li.append(element('span', 'zagadnienie-nazwa', p.nazwa));
         }
         lista.append(li);
-      });
+      }
       szczegoly.append(lista);
       pole.append(etykieta, szczegoly);
       return pole;

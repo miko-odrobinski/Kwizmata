@@ -11,7 +11,7 @@ import * as L from '../public/js/encyklopedia/logika.js';
 import { utworzWidok } from '../public/js/encyklopedia/widok.js';
 import { utworzRenderer } from '../public/js/encyklopedia/matematyka.js';
 import { wczytajPodstawy } from '../public/js/encyklopedia/dane.js';
-import { linkiZagadnienia, adresHasla } from '../public/js/encyklopedia/powiazania.js';
+import { linkiZagadnienia, adresHasla, pozycjeZagadnien } from '../public/js/encyklopedia/powiazania.js';
 import { dzialyDoWyboru } from '../public/js/aplikacja/logika.js';
 
 const tekst = (p) => readFileSync(new URL(p, import.meta.url), 'utf8');
@@ -231,4 +231,46 @@ test('quiz.js: powiązania i linki są podpięte, quiz działa bez danych Encykl
   const quiz = tekst('../public/js/quiz.js');
   assert.match(quiz, /from '\.\/encyklopedia\/powiazania\.js'/);
   assert.match(quiz, /catch \{ encyklopedia = null; \}/);
+});
+
+test('pozycjeZagadnien (Q17): każde zagadnienie raz, link tylko z samą nazwą, poprawne haslo/klasa/zag', () => {
+  let zLinkiem = 0;
+  let bezLinku = 0;
+  for (const k of L.KLASY) {
+    for (const poziom of [1, 2, 3]) {
+      for (const d of dzialyDoWyboru(program, poziom, k)) {
+        const poz = pozycjeZagadnien(mapa, indeks, k, d);
+        assert.deepEqual(poz.map((p) => p.nazwa), d.zagadnienia, 'kolejność i liczba jak w dziale');
+        assert.equal(new Set(poz.map((p) => p.nazwa)).size, poz.length, `bez powtórzeń nazw: ${d.id}`);
+        poz.forEach((p, i) => {
+          const idZ = d.zagadnieniaId[i];
+          const oczekiwane = linkiZagadnienia(mapa, indeks, k, idZ)[0];
+          if (!oczekiwane) { assert.equal(p.href, null, `${idZ}: bez hasła nie ma linku`); bezLinku += 1; return; }
+          const h = new URLSearchParams(p.href.split('#')[1]);
+          assert.ok(p.href.startsWith('encyklopedia.html#'));
+          assert.equal(h.get('haslo'), oczekiwane.id);
+          assert.ok(idyIndeksu.has(h.get('haslo')), 'globalne id istnieje w indeksie');
+          assert.equal(h.get('klasa'), String(k));
+          assert.equal(h.get('zag'), idZ);
+          assert.ok(wszystkieZag.has(idZ));
+          zLinkiem += 1;
+        });
+      }
+    }
+  }
+  assert.ok(zLinkiem > 0, 'są pozycje z linkiem');
+  const d4 = dzialyDoWyboru(program, 1, 4)[0];
+  const bezPierwszego = { zagadnienia: { ...mapa.zagadnienia, [d4.zagadnieniaId[0]]: undefined } };
+  const poz4 = pozycjeZagadnien(bezPierwszego, indeks, 4, d4);
+  assert.equal(poz4[0].href, null, 'zagadnienie bez hasła: sama nazwa');
+  assert.ok(poz4.slice(1).every((p) => p.href), 'pozostałe zachowują linki');
+  assert.deepEqual(pozycjeZagadnien(null, null, 4, { zagadnienia: ['A'], zagadnieniaId: ['x'] }), [{ nazwa: 'A', href: null }]);
+});
+
+test('quiz.js (Q17): link ma samą nazwę, bez prefiksu „Kompendium:” i bez osobnego akapitu', () => {
+  const quiz = tekst('../public/js/quiz.js');
+  assert.doesNotMatch(quiz, /Kompendium:/);
+  assert.match(quiz, /element\('a', 'zagadnienie-link', p\.nazwa\)/);
+  assert.match(quiz, /element\('span', 'zagadnienie-nazwa', p\.nazwa\)/);
+  assert.doesNotMatch(quiz, /join\(', '\)/);
 });

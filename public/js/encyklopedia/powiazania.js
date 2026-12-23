@@ -21,3 +21,12 @@ export function linkiZagadnienia(mapa, indeks, klasa, idZagadnienia) {
     .filter((h) => h && h.klasy.includes(klasa))
     .map((h) => ({ id: h.id, tytul: tytulHasla(h, klasa), href: adresHasla(h.id, klasa, idZagadnienia) }));
 }
+
+// Pozycje listy „Zagadnienia” działu w quizie: [{ nazwa, href }] w kolejności działu. Zagadnienie z gotowym hasłem
+// dostaje adres pierwszego hasła (haslo, klasa, zag); bez hasła href to null i nazwa nie jest klikalna.
+export function pozycjeZagadnien(mapa, indeks, klasa, dzial) {
+  return dzial.zagadnienia.map((nazwa, i) => ({
+    nazwa,
+    href: linkiZagadnienia(mapa, indeks, klasa, dzial.zagadnieniaId[i])[0]?.href ?? null,
+  }));
+}
