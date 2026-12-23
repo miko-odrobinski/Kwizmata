@@ -1,6 +1,6 @@
 {
   "wersja": 1,
-  "liczbaHasel": 32,
+  "liczbaHasel": 35,
   "hasla": [
     {
       "id": "bryly.rozpoznawanie-bryl",
@@ -901,6 +901,155 @@
         "mianowane",
         "wyrazenia",
         "wyrazenie"
+      ]
+    },
+    {
+      "id": "podzielnosc.cechy-podzielnosci",
+      "tytul": "Cechy podzielności",
+      "temat": "podzielnosc",
+      "typ": "twierdzenie",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.cechy-podzielnosci"
+      ],
+      "synonimy": [
+        "podzielność przez 2",
+        "podzielność przez 3",
+        "podzielność przez 4",
+        "podzielność przez 5",
+        "podzielność przez 9",
+        "podzielność przez 10",
+        "podzielność przez 100",
+        "liczba parzysta",
+        "suma cyfr",
+        "dzielenie bez reszty"
+      ],
+      "frazy": [
+        "cechy podzielnosci",
+        "dzielenie bez reszty",
+        "liczba parzysta",
+        "podzielnosc przez 10",
+        "podzielnosc przez 100",
+        "podzielnosc przez 2",
+        "podzielnosc przez 3",
+        "podzielnosc przez 4",
+        "podzielnosc przez 5",
+        "podzielnosc przez 9",
+        "suma cyfr"
+      ],
+      "szukaj": [
+        "10",
+        "100",
+        "2",
+        "3",
+        "4",
+        "5",
+        "9",
+        "bez",
+        "cechy",
+        "cyfr",
+        "dzielenie",
+        "liczba",
+        "parzysta",
+        "podzielnosc",
+        "podzielnosci",
+        "przez",
+        "reszty",
+        "suma"
+      ]
+    },
+    {
+      "id": "podzielnosc.liczby-pierwsze-rozklad",
+      "tytul": "Liczby pierwsze i rozkład na czynniki pierwsze",
+      "temat": "podzielnosc",
+      "typ": "metoda",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.liczby-pierwsze",
+        "kl5.rozklad-na-czynniki"
+      ],
+      "synonimy": [
+        "liczba pierwsza",
+        "liczba złożona",
+        "czynniki pierwsze",
+        "rozkład liczby",
+        "rozkładanie na czynniki",
+        "dzielniki liczby"
+      ],
+      "frazy": [
+        "czynniki pierwsze",
+        "dzielniki liczby",
+        "liczba pierwsza",
+        "liczba zlozona",
+        "liczby pierwsze i rozklad na czynniki pierwsze",
+        "rozklad liczby",
+        "rozkladanie na czynniki"
+      ],
+      "szukaj": [
+        "czynniki",
+        "dzielniki",
+        "i",
+        "liczba",
+        "liczby",
+        "na",
+        "pierwsza",
+        "pierwsze",
+        "rozklad",
+        "rozkladanie",
+        "zlozona",
+        "zlozone"
+      ]
+    },
+    {
+      "id": "podzielnosc.nwd-nww",
+      "tytul": "Wielokrotności, NWD i NWW",
+      "temat": "podzielnosc",
+      "typ": "metoda",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.nwd-nww"
+      ],
+      "synonimy": [
+        "największy wspólny dzielnik",
+        "najmniejsza wspólna wielokrotność",
+        "wielokrotność liczby",
+        "dzielnik liczby",
+        "wspólne dzielniki",
+        "wspólne wielokrotności",
+        "NWD",
+        "NWW"
+      ],
+      "frazy": [
+        "dzielnik liczby",
+        "najmniejsza wspolna wielokrotnosc",
+        "najwiekszy wspolny dzielnik",
+        "nwd",
+        "nww",
+        "wielokrotnosc liczby",
+        "wielokrotnosci, nwd i nww",
+        "wspolne dzielniki",
+        "wspolne wielokrotnosci"
+      ],
+      "szukaj": [
+        "dzielnik",
+        "dzielniki",
+        "i",
+        "liczby",
+        "najmniejsza",
+        "najwiekszy",
+        "nwd",
+        "nww",
+        "wielokrotnosc",
+        "wielokrotnosci",
+        "wspolna",
+        "wspolne",
+        "wspolny"
       ]
     },
     {

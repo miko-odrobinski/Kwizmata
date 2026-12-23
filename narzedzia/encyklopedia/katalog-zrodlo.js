@@ -29,9 +29,9 @@ export const KATALOG = [
   ['liczby.liczby-wymierne', 'Liczby wymierne i ich rozwinięcia dziesiętne', 'pojecie', ['kl7.liczby-wymierne', 'kl6.rozwiniecia'], { pre: ['calkowite.liczby-calkowite', 'ulamki.ulamek-jako-czesc'] }],
 
   // podzielność
-  ['podzielnosc.cechy-podzielnosci', 'Cechy podzielności', 'twierdzenie', ['kl5.cechy-podzielnosci'], { pre: ['liczby.dzielenie-z-reszta'] }],
-  ['podzielnosc.liczby-pierwsze-rozklad', 'Liczby pierwsze i rozkład na czynniki pierwsze', 'metoda', ['kl5.liczby-pierwsze', 'kl5.rozklad-na-czynniki'], { pre: ['podzielnosc.cechy-podzielnosci'] }],
-  ['podzielnosc.nwd-nww', 'Wielokrotności, NWD i NWW', 'metoda', ['kl5.nwd-nww'], { pre: ['podzielnosc.liczby-pierwsze-rozklad'], pow: ['ulamki.skracanie-rozszerzanie'] }],
+  ['podzielnosc.cechy-podzielnosci', 'Cechy podzielności', 'twierdzenie', ['kl5.cechy-podzielnosci'], { status: 'gotowe', pre: ['liczby.dzielenie-z-reszta'] }],
+  ['podzielnosc.liczby-pierwsze-rozklad', 'Liczby pierwsze i rozkład na czynniki pierwsze', 'metoda', ['kl5.liczby-pierwsze', 'kl5.rozklad-na-czynniki'], { status: 'gotowe', pre: ['podzielnosc.cechy-podzielnosci'] }],
+  ['podzielnosc.nwd-nww', 'Wielokrotności, NWD i NWW', 'metoda', ['kl5.nwd-nww'], { status: 'gotowe', pre: ['podzielnosc.liczby-pierwsze-rozklad'], pow: ['ulamki.skracanie-rozszerzanie'] }],
 
   // ułamki
   ['ulamki.ulamek-jako-czesc', 'Ułamek jako część całości i iloraz', 'pojecie', ['kl4.czesc-calosci', 'kl4.iloraz'], { status: 'gotowe', pre: ['liczby.dzielenie-z-reszta'], grafika: 'modele części całości (figury podzielone na równe części)' }],

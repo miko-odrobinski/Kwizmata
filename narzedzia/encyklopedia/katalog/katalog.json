@@ -3051,7 +3051,7 @@
       "tytul": "Cechy podzielności",
       "temat": "podzielnosc",
       "typ": "twierdzenie",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         5,
         6,
@@ -3114,7 +3114,7 @@
       "tytul": "Liczby pierwsze i rozkład na czynniki pierwsze",
       "temat": "podzielnosc",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         5,
         6,
@@ -3181,7 +3181,7 @@
       "tytul": "Wielokrotności, NWD i NWW",
       "temat": "podzielnosc",
       "typ": "metoda",
-      "status": "do-napisania",
+      "status": "gotowe",
       "klasy": [
         5,
         6,

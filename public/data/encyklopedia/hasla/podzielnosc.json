@@ -1,0 +1,734 @@
+{
+  "temat": "podzielnosc",
+  "hasla": [
+    {
+      "id": "podzielnosc.cechy-podzielnosci",
+      "tytul": "Cechy podzielności",
+      "temat": "podzielnosc",
+      "typ": "twierdzenie",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.cechy-podzielnosci"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.II.6"
+      ],
+      "synonimy": [
+        "podzielność przez 2",
+        "podzielność przez 3",
+        "podzielność przez 4",
+        "podzielność przez 5",
+        "podzielność przez 9",
+        "podzielność przez 10",
+        "podzielność przez 100",
+        "liczba parzysta",
+        "suma cyfr",
+        "dzielenie bez reszty"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Liczba naturalna $a$ jest podzielna przez liczbę naturalną $b$ (różną od $0$), gdy dzielenie $a:b$ daje resztę $0$, czyli gdy $a=b\\cdot k$ dla pewnej liczby naturalnej $k$. Np. $24$ jest podzielna przez $6$, bo $24=6\\cdot 4$. Cecha podzielności to prosta reguła, która pozwala sprawdzić podzielność po cyfrach liczby – bez wykonywania dzielenia."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Cechy zależne od ostatnich cyfr. Liczba jest podzielna przez $2$, gdy jej cyfrą jedności jest $0$, $2$, $4$, $6$ lub $8$ (liczba parzysta). Jest podzielna przez $5$, gdy kończy się cyfrą $0$ lub $5$. Jest podzielna przez $10$, gdy kończy się cyfrą $0$. Jest podzielna przez $100$, gdy kończy się dwoma zerami."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Podzielność przez $4$: liczba jest podzielna przez $4$, gdy liczba utworzona z jej dwóch ostatnich cyfr jest podzielna przez $4$ (albo gdy liczba kończy się dwoma zerami). Np. $316$: liczba $16=4\\cdot 4$, więc $316$ dzieli się przez $4$."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Cechy zależne od sumy cyfr. Liczba jest podzielna przez $3$, gdy suma jej cyfr jest podzielna przez $3$. Liczba jest podzielna przez $9$, gdy suma jej cyfr jest podzielna przez $9$. Np. $2457$: $2+4+5+7=18$, a $18$ dzieli się przez $3$ i przez $9$, więc $2457$ dzieli się przez $3$ i przez $9$."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "wskazowka",
+          "tekst": "Gdy suma cyfr jest duża, możesz dodać jej cyfry jeszcze raz, np. dla $98765$: $9+8+7+6+5=35$, a $3+5=8$ – nie dzieli się ani przez $3$, ani przez $9$. Każda liczba podzielna przez $9$ jest też podzielna przez $3$, ale nie odwrotnie: $12$ dzieli się przez $3$, a przez $9$ już nie."
+        },
+        {
+          "id": "b6",
+          "rodzaj": "uwaga",
+          "tekst": "Liczba $0$ jest podzielna przez każdą liczbę naturalną różną od $0$, bo $0=b\\cdot 0$. Cecha podzielności przez $2$ dotyczy cyfry jedności, a nie całej liczby: liczba $2013$ zawiera cyfrę $2$, ale jest nieparzysta."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Podzielność przez 2",
+          "zapis": "c\\in\\{0,2,4,6,8\\}",
+          "opis": "Cyfra jedności $c$ jest parzysta."
+        },
+        {
+          "id": "w2",
+          "nazwa": "Podzielność przez 5",
+          "zapis": "c\\in\\{0,5\\}",
+          "opis": "Cyfra jedności $c$ to $0$ albo $5$."
+        },
+        {
+          "id": "w3",
+          "nazwa": "Podzielność przez 10",
+          "zapis": "c=0",
+          "opis": "Cyfra jedności $c$ jest zerem."
+        },
+        {
+          "id": "w4",
+          "nazwa": "Podzielność przez 100",
+          "zapis": "\\overline{\\ldots 00}",
+          "opis": "Dwie ostatnie cyfry są zerami."
+        },
+        {
+          "id": "w5",
+          "nazwa": "Podzielność przez 4",
+          "zapis": "4\\mid\\overline{ab}",
+          "opis": "Liczba $\\overline{ab}$ utworzona z dwóch ostatnich cyfr dzieli się przez $4$ (także $00$)."
+        },
+        {
+          "id": "w6",
+          "nazwa": "Podzielność przez 3",
+          "zapis": "3\\mid s",
+          "opis": "Suma cyfr $s$ dzieli się przez $3$."
+        },
+        {
+          "id": "w7",
+          "nazwa": "Podzielność przez 9",
+          "zapis": "9\\mid s",
+          "opis": "Suma cyfr $s$ dzieli się przez $9$."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Wybierz dzielnik, o który pytasz: $2$, $3$, $4$, $5$, $9$, $10$ lub $100$."
+        },
+        {
+          "id": "k2",
+          "tekst": "Dla $2$, $5$ i $10$ spójrz na cyfrę jedności, a dla $100$ – na dwie ostatnie cyfry (muszą być zerami)."
+        },
+        {
+          "id": "k3",
+          "tekst": "Dla $4$ utwórz liczbę z dwóch ostatnich cyfr i sprawdź, czy dzieli się przez $4$."
+        },
+        {
+          "id": "k4",
+          "tekst": "Dla $3$ i $9$ dodaj wszystkie cyfry liczby i sprawdź, czy suma dzieli się przez $3$ lub przez $9$."
+        },
+        {
+          "id": "k5",
+          "tekst": "Jeśli cecha jest spełniona, liczba jest podzielna; jeśli nie – nie jest podzielna (reszta jest różna od $0$)."
+        },
+        {
+          "id": "k6",
+          "tekst": "W razie wątpliwości sprawdź wynik dzieleniem lub mnożeniem."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Sprawdź, przez które z liczb $2$, $4$, $5$, $10$, $100$ dzieli się $8400$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Cyfra jedności to $0$, więc liczba dzieli się przez $2$, $5$ i $10$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Liczba kończy się dwoma zerami, więc dzieli się przez $100$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Dwie ostatnie cyfry to $00$, więc liczba dzieli się też przez $4$. Sprawdzenie: $8400:100=84$ i $84:4=21$."
+            }
+          ],
+          "odpowiedz": "$8400$ dzieli się przez $2$, $4$, $5$, $10$ i $100$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Sprawdź, czy liczba $5124$ jest podzielna przez $3$, przez $9$ i przez $4$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Suma cyfr: $5+1+2+4=12$."
+            },
+            {
+              "id": "s2",
+              "tekst": "$12$ dzieli się przez $3$ ($12=3\\cdot 4$), więc $5124$ dzieli się przez $3$. Sprawdzenie: $3\\cdot 1708=5124$."
+            },
+            {
+              "id": "s3",
+              "tekst": "$12$ nie dzieli się przez $9$, więc $5124$ nie dzieli się przez $9$ ($9\\cdot 569=5121$, reszta $3$)."
+            },
+            {
+              "id": "s4",
+              "tekst": "Dwie ostatnie cyfry tworzą liczbę $24=4\\cdot 6$, więc $5124$ dzieli się przez $4$. Sprawdzenie: $4\\cdot 1281=5124$."
+            }
+          ],
+          "odpowiedz": "$5124$ dzieli się przez $3$ i przez $4$, ale nie dzieli się przez $9$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Która z liczb $2316$ i $4502$ jest podzielna przez $4$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "W liczbie $2316$ dwie ostatnie cyfry tworzą $16=4\\cdot 4$ – liczba jest podzielna przez $4$."
+            },
+            {
+              "id": "s2",
+              "tekst": "W liczbie $4502$ dwie ostatnie cyfry tworzą $02=2$, a $2$ nie dzieli się przez $4$ – liczba nie jest podzielna przez $4$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Choć obie liczby są parzyste, sama parzystość nie wystarcza do podzielności przez $4$."
+            }
+          ],
+          "odpowiedz": "Przez $4$ dzieli się $2316$, a $4502$ – nie."
+        },
+        {
+          "id": "p4",
+          "tresc": "Jaką cyfrą należy zastąpić $x$ w liczbie $\\overline{52x}$, aby liczba była podzielna przez $9$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Suma cyfr to $5+2+x=7+x$ i ma być podzielna przez $9$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Cyfra $x$ jest liczbą od $0$ do $9$, więc suma cyfr jest od $7$ do $16$. Jedyna liczba podzielna przez $9$ w tym przedziale to $9$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Zatem $7+x=9$, czyli $x=2$. Sprawdzenie: $522=9\\cdot 58$."
+            }
+          ],
+          "odpowiedz": "Należy wstawić cyfrę $2$ ($x=2$): liczba $522$."
+        },
+        {
+          "id": "p5",
+          "tresc": "Ile jest liczb dwucyfrowych podzielnych przez $5$, ale niepodzielnych przez $10$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Podzielność przez $5$ oznacza cyfrę jedności $0$ lub $5$. Podzielność przez $10$ wykluczamy, więc cyfrą jedności musi być $5$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Takie liczby to $15$, $25$, $35$, $45$, $55$, $65$, $75$, $85$, $95$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Cyfra dziesiątek może być jedną z cyfr od $1$ do $9$, czyli jest $9$ liczb."
+            }
+          ],
+          "odpowiedz": "Jest $9$ takich liczb."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Liczba $1245$ nie jest podzielna przez $3$, bo jej cyfra jedności $5$ nie dzieli się przez $3$.",
+          "poprawnie": "Podzielność przez $3$ sprawdzamy po sumie wszystkich cyfr: $1+2+4+5=12$, a $12$ dzieli się przez $3$. Zatem $1245=3\\cdot 415$ jest podzielna przez $3$."
+        },
+        {
+          "id": "e2",
+          "blad": "Liczba $526$ jest podzielna przez $4$, bo jest parzysta.",
+          "poprawnie": "Parzystość daje tylko podzielność przez $2$. Dla $4$ sprawdzamy dwie ostatnie cyfry: $26$ nie dzieli się przez $4$ ($4\\cdot 6=24$, reszta $2$), więc $526$ nie dzieli się przez $4$."
+        },
+        {
+          "id": "e3",
+          "blad": "Liczba $123$ jest podzielna przez $9$, bo jest podzielna przez $3$.",
+          "poprawnie": "Podzielność przez $3$ nie oznacza podzielności przez $9$. Suma cyfr $1+2+3=6$ nie dzieli się przez $9$ ($9\\cdot 13=117$, reszta $6$)."
+        },
+        {
+          "id": "e4",
+          "blad": "Liczba $250$ jest podzielna przez $100$, bo kończy się zerem.",
+          "poprawnie": "Do podzielności przez $100$ potrzeba dwóch zer na końcu. $250:100=2$, reszta $50$."
+        },
+        {
+          "id": "e5",
+          "blad": "Liczba $25$ jest podzielna przez $10$, bo dzieli się przez $5$.",
+          "poprawnie": "Aby liczba dzieliła się przez $10$, musi kończyć się cyfrą $0$. Liczba $25$ kończy się cyfrą $5$, więc nie dzieli się przez $10$ ($25:10=2$, reszta $5$)."
+        },
+        {
+          "id": "e6",
+          "blad": "Aby sprawdzić podzielność liczby $3612$ przez $9$, trzeba sprawdzić jej dwie ostatnie cyfry: $12$.",
+          "poprawnie": "Podzielność przez $9$ sprawdzamy po sumie cyfr: $3+6+1+2=12$. Liczba $12$ nie dzieli się przez $9$, więc $3612$ nie dzieli się przez $9$."
+        }
+      ],
+      "prerekwizyty": [
+        "liczby.dzielenie-z-reszta"
+      ]
+    },
+    {
+      "id": "podzielnosc.liczby-pierwsze-rozklad",
+      "tytul": "Liczby pierwsze i rozkład na czynniki pierwsze",
+      "temat": "podzielnosc",
+      "typ": "metoda",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.liczby-pierwsze",
+        "kl5.rozklad-na-czynniki"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.II.12",
+        "M.IV-VI.II.14",
+        "M.IV-VI.II.7"
+      ],
+      "synonimy": [
+        "liczba pierwsza",
+        "liczba złożona",
+        "czynniki pierwsze",
+        "rozkład liczby",
+        "rozkładanie na czynniki",
+        "dzielniki liczby"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Liczba pierwsza to liczba naturalna większa od $1$, która ma dokładnie dwa dzielniki: $1$ i samą siebie. Liczba złożona to liczba naturalna większa od $1$, która ma więcej niż dwa dzielniki, czyli dzieli się przez jakąś liczbę inną niż $1$ i ona sama. Np. $7$ jest pierwsza (dzielniki: $1$, $7$), a $12$ jest złożona (dzielniki: $1$, $2$, $3$, $4$, $6$, $12$)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "uwaga",
+          "tekst": "Liczby $0$ i $1$ nie są ani pierwsze, ani złożone. Liczba $2$ jest pierwsza i jest jedyną parzystą liczbą pierwszą – każda inna liczba parzysta większa od $2$ dzieli się przez $2$, więc jest złożona."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Liczby pierwsze mniejsze od $50$: $2$, $3$, $5$, $7$, $11$, $13$, $17$, $19$, $23$, $29$, $31$, $37$, $41$, $43$, $47$."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "wskazowka",
+          "tekst": "Aby sprawdzić, czy liczba mniejsza od $121$ jest pierwsza, wystarczy sprawdzić (cechami podzielności), czy dzieli się przez $2$, $3$, $5$ albo $7$. Jeśli przez żadną z nich – jest pierwsza."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "definicja",
+          "tekst": "Rozkład na czynniki pierwsze to zapisanie liczby złożonej jako iloczynu liczb pierwszych, np. $60=2\\cdot 2\\cdot 3\\cdot 5$. Każda liczba złożona ma taki rozkład i jest on jedyny z dokładnością do kolejności czynników. Czynniki zapisujemy zwykle od najmniejszego do największego."
+        },
+        {
+          "id": "b6",
+          "rodzaj": "tekst",
+          "tekst": "Rozkładu szukamy, dzieląc liczbę kolejno przez najmniejsze możliwe liczby pierwsze i dzieląc dalej uzyskane ilorazy, aż otrzymamy $1$. Korzystamy przy tym z cech podzielności. Dzielniki zapisujemy w kolumnie, np. dla $60$: $2$, $2$, $3$, $5$."
+        },
+        {
+          "id": "b7",
+          "rodzaj": "uwaga",
+          "tekst": "Liczba pierwsza ma „rozkład” złożony z niej samej, np. $13=13$. W rozkładzie na czynniki pierwsze nie występuje liczba $1$."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Sprawdź, czy liczba jest pierwsza: dzieli się tylko przez $1$ i przez siebie. Jeśli tak, rozkład jest gotowy."
+        },
+        {
+          "id": "k2",
+          "tekst": "Znajdź najmniejszą liczbę pierwszą, przez którą dzieli się liczba (użyj cech podzielności przez $2$, $3$, $5$, a potem próbuj $7$, $11$, $13$)."
+        },
+        {
+          "id": "k3",
+          "tekst": "Podziel liczbę przez ten dzielnik. Zapisz dzielnik w kolumnie, a obok – otrzymany iloraz."
+        },
+        {
+          "id": "k4",
+          "tekst": "Powtarzaj to samo dla ilorazu, aż otrzymasz $1$."
+        },
+        {
+          "id": "k5",
+          "tekst": "Zapisz wszystkie dzielniki z kolumny jako iloczyn."
+        },
+        {
+          "id": "k6",
+          "tekst": "Sprawdź wynik, mnożąc czynniki – powinna wyjść pierwsza liczba."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Sprawdź, które z liczb $51$, $53$, $57$ są pierwsze.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$51$: suma cyfr $5+1=6$ dzieli się przez $3$, więc $51=3\\cdot 17$ – liczba złożona."
+            },
+            {
+              "id": "s2",
+              "tekst": "$53$: jest nieparzysta, suma cyfr $8$ nie dzieli się przez $3$, nie kończy się na $0$ ani $5$, a $53$ nie dzieli się przez $7$ ($7\\cdot 7=49$, $7\\cdot 8=56$). Liczba jest mniejsza od $121$, więc to wystarcza – $53$ jest pierwsza."
+            },
+            {
+              "id": "s3",
+              "tekst": "$57$: suma cyfr $12$ dzieli się przez $3$, więc $57=3\\cdot 19$ – liczba złożona."
+            }
+          ],
+          "odpowiedz": "Pierwsza jest tylko $53$; liczby $51$ i $57$ są złożone."
+        },
+        {
+          "id": "p2",
+          "tresc": "Rozłóż liczbę $60$ na czynniki pierwsze.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$60:2=30$."
+            },
+            {
+              "id": "s2",
+              "tekst": "$30:2=15$."
+            },
+            {
+              "id": "s3",
+              "tekst": "$15:3=5$."
+            },
+            {
+              "id": "s4",
+              "tekst": "$5:5=1$ – koniec dzielenia."
+            },
+            {
+              "id": "s5",
+              "tekst": "Dzielniki to $2$, $2$, $3$, $5$. Sprawdzenie: $2\\cdot 2\\cdot 3\\cdot 5=4\\cdot 15=60$."
+            }
+          ],
+          "odpowiedz": "$60=2\\cdot 2\\cdot 3\\cdot 5$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Rozłóż liczbę $168$ na czynniki pierwsze.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$168:2=84$, $84:2=42$, $42:2=21$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Liczba $21$ jest nieparzysta; suma cyfr $3$ dzieli się przez $3$, więc $21:3=7$."
+            },
+            {
+              "id": "s3",
+              "tekst": "$7$ jest liczbą pierwszą: $7:7=1$."
+            },
+            {
+              "id": "s4",
+              "tekst": "Sprawdzenie: $2\\cdot 2\\cdot 2\\cdot 3\\cdot 7=8\\cdot 21=168$."
+            }
+          ],
+          "odpowiedz": "$168=2\\cdot 2\\cdot 2\\cdot 3\\cdot 7$."
+        },
+        {
+          "id": "p4",
+          "tresc": "Rozłóż liczbę $450$ na czynniki pierwsze.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$450:2=225$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Liczba $225$ jest nieparzysta; suma cyfr $9$ dzieli się przez $3$: $225:3=75$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Suma cyfr liczby $75$ to $12$: $75:3=25$."
+            },
+            {
+              "id": "s4",
+              "tekst": "$25:5=5$ oraz $5:5=1$."
+            },
+            {
+              "id": "s5",
+              "tekst": "Sprawdzenie: $2\\cdot 3\\cdot 3\\cdot 5\\cdot 5=2\\cdot 9\\cdot 25=450$."
+            }
+          ],
+          "odpowiedz": "$450=2\\cdot 3\\cdot 3\\cdot 5\\cdot 5$."
+        },
+        {
+          "id": "p5",
+          "tresc": "Podaj wszystkie liczby pierwsze większe od $20$ i mniejsze od $30$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Liczby parzyste $22$, $24$, $26$, $28$ są złożone (dzielą się przez $2$)."
+            },
+            {
+              "id": "s2",
+              "tekst": "$21=3\\cdot 7$, $25=5\\cdot 5$, $27=3\\cdot 9$ – liczby złożone."
+            },
+            {
+              "id": "s3",
+              "tekst": "Zostają $23$ i $29$ – żadna z nich nie dzieli się przez $2$, $3$, $5$ ani $7$."
+            }
+          ],
+          "odpowiedz": "Są to liczby $23$ i $29$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Liczba $1$ jest pierwsza, bo dzieli się tylko przez $1$ i przez siebie.",
+          "poprawnie": "Liczba pierwsza ma dokładnie dwa dzielniki, a $1$ ma tylko jeden dzielnik. Liczba $1$ nie jest ani pierwsza, ani złożona."
+        },
+        {
+          "id": "e2",
+          "blad": "Liczba $9$ jest pierwsza, bo jest nieparzysta.",
+          "poprawnie": "Nieparzystość nie wystarcza. $9=3\\cdot 3$ ma trzy dzielniki: $1$, $3$, $9$, więc jest złożona."
+        },
+        {
+          "id": "e3",
+          "blad": "Liczba $2$ nie jest pierwsza, bo jest parzysta.",
+          "poprawnie": "Liczba $2$ ma dokładnie dwa dzielniki: $1$ i $2$, więc jest pierwsza. Jest jedyną parzystą liczbą pierwszą."
+        },
+        {
+          "id": "e4",
+          "blad": "Rozkład liczby $12$ to $3\\cdot 4$.",
+          "poprawnie": "Czynnik $4$ nie jest liczbą pierwszą ($4=2\\cdot 2$). Poprawny rozkład: $12=2\\cdot 2\\cdot 3$."
+        },
+        {
+          "id": "e5",
+          "blad": "Rozkład liczby $20$ to $2\\cdot 5$.",
+          "poprawnie": "Iloczyn $2\\cdot 5=10$, a nie $20$. Pominięto jeden czynnik: $20=2\\cdot 2\\cdot 5$. Zawsze sprawdzaj wynik mnożeniem."
+        },
+        {
+          "id": "e6",
+          "blad": "Rozkład liczby $30$ to $1\\cdot 2\\cdot 3\\cdot 5$.",
+          "poprawnie": "Liczba $1$ nie jest liczbą pierwszą i nie zapisujemy jej w rozkładzie: $30=2\\cdot 3\\cdot 5$."
+        }
+      ],
+      "prerekwizyty": [
+        "podzielnosc.cechy-podzielnosci"
+      ]
+    },
+    {
+      "id": "podzielnosc.nwd-nww",
+      "tytul": "Wielokrotności, NWD i NWW",
+      "temat": "podzielnosc",
+      "typ": "metoda",
+      "klasy": [
+        5
+      ],
+      "zagadnienia": [
+        "kl5.nwd-nww"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.II.11",
+        "M.IV-VI.II.12"
+      ],
+      "synonimy": [
+        "największy wspólny dzielnik",
+        "najmniejsza wspólna wielokrotność",
+        "wielokrotność liczby",
+        "dzielnik liczby",
+        "wspólne dzielniki",
+        "wspólne wielokrotności",
+        "NWD",
+        "NWW"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Dzielnik liczby $a$ to liczba naturalna, przez którą $a$ dzieli się bez reszty, np. dzielnikami $12$ są $1$, $2$, $3$, $4$, $6$, $12$. Wielokrotność liczby $a$ to liczba, którą otrzymujemy, mnożąc $a$ przez liczbę naturalną: $a$, $2a$, $3a$, … Wielokrotności liczby $6$ to $6$, $12$, $18$, $24$, …"
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Największy wspólny dzielnik (NWD) dwóch liczb to największa liczba naturalna, przez którą dzielą się obie liczby. Najmniejsza wspólna wielokrotność (NWW) dwóch liczb to najmniejsza liczba większa od $0$, która dzieli się przez obie liczby."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Metoda 1 – wypisywanie. NWD: wypisz dzielniki obu liczb i wybierz największy wspólny. NWW: wypisuj kolejne wielokrotności obu liczb i wybierz pierwszą wspólną. Metoda jest wygodna dla małych liczb."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Metoda 2 – rozkład na czynniki pierwsze. Rozkładamy obie liczby. NWD to iloczyn czynników wspólnych dla obu rozkładów. NWW to iloczyn wszystkich czynników z obu rozkładów, przy czym czynniki wspólne bierzemy tylko raz. Np. $12=2\\cdot 2\\cdot 3$ i $18=2\\cdot 3\\cdot 3$: wspólne czynniki to $2\\cdot 3$, więc $\\text{NWD}=6$; a $\\text{NWW}=2\\cdot 2\\cdot 3\\cdot 3=36$."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "wskazowka",
+          "tekst": "Sprawdzenie: NWD dzieli obie liczby, a NWW dzieli się przez obie liczby. Dla dwóch liczb zachodzi $\\text{NWD}\\cdot \\text{NWW}=a\\cdot b$, np. $6\\cdot 36=216=12\\cdot 18$. Zawsze $\\text{NWD}\\le$ mniejsza liczba oraz $\\text{NWW}\\ge$ większa liczba."
+        },
+        {
+          "id": "b6",
+          "rodzaj": "tekst",
+          "tekst": "Które z działań w zadaniu tekstowym? NWD dotyczy dzielenia na jak największe, równe części lub grupy (np. cięcie, układanie w jednakowe zestawy). NWW dotyczy zdarzeń powtarzających się co pewien czas i pytania, kiedy znów nastąpią razem, oraz szukania najmniejszej wspólnej liczby."
+        },
+        {
+          "id": "b7",
+          "rodzaj": "uwaga",
+          "tekst": "Jeśli liczby nie mają wspólnych czynników pierwszych (np. $8$ i $9$), to $\\text{NWD}=1$, a $\\text{NWW}$ jest równe iloczynowi liczb: $8\\cdot 9=72$. Z NWD korzystamy też przy skracaniu ułamków (dzielimy licznik i mianownik przez NWD), a NWW mianowników daje najmniejszy wspólny mianownik."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Ustal, czego szuka zadanie: największego podziału na równe części (NWD) czy najmniejszej wspólnej wielokrotności, czyli kolejnego wspólnego momentu (NWW)."
+        },
+        {
+          "id": "k2",
+          "tekst": "Rozłóż obie liczby na czynniki pierwsze (dla małych liczb możesz wypisać dzielniki lub wielokrotności)."
+        },
+        {
+          "id": "k3",
+          "tekst": "NWD: zapisz czynniki wspólne obu rozkładów i pomnóż je."
+        },
+        {
+          "id": "k4",
+          "tekst": "NWW: zapisz wszystkie czynniki z obu rozkładów, wspólne tylko raz, i pomnóż je."
+        },
+        {
+          "id": "k5",
+          "tekst": "Sprawdź: NWD dzieli obie liczby, NWW dzieli się przez obie, a $\\text{NWD}\\cdot \\text{NWW}=a\\cdot b$."
+        },
+        {
+          "id": "k6",
+          "tekst": "W zadaniu tekstowym zapisz odpowiedź z jednostką i sensem (liczba grup, liczba minut itp.)."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Wyznacz NWD liczb $24$ i $36$, wypisując dzielniki.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dzielniki $24$: $1$, $2$, $3$, $4$, $6$, $8$, $12$, $24$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielniki $36$: $1$, $2$, $3$, $4$, $6$, $9$, $12$, $18$, $36$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Wspólne dzielniki: $1$, $2$, $3$, $4$, $6$, $12$. Największy z nich to $12$."
+            }
+          ],
+          "odpowiedz": "$\\text{NWD}(24,36)=12$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Wyznacz NWW liczb $6$ i $8$, wypisując wielokrotności.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wielokrotności $6$: $6$, $12$, $18$, $24$, $30$, …"
+            },
+            {
+              "id": "s2",
+              "tekst": "Wielokrotności $8$: $8$, $16$, $24$, $32$, …"
+            },
+            {
+              "id": "s3",
+              "tekst": "Pierwsza wspólna wielokrotność to $24$."
+            }
+          ],
+          "odpowiedz": "$\\text{NWW}(6,8)=24$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Wyznacz NWD i NWW liczb $84$ i $90$ za pomocą rozkładu na czynniki pierwsze.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$84=2\\cdot 2\\cdot 3\\cdot 7$ oraz $90=2\\cdot 3\\cdot 3\\cdot 5$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Czynniki wspólne: $2$ i $3$, więc $\\text{NWD}=2\\cdot 3=6$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Wszystkie czynniki (wspólne raz): $2$, $2$, $3$, $3$, $5$, $7$. $\\text{NWW}=2\\cdot 2\\cdot 3\\cdot 3\\cdot 5\\cdot 7=4\\cdot 9\\cdot 35=1260$."
+            },
+            {
+              "id": "s4",
+              "tekst": "Sprawdzenie: $6\\cdot 1260=7560$ i $84\\cdot 90=7560$."
+            }
+          ],
+          "odpowiedz": "$\\text{NWD}(84,90)=6$ oraz $\\text{NWW}(84,90)=1260$."
+        },
+        {
+          "id": "p4",
+          "tresc": "Ania ma $48$ czerwonych i $36$ białych balonów. Chce zrobić jak najwięcej jednakowych bukietów, wykorzystując wszystkie balony. Ile bukietów zrobi i ile balonów każdego koloru będzie w jednym bukiecie?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Liczba bukietów musi dzielić $48$ i $36$, a ma być największa – szukamy NWD."
+            },
+            {
+              "id": "s2",
+              "tekst": "$48=2\\cdot 2\\cdot 2\\cdot 2\\cdot 3$ oraz $36=2\\cdot 2\\cdot 3\\cdot 3$. Czynniki wspólne: $2\\cdot 2\\cdot 3=12$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Bukietów będzie $12$. Czerwonych w bukiecie: $48:12=4$, białych: $36:12=3$."
+            }
+          ],
+          "odpowiedz": "Ania zrobi $12$ bukietów, w każdym $4$ czerwone i $3$ białe balony."
+        },
+        {
+          "id": "p5",
+          "tresc": "Autobus linii A odjeżdża z przystanku co $12$ minut, a linii B co $20$ minut. O $8{:}00$ odjechały razem. O której godzinie znów odjadą razem?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Szukamy najmniejszej liczby minut, która jest wielokrotnością $12$ i $20$ – to NWW."
+            },
+            {
+              "id": "s2",
+              "tekst": "$12=2\\cdot 2\\cdot 3$ i $20=2\\cdot 2\\cdot 5$. Czynniki wspólne $2\\cdot 2$ bierzemy raz: $\\text{NWW}=2\\cdot 2\\cdot 3\\cdot 5=60$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Po $60$ minutach, czyli po godzinie, od $8{:}00$ – o $9{:}00$."
+            }
+          ],
+          "odpowiedz": "Autobusy znów odjadą razem o $9{:}00$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "$\\text{NWD}(12,18)=36$.",
+          "poprawnie": "Liczba $36$ to NWW, a nie NWD. NWD jest dzielnikiem obu liczb, więc nie może być większy od $12$: $\\text{NWD}(12,18)=6$."
+        },
+        {
+          "id": "e2",
+          "blad": "W zadaniu o autobusach jeżdżących co $12$ i co $20$ minut obliczono $\\text{NWD}(12,20)=4$ i podano odpowiedź „po $4$ minutach”.",
+          "poprawnie": "Ponowne spotkanie to wspólna wielokrotność, więc liczymy NWW: $\\text{NWW}(12,20)=60$ – po $60$ minutach."
+        },
+        {
+          "id": "e3",
+          "blad": "$\\text{NWW}(12,18)=2\\cdot 2\\cdot 3\\cdot 2\\cdot 3\\cdot 3$ – wzięto wszystkie czynniki z obu rozkładów.",
+          "poprawnie": "Czynniki wspólne bierzemy tylko raz: $\\text{NWW}(12,18)=2\\cdot 2\\cdot 3\\cdot 3=36$. Zbyt duża liczba nie jest „najmniejszą” wspólną wielokrotnością."
+        },
+        {
+          "id": "e4",
+          "blad": "Liczby $8$ i $9$ nie mają wspólnego dzielnika, więc nie istnieje ich NWD.",
+          "poprawnie": "Każde dwie liczby mają wspólny dzielnik $1$. Zatem $\\text{NWD}(8,9)=1$, a $\\text{NWW}(8,9)=8\\cdot 9=72$."
+        },
+        {
+          "id": "e5",
+          "blad": "$\\text{NWD}(10,20)=20$, bo $20$ jest większe.",
+          "poprawnie": "NWD dzieli obie liczby, a $20$ nie dzieli $10$. Największy wspólny dzielnik to $10$: $\\text{NWD}(10,20)=10$, a $\\text{NWW}(10,20)=20$."
+        }
+      ],
+      "prerekwizyty": [
+        "podzielnosc.liczby-pierwsze-rozklad"
+      ],
+      "powiazane": [
+        "ulamki.skracanie-rozszerzanie"
+      ]
+    }
+  ]
+}

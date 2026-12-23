@@ -1446,7 +1446,9 @@
       }
     },
     "kl5.cechy-podzielnosci": {
-      "hasla": [],
+      "hasla": [
+        "podzielnosc.cechy-podzielnosci"
+      ],
       "klasy": {
         "5": {
           "podstawa": "pp2017",
@@ -1454,7 +1456,9 @@
           "wymagania": [
             "M.IV-VI.II.6"
           ],
-          "hasla": []
+          "hasla": [
+            "podzielnosc.cechy-podzielnosci"
+          ]
         },
         "6": {
           "podstawa": "pp2017",
@@ -1749,7 +1753,9 @@
       }
     },
     "kl5.liczby-pierwsze": {
-      "hasla": [],
+      "hasla": [
+        "podzielnosc.liczby-pierwsze-rozklad"
+      ],
       "klasy": {
         "5": {
           "podstawa": "pp2017",
@@ -1758,7 +1764,9 @@
             "M.IV-VI.II.7",
             "M.IV-VI.II.12"
           ],
-          "hasla": []
+          "hasla": [
+            "podzielnosc.liczby-pierwsze-rozklad"
+          ]
         },
         "6": {
           "podstawa": "pp2017",
@@ -1882,7 +1890,9 @@
       }
     },
     "kl5.nwd-nww": {
-      "hasla": [],
+      "hasla": [
+        "podzielnosc.nwd-nww"
+      ],
       "klasy": {
         "5": {
           "podstawa": "pp2017",
@@ -1891,7 +1901,9 @@
             "M.IV-VI.II.11",
             "M.IV-VI.II.12"
           ],
-          "hasla": []
+          "hasla": [
+            "podzielnosc.nwd-nww"
+          ]
         },
         "6": {
           "podstawa": "pp2017",
@@ -2156,7 +2168,9 @@
       }
     },
     "kl5.rozklad-na-czynniki": {
-      "hasla": [],
+      "hasla": [
+        "podzielnosc.liczby-pierwsze-rozklad"
+      ],
       "klasy": {
         "5": {
           "podstawa": "pp2017",
@@ -2164,7 +2178,9 @@
           "wymagania": [
             "M.IV-VI.II.14"
           ],
-          "hasla": []
+          "hasla": [
+            "podzielnosc.liczby-pierwsze-rozklad"
+          ]
         },
         "6": {
           "podstawa": "pp2017",

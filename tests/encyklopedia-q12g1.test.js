@@ -13,7 +13,7 @@ const { katalog } = zbudujKatalog(program);
 const wynik = zbuduj({ program });
 
 const IDY = ['liczby.os-liczbowa', 'calkowite.liczby-calkowite', 'calkowite.wartosc-bezwzgledna', 'calkowite.dzialania-calkowite'];
-const hasla5 = wynik.hasla.filter((h) => h.klasy.includes(5));
+const hasla5 = wynik.hasla.filter((h) => IDY.includes(h.id));
 const plan = (id) => katalog.hasla.find((h) => h.id === id);
 
 test('G1: walidator bez błędów, dokładnie 4 hasła klasy V o ustalonych id', () => {
@@ -74,9 +74,9 @@ test('G1: zakres wyłącznie klasy V – bez treści klas VI–VIII', () => {
 
 test('G1: status katalogu – „gotowe” dokładnie dla haseł z treścią (klasy IV i V), reszta „do-napisania”', () => {
   const zTrescia = new Set(wynik.hasla.map((h) => h.id));
-  assert.equal(zTrescia.size, 32);
+  assert.equal(zTrescia.size, 35);
   for (const h of katalog.hasla) assert.equal(h.status, zTrescia.has(h.id) ? 'gotowe' : 'do-napisania', h.id);
-  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 32);
+  assert.equal(katalog.hasla.filter((h) => h.status === 'gotowe').length, 35);
 });
 
 test('G1: działania całkowite obejmują mnożenie, dzielenie, reguły znaków i kolejność działań', () => {
