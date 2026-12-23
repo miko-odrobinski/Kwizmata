@@ -1,7 +1,8 @@
 // Walidator Encyklopedii (Q12a): schemat, zgodność z program.json, odwołania i znaczniki matematyczne.
 // Funkcje są czyste – wejście/wyjście plikowe jest w narzedzie.js.
 
-import { KLASY, TEMATY, TYPY, RODZAJE_BLOKU, RE_ID, RE_ID_LOKALNE, POLECENIA_TEX, POLA_HASLA, FORMAT_MATEMATYCZNY } from './schemat.js';
+import { KLASY, TEMATY, TYPY, RODZAJE_BLOKU, RE_ID, RE_ID_LOKALNE, POLECENIA_TEX, POLA_HASLA, FORMAT_MATEMATYCZNY, LIMITY_GRAFIK } from './schemat.js';
+import { sprawdzSciezkeGrafiki, sprawdzSvg } from './grafiki.js';
 import { zagadnieniaProgramu, kodyWymagan } from './program.js';
 import { porownaj } from './tekst.js';
 
@@ -227,6 +228,25 @@ export function walidujHaslo(h, ctx) {
     });
   });
   elementy('typoweBledy', ['blad', 'poprawnie'], [], (el, s) => { tekst(el.blad, `${s}.blad`); tekst(el.poprawnie, `${s}.poprawnie`); });
+  // Grafiki SVG (Q12g): ścieżka, wymagany opis alternatywny, podpis oraz – gdy walidator zna katalog grafik –
+  // istnienie i bezpieczeństwo pliku (ctx.czytajGrafike(plik) → bajty albo null).
+  const grafiki = elementy('grafiki', ['plik', 'opis'], ['podpis'], (el, s) => {
+    const sciezka = sprawdzSciezkeGrafiki(el.plik);
+    for (const p of sciezka) e(`${s}.plik`, p, 'grafika');
+    if (!sciezka.length && ctx?.czytajGrafike) {
+      const bajty = ctx.czytajGrafike(el.plik);
+      if (!bajty) e(`${s}.plik`, `plik „${el.plik}” nie istnieje w katalogu grafik (lub jest dowiązaniem poza nim)`, 'grafika');
+      else for (const p of sprawdzSvg(bajty)) e(`${s}.plik`, `SVG „${el.plik}”: ${p}`, 'grafika');
+    }
+    if (!('opis' in el)) return;
+    if (!jestTekstem(el.opis)) e(`${s}.opis`, 'wymagany opis alternatywny: niepusty tekst bez spacji na brzegach', 'grafika');
+    else {
+      if (/[$<>\u0000-\u001F]/.test(el.opis)) e(`${s}.opis`, 'opis alternatywny jest zwykłym tekstem: bez $, < i > oraz znaków sterujących', 'grafika');
+      if (el.opis.length < LIMITY_GRAFIK.opisMin || el.opis.length > LIMITY_GRAFIK.opisMax) e(`${s}.opis`, `opis alternatywny musi mieć ${LIMITY_GRAFIK.opisMin}–${LIMITY_GRAFIK.opisMax} znaków`, 'grafika');
+    }
+    if ('podpis' in el) tekst(el.podpis, `${s}.podpis`);
+  });
+  if (grafiki.length > LIMITY_GRAFIK.najwiecejNaHaslo) e('grafiki', `zbyt wiele grafik w haśle (limit ${LIMITY_GRAFIK.najwiecejNaHaslo})`, 'grafika');
 
   // Każda klasa hasła musi mieć wariant treści (blok dla niej lub bez filtra).
   if (klasyOk && Array.isArray(bloki)) {
@@ -262,11 +282,12 @@ export function walidujHaslo(h, ctx) {
 
 // ---------- walidacja całego zbioru ----------
 
-// pliki: [{ plik: 'ulamki.json', dane }]; program: zawartość program.json.
+// pliki: [{ plik: 'ulamki.json', dane }]; program: zawartość program.json;
+// opcje.czytajGrafike: (plik) => bajty | null – czytnik katalogu grafik (bez niego nie sprawdza się istnienia plików SVG).
 // Zwraca { bledy: [{plik, hasloId, sciezka, kod, komunikat}], hasla: [...] } – posortowane deterministycznie.
-export function waliduj(pliki, program) {
+export function waliduj(pliki, program, opcje = {}) {
   const bledy = [];
-  const ctx = { zagadnienia: zagadnieniaProgramu(program), kody: kodyWymagan(program) };
+  const ctx = { zagadnienia: zagadnieniaProgramu(program), kody: kodyWymagan(program), czytajGrafike: opcje.czytajGrafike };
   const dodaj = (plik, hasloId, b) => bledy.push({ plik, hasloId: hasloId ?? null, sciezka: b.sciezka ?? '', kod: b.kod, komunikat: b.komunikat });
   const hasla = [];
   const idy = new Map();

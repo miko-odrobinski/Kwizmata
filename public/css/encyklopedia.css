@@ -116,3 +116,10 @@
 .enc-w-przygotowaniu { list-style: none; margin: 0; padding: 0; }
 .enc-pozycja { padding: 10px 14px; border: 1px dashed var(--obrys); border-radius: 6px; margin: 6px 0; color: var(--tekst-pomocniczy); overflow-wrap: anywhere; }
 .enc-wiersz .enc-plakietki { flex-basis: 100%; }
+
+/* Q12g: grafiki SVG – <img> skalowany do szerokości kolumny (od 320 px), jasne tło dla rysunków o ciemnych liniach */
+.enc-grafiki { margin: 14px 0; }
+.enc-grafika { margin: 14px 0; padding: 8px; border: 1px solid var(--linia); border-radius: 6px; background: var(--panel); }
+.enc-grafika-obraz { display: block; max-width: 100%; height: auto; margin: 0 auto; padding: 6px; border-radius: 4px; background: #fff; box-sizing: border-box; }
+.enc-grafika-podpis { margin: 8px 2px 0; color: var(--tekst-pomocniczy); font-size: 0.95rem; overflow-wrap: anywhere; }
+.enc-grafika .enc-komunikat { margin: 0; }

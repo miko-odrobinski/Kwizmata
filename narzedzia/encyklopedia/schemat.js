@@ -18,9 +18,16 @@
 //   wzory              (opc.) lista Wzor
 //   kroki              (opc.) lista Krok – ogólny schemat rozwiązania
 //   przyklady          (opc.) lista Przyklad
+//   grafiki            (opc.) lista Grafika – lokalne rysunki SVG (Q12g)
 //   typoweBledy        (opc.) lista Blad
 //   prerekwizyty       (opc.) id haseł, które trzeba znać wcześniej (graf bez cykli)
 //   powiazane          (opc.) id haseł pokrewnych
+//
+// Grafika (Q12g): { id, plik, opis, podpis?, klasy? }
+//   plik    ścieżka względna do public/data/encyklopedia/grafiki/ (małe litery, cyfry, myślniki, „/” jako separator,
+//           rozszerzenie .svg), np. „liczby/os-liczbowa.svg”; plik musi istnieć i przejść kontrolę SVG (grafiki.js)
+//   opis    wymagany tekst alternatywny (zwykły tekst, bez znaczników, $ i HTML)
+//   podpis  (opc.) podpis pod rysunkiem (tekst ze wzorami $…$)
 //
 // Warianty dla klas IV–VIII: każdy element listy (Blok, Wzor, Krok, Przyklad, Blad) może mieć
 // pole `klasy` – podzbiór klas hasła. Brak pola oznacza „wszystkie klasy hasła”.
@@ -62,8 +69,13 @@ export const FORMAT_MATEMATYCZNY = Object.freeze({
   stopnieNiestandardowe: Object.freeze(['3']),
 });
 
+// Grafiki SVG (Q12g). Katalog jest względem public/data/encyklopedia/; adres w przeglądarce: data/encyklopedia/grafiki/<plik>.
+export const KATALOG_GRAFIK = 'grafiki';
+export const RE_SCIEZKA_GRAFIKI = /^[a-z0-9]+(?:-[a-z0-9]+)*(?:\/[a-z0-9]+(?:-[a-z0-9]+)*)*\.svg$/;
+export const LIMITY_GRAFIK = Object.freeze({ bajty: 102400, najwiecejNaHaslo: 8, opisMin: 10, opisMax: 600, wymiarMax: 2000 });
+
 export const POLA_HASLA = {
   wymagane: ['id', 'tytul', 'temat', 'typ', 'klasy', 'zagadnienia', 'bloki'],
   opcjonalne: ['tytulyKlasowe', 'wymaganiaPodstawy', 'synonimy', 'streszczenie', 'wzory', 'kroki', 'przyklady',
-    'typoweBledy', 'prerekwizyty', 'powiazane'],
+    'typoweBledy', 'grafiki', 'prerekwizyty', 'powiazane'],
 };

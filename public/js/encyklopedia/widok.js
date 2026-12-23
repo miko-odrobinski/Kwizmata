@@ -6,6 +6,7 @@ import {
   KLASY, TEMATY, TYPY, RODZAJE, doHasha, filtryAktywne, wiersze, dzialyKlasy, podsumowanieKlas,
   znajdzKlase, znajdzDzial, znajdzZagadnienie, trescDlaKlasy, tytulHasla, haslaKlasy, haslaWPrzygotowaniu, oznaczeniaHasla,
 } from './logika.js';
+import { adresGrafiki, grafikaPoprawna } from './grafiki.js';
 
 const RZYMSKIE = { 4: 'IV', 5: 'V', 6: 'VI', 7: 'VII', 8: 'VIII' };
 export const nazwaKlasy = (k) => `Klasa ${RZYMSKIE[k] ?? k}`;
@@ -230,14 +231,36 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
     return s;
   };
 
+  // Grafika SVG: <figure> z <img> (tekst alternatywny z `opis`) i opcjonalnym podpisem. Brak pliku lub błąd
+  // ładowania zastępuje rysunek komunikatem z opisem, więc treść nie znika. Zła ścieżka/opis → nic nie renderujemy.
+  function grafika(g) {
+    if (!grafikaPoprawna(g)) return null;
+    const fig = el(doc, 'figure', { klasa: 'enc-grafika' });
+    const img = el(doc, 'img', { klasa: 'enc-grafika-obraz', atr: {
+      src: adresGrafiki(g.plik), alt: g.opis, loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer',
+    } });
+    img.addEventListener('error', () => {
+      img.remove?.();
+      fig.insertBefore?.(el(doc, 'p', { klasa: 'enc-komunikat enc-blad-ladowania', tekst: `Nie udało się wczytać rysunku. Opis: ${g.opis}`, atr: { role: 'note' } }), fig.firstChild ?? null);
+    });
+    fig.appendChild(img);
+    if (typeof g.podpis === 'string' && g.podpis) {
+      const cap = el(doc, 'figcaption', { klasa: 'enc-grafika-podpis' });
+      renderer.wstawTekst(cap, g.podpis);
+      fig.appendChild(cap);
+    }
+    return fig;
+  }
+
   function trescHasla(stan, h) {
     const t = trescDlaKlasy(h, stan.klasa);
+    const rysunki = t.grafiki.map(grafika).filter(Boolean);
     const wrap = el(doc, 'div', { klasa: 'enc-haslo' });
 
     const meta = el(doc, 'p', { klasa: 'enc-meta', tekst: `${TYPY[h.typ] ?? h.typ} · ${TEMATY[h.temat] ?? h.temat}` });
     wrap.appendChild(meta);
     const oz = oznaczeniaHasla(model, h.id, stan.klasa);
-    if (oz.grafika) wrap.appendChild(el(doc, 'p', { klasa: 'enc-uwaga', tekst: `Grafika do tego hasła jest w przygotowaniu (planowane: ${oz.grafika}). Opis słowny nie zastępuje rysunku.`, atr: { role: 'note' } }));
+    if (oz.grafika && !rysunki.length) wrap.appendChild(el(doc, 'p', { klasa: 'enc-uwaga', tekst: `Grafika do tego hasła jest w przygotowaniu (planowane: ${oz.grafika}). Opis słowny nie zastępuje rysunku.`, atr: { role: 'note' } }));
     if (oz.planowaneKlasy.length) wrap.appendChild(el(doc, 'p', { klasa: 'enc-uwaga', tekst: `Część wymagań powiązanych z tym hasłem (klasa ${oz.planowaneKlasy.map((k) => RZYMSKIE[k] ?? k).join(', ')}) jest dopiero planowana – to hasło nie omawia ich jeszcze.`, atr: { role: 'note' } }));
     if (Array.isArray(h.klasy) && h.klasy.length > 1) {
       const nav = el(doc, 'nav', { klasa: 'enc-klasy-hasla', atr: { 'aria-label': 'Wersja hasła dla klasy' } });
@@ -257,6 +280,7 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
       d.appendChild(tekstZeWzorami('p', b.tekst));
       wrap.appendChild(d);
     }
+    if (rysunki.length) wrap.appendChild(el(doc, 'div', { klasa: 'enc-grafiki' }, rysunki));
     if (t.wzory.length) {
       const dl = el(doc, 'dl', { klasa: 'enc-wzory' });
       for (const w of t.wzory) {

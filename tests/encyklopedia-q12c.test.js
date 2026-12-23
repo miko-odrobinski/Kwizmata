@@ -400,7 +400,7 @@ test('widok: odmiana liczebników i nazwy klas', () => {
 test('kod interfejsu nie używa innerHTML ani wykonywania kodu', () => {
   const katalog = sciezka('../public/js/encyklopedia/');
   const pliki = readdirSync(katalog).filter((n) => n.endsWith('.js'));
-  assert.deepEqual(pliki.sort(), ['dane.js', 'encyklopedia.js', 'logika.js', 'matematyka.js', 'powiazania.js', 'widok.js']);
+  assert.deepEqual(pliki.sort(), ['dane.js', 'encyklopedia.js', 'grafiki.js', 'logika.js', 'matematyka.js', 'powiazania.js', 'widok.js']);
   for (const p of pliki) {
     const kod = readFileSync(katalog + p, 'utf8').replace(/^\s*\/\/.*$/gm, '').replace(/\s\/\/ .*$/gm, ''); // bez komentarzy
     assert.doesNotMatch(kod, /innerHTML|outerHTML|insertAdjacentHTML|document\.write|\beval\s*\(|new Function|srcdoc/, p);

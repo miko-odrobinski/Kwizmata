@@ -10,7 +10,8 @@ import { fileURLToPath } from 'node:url';
 import { waliduj } from './walidator.js';
 import { zbudujIndeks, zbudujMape, serializuj } from './generator.js';
 import { porownaj } from './tekst.js';
-import { FORMAT_MATEMATYCZNY } from './schemat.js';
+import { FORMAT_MATEMATYCZNY, KATALOG_GRAFIK } from './schemat.js';
+import { utworzCzytnikGrafik } from './grafiki.js';
 import { zbudujKatalog, raportMarkdown, planPubliczny } from './katalog.js';
 
 const KORZEN = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -25,7 +26,7 @@ export function wczytajPliki(katalog = join(DANE, 'encyklopedia')) {
 
 export function zbuduj({ katalog = join(DANE, 'encyklopedia'), program } = {}) {
   const prog = program ?? JSON.parse(readFileSync(join(DANE, 'program.json'), 'utf8'));
-  const { bledy, hasla } = waliduj(wczytajPliki(katalog), prog);
+  const { bledy, hasla } = waliduj(wczytajPliki(katalog), prog, { czytajGrafike: utworzCzytnikGrafik(join(katalog, KATALOG_GRAFIK)) });
   return { bledy, hasla, indeks: zbudujIndeks(hasla, prog), mapa: zbudujMape(hasla, prog) };
 }
 

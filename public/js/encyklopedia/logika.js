@@ -254,5 +254,6 @@ export function trescDlaKlasy(haslo, klasa) {
     kroki: dla(haslo.kroki),
     przyklady: dla(haslo.przyklady),
     typoweBledy: dla(haslo.typoweBledy),
+    grafiki: dla(haslo.grafiki),
   };
 }
