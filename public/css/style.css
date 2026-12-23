@@ -761,9 +761,11 @@ dialog h2 {
 
 /* Q12f: linki z quizu do Encyklopedii */
 .zagadnienia { margin: 4px 0 8px; padding: 0; list-style: none; }
-.zagadnienie { margin: 0 0 8px; padding: 10px 12px; border: 1px solid var(--linia); border-radius: 6px; }
+.zagadnienie { margin: 0; padding: 12px 6px; border-top: 1px solid var(--linia); }
+.zagadnienie:first-child { border-top: 0; }
 .zagadnienie-nazwa { display: block; color: var(--tekst-pomocniczy); font-size: 0.95rem; overflow-wrap: anywhere; }
-.zagadnienie .powiazania { margin: 8px 0 0; padding: 0; }
+.zagadnienie .powiazania { margin: 4px 0 0; padding: 0; }
+.zagadnienie .powiazanie { min-height: 44px; padding: 6px 0; border: 0; border-radius: 0; text-decoration: underline; text-underline-offset: 3px; }
 .powiazania { margin: 4px 0 8px; padding: 0 6px; list-style: none; }
 .powiazanie { display: flex; align-items: center; min-height: 48px; padding: 8px 12px; border: 1px solid var(--zloto); border-radius: 6px; color: var(--jasne-zloto); font-size: 0.95rem; font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
 .powiazania li + li { margin-top: 6px; }
