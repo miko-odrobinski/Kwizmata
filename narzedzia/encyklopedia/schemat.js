@@ -5,7 +5,8 @@
 //
 // Haslo:
 //   id                 "<temat>.<nazwa>" – stabilny, nie zmienia się po publikacji
-//   tytul              tekst bez znaczników
+//   tytul              tekst bez znaczników (tytuł globalny)
+//   tytulyKlasowe      (opc.) { "<klasa>": tytuł } – tytuł dla klasy z `klasy`; brak wariantu = tytuł globalny
 //   temat              jeden z TEMATY, zgodny z nazwą pliku i z prefiksem id
 //   typ                jeden z TYPY
 //   klasy              niepusta lista klas 4–8 (rosnąco, bez powtórzeń)
@@ -63,6 +64,6 @@ export const FORMAT_MATEMATYCZNY = Object.freeze({
 
 export const POLA_HASLA = {
   wymagane: ['id', 'tytul', 'temat', 'typ', 'klasy', 'zagadnienia', 'bloki'],
-  opcjonalne: ['wymaganiaPodstawy', 'synonimy', 'streszczenie', 'wzory', 'kroki', 'przyklady',
+  opcjonalne: ['tytulyKlasowe', 'wymaganiaPodstawy', 'synonimy', 'streszczenie', 'wzory', 'kroki', 'przyklady',
     'typoweBledy', 'prerekwizyty', 'powiazane'],
 };

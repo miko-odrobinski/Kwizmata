@@ -1,0 +1,102 @@
+{
+  "temat": "potegi-pierwiastki",
+  "hasla": [
+    {
+      "id": "potegi-pierwiastki.potegi",
+      "tytul": "Potęgi: kwadraty, sześciany i zapis potęgowy",
+      "temat": "potegi-pierwiastki",
+      "typ": "pojecie",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.potegi"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.15"
+      ],
+      "synonimy": [
+        "kwadrat liczby",
+        "sześcian liczby",
+        "potęga liczby naturalnej"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Potęga to skrócony zapis mnożenia takich samych czynników: $a^n=a\\cdot a\\cdot\\ldots\\cdot a$ ($n$ czynników). Liczbę $a$ nazywamy podstawą, a $n$ wykładnikiem."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Szczególne potęgi mają własne nazwy: $a^2$ to kwadrat liczby $a$ (czytamy „$a$ do kwadratu”), a $a^3$ to sześcian liczby $a$ (czytamy „$a$ do sześcianu”). Każda liczba do potęgi $1$ jest równa sobie: $a^1=a$."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "uwaga",
+          "tekst": "Potęgi liczby $10$ to jedynka z zerami: $10^2=100$, $10^3=1000$, $10^4=10\\,000$. Liczba zer jest równa wykładnikowi."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Kwadraty początkowych liczb warto znać z pamięci: $1,4,9,16,25,36,49,64,81,100,121,144$. Przy obliczaniu potęgi wykonujemy ją przed mnożeniem, dodawaniem i odejmowaniem."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Oblicz $2^5$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wykładnik $5$ oznacza pięć czynników równych $2$.",
+              "zapis": "2^5=2\\cdot 2\\cdot 2\\cdot 2\\cdot 2"
+            },
+            {
+              "id": "s2",
+              "tekst": "Mnożymy po kolei: $4$, $8$, $16$, $32$."
+            }
+          ],
+          "odpowiedz": "$2^5=32$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Oblicz $3^2+4^3-2\\cdot 5$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obliczamy potęgi.",
+              "zapis": "3^2=9\\text{, }4^3=64"
+            },
+            {
+              "id": "s2",
+              "tekst": "Wstawiamy do wyrażenia i mnożymy.",
+              "zapis": "9+64-10"
+            },
+            {
+              "id": "s3",
+              "tekst": "Dodajemy i odejmujemy od lewej.",
+              "zapis": "73-10=63"
+            }
+          ],
+          "odpowiedz": "Wynik to $63$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Obliczenie $2^3$ jako $2\\cdot 3=6$.",
+          "poprawnie": "Wykładnik mówi, ile razy mnożymy podstawę przez siebie: $2^3=2\\cdot 2\\cdot 2=8$."
+        },
+        {
+          "id": "e2",
+          "blad": "Obliczenie $5^2$ jako $10$.",
+          "poprawnie": "$5^2=5\\cdot 5=25$."
+        }
+      ],
+      "prerekwizyty": [
+        "liczby.dzialania-na-naturalnych"
+      ]
+    }
+  ]
+}

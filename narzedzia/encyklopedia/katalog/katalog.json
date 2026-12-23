@@ -1,0 +1,4997 @@
+{
+  "wersja": 1,
+  "program": {
+    "wersjaPodstawy": "pp2026",
+    "przypisania": 354,
+    "unikalneZagadnienia": 129
+  },
+  "hasla": [
+    {
+      "id": "algebra.mnozenie-dwumianow",
+      "tytul": "Mnożenie dwumianów",
+      "temat": "algebra",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        7,
+        8
+      ],
+      "etap": 7,
+      "przypisania": 2,
+      "zagadnienia": [
+        "kl7.mnozenie-dwumianow"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.IV.4"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.IV.4"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "algebra.wyrazenia-algebraiczne",
+        "calkowite.dzialania-calkowite"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 55
+    },
+    {
+      "id": "algebra.wyrazenia-algebraiczne",
+      "tytul": "Wyrażenia algebraiczne i wzory z literami",
+      "temat": "algebra",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        6,
+        7,
+        8
+      ],
+      "etap": 6,
+      "przypisania": 8,
+      "zagadnienia": [
+        "kl6.wyrazenia-algebraiczne",
+        "kl6.wzory",
+        "kl7.rozwiazanie-wyrazeniami"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [
+          "obowiązkowe"
+        ],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 8,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.VI.1",
+          "M.IV-VI.VI.2",
+          "M.VII-VIII.III.1",
+          "M.VII-VIII.III.2",
+          "M.VII-VIII.III.3",
+          "M.VII-VIII.III.4",
+          "M.VII-VIII.IV.1",
+          "M.VII-VIII.IV.2",
+          "M.VII-VIII.IV.3"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.VI.1",
+        "M.IV-VI.VI.2",
+        "M.VII-VIII.III.1",
+        "M.VII-VIII.III.2",
+        "M.VII-VIII.III.3",
+        "M.VII-VIII.III.4",
+        "M.VII-VIII.IV.1",
+        "M.VII-VIII.IV.2",
+        "M.VII-VIII.IV.3"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "liczby.kolejnosc-dzialan"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 48
+    },
+    {
+      "id": "bryly.graniastoslupy-ostroslupy",
+      "tytul": "Objętość i pole powierzchni graniastosłupów i ostrosłupów",
+      "temat": "bryly",
+      "typ": "wzor",
+      "status": "do-napisania",
+      "klasy": [
+        8
+      ],
+      "etap": 8,
+      "przypisania": 2,
+      "zagadnienia": [
+        "kl8.graniastoslupy",
+        "kl8.ostroslupy"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.XI.2",
+          "M.VII-VIII.XI.3"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.XI.2",
+        "M.VII-VIII.XI.3"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "graniastosłupy i ostrosłupy z wysokościami i siatkami",
+      "prerekwizyty": [
+        "bryly.objetosc-prostopadloscianu",
+        "bryly.siatki"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 71
+    },
+    {
+      "id": "bryly.objetosc-prostopadloscianu",
+      "tytul": "Objętość prostopadłościanu",
+      "temat": "bryly",
+      "typ": "wzor",
+      "status": "do-napisania",
+      "klasy": [
+        5,
+        6,
+        8
+      ],
+      "etap": 5,
+      "przypisania": 3,
+      "zagadnienia": [
+        "kl5.objetosc"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [
+          "obowiązkowe"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 1,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.XI.6",
+          "M.VII-VIII.XI.2"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.XI.6",
+        "M.VII-VIII.XI.2"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "prostopadłościan z wymiarami i kostkami jednostkowymi",
+      "prerekwizyty": [
+        "bryly.rozpoznawanie-bryl",
+        "geometria.pola-wielokatow",
+        "miary.jednostki-pola-objetosci"
+      ],
+      "powiazane": [
+        "miary.jednostki-pola-objetosci"
+      ],
+      "klasyZLukami": true,
+      "kolejnosc": 42
+    },
+    {
+      "id": "bryly.rozpoznawanie-bryl",
+      "tytul": "Prostopadłościan i rozpoznawanie brył",
+      "temat": "bryly",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 7,
+      "zagadnienia": [
+        "kl4.prostopadloscian",
+        "kl5.rozpoznawanie-bryl"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 4,
+        "utrwalajace": 3,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.4.19"
+        ],
+        "pp2017": [
+          "M.IV-VI.X.1",
+          "M.IV-VI.X.2",
+          "M.IV-VI.X.5",
+          "M.IV-VI.XI.6",
+          "M.VII-VIII.XI.1",
+          "M.VII-VIII.XI.2"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.4.19",
+        "M.IV-VI.X.1",
+        "M.IV-VI.X.2",
+        "M.IV-VI.X.5",
+        "M.IV-VI.XI.6",
+        "M.VII-VIII.XI.1",
+        "M.VII-VIII.XI.2"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "bryły: prostopadłościan, graniastosłupy, ostrosłupy, walec, stożek, kula",
+      "prerekwizyty": [
+        "geometria.wielokaty"
+      ],
+      "powiazane": [],
+      "klasyZLukami": true,
+      "kolejnosc": 25
+    },
+    {
+      "id": "bryly.siatki",
+      "tytul": "Siatki brył",
+      "temat": "bryly",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        5,
+        6,
+        8
+      ],
+      "etap": 5,
+      "przypisania": 3,
+      "zagadnienia": [
+        "kl5.siatki",
+        "kl6.siatki"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [
+          "obowiązkowe"
+        ],
+        "6": [
+          "obowiązkowe"
+        ],
+        "7": [],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 1,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.X.3",
+          "M.IV-VI.X.4"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.X.3",
+        "M.IV-VI.X.4"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "siatki prostopadłościanu, graniastosłupów i ostrosłupów",
+      "prerekwizyty": [
+        "bryly.rozpoznawanie-bryl"
+      ],
+      "powiazane": [],
+      "klasyZLukami": true,
+      "kolejnosc": 43
+    },
+    {
+      "id": "calkowite.dzialania-calkowite",
+      "tytul": "Działania na liczbach całkowitych",
+      "temat": "calkowite",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 5,
+      "przypisania": 4,
+      "zagadnienia": [
+        "kl5.dzialania-calkowite"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [
+          "obowiązkowe"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [
+          "utrwalające"
+        ],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 1,
+        "utrwalajace": 3,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.III.5"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.III.5"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "calkowite.liczby-calkowite",
+        "calkowite.wartosc-bezwzgledna"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 38
+    },
+    {
+      "id": "calkowite.liczby-calkowite",
+      "tytul": "Liczby całkowite i oś liczbowa",
+      "temat": "calkowite",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 5,
+      "przypisania": 6,
+      "zagadnienia": [
+        "kl5.liczby-ujemne",
+        "kl5.os-calkowite"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [
+          "obowiązkowe"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [
+          "utrwalające"
+        ],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 4,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.III.1",
+          "M.IV-VI.III.2",
+          "M.IV-VI.III.4",
+          "M.IV-VI.XII.5"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.III.1",
+        "M.IV-VI.III.2",
+        "M.IV-VI.III.4",
+        "M.IV-VI.XII.5"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "oś liczbowa i termometr z liczbami ujemnymi",
+      "prerekwizyty": [
+        "liczby.os-liczbowa"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 36
+    },
+    {
+      "id": "calkowite.wartosc-bezwzgledna",
+      "tytul": "Wartość bezwzględna",
+      "temat": "calkowite",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 5,
+      "przypisania": 4,
+      "zagadnienia": [
+        "kl5.wartosc-bezwzgledna"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [
+          "obowiązkowe"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [
+          "utrwalające"
+        ],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 1,
+        "utrwalajace": 3,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.III.3"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.III.3"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "odległość od zera na osi liczbowej",
+      "prerekwizyty": [
+        "calkowite.liczby-calkowite"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 37
+    },
+    {
+      "id": "dane.odczytywanie-danych",
+      "tytul": "Odczytywanie danych z tabel, diagramów i wykresów",
+      "temat": "dane",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 12,
+      "zagadnienia": [
+        "kl4.tabela",
+        "kl5.diagramy",
+        "kl6.wykresy"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "6": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 9,
+        "utrwalajace": 3,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.5.1"
+        ],
+        "pp2017": [
+          "M.IV-VI.XIII.2",
+          "M.VII-VIII.XIII.1",
+          "M.VII-VIII.XIII.3"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.5.1",
+        "M.IV-VI.XIII.2",
+        "M.VII-VIII.XIII.1",
+        "M.VII-VIII.XIII.3"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "tabela, diagram słupkowy, wykres liniowy",
+      "prerekwizyty": [],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 26
+    },
+    {
+      "id": "dane.prawdopodobienstwo",
+      "tytul": "Doświadczenia losowe i prawdopodobieństwo",
+      "temat": "dane",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        8
+      ],
+      "etap": 8,
+      "przypisania": 1,
+      "zagadnienia": [
+        "kl8.prawdopodobienstwo"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 1,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.XII.2"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.XII.2"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "dane.odczytywanie-danych",
+        "ulamki.ulamek-jako-czesc"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 72
+    },
+    {
+      "id": "dane.srednia-arytmetyczna",
+      "tytul": "Średnia arytmetyczna",
+      "temat": "dane",
+      "typ": "wzor",
+      "status": "do-napisania",
+      "klasy": [
+        7,
+        8
+      ],
+      "etap": 7,
+      "przypisania": 4,
+      "zagadnienia": [
+        "kl7.srednia-cennik",
+        "kl7.srednia-tabela"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 4,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.XIII.3"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.XIII.3"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "dane.odczytywanie-danych",
+        "liczby.dzialania-na-naturalnych"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 64
+    },
+    {
+      "id": "dane.zbieranie-i-diagramy",
+      "tytul": "Gromadzenie danych i tworzenie diagramów",
+      "temat": "dane",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        6,
+        7,
+        8
+      ],
+      "etap": 6,
+      "przypisania": 5,
+      "zagadnienia": [
+        "kl6.zbieranie-danych",
+        "kl7.tworzenie-diagramow"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [
+          "obowiązkowe"
+        ],
+        "7": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "8": [
+          "obowiązkowe",
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 3,
+        "utrwalajace": 2,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.XIII.1",
+          "M.VII-VIII.XIII.2"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.XIII.1",
+        "M.VII-VIII.XIII.2"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "diagramy tworzone krok po kroku",
+      "prerekwizyty": [
+        "dane.odczytywanie-danych"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 53
+    },
+    {
+      "id": "geometria.czworokaty",
+      "tytul": "Czworokąty i ich własności",
+      "temat": "geometria",
+      "typ": "zestawienie",
+      "status": "do-napisania",
+      "klasy": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 5,
+      "przypisania": 4,
+      "zagadnienia": [
+        "kl5.czworokaty"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [
+          "obowiązkowe"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [
+          "utrwalające"
+        ],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 1,
+        "utrwalajace": 3,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.IX.4",
+          "M.IV-VI.IX.5"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.IX.4",
+        "M.IV-VI.IX.5"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "rodzina czworokątów (kwadrat, prostokąt, romb, równoległobok, trapez)",
+      "prerekwizyty": [
+        "geometria.wielokaty"
+      ],
+      "powiazane": [
+        "geometria.pola-wielokatow"
+      ],
+      "klasyZLukami": false,
+      "kolejnosc": 39
+    },
+    {
+      "id": "geometria.dlugosc-okregu-pole-kola",
+      "tytul": "Długość okręgu i pole koła",
+      "temat": "geometria",
+      "typ": "wzor",
+      "status": "do-napisania",
+      "klasy": [
+        8
+      ],
+      "etap": 8,
+      "przypisania": 4,
+      "zagadnienia": [
+        "kl8.dlugosc-okregu",
+        "kl8.pole-kola",
+        "kl8.promien-z-dlugosci",
+        "kl8.promien-z-pola"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 4,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.XIV.1",
+          "M.VII-VIII.XIV.2",
+          "M.VII-VIII.XIV.3",
+          "M.VII-VIII.XIV.4"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.XIV.1",
+        "M.VII-VIII.XIV.2",
+        "M.VII-VIII.XIV.3",
+        "M.VII-VIII.XIV.4"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "koło z promieniem i obwodem",
+      "prerekwizyty": [
+        "geometria.okrag-kolo",
+        "geometria.pola-wielokatow",
+        "liczby.zaokraglanie-szacowanie"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 65
+    },
+    {
+      "id": "geometria.dowody",
+      "tytul": "Dowody geometryczne",
+      "temat": "geometria",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        8
+      ],
+      "etap": 8,
+      "przypisania": 1,
+      "zagadnienia": [
+        "kl8.dowody"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 1,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.VIII.8"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.VIII.8"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "rysunek pomocniczy do dowodu",
+      "prerekwizyty": [
+        "geometria.katy-przy-prostych",
+        "geometria.pitagoras",
+        "geometria.przystawanie-trojkatow"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 66
+    },
+    {
+      "id": "geometria.katy",
+      "tytul": "Kąty: rodzaje, mierzenie i porównywanie",
+      "temat": "geometria",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 5,
+      "zagadnienia": [
+        "kl4.katy",
+        "kl6.mierzenie-katow"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "7": [],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 3,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.4.2"
+        ],
+        "pp2017": [
+          "M.IV-VI.VIII.1",
+          "M.IV-VI.VIII.4",
+          "M.IV-VI.VIII.5"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.VIII.2",
+          "M.IV-VI.VIII.3"
+        ]
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.4.2",
+        "M.IV-VI.VIII.1",
+        "M.IV-VI.VIII.2",
+        "M.IV-VI.VIII.3",
+        "M.IV-VI.VIII.4",
+        "M.IV-VI.VIII.5"
+      ],
+      "planowane": [
+        {
+          "zagadnienie": "kl6.mierzenie-katow",
+          "klasy": [
+            6
+          ],
+          "wymagania": [
+            "M.IV-VI.VIII.2",
+            "M.IV-VI.VIII.3"
+          ]
+        }
+      ],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "kąty ostre, proste, rozwarte; kątomierz",
+      "prerekwizyty": [
+        "geometria.proste-odcinki"
+      ],
+      "powiazane": [],
+      "klasyZLukami": true,
+      "kolejnosc": 20
+    },
+    {
+      "id": "geometria.katy-przy-prostych",
+      "tytul": "Kąty wierzchołkowe, przyległe i przy prostych równoległych",
+      "temat": "geometria",
+      "typ": "twierdzenie",
+      "status": "do-napisania",
+      "klasy": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 5,
+      "przypisania": 6,
+      "zagadnienia": [
+        "kl5.katy-przylegle",
+        "kl7.katy-przy-prostych"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [
+          "obowiązkowe"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 5,
+        "utrwalajace": 1,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.VIII.6",
+          "M.IV-VI.XI.1",
+          "M.VII-VIII.VIII.1",
+          "M.VII-VIII.VIII.3"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.VIII.6",
+        "M.IV-VI.XI.1",
+        "M.VII-VIII.VIII.1",
+        "M.VII-VIII.VIII.3"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "proste przecięte siecznymi z oznaczonymi kątami",
+      "prerekwizyty": [
+        "geometria.katy"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 40
+    },
+    {
+      "id": "geometria.katy-w-okregu",
+      "tytul": "Kąty środkowe i wpisane, styczna do okręgu",
+      "temat": "geometria",
+      "typ": "twierdzenie",
+      "status": "do-napisania",
+      "klasy": [
+        8
+      ],
+      "etap": 8,
+      "przypisania": 2,
+      "zagadnienia": [
+        "kl8.katy-w-okregu",
+        "kl8.styczna"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": [
+          "rozszerzenie"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 0,
+        "utrwalajace": 0,
+        "rozszerzajace": 2
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "okrąg z kątami środkowym i wpisanym oraz styczną",
+      "prerekwizyty": [
+        "geometria.katy-przy-prostych",
+        "geometria.okrag-kolo",
+        "geometria.trojkaty"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 67
+    },
+    {
+      "id": "geometria.luk-wycinek-pierscien",
+      "tytul": "Długość łuku, pole wycinka i pierścienia",
+      "temat": "geometria",
+      "typ": "wzor",
+      "status": "do-napisania",
+      "klasy": [
+        8
+      ],
+      "etap": 8,
+      "przypisania": 2,
+      "zagadnienia": [
+        "kl8.luk-wycinek",
+        "kl8.pierscien"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": [
+          "rozszerzenie"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 0,
+        "utrwalajace": 0,
+        "rozszerzajace": 2
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "wycinek koła i pierścień kołowy",
+      "prerekwizyty": [
+        "geometria.dlugosc-okregu-pole-kola",
+        "geometria.katy"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 68
+    },
+    {
+      "id": "geometria.obwod",
+      "tytul": "Obwód wielokąta",
+      "temat": "geometria",
+      "typ": "wzor",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 4,
+      "zagadnienia": [
+        "kl4.obwod"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 1,
+        "utrwalajace": 3,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.4.15"
+        ],
+        "pp2017": [
+          "M.IV-VI.XI.2"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.4.15",
+        "M.IV-VI.XI.2"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "wielokąty z oznaczonymi bokami",
+      "prerekwizyty": [
+        "geometria.wielokaty",
+        "miary.jednostki-dlugosci-masy"
+      ],
+      "powiazane": [],
+      "klasyZLukami": true,
+      "kolejnosc": 23
+    },
+    {
+      "id": "geometria.okrag-kolo",
+      "tytul": "Koło i okrąg",
+      "temat": "geometria",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 6,
+      "zagadnienia": [
+        "kl4.okrag",
+        "kl6.rysowanie-okregu"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "7": [],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 4,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.4.6"
+        ],
+        "pp2017": [
+          "M.IV-VI.IX.6",
+          "M.IV-VI.IX.7"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.4.6",
+        "M.IV-VI.IX.6",
+        "M.IV-VI.IX.7"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "promień, średnica, cięciwa, łuk",
+      "prerekwizyty": [
+        "geometria.proste-odcinki"
+      ],
+      "powiazane": [],
+      "klasyZLukami": true,
+      "kolejnosc": 21
+    },
+    {
+      "id": "geometria.pitagoras",
+      "tytul": "Twierdzenie Pitagorasa",
+      "temat": "geometria",
+      "typ": "twierdzenie",
+      "status": "do-napisania",
+      "klasy": [
+        7,
+        8
+      ],
+      "etap": 7,
+      "przypisania": 2,
+      "zagadnienia": [
+        "kl7.pitagoras"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.VIII.7"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.VIII.7"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "trójkąt prostokątny z kwadratami na bokach",
+      "prerekwizyty": [
+        "geometria.trojkaty",
+        "potegi-pierwiastki.pierwiastki"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 61
+    },
+    {
+      "id": "geometria.pola-figur-zlozonych",
+      "tytul": "Pola wielokątów złożonych",
+      "temat": "geometria",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        6,
+        7,
+        8
+      ],
+      "etap": 6,
+      "przypisania": 3,
+      "zagadnienia": [
+        "kl6.pola-zlozone"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [
+          "obowiązkowe"
+        ],
+        "7": [
+          "utrwalające"
+        ],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 1,
+        "utrwalajace": 2,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.XI.5"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.XI.5"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "figury złożone z podziałem na części",
+      "prerekwizyty": [
+        "geometria.pola-wielokatow"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 52
+    },
+    {
+      "id": "geometria.pola-wielokatow",
+      "tytul": "Pola prostokąta, równoległoboku, trójkąta i trapezu",
+      "temat": "geometria",
+      "typ": "wzor",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 17,
+      "zagadnienia": [
+        "kl4.pole-prostokata",
+        "kl5.pole-rownolegloboku",
+        "kl5.pole-trapezu",
+        "kl5.pole-trojkata"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 12,
+        "utrwalajace": 5,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.4.14"
+        ],
+        "pp2017": [
+          "M.IV-VI.XI.3",
+          "M.VII-VIII.IX.2"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.4.14",
+        "M.IV-VI.XI.3",
+        "M.VII-VIII.IX.2"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "figury z zaznaczoną podstawą i wysokością",
+      "prerekwizyty": [
+        "geometria.obwod"
+      ],
+      "powiazane": [
+        "geometria.czworokaty",
+        "geometria.trojkaty",
+        "miary.jednostki-pola-objetosci"
+      ],
+      "klasyZLukami": false,
+      "kolejnosc": 24
+    },
+    {
+      "id": "geometria.proste-odcinki",
+      "tytul": "Punkty, proste i odcinki",
+      "temat": "geometria",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 6,
+      "zagadnienia": [
+        "kl4.proste",
+        "kl6.punkty-i-odcinki"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "7": [
+          "utrwalające"
+        ],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 4,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.4.3"
+        ],
+        "pp2017": [
+          "M.IV-VI.VII.1",
+          "M.IV-VI.VII.2",
+          "M.IV-VI.VII.5"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.VII.3",
+          "M.IV-VI.VII.4",
+          "M.VII-VIII.VIII.2"
+        ]
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.4.3",
+        "M.IV-VI.VII.1",
+        "M.IV-VI.VII.2",
+        "M.IV-VI.VII.3",
+        "M.IV-VI.VII.4",
+        "M.IV-VI.VII.5",
+        "M.VII-VIII.VIII.2"
+      ],
+      "planowane": [
+        {
+          "zagadnienie": "kl4.proste",
+          "klasy": [
+            7,
+            8
+          ],
+          "wymagania": [
+            "M.VII-VIII.VIII.2"
+          ]
+        },
+        {
+          "zagadnienie": "kl6.punkty-i-odcinki",
+          "klasy": [
+            6
+          ],
+          "wymagania": [
+            "M.IV-VI.VII.3",
+            "M.IV-VI.VII.4"
+          ]
+        }
+      ],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "proste równoległe i prostopadłe, odcinki",
+      "prerekwizyty": [],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 19
+    },
+    {
+      "id": "geometria.przystawanie-trojkatow",
+      "tytul": "Cechy przystawania trójkątów",
+      "temat": "geometria",
+      "typ": "twierdzenie",
+      "status": "do-napisania",
+      "klasy": [
+        7,
+        8
+      ],
+      "etap": 7,
+      "przypisania": 2,
+      "zagadnienia": [
+        "kl7.przystawanie"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.VIII.4"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.VIII.4"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "pary trójkątów przystających",
+      "prerekwizyty": [
+        "geometria.trojkaty"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 62
+    },
+    {
+      "id": "geometria.symetralna-dwusieczna",
+      "tytul": "Symetralna odcinka i dwusieczna kąta",
+      "temat": "geometria",
+      "typ": "twierdzenie",
+      "status": "do-napisania",
+      "klasy": [
+        8
+      ],
+      "etap": 8,
+      "przypisania": 2,
+      "zagadnienia": [
+        "kl8.symetralna-dwusieczna",
+        "kl8.symetralna-wlasnosci"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.XV.1",
+          "M.VII-VIII.XV.2"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.XV.1",
+        "M.VII-VIII.XV.2"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "konstrukcje symetralnej i dwusiecznej",
+      "prerekwizyty": [
+        "geometria.katy",
+        "geometria.proste-odcinki",
+        "geometria.przystawanie-trojkatow"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 69
+    },
+    {
+      "id": "geometria.symetria",
+      "tytul": "Symetria osiowa i środkowa",
+      "temat": "geometria",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        8
+      ],
+      "etap": 8,
+      "przypisania": 2,
+      "zagadnienia": [
+        "kl8.symetria-osiowa",
+        "kl8.symetria-srodkowa"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.XV.3",
+          "M.VII-VIII.XV.4"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.XV.3",
+        "M.VII-VIII.XV.4"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "figury z osiami i środkiem symetrii",
+      "prerekwizyty": [
+        "geometria.wielokaty"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 70
+    },
+    {
+      "id": "geometria.trojkaty",
+      "tytul": "Trójkąty: rodzaje, budowa i suma kątów",
+      "temat": "geometria",
+      "typ": "twierdzenie",
+      "status": "do-napisania",
+      "klasy": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 5,
+      "przypisania": 8,
+      "zagadnienia": [
+        "kl5.katy-trojkata",
+        "kl5.trojkaty"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [
+          "obowiązkowe"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 6,
+        "utrwalajace": 2,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.IX.1",
+          "M.IV-VI.IX.2",
+          "M.IV-VI.IX.3",
+          "M.IV-VI.IX.8",
+          "M.IV-VI.XI.1",
+          "M.VII-VIII.VIII.5",
+          "M.VII-VIII.VIII.6"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.IX.1",
+        "M.IV-VI.IX.2",
+        "M.IV-VI.IX.3",
+        "M.IV-VI.IX.8",
+        "M.IV-VI.XI.1",
+        "M.VII-VIII.VIII.5",
+        "M.VII-VIII.VIII.6"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "rodzaje trójkątów, wysokości, kąty trójkąta",
+      "prerekwizyty": [
+        "geometria.katy",
+        "geometria.wielokaty"
+      ],
+      "powiazane": [
+        "geometria.pola-wielokatow"
+      ],
+      "klasyZLukami": false,
+      "kolejnosc": 41
+    },
+    {
+      "id": "geometria.wielokaty",
+      "tytul": "Wielokąty i wielokąty foremne",
+      "temat": "geometria",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        7,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 3,
+      "zagadnienia": [
+        "kl4.wielokaty",
+        "kl7.wielokaty-foremne"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [],
+        "6": [],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 3,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.4.5"
+        ],
+        "pp2017": [
+          "M.VII-VIII.IX.1"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.4.5",
+        "M.VII-VIII.IX.1"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "przykłady wielokątów i wielokątów foremnych",
+      "prerekwizyty": [
+        "geometria.katy"
+      ],
+      "powiazane": [],
+      "klasyZLukami": true,
+      "kolejnosc": 22
+    },
+    {
+      "id": "liczby.dzialania-na-naturalnych",
+      "tytul": "Działania na liczbach naturalnych",
+      "temat": "liczby",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6
+      ],
+      "etap": 4,
+      "przypisania": 7,
+      "zagadnienia": [
+        "kl4.dodawanie-odejmowanie",
+        "kl4.mnozenie-dzielenie",
+        "kl6.dzialania-pisemne"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "7": [],
+        "8": []
+      },
+      "zakres": {
+        "obowiazkowe": 3,
+        "utrwalajace": 4,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.1.10",
+          "M.IV-VI.1.9"
+        ],
+        "pp2017": [
+          "M.IV-VI.II.1",
+          "M.IV-VI.II.2",
+          "M.IV-VI.II.3",
+          "M.IV-VI.II.4"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.10",
+        "M.IV-VI.1.9",
+        "M.IV-VI.II.1",
+        "M.IV-VI.II.2",
+        "M.IV-VI.II.3",
+        "M.IV-VI.II.4"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "liczby.zapis-liczb"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 2
+    },
+    {
+      "id": "liczby.dzielenie-z-reszta",
+      "tytul": "Dzielenie z resztą",
+      "temat": "liczby",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 4,
+      "zagadnienia": [
+        "kl4.dzielenie-z-reszta"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 1,
+        "utrwalajace": 3,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.1.13"
+        ],
+        "pp2017": [
+          "M.IV-VI.II.15"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.13",
+        "M.IV-VI.II.15"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "liczby.dzialania-na-naturalnych"
+      ],
+      "powiazane": [],
+      "klasyZLukami": true,
+      "kolejnosc": 3
+    },
+    {
+      "id": "liczby.kolejnosc-dzialan",
+      "tytul": "Kolejność działań i wyrażenia arytmetyczne",
+      "temat": "liczby",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 7,
+      "zagadnienia": [
+        "kl4.kolejnosc-dzialan",
+        "kl6.wyrazenia-arytmetyczne"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "7": [
+          "utrwalające"
+        ],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 5,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.1.36"
+        ],
+        "pp2017": [
+          "M.IV-VI.II.9",
+          "M.IV-VI.V.6",
+          "M.IV-VI.V.7"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.36",
+        "M.IV-VI.II.9",
+        "M.IV-VI.V.6",
+        "M.IV-VI.V.7"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "liczby.dzialania-na-naturalnych"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 4
+    },
+    {
+      "id": "liczby.liczby-wymierne",
+      "tytul": "Liczby wymierne i ich rozwinięcia dziesiętne",
+      "temat": "liczby",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        6,
+        7,
+        8
+      ],
+      "etap": 6,
+      "przypisania": 5,
+      "zagadnienia": [
+        "kl6.rozwiniecia",
+        "kl7.liczby-wymierne"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [
+          "obowiązkowe"
+        ],
+        "7": [
+          "rozszerzenie",
+          "utrwalające"
+        ],
+        "8": [
+          "rozszerzenie",
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 1,
+        "utrwalajace": 2,
+        "rozszerzajace": 2
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.IV.10",
+          "M.IV-VI.IV.9"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.IV.10",
+        "M.IV-VI.IV.9"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "calkowite.liczby-calkowite",
+        "ulamki.ulamek-jako-czesc"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 44
+    },
+    {
+      "id": "liczby.os-liczbowa",
+      "tytul": "Oś liczbowa",
+      "temat": "liczby",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        5,
+        6
+      ],
+      "etap": 5,
+      "przypisania": 4,
+      "zagadnienia": [
+        "kl5.os-liczbowa",
+        "kl5.os-ulamki"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [
+          "obowiązkowe"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [],
+        "8": []
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 2,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.I.2",
+          "M.IV-VI.IV.7"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.I.2",
+        "M.IV-VI.IV.7"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "oś liczbowa z zaznaczonymi liczbami naturalnymi i ułamkami",
+      "prerekwizyty": [
+        "liczby.porownywanie"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 29
+    },
+    {
+      "id": "liczby.porownywanie",
+      "tytul": "Porównywanie liczb",
+      "temat": "liczby",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6
+      ],
+      "etap": 4,
+      "przypisania": 6,
+      "zagadnienia": [
+        "kl4.porownywanie",
+        "kl4.porownywanie-roznicowe"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [],
+        "8": []
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 4,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.1.1",
+          "M.IV-VI.1.14"
+        ],
+        "pp2017": [
+          "M.IV-VI.I.3",
+          "M.IV-VI.II.5"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.1",
+        "M.IV-VI.1.14",
+        "M.IV-VI.I.3",
+        "M.IV-VI.II.5"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "liczby.zapis-liczb"
+      ],
+      "powiazane": [
+        "liczby.zapis-liczb"
+      ],
+      "klasyZLukami": false,
+      "kolejnosc": 5
+    },
+    {
+      "id": "liczby.zaokraglanie-szacowanie",
+      "tytul": "Zaokrąglanie i szacowanie",
+      "temat": "liczby",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 9,
+      "zagadnienia": [
+        "kl4.szacowanie",
+        "kl4.zaokraglanie",
+        "kl5.zaokraglanie-dziesietnych"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 3,
+        "utrwalajace": 6,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.1.1",
+          "M.IV-VI.1.37"
+        ],
+        "pp2017": [
+          "M.IV-VI.I.4",
+          "M.IV-VI.II.10",
+          "M.IV-VI.IV.11"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.1",
+        "M.IV-VI.1.37",
+        "M.IV-VI.I.4",
+        "M.IV-VI.II.10",
+        "M.IV-VI.IV.11"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "liczby.dzialania-na-naturalnych",
+        "liczby.porownywanie",
+        "ulamki.ulamki-dziesietne"
+      ],
+      "powiazane": [],
+      "klasyZLukami": true,
+      "kolejnosc": 12
+    },
+    {
+      "id": "liczby.zapis-liczb",
+      "tytul": "Zapis liczb: dziesiętny i rzymski",
+      "temat": "liczby",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 5,
+      "zagadnienia": [
+        "kl4.rzymskie",
+        "kl6.zapis-liczb"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "7": [],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 3,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.1.2"
+        ],
+        "pp2017": [
+          "M.IV-VI.I.1",
+          "M.IV-VI.I.5"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.2",
+        "M.IV-VI.I.1",
+        "M.IV-VI.I.5"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [],
+      "powiazane": [
+        "liczby.porownywanie"
+      ],
+      "klasyZLukami": true,
+      "kolejnosc": 1
+    },
+    {
+      "id": "liczby.zbiory-liczb",
+      "tytul": "Zbiory liczb na osi i ich liczebność",
+      "temat": "liczby",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        6,
+        7,
+        8
+      ],
+      "etap": 6,
+      "przypisania": 4,
+      "zagadnienia": [
+        "kl6.liczebnosc-zbiorow",
+        "kl7.zbiory-na-osi"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [
+          "obowiązkowe"
+        ],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 4,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.II.13",
+          "M.VII-VIII.X.1",
+          "M.VII-VIII.XII.1"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.II.13",
+        "M.VII-VIII.X.1",
+        "M.VII-VIII.XII.1"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "oś liczbowa z zaznaczonymi przedziałami",
+      "prerekwizyty": [
+        "liczby.os-liczbowa"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 45
+    },
+    {
+      "id": "miary.czas",
+      "tytul": "Obliczenia zegarowe i kalendarzowe",
+      "temat": "miary",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 10,
+      "zagadnienia": [
+        "kl4.kalendarz",
+        "kl4.zegar"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [
+          "utrwalające"
+        ],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 8,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.2.8",
+          "M.IV-VI.2.9"
+        ],
+        "pp2017": [
+          "M.IV-VI.XII.3",
+          "M.IV-VI.XII.4"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.2.8",
+        "M.IV-VI.2.9",
+        "M.IV-VI.XII.3",
+        "M.IV-VI.XII.4"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "tarcza zegara i fragment kalendarza",
+      "prerekwizyty": [
+        "miary.wyrazenia-dwumianowane"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 16
+    },
+    {
+      "id": "miary.jednostki-dlugosci-masy",
+      "tytul": "Jednostki długości i masy",
+      "temat": "miary",
+      "typ": "zestawienie",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 10,
+      "zagadnienia": [
+        "kl4.dlugosc",
+        "kl4.masa"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [
+          "utrwalające"
+        ],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 8,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.2.2",
+          "M.IV-VI.2.7"
+        ],
+        "pp2017": [
+          "M.IV-VI.XII.6",
+          "M.IV-VI.XII.7"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.2.2",
+        "M.IV-VI.2.7",
+        "M.IV-VI.XII.6",
+        "M.IV-VI.XII.7"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [],
+      "powiazane": [
+        "miary.wyrazenia-dwumianowane"
+      ],
+      "klasyZLukami": false,
+      "kolejnosc": 14
+    },
+    {
+      "id": "miary.jednostki-pola-objetosci",
+      "tytul": "Jednostki pola, objętości i pojemności",
+      "temat": "miary",
+      "typ": "zestawienie",
+      "status": "do-napisania",
+      "klasy": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 5,
+      "przypisania": 7,
+      "zagadnienia": [
+        "kl5.jednostki-objetosci",
+        "kl5.jednostki-pola"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [
+          "obowiązkowe"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [
+          "utrwalające"
+        ],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 5,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.XI.4",
+          "M.IV-VI.XI.7"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.XI.4",
+        "M.IV-VI.XI.7"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "miary.jednostki-dlugosci-masy"
+      ],
+      "powiazane": [
+        "bryly.objetosc-prostopadloscianu",
+        "geometria.pola-wielokatow"
+      ],
+      "klasyZLukami": false,
+      "kolejnosc": 35
+    },
+    {
+      "id": "miary.wyrazenia-dwumianowane",
+      "tytul": "Wyrażenia dwumianowane",
+      "temat": "miary",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6
+      ],
+      "etap": 4,
+      "przypisania": 3,
+      "zagadnienia": [
+        "kl4.dwumianowane"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [],
+        "8": []
+      },
+      "zakres": {
+        "obowiazkowe": 1,
+        "utrwalajace": 2,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.2.10"
+        ],
+        "pp2017": [
+          "M.IV-VI.IV.6"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.2.10",
+        "M.IV-VI.IV.6"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "liczby.dzialania-na-naturalnych",
+        "miary.jednostki-dlugosci-masy"
+      ],
+      "powiazane": [
+        "miary.jednostki-dlugosci-masy"
+      ],
+      "klasyZLukami": false,
+      "kolejnosc": 15
+    },
+    {
+      "id": "podzielnosc.cechy-podzielnosci",
+      "tytul": "Cechy podzielności",
+      "temat": "podzielnosc",
+      "typ": "twierdzenie",
+      "status": "do-napisania",
+      "klasy": [
+        5,
+        6,
+        8
+      ],
+      "etap": 5,
+      "przypisania": 3,
+      "zagadnienia": [
+        "kl5.cechy-podzielnosci"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [
+          "obowiązkowe"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 1,
+        "utrwalajace": 2,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.II.6"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.II.6"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "liczby.dzielenie-z-reszta"
+      ],
+      "powiazane": [],
+      "klasyZLukami": true,
+      "kolejnosc": 30
+    },
+    {
+      "id": "podzielnosc.liczby-pierwsze-rozklad",
+      "tytul": "Liczby pierwsze i rozkład na czynniki pierwsze",
+      "temat": "podzielnosc",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        5,
+        6,
+        8
+      ],
+      "etap": 5,
+      "przypisania": 6,
+      "zagadnienia": [
+        "kl5.liczby-pierwsze",
+        "kl5.rozklad-na-czynniki"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [
+          "obowiązkowe"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 4,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.II.12",
+          "M.IV-VI.II.14",
+          "M.IV-VI.II.7"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.II.12",
+        "M.IV-VI.II.14",
+        "M.IV-VI.II.7"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "podzielnosc.cechy-podzielnosci"
+      ],
+      "powiazane": [],
+      "klasyZLukami": true,
+      "kolejnosc": 31
+    },
+    {
+      "id": "podzielnosc.nwd-nww",
+      "tytul": "Wielokrotności, NWD i NWW",
+      "temat": "podzielnosc",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        5,
+        6,
+        8
+      ],
+      "etap": 5,
+      "przypisania": 3,
+      "zagadnienia": [
+        "kl5.nwd-nww"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [
+          "obowiązkowe"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 1,
+        "utrwalajace": 2,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.II.11",
+          "M.IV-VI.II.12"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.II.11",
+        "M.IV-VI.II.12"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "podzielnosc.liczby-pierwsze-rozklad"
+      ],
+      "powiazane": [
+        "ulamki.skracanie-rozszerzanie"
+      ],
+      "klasyZLukami": true,
+      "kolejnosc": 32
+    },
+    {
+      "id": "potegi-pierwiastki.dzialania-na-pierwiastkach",
+      "tytul": "Działania na pierwiastkach",
+      "temat": "potegi-pierwiastki",
+      "typ": "wzor",
+      "status": "do-napisania",
+      "klasy": [
+        7,
+        8
+      ],
+      "etap": 7,
+      "przypisania": 2,
+      "zagadnienia": [
+        "kl7.pierwiastki-dzialania"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.II.4",
+          "M.VII-VIII.II.5"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.II.4",
+        "M.VII-VIII.II.5"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "potegi-pierwiastki.pierwiastki"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 60
+    },
+    {
+      "id": "potegi-pierwiastki.dzialania-na-potegach",
+      "tytul": "Działania na potęgach",
+      "temat": "potegi-pierwiastki",
+      "typ": "wzor",
+      "status": "do-napisania",
+      "klasy": [
+        7,
+        8
+      ],
+      "etap": 7,
+      "przypisania": 4,
+      "zagadnienia": [
+        "kl7.potega-potegi",
+        "kl7.potegi-dzialania"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 4,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.I.2",
+          "M.VII-VIII.I.3",
+          "M.VII-VIII.I.4"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.I.2",
+        "M.VII-VIII.I.3",
+        "M.VII-VIII.I.4"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "potegi-pierwiastki.potegi"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 57
+    },
+    {
+      "id": "potegi-pierwiastki.notacja-wykladnicza",
+      "tytul": "Notacja wykładnicza",
+      "temat": "potegi-pierwiastki",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        7,
+        8
+      ],
+      "etap": 7,
+      "przypisania": 2,
+      "zagadnienia": [
+        "kl7.notacja-wykladnicza"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.I.5"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.I.5"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "potegi-pierwiastki.dzialania-na-potegach"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 58
+    },
+    {
+      "id": "potegi-pierwiastki.pierwiastki",
+      "tytul": "Pierwiastki: obliczanie i szacowanie",
+      "temat": "potegi-pierwiastki",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        7,
+        8
+      ],
+      "etap": 7,
+      "przypisania": 4,
+      "zagadnienia": [
+        "kl7.pierwiastki-obliczanie",
+        "kl7.pierwiastki-szacowanie"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 4,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.II.1",
+          "M.VII-VIII.II.2",
+          "M.VII-VIII.II.3"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.II.1",
+        "M.VII-VIII.II.2",
+        "M.VII-VIII.II.3"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "potegi-pierwiastki.potegi"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 59
+    },
+    {
+      "id": "potegi-pierwiastki.potegi",
+      "tytul": "Potęgi: kwadraty, sześciany i zapis potęgowy",
+      "temat": "potegi-pierwiastki",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 10,
+      "zagadnienia": [
+        "kl4.potegi",
+        "kl6.potegi-ulamkow",
+        "kl7.potega-zapis"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "7": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "8": [
+          "obowiązkowe",
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 4,
+        "utrwalajace": 6,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.1.15"
+        ],
+        "pp2017": [
+          "M.IV-VI.II.8",
+          "M.IV-VI.V.5",
+          "M.VII-VIII.I.1"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.15",
+        "M.IV-VI.II.8",
+        "M.IV-VI.V.5",
+        "M.VII-VIII.I.1"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "liczby.dzialania-na-naturalnych"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 18
+    },
+    {
+      "id": "praktyczne.oszczedzanie",
+      "tytul": "Oszczędzanie",
+      "temat": "praktyczne",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 5,
+      "zagadnienia": [
+        "kl4.oszczedzanie"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [
+          "utrwalające"
+        ],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 1,
+        "utrwalajace": 4,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.2.13"
+        ],
+        "pp2017": [
+          "M.IV-VI.XIV.5"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.2.13",
+        "M.IV-VI.XIV.5"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "praktyczne.zakupy-cennik"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 28
+    },
+    {
+      "id": "praktyczne.zadania-wieloetapowe",
+      "tytul": "Zadania wieloetapowe i otwarte",
+      "temat": "praktyczne",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        6,
+        7,
+        8
+      ],
+      "etap": 6,
+      "przypisania": 4,
+      "zagadnienia": [
+        "kl6.zadania-wieloetapowe",
+        "kl8.zadania-otwarte"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [
+          "obowiązkowe"
+        ],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 4,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.XIV.1",
+          "M.IV-VI.XIV.2",
+          "M.IV-VI.XIV.3",
+          "M.IV-VI.XIV.4",
+          "M.IV-VI.XIV.5",
+          "M.IV-VI.XIV.6",
+          "M.VII-VIII.III.4",
+          "M.VII-VIII.V.5",
+          "M.VII-VIII.VI.4"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.XIV.7"
+        ]
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.XIV.1",
+        "M.IV-VI.XIV.2",
+        "M.IV-VI.XIV.3",
+        "M.IV-VI.XIV.4",
+        "M.IV-VI.XIV.5",
+        "M.IV-VI.XIV.6",
+        "M.IV-VI.XIV.7",
+        "M.VII-VIII.III.4",
+        "M.VII-VIII.V.5",
+        "M.VII-VIII.VI.4"
+      ],
+      "planowane": [
+        {
+          "zagadnienie": "kl6.zadania-wieloetapowe",
+          "klasy": [
+            6
+          ],
+          "wymagania": [
+            "M.IV-VI.XIV.7"
+          ]
+        }
+      ],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "liczby.kolejnosc-dzialan",
+        "praktyczne.zakupy-cennik"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 54
+    },
+    {
+      "id": "praktyczne.zakupy-cennik",
+      "tytul": "Zakupy i cenniki",
+      "temat": "praktyczne",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 10,
+      "zagadnienia": [
+        "kl4.cennik",
+        "kl4.zakupy"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [
+          "utrwalające"
+        ],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 8,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.1.35",
+          "M.IV-VI.5.1"
+        ],
+        "pp2017": [
+          "M.IV-VI.XIV.5"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.35",
+        "M.IV-VI.5.1",
+        "M.IV-VI.XIV.5"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "liczby.dzialania-na-naturalnych"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 27
+    },
+    {
+      "id": "procenty.procent-i-obliczanie",
+      "tytul": "Procent i obliczanie procentu wielkości",
+      "temat": "procenty",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        6,
+        7,
+        8
+      ],
+      "etap": 6,
+      "przypisania": 6,
+      "zagadnienia": [
+        "kl6.procent-jako-czesc",
+        "kl6.procent-wielkosci"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [
+          "obowiązkowe"
+        ],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 6,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.XII.1",
+          "M.IV-VI.XII.2",
+          "M.VII-VIII.V.1",
+          "M.VII-VIII.V.2",
+          "M.VII-VIII.V.3"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.XII.1",
+        "M.IV-VI.XII.2",
+        "M.VII-VIII.V.1",
+        "M.VII-VIII.V.2",
+        "M.VII-VIII.V.3"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "ulamki.ulamek-jako-czesc",
+        "ulamki.ulamek-liczby"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 46
+    },
+    {
+      "id": "procenty.zmiana-procentowa",
+      "tytul": "Obniżki, podwyżki i inne zadania procentowe",
+      "temat": "procenty",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        6,
+        7,
+        8
+      ],
+      "etap": 6,
+      "przypisania": 3,
+      "zagadnienia": [
+        "kl6.inne-procenty"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [
+          "rozszerzenie"
+        ],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 0,
+        "rozszerzajace": 1
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.V.2",
+          "M.VII-VIII.V.3",
+          "M.VII-VIII.V.4",
+          "M.VII-VIII.V.5"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.V.2",
+        "M.VII-VIII.V.3",
+        "M.VII-VIII.V.4",
+        "M.VII-VIII.V.5"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "procenty.procent-i-obliczanie"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 47
+    },
+    {
+      "id": "proporcje.droga-predkosc-czas",
+      "tytul": "Droga, prędkość i czas",
+      "temat": "proporcje",
+      "typ": "wzor",
+      "status": "do-napisania",
+      "klasy": [
+        6,
+        7,
+        8
+      ],
+      "etap": 6,
+      "przypisania": 3,
+      "zagadnienia": [
+        "kl6.droga-predkosc-czas"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [
+          "obowiązkowe"
+        ],
+        "7": [
+          "utrwalające"
+        ],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 1,
+        "utrwalajace": 2,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.XII.9"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.XII.9"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "miary.czas",
+        "proporcje.proporcjonalnosc"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 51
+    },
+    {
+      "id": "proporcje.proporcjonalnosc",
+      "tytul": "Proporcjonalność i podział w danym stosunku",
+      "temat": "proporcje",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        6,
+        7,
+        8
+      ],
+      "etap": 6,
+      "przypisania": 5,
+      "zagadnienia": [
+        "kl6.proporcjonalnosc",
+        "kl7.wielkosci-proporcjonalne"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [
+          "rozszerzenie"
+        ],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 4,
+        "utrwalajace": 0,
+        "rozszerzajace": 1
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.VII.1",
+          "M.VII-VIII.VII.2",
+          "M.VII-VIII.VII.3"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.VII.1",
+        "M.VII-VIII.VII.2",
+        "M.VII-VIII.VII.3"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "ulamki.ulamek-liczby"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 50
+    },
+    {
+      "id": "proporcje.skala",
+      "tytul": "Skala",
+      "temat": "proporcje",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 5,
+      "zagadnienia": [
+        "kl4.skala"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [
+          "utrwalające"
+        ],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 1,
+        "utrwalajace": 4,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.2.11"
+        ],
+        "pp2017": [
+          "M.IV-VI.XII.8"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.2.11",
+        "M.IV-VI.XII.8"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "plan lub mapa ze skalą liniową",
+      "prerekwizyty": [
+        "miary.jednostki-dlugosci-masy"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 17
+    },
+    {
+      "id": "rownania.proste-rownania",
+      "tytul": "Proste równania",
+      "temat": "rownania",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        6,
+        7,
+        8
+      ],
+      "etap": 6,
+      "przypisania": 3,
+      "zagadnienia": [
+        "kl6.rownania"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [
+          "obowiązkowe"
+        ],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 3,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.VI.3",
+          "M.VII-VIII.VI.1",
+          "M.VII-VIII.VI.2",
+          "M.VII-VIII.VI.3",
+          "M.VII-VIII.VI.4"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.VI.3",
+        "M.VII-VIII.VI.1",
+        "M.VII-VIII.VI.2",
+        "M.VII-VIII.VI.3",
+        "M.VII-VIII.VI.4"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "algebra.wyrazenia-algebraiczne"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 49
+    },
+    {
+      "id": "rownania.przeksztalcanie-wzorow",
+      "tytul": "Przekształcanie wzorów",
+      "temat": "rownania",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        7,
+        8
+      ],
+      "etap": 7,
+      "przypisania": 2,
+      "zagadnienia": [
+        "kl7.przeksztalcanie-wzorow"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.VI.5"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.VI.5"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "rownania.proste-rownania"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 56
+    },
+    {
+      "id": "uklad.punkty-odcinki",
+      "tytul": "Punkty i odcinki w układzie współrzędnych",
+      "temat": "uklad",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        7,
+        8
+      ],
+      "etap": 7,
+      "przypisania": 4,
+      "zagadnienia": [
+        "kl7.uklad-odcinki",
+        "kl7.uklad-punkty"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [],
+        "6": [],
+        "7": [
+          "obowiązkowe"
+        ],
+        "8": [
+          "obowiązkowe"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 4,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.IX.2",
+          "M.VII-VIII.X.2",
+          "M.VII-VIII.X.4",
+          "M.VII-VIII.X.5",
+          "M.VII-VIII.X.6"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": [
+          "M.VII-VIII.X.3"
+        ]
+      },
+      "wymaganiaPodstawy": [
+        "M.VII-VIII.IX.2",
+        "M.VII-VIII.X.2",
+        "M.VII-VIII.X.3",
+        "M.VII-VIII.X.4",
+        "M.VII-VIII.X.5",
+        "M.VII-VIII.X.6"
+      ],
+      "planowane": [
+        {
+          "zagadnienie": "kl7.uklad-punkty",
+          "klasy": [
+            7,
+            8
+          ],
+          "wymagania": [
+            "M.VII-VIII.X.3"
+          ]
+        }
+      ],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "układ współrzędnych z punktami i odcinkami",
+      "prerekwizyty": [
+        "calkowite.liczby-calkowite",
+        "liczby.os-liczbowa"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 63
+    },
+    {
+      "id": "ulamki.dodawanie-odejmowanie",
+      "tytul": "Dodawanie i odejmowanie ułamków zwykłych",
+      "temat": "ulamki",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 7,
+      "zagadnienia": [
+        "kl4.dodawanie-ulamkow",
+        "kl5.rozne-mianowniki"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [
+          "utrwalające"
+        ],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 5,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.1.27"
+        ],
+        "pp2017": [
+          "M.IV-VI.V.1"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.27",
+        "M.IV-VI.V.1"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "ulamki.liczby-mieszane",
+        "ulamki.skracanie-rozszerzanie"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 9
+    },
+    {
+      "id": "ulamki.dzialania-dziesietne",
+      "tytul": "Działania na ułamkach dziesiętnych",
+      "temat": "ulamki",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 4,
+      "przypisania": 7,
+      "zagadnienia": [
+        "kl4.dzialania-dziesietne",
+        "kl5.mnozenie-dziesietnych"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [
+          "utrwalające"
+        ],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 5,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.1.28a"
+        ],
+        "pp2017": [
+          "M.IV-VI.V.2"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.28a",
+        "M.IV-VI.V.2"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "liczby.dzialania-na-naturalnych",
+        "ulamki.ulamki-dziesietne"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 13
+    },
+    {
+      "id": "ulamki.liczby-mieszane",
+      "tytul": "Liczby mieszane",
+      "temat": "ulamki",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6
+      ],
+      "etap": 4,
+      "przypisania": 3,
+      "zagadnienia": [
+        "kl4.liczby-mieszane"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [],
+        "8": []
+      },
+      "zakres": {
+        "obowiazkowe": 1,
+        "utrwalajace": 2,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.1.20"
+        ],
+        "pp2017": [
+          "M.IV-VI.IV.5"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.20",
+        "M.IV-VI.IV.5"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "ulamki.ulamek-jako-czesc"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 7
+    },
+    {
+      "id": "ulamki.mnozenie-dzielenie",
+      "tytul": "Mnożenie i dzielenie ułamków zwykłych",
+      "temat": "ulamki",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "etap": 5,
+      "przypisania": 4,
+      "zagadnienia": [
+        "kl5.mnozenie-ulamkow"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [
+          "obowiązkowe"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [
+          "utrwalające"
+        ],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 1,
+        "utrwalajace": 3,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.V.1"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.V.1"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "ulamki.liczby-mieszane",
+        "ulamki.skracanie-rozszerzanie"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 33
+    },
+    {
+      "id": "ulamki.porownywanie-ulamkow",
+      "tytul": "Porównywanie ułamków zwykłych",
+      "temat": "ulamki",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6
+      ],
+      "etap": 4,
+      "przypisania": 4,
+      "zagadnienia": [
+        "kl4.porownywanie-ulamkow",
+        "kl6.roznica-ulamkow"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "7": [],
+        "8": []
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 2,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.1.26"
+        ],
+        "pp2017": [
+          "M.IV-VI.IV.12",
+          "M.IV-VI.V.3"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.26",
+        "M.IV-VI.IV.12",
+        "M.IV-VI.V.3"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "liczby.porownywanie",
+        "ulamki.skracanie-rozszerzanie"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 10
+    },
+    {
+      "id": "ulamki.skracanie-rozszerzanie",
+      "tytul": "Skracanie i rozszerzanie ułamków, wspólny mianownik",
+      "temat": "ulamki",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6
+      ],
+      "etap": 4,
+      "przypisania": 5,
+      "zagadnienia": [
+        "kl4.skracanie-rozszerzanie",
+        "kl5.wspolny-mianownik"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [],
+        "8": []
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 3,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.1.19"
+        ],
+        "pp2017": [
+          "M.IV-VI.IV.3",
+          "M.IV-VI.IV.4"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.19",
+        "M.IV-VI.IV.3",
+        "M.IV-VI.IV.4"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "ulamki.ulamek-jako-czesc"
+      ],
+      "powiazane": [
+        "podzielnosc.nwd-nww"
+      ],
+      "klasyZLukami": false,
+      "kolejnosc": 8
+    },
+    {
+      "id": "ulamki.ulamek-jako-czesc",
+      "tytul": "Ułamek jako część całości i iloraz",
+      "temat": "ulamki",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6
+      ],
+      "etap": 4,
+      "przypisania": 6,
+      "zagadnienia": [
+        "kl4.czesc-calosci",
+        "kl4.iloraz"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [],
+        "8": []
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 4,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.1.17",
+          "M.IV-VI.1.18"
+        ],
+        "pp2017": [
+          "M.IV-VI.IV.1",
+          "M.IV-VI.IV.2"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.17",
+        "M.IV-VI.1.18",
+        "M.IV-VI.IV.1",
+        "M.IV-VI.IV.2"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": "modele części całości (figury podzielone na równe części)",
+      "prerekwizyty": [
+        "liczby.dzielenie-z-reszta"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 6
+    },
+    {
+      "id": "ulamki.ulamek-liczby",
+      "tytul": "Ułamek liczby i liczba na podstawie jej części",
+      "temat": "ulamki",
+      "typ": "metoda",
+      "status": "do-napisania",
+      "klasy": [
+        5,
+        6,
+        8
+      ],
+      "etap": 5,
+      "przypisania": 7,
+      "zagadnienia": [
+        "kl5.ulamek-liczby",
+        "kl6.liczba-z-czesci",
+        "kl6.zmiana-o-czesc"
+      ],
+      "rodzajePoKlasach": {
+        "4": [],
+        "5": [
+          "obowiązkowe"
+        ],
+        "6": [
+          "obowiązkowe",
+          "utrwalające"
+        ],
+        "7": [],
+        "8": [
+          "utrwalające"
+        ]
+      },
+      "zakres": {
+        "obowiazkowe": 3,
+        "utrwalajace": 4,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [],
+        "pp2017": [
+          "M.IV-VI.IV.13",
+          "M.IV-VI.IV.14",
+          "M.IV-VI.V.4"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.IV.13",
+        "M.IV-VI.IV.14",
+        "M.IV-VI.V.4"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "wzory",
+        "metody",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "ulamki.mnozenie-dzielenie"
+      ],
+      "powiazane": [],
+      "klasyZLukami": true,
+      "kolejnosc": 34
+    },
+    {
+      "id": "ulamki.ulamki-dziesietne",
+      "tytul": "Ułamki dziesiętne: zapis i porównywanie",
+      "temat": "ulamki",
+      "typ": "pojecie",
+      "status": "do-napisania",
+      "klasy": [
+        4,
+        5,
+        6
+      ],
+      "etap": 4,
+      "przypisania": 6,
+      "zagadnienia": [
+        "kl4.porownywanie-dziesietnych",
+        "kl4.zapis-dziesietny"
+      ],
+      "rodzajePoKlasach": {
+        "4": [
+          "obowiązkowe"
+        ],
+        "5": [
+          "utrwalające"
+        ],
+        "6": [
+          "utrwalające"
+        ],
+        "7": [],
+        "8": []
+      },
+      "zakres": {
+        "obowiazkowe": 2,
+        "utrwalajace": 4,
+        "rozszerzajace": 0
+      },
+      "wymagania": {
+        "pp2026": [
+          "M.IV-VI.1.22",
+          "M.IV-VI.1.23",
+          "M.IV-VI.1.26"
+        ],
+        "pp2017": [
+          "M.IV-VI.IV.12",
+          "M.IV-VI.IV.8",
+          "M.IV-VI.IV.9"
+        ]
+      },
+      "wymaganiaPlanowane": {
+        "pp2026": [],
+        "pp2017": []
+      },
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.22",
+        "M.IV-VI.1.23",
+        "M.IV-VI.1.26",
+        "M.IV-VI.IV.12",
+        "M.IV-VI.IV.8",
+        "M.IV-VI.IV.9"
+      ],
+      "planowane": [],
+      "sekcje": [
+        "definicja",
+        "przyklady",
+        "typowe-bledy"
+      ],
+      "grafika": null,
+      "prerekwizyty": [
+        "liczby.zapis-liczb",
+        "ulamki.ulamek-jako-czesc"
+      ],
+      "powiazane": [],
+      "klasyZLukami": false,
+      "kolejnosc": 11
+    }
+  ]
+}

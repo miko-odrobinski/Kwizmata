@@ -11,7 +11,7 @@ export function zbudujIndeks(hasla, program) {
   const wpisy = [...hasla].sort((a, b) => porownaj(a.id, b.id)).map((h) => {
     const nazwy = [h.tytul, ...(h.synonimy ?? [])];
     const nazwyZagadnien = h.zagadnienia.map((z) => zag.get(z)?.nazwa ?? '');
-    return {
+    const wpis = {
       id: h.id,
       tytul: h.tytul,
       temat: h.temat,
@@ -22,6 +22,17 @@ export function zbudujIndeks(hasla, program) {
       frazy: unikalnePosortowane(nazwy.map(normalizuj)),
       szukaj: unikalnePosortowane([...nazwy, ...nazwyZagadnien].flatMap(tokeny)),
     };
+    // Tytuły klasowe: wyszukiwanie w klasie używa jej tytułu zamiast globalnego (synonimy i zagadnienia bez zmian).
+    if (h.tytulyKlasowe) {
+      wpis.tytulyKlasowe = { ...h.tytulyKlasowe };
+      wpis.frazyKlasowe = {}; wpis.szukajKlasowe = {};
+      for (const [kl, t] of Object.entries(h.tytulyKlasowe)) {
+        const n = [t, ...(h.synonimy ?? [])];
+        wpis.frazyKlasowe[kl] = unikalnePosortowane(n.map(normalizuj));
+        wpis.szukajKlasowe[kl] = unikalnePosortowane([...n, ...nazwyZagadnien].flatMap(tokeny));
+      }
+    }
+    return wpis;
   });
   return { wersja: WERSJA_SCHEMATU, liczbaHasel: wpisy.length, hasla: wpisy };
 }

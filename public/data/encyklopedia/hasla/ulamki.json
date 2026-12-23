@@ -1,0 +1,757 @@
+{
+  "temat": "ulamki",
+  "hasla": [
+    {
+      "id": "ulamki.dodawanie-odejmowanie",
+      "tytul": "Dodawanie i odejmowanie ułamków zwykłych",
+      "tytulyKlasowe": {
+        "4": "Dodawanie i odejmowanie ułamków o jednakowych mianownikach"
+      },
+      "temat": "ulamki",
+      "typ": "metoda",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.dodawanie-ulamkow"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.27"
+      ],
+      "synonimy": [
+        "dodawanie ułamków",
+        "odejmowanie ułamków"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Ułamki o jednakowych mianownikach dodajemy i odejmujemy, działając tylko na licznikach: $\\frac{a}{c}+\\frac{b}{c}=\\frac{a+b}{c}$ oraz $\\frac{a}{c}-\\frac{b}{c}=\\frac{a-b}{c}$. Mianownik przepisujemy bez zmian, bo nie zmienia się wielkość części."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Po wykonaniu działania sprawdź, czy wynik można skrócić. Jeśli licznik jest większy od mianownika, zamień wynik na liczbę mieszaną. Liczbę $1$ możemy zapisać jako ułamek, np. $1=\\frac{8}{8}$."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Sprawdź, czy mianowniki są jednakowe."
+        },
+        {
+          "id": "k2",
+          "tekst": "Dodaj lub odejmij liczniki. Mianownik przepisz."
+        },
+        {
+          "id": "k3",
+          "tekst": "Skróć wynik, jeśli to możliwe."
+        },
+        {
+          "id": "k4",
+          "tekst": "Wynik niewłaściwy zamień na liczbę mieszaną."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Oblicz $\\frac{5}{6}+\\frac{4}{6}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dodajemy liczniki, mianownik zostaje.",
+              "zapis": "\\frac{5+4}{6}=\\frac{9}{6}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Skracamy przez $3$.",
+              "zapis": "\\frac{9}{6}=\\frac{3}{2}"
+            },
+            {
+              "id": "s3",
+              "tekst": "Zamieniamy na liczbę mieszaną.",
+              "zapis": "\\frac{3}{2}=1\\frac{1}{2}"
+            }
+          ],
+          "odpowiedz": "$\\frac{5}{6}+\\frac{4}{6}=1\\frac{1}{2}$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Oblicz $\\frac{7}{8}-\\frac{3}{8}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Odejmujemy liczniki.",
+              "zapis": "\\frac{7-3}{8}=\\frac{4}{8}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Skracamy przez $4$.",
+              "zapis": "\\frac{4}{8}=\\frac{1}{2}"
+            }
+          ],
+          "odpowiedz": "$\\frac{7}{8}-\\frac{3}{8}=\\frac{1}{2}$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Oblicz $1-\\frac{3}{8}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zapisujemy $1$ jako ułamek o mianowniku $8$.",
+              "zapis": "1=\\frac{8}{8}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Odejmujemy liczniki.",
+              "zapis": "\\frac{8}{8}-\\frac{3}{8}=\\frac{5}{8}"
+            }
+          ],
+          "odpowiedz": "$1-\\frac{3}{8}=\\frac{5}{8}$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Dodawanie mianowników: $\\frac{1}{5}+\\frac{2}{5}=\\frac{3}{10}$.",
+          "poprawnie": "Mianownik przepisujemy: $\\frac{1}{5}+\\frac{2}{5}=\\frac{3}{5}$."
+        },
+        {
+          "id": "e2",
+          "blad": "Pozostawienie wyniku $\\frac{4}{8}$ bez skrócenia.",
+          "poprawnie": "Skracamy wynik, gdy to możliwe: $\\frac{4}{8}=\\frac{1}{2}$."
+        }
+      ],
+      "prerekwizyty": [
+        "ulamki.liczby-mieszane",
+        "ulamki.skracanie-rozszerzanie"
+      ]
+    },
+    {
+      "id": "ulamki.dzialania-dziesietne",
+      "tytul": "Działania na ułamkach dziesiętnych",
+      "tytulyKlasowe": {
+        "4": "Dodawanie i odejmowanie ułamków dziesiętnych"
+      },
+      "temat": "ulamki",
+      "typ": "metoda",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.dzialania-dziesietne"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.28a"
+      ],
+      "synonimy": [
+        "dodawanie ułamków dziesiętnych",
+        "odejmowanie ułamków dziesiętnych"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Ułamki dziesiętne dodajemy i odejmujemy pisemnie tak jak liczby naturalne, ale zapisujemy je tak, aby przecinek stał pod przecinkiem. Wtedy cyfry jedności stoją pod jednościami, dziesiąte pod dziesiątymi itd."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Jeśli liczby mają różną liczbę cyfr po przecinku, dopisujemy zera na końcu krótszej, np. $3{,}6=3{,}60$. Liczbę naturalną zapisujemy z przecinkiem i zerami: $5=5{,}00$. Przecinek w wyniku wpisujemy dokładnie pod przecinkami składników."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Zapisz liczby jedna pod drugą: przecinek pod przecinkiem."
+        },
+        {
+          "id": "k2",
+          "tekst": "Dopisz zera, aby obie liczby miały tyle samo cyfr po przecinku."
+        },
+        {
+          "id": "k3",
+          "tekst": "Dodaj lub odejmij pisemnie, ignorując przecinek, od prawej do lewej."
+        },
+        {
+          "id": "k4",
+          "tekst": "Wpisz przecinek w wyniku pod przecinkami liczb."
+        },
+        {
+          "id": "k5",
+          "tekst": "Sprawdź szacowaniem, czy wynik jest sensowny."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Oblicz $3{,}6+2{,}45$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wyrównujemy liczbę cyfr po przecinku: $3{,}60+2{,}45$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Dodajemy jak liczby naturalne.",
+              "zapis": "360+245=605"
+            },
+            {
+              "id": "s3",
+              "tekst": "Wstawiamy przecinek pod przecinkami (dwa miejsca)."
+            }
+          ],
+          "odpowiedz": "$3{,}6+2{,}45=6{,}05$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Oblicz $5-1{,}72$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zapisujemy $5$ jako $5{,}00$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Odejmujemy.",
+              "zapis": "500-172=328"
+            },
+            {
+              "id": "s3",
+              "tekst": "Wstawiamy przecinek."
+            }
+          ],
+          "odpowiedz": "$5-1{,}72=3{,}28$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Oblicz $12{,}3-4{,}85$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wyrównujemy: $12{,}30-4{,}85$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Odejmujemy.",
+              "zapis": "1230-485=745"
+            },
+            {
+              "id": "s3",
+              "tekst": "Wstawiamy przecinek."
+            }
+          ],
+          "odpowiedz": "$12{,}3-4{,}85=7{,}45$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Zapisanie liczb „do prawej strony”: $3{,}6+2{,}45$ jako $36+245=281$, czyli $2{,}81$.",
+          "poprawnie": "Przecinek musi stać pod przecinkiem, a krótszą liczbę uzupełniamy zerem: $3{,}60+2{,}45=6{,}05$."
+        },
+        {
+          "id": "e2",
+          "blad": "Odejmowanie $5-1{,}72$ bez dopisania zer i wynik $4{,}72$.",
+          "poprawnie": "Zapisz $5=5{,}00$ i odejmij: $5{,}00-1{,}72=3{,}28$."
+        }
+      ],
+      "prerekwizyty": [
+        "liczby.dzialania-na-naturalnych",
+        "ulamki.ulamki-dziesietne"
+      ]
+    },
+    {
+      "id": "ulamki.liczby-mieszane",
+      "tytul": "Liczby mieszane",
+      "temat": "ulamki",
+      "typ": "pojecie",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.liczby-mieszane"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.20"
+      ],
+      "synonimy": [
+        "ułamek niewłaściwy",
+        "ułamek właściwy",
+        "liczba mieszana"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Ułamek właściwy ma licznik mniejszy od mianownika (jest mniejszy od $1$). Ułamek niewłaściwy ma licznik większy lub równy mianownikowi (jest większy lub równy $1$), np. $\\frac{11}{4}$ albo $\\frac{4}{4}=1$."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Liczba mieszana składa się z części całkowitej i ułamka właściwego, np. $2\\frac{3}{4}$ to $2+\\frac{3}{4}$."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Ułamek niewłaściwy zamieniamy na liczbę mieszaną, dzieląc licznik przez mianownik z resztą: iloraz jest częścią całkowitą, a reszta – licznikiem ułamka. Liczbę mieszaną zamieniamy na ułamek niewłaściwy wzorem $a\\frac{b}{c}=\\frac{a\\cdot c+b}{c}$."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zamień $\\frac{11}{4}$ na liczbę mieszaną.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dzielimy z resztą.",
+              "zapis": "11:4=2\\text{, reszta }3"
+            },
+            {
+              "id": "s2",
+              "tekst": "Iloraz $2$ to część całkowita, reszta $3$ to licznik, mianownik zostaje."
+            }
+          ],
+          "odpowiedz": "$\\frac{11}{4}=2\\frac{3}{4}$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Zamień $3\\frac{2}{5}$ na ułamek niewłaściwy.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy część całkowitą przez mianownik i dodajemy licznik.",
+              "zapis": "3\\cdot 5+2=17"
+            },
+            {
+              "id": "s2",
+              "tekst": "Mianownik zostaje taki sam."
+            }
+          ],
+          "odpowiedz": "$3\\frac{2}{5}=\\frac{17}{5}$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Zapis $2\\frac{3}{4}=\\frac{6}{4}$ (pomnożono całość przez licznik).",
+          "poprawnie": "Część całkowitą mnożymy przez mianownik, a potem dodajemy licznik: $\\frac{2\\cdot 4+3}{4}=\\frac{11}{4}$."
+        },
+        {
+          "id": "e2",
+          "blad": "Przy zamianie $\\frac{11}{4}$ na liczbę mieszaną zapisanie $3\\frac{2}{4}$.",
+          "poprawnie": "Dzielimy z resztą: $11:4=2$ reszty $3$, więc wynik to $2\\frac{3}{4}$."
+        }
+      ],
+      "prerekwizyty": [
+        "ulamki.ulamek-jako-czesc"
+      ]
+    },
+    {
+      "id": "ulamki.porownywanie-ulamkow",
+      "tytul": "Porównywanie ułamków zwykłych",
+      "temat": "ulamki",
+      "typ": "metoda",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.porownywanie-ulamkow"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.26"
+      ],
+      "synonimy": [
+        "porównywanie ułamków"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Porównując ułamki zwykłe, ustalamy, który z nich jest większy. Używamy znaków $\\lt$, $\\gt$ i $=$."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Gdy ułamki mają jednakowe mianowniki, większy jest ten, który ma większy licznik: $\\frac{7}{9}\\gt\\frac{5}{9}$. Gdy mają jednakowe liczniki, większy jest ten, który ma mniejszy mianownik (całość podzielono na mniej części, więc każda jest większa): $\\frac{3}{5}\\gt\\frac{3}{7}$."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Gdy mianowniki są różne, rozszerzamy jeden z ułamków do mianownika drugiego (jeśli jeden mianownik jest wielokrotnością drugiego) i porównujemy liczniki."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Sprawdź, czy mianowniki lub liczniki są jednakowe."
+        },
+        {
+          "id": "k2",
+          "tekst": "Jeśli mianowniki są różne, rozszerz ułamek tak, aby mianowniki były takie same."
+        },
+        {
+          "id": "k3",
+          "tekst": "Porównaj liczniki (przy tym samym mianowniku) i zapisz wynik znakiem."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Porównaj $\\frac{3}{7}$ i $\\frac{3}{5}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Liczniki są jednakowe. Porównujemy mianowniki: $7\\gt 5$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Całość podzielona na $7$ części daje mniejsze kawałki niż podzielona na $5$ części."
+            }
+          ],
+          "odpowiedz": "$\\frac{3}{7}\\lt\\frac{3}{5}$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Porównaj $\\frac{3}{4}$ i $\\frac{5}{8}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mianownik $8$ jest wielokrotnością $4$: $8:4=2$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Rozszerzamy pierwszy ułamek.",
+              "zapis": "\\frac{3}{4}=\\frac{6}{8}"
+            },
+            {
+              "id": "s3",
+              "tekst": "Porównujemy liczniki: $6\\gt 5$."
+            }
+          ],
+          "odpowiedz": "$\\frac{3}{4}\\gt\\frac{5}{8}$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uznanie, że $\\frac{1}{8}\\gt\\frac{1}{4}$, bo $8\\gt 4$.",
+          "poprawnie": "Przy jednakowych licznikach większy jest ułamek o mniejszym mianowniku: $\\frac{1}{8}\\lt\\frac{1}{4}$."
+        }
+      ],
+      "prerekwizyty": [
+        "liczby.porownywanie",
+        "ulamki.skracanie-rozszerzanie"
+      ]
+    },
+    {
+      "id": "ulamki.skracanie-rozszerzanie",
+      "tytul": "Skracanie i rozszerzanie ułamków, wspólny mianownik",
+      "tytulyKlasowe": {
+        "4": "Skracanie i rozszerzanie ułamków"
+      },
+      "temat": "ulamki",
+      "typ": "metoda",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.skracanie-rozszerzanie"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.19"
+      ],
+      "synonimy": [
+        "skracanie ułamków",
+        "rozszerzanie ułamków",
+        "ułamki równe"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Rozszerzanie ułamka to pomnożenie licznika i mianownika przez tę samą liczbę większą od $0$. Skracanie to podzielenie licznika i mianownika przez ich wspólny dzielnik. Wartość ułamka się nie zmienia, np. $\\frac{2}{5}=\\frac{4}{10}=\\frac{8}{20}$."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Ułamek jest w pełni skrócony, gdy licznika i mianownika nie da się już podzielić przez żadną wspólną liczbę większą od $1$. Skracanie i rozszerzanie ułamków przydaje się do upraszczania wyników i porównywania ułamków."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Skracanie: znajdź liczbę, przez którą dzielą się i licznik, i mianownik."
+        },
+        {
+          "id": "k2",
+          "tekst": "Podziel licznik i mianownik przez tę liczbę. Powtarzaj, aż nie będzie wspólnego dzielnika większego od $1$."
+        },
+        {
+          "id": "k3",
+          "tekst": "Rozszerzanie do zadanego mianownika: podziel nowy mianownik przez stary. Otrzymaną liczbę wstaw jako mnożnik licznika i mianownika."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Skróć ułamek $\\frac{18}{24}$ do postaci nieskracalnej.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Liczby $18$ i $24$ dzielą się przez $6$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy licznik i mianownik przez $6$.",
+              "zapis": "\\frac{18}{24}=\\frac{18:6}{24:6}=\\frac{3}{4}"
+            },
+            {
+              "id": "s3",
+              "tekst": "Liczby $3$ i $4$ nie mają wspólnego dzielnika większego od $1$."
+            }
+          ],
+          "odpowiedz": "$\\frac{18}{24}=\\frac{3}{4}$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Rozszerz ułamek $\\frac{2}{5}$ tak, aby miał mianownik $20$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Szukamy liczby, przez którą pomnożono $5$.",
+              "zapis": "20:5=4"
+            },
+            {
+              "id": "s2",
+              "tekst": "Mnożymy licznik i mianownik przez $4$.",
+              "zapis": "\\frac{2}{5}=\\frac{2\\cdot 4}{5\\cdot 4}=\\frac{8}{20}"
+            }
+          ],
+          "odpowiedz": "$\\frac{2}{5}=\\frac{8}{20}$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Skracanie przez odejmowanie: $\\frac{5}{7}=\\frac{3}{5}$ (od obu liczb odjęto $2$).",
+          "poprawnie": "Skracamy i rozszerzamy tylko mnożeniem i dzieleniem obu liczb przez to samo."
+        },
+        {
+          "id": "e2",
+          "blad": "Zatrzymanie skracania zbyt wcześnie: $\\frac{12}{18}=\\frac{6}{9}$.",
+          "poprawnie": "Ułamek $\\frac{6}{9}$ można skrócić jeszcze przez $3$: $\\frac{12}{18}=\\frac{2}{3}$."
+        }
+      ],
+      "prerekwizyty": [
+        "ulamki.ulamek-jako-czesc"
+      ]
+    },
+    {
+      "id": "ulamki.ulamek-jako-czesc",
+      "tytul": "Ułamek jako część całości i iloraz",
+      "temat": "ulamki",
+      "typ": "pojecie",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.czesc-calosci",
+        "kl4.iloraz"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.17",
+        "M.IV-VI.1.18"
+      ],
+      "synonimy": [
+        "ułamek zwykły",
+        "licznik i mianownik",
+        "ułamek jako iloraz"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Ułamek zwykły $\\frac{a}{b}$ oznacza, że całość podzielono na $b$ równych części i wzięto $a$ z nich. Liczba $a$ to licznik, a $b$ – mianownik. Mianownik nie może być równy $0$."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Aby obliczyć ułamek danej liczby, dzielimy ją przez mianownik, a wynik mnożymy przez licznik. Np. $\\frac{3}{5}$ liczby $40$ to $40:5\\cdot 3=24$."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "definicja",
+          "tekst": "Ułamek jest też wynikiem dzielenia: kreska ułamkowa oznacza dzielenie, więc $a:b=\\frac{a}{b}$ dla $b\\ne 0$. Np. $3:4=\\frac{3}{4}$ – tyle dostanie każda z czterech osób, gdy rozdzielą się równo trzy pizze."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "uwaga",
+          "tekst": "Części całości muszą być równe. Rysunek, na którym całość podzielono na nierówne kawałki, nie przedstawia ułamka o mianowniku równym liczbie kawałków."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Ile to jest $\\frac{3}{8}$ z $56$ zł?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dzielimy przez mianownik: ósma część to $56:8=7$ zł."
+            },
+            {
+              "id": "s2",
+              "tekst": "Mnożymy przez licznik.",
+              "zapis": "7\\cdot 3=21"
+            }
+          ],
+          "odpowiedz": "$\\frac{3}{8}$ z $56$ zł to $21$ zł."
+        },
+        {
+          "id": "p2",
+          "tresc": "Trzy równe pizze rozdzielono po równo między $4$ osoby. Jaką część pizzy dostała jedna osoba?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dzielimy $3$ pizze przez $4$ osoby.",
+              "zapis": "3:4=\\frac{3}{4}"
+            }
+          ],
+          "odpowiedz": "Każda osoba dostała $\\frac{3}{4}$ pizzy."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Obliczanie $\\frac{3}{8}$ z $56$ jako $56:3\\cdot 8$.",
+          "poprawnie": "Dzielimy przez mianownik, a mnożymy przez licznik: $56:8\\cdot 3=21$."
+        },
+        {
+          "id": "e2",
+          "blad": "Przyjęcie, że $3$ zacieniowane części z $8$ nierównych oznaczają $\\frac{3}{8}$.",
+          "poprawnie": "Ułamek ma sens tylko wtedy, gdy wszystkie części całości są równe."
+        }
+      ],
+      "prerekwizyty": [
+        "liczby.dzielenie-z-reszta"
+      ]
+    },
+    {
+      "id": "ulamki.ulamki-dziesietne",
+      "tytul": "Ułamki dziesiętne: zapis i porównywanie",
+      "temat": "ulamki",
+      "typ": "pojecie",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.porownywanie-dziesietnych",
+        "kl4.zapis-dziesietny"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.22",
+        "M.IV-VI.1.23",
+        "M.IV-VI.1.26"
+      ],
+      "synonimy": [
+        "ułamek dziesiętny",
+        "zapis dziesiętny ułamka",
+        "porównywanie ułamków dziesiętnych"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Ułamek dziesiętny to ułamek zapisany z przecinkiem. Cyfry po przecinku to kolejno: dziesiąte, setne i tysięczne części. Np. $0{,}3=\\frac{3}{10}$, $0{,}07=\\frac{7}{100}$, $0{,}125=\\frac{125}{1000}$."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Ułamek o mianowniku $10$, $100$ lub $1000$ zapisujemy dziesiętnie tak: licznik wpisujemy tak, aby ostatnia cyfra stała na miejscu odpowiadającym mianownikowi. Np. $\\frac{23}{100}=0{,}23$, a $\\frac{9}{1000}=0{,}009$. Ułamek dziesiętny zamieniamy na zwykły, zapisując cyfry po przecinku w liczniku i odpowiedni mianownik, a potem skracając: $0{,}25=\\frac{25}{100}=\\frac{1}{4}$."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Dopisanie zer na końcu ułamka dziesiętnego nie zmienia jego wartości: $0{,}5=0{,}50=0{,}500$."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Porównywanie ułamków dziesiętnych: najpierw porównujemy części całkowite, a gdy są równe – kolejno dziesiąte, setne, tysięczne. Wygodnie jest dopisać zera tak, aby oba ułamki miały tyle samo cyfr po przecinku."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zapisz $\\frac{3}{100}$ w postaci dziesiętnej, a $0{,}25$ jako ułamek zwykły.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mianownik $100$ oznacza dwa miejsca po przecinku. Licznik $3$ zapisujemy jako $03$.",
+              "zapis": "\\frac{3}{100}=0{,}03"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dwie cyfry po przecinku to setne części.",
+              "zapis": "0{,}25=\\frac{25}{100}"
+            },
+            {
+              "id": "s3",
+              "tekst": "Skracamy przez $25$.",
+              "zapis": "\\frac{25}{100}=\\frac{1}{4}"
+            }
+          ],
+          "odpowiedz": "$\\frac{3}{100}=0{,}03$ oraz $0{,}25=\\frac{1}{4}$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Porównaj $3{,}7$ i $3{,}07$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dopisujemy zero, by mieć tyle samo cyfr po przecinku.",
+              "zapis": "3{,}7=3{,}70"
+            },
+            {
+              "id": "s2",
+              "tekst": "Części całkowite są równe. Porównujemy dziesiąte: $7\\gt 0$."
+            }
+          ],
+          "odpowiedz": "$3{,}7\\gt 3{,}07$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Ustaw rosnąco liczby $0{,}4$; $0{,}38$; $0{,}409$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Wyrównujemy liczbę cyfr po przecinku.",
+              "zapis": "0{,}400;\\ 0{,}380;\\ 0{,}409"
+            },
+            {
+              "id": "s2",
+              "tekst": "Porównujemy liczby $400$, $380$, $409$ (tysięcznych części)."
+            }
+          ],
+          "odpowiedz": "$0{,}38\\lt 0{,}4\\lt 0{,}409$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uznanie, że $0{,}45\\gt 0{,}5$, bo $45\\gt 5$.",
+          "poprawnie": "Wyrównujemy cyfry: $0{,}45\\lt 0{,}50$."
+        },
+        {
+          "id": "e2",
+          "blad": "Zapis $\\frac{7}{100}=0{,}7$.",
+          "poprawnie": "Mianownik $100$ oznacza setne części, więc $\\frac{7}{100}=0{,}07$."
+        }
+      ],
+      "prerekwizyty": [
+        "liczby.zapis-liczb",
+        "ulamki.ulamek-jako-czesc"
+      ]
+    }
+  ]
+}

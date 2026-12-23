@@ -7,7 +7,9 @@
     "test": "node --test",
     "encyklopedia:waliduj": "node narzedzia/encyklopedia/narzedzie.js waliduj",
     "encyklopedia:buduj": "node narzedzia/encyklopedia/narzedzie.js buduj",
-    "encyklopedia:sprawdz": "node narzedzia/encyklopedia/narzedzie.js sprawdz"
+    "encyklopedia:sprawdz": "node narzedzia/encyklopedia/narzedzie.js sprawdz",
+    "encyklopedia:katalog": "node narzedzia/encyklopedia/narzedzie.js katalog",
+    "encyklopedia:katalog-sprawdz": "node narzedzia/encyklopedia/narzedzie.js katalog-sprawdz"
   },
   "engines": {
     "node": ">=18"

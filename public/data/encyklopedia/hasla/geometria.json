@@ -1,0 +1,603 @@
+{
+  "temat": "geometria",
+  "hasla": [
+    {
+      "id": "geometria.katy",
+      "tytul": "Kąty: rodzaje, mierzenie i porównywanie",
+      "tytulyKlasowe": {
+        "4": "Rodzaje kątów"
+      },
+      "temat": "geometria",
+      "typ": "pojecie",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.katy"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.4.2"
+      ],
+      "synonimy": [
+        "kąt ostry",
+        "kąt prosty",
+        "kąt rozwarty",
+        "kąt półpełny",
+        "kąt pełny"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Kąt tworzą dwie półproste o wspólnym początku. Początek to wierzchołek, a półproste to ramiona kąta. Kąt zapisujemy trzema literami z wierzchołkiem w środku, np. $\\angle ABC$. Miarę kąta podajemy w stopniach ($^\\circ$)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Rodzaje kątów: kąt ostry ma miarę mniejszą niż $90^\\circ$, kąt prosty $90^\\circ$, kąt rozwarty więcej niż $90^\\circ$ i mniej niż $180^\\circ$, kąt półpełny $180^\\circ$ (ramiona tworzą prostą), kąt pełny $360^\\circ$."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "uwaga",
+          "tekst": "Rodzaj kąta nie zależy od długości narysowanych ramion, tylko od ich rozwarcia."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Określ rodzaj kątów o miarach $35^\\circ$, $90^\\circ$, $120^\\circ$ i $180^\\circ$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Porównujemy każdą miarę z $90^\\circ$ i $180^\\circ$."
+            },
+            {
+              "id": "s2",
+              "tekst": "$35^\\circ\\lt 90^\\circ$ – ostry. $90^\\circ$ – prosty. $90^\\circ\\lt 120^\\circ\\lt 180^\\circ$ – rozwarty. $180^\\circ$ – półpełny."
+            }
+          ],
+          "odpowiedz": "Kąty są kolejno: ostry, prosty, rozwarty, półpełny."
+        },
+        {
+          "id": "p2",
+          "tresc": "Jaki kąt tworzą wskazówki zegara o godzinie $4\\!:\\!00$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Cały obrót tarczy ($12$ godzin) to $360^\\circ$, więc jedna godzina to $360:12=30$ stopni."
+            },
+            {
+              "id": "s2",
+              "tekst": "Wskazówki są oddalone o $4$ godziny.",
+              "zapis": "4\\cdot 30^\\circ=120^\\circ"
+            }
+          ],
+          "odpowiedz": "Wskazówki tworzą kąt rozwarty o mierze $120^\\circ$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uznanie, że kąt o dłuższych ramionach jest większy.",
+          "poprawnie": "O wielkości kąta decyduje rozwarcie ramion, nie ich długość."
+        },
+        {
+          "id": "e2",
+          "blad": "Mylenie kąta rozwartego i ostrego.",
+          "poprawnie": "Ostry jest „ostry jak czubek” – mniejszy od kąta prostego. Rozwarty jest większy od prostego, ale mniejszy od półpełnego."
+        }
+      ],
+      "prerekwizyty": [
+        "geometria.proste-odcinki"
+      ]
+    },
+    {
+      "id": "geometria.obwod",
+      "tytul": "Obwód wielokąta",
+      "temat": "geometria",
+      "typ": "wzor",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.obwod"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.4.15"
+      ],
+      "synonimy": [
+        "obwód prostokąta",
+        "obwód kwadratu",
+        "obwód trójkąta"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Obwód wielokąta to suma długości wszystkich jego boków. Wyrażamy go w jednostkach długości: mm, cm, m, km."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Dla prostokąta o bokach $a$ i $b$ dwa boki mają długość $a$ i dwa mają długość $b$. Dla kwadratu o boku $a$ wszystkie cztery boki są równe."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "uwaga",
+          "tekst": "Zanim dodasz długości boków, upewnij się, że wszystkie są w tej samej jednostce."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Obwód wielokąta",
+          "zapis": "O=a_1+a_2+\\ldots+a_n",
+          "opis": "Suma długości wszystkich $n$ boków."
+        },
+        {
+          "id": "w2",
+          "nazwa": "Obwód prostokąta",
+          "zapis": "O=2a+2b",
+          "opis": "$a$ i $b$ to długości sąsiednich boków."
+        },
+        {
+          "id": "w3",
+          "nazwa": "Obwód kwadratu",
+          "zapis": "O=4a",
+          "opis": "$a$ to długość boku."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Oblicz obwód prostokąta o bokach $12\\text{ cm}$ i $7\\text{ cm}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Stosujemy wzór na obwód prostokąta.",
+              "zapis": "O=2\\cdot 12+2\\cdot 7=24+14"
+            }
+          ],
+          "odpowiedz": "Obwód wynosi $38\\text{ cm}$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Obwód kwadratu wynosi $36\\text{ cm}$. Ile ma bok?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obwód to cztery równe boki, więc $4a=36$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy przez $4$.",
+              "zapis": "a=36:4=9\\text{ cm}"
+            }
+          ],
+          "odpowiedz": "Bok kwadratu ma $9\\text{ cm}$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Pokój ma wymiary $4\\text{ m}$ i $250\\text{ cm}$. Jaki jest obwód jego podłogi?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zamieniamy jednostki.",
+              "zapis": "4\\text{ m}=400\\text{ cm}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Obwód prostokąta.",
+              "zapis": "O=2\\cdot 400+2\\cdot 250=800+500=1300\\text{ cm}"
+            },
+            {
+              "id": "s3",
+              "tekst": "Zamieniamy na metry.",
+              "zapis": "1300\\text{ cm}=13\\text{ m}"
+            }
+          ],
+          "odpowiedz": "Obwód wynosi $13\\text{ m}$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Dodanie tylko dwóch boków prostokąta ($a+b$).",
+          "poprawnie": "Prostokąt ma cztery boki: $O=2a+2b$."
+        },
+        {
+          "id": "e2",
+          "blad": "Dodawanie długości w różnych jednostkach: $4\\text{ m}+250\\text{ cm}=254$.",
+          "poprawnie": "Najpierw zamień na wspólną jednostkę: $400\\text{ cm}+250\\text{ cm}=650\\text{ cm}$."
+        }
+      ],
+      "prerekwizyty": [
+        "geometria.wielokaty",
+        "miary.jednostki-dlugosci-masy"
+      ]
+    },
+    {
+      "id": "geometria.okrag-kolo",
+      "tytul": "Koło i okrąg",
+      "temat": "geometria",
+      "typ": "pojecie",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.okrag"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.4.6"
+      ],
+      "synonimy": [
+        "okrąg",
+        "koło",
+        "promień",
+        "średnica",
+        "cyrkiel"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Okrąg to linia zamknięta, której wszystkie punkty leżą w tej samej odległości od jednego punktu zwanego środkiem. Koło to okrąg razem z jego wnętrzem."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Promień $r$ to odcinek łączący środek z punktem okręgu. Średnica $d$ to odcinek łączący dwa punkty okręgu i przechodzący przez środek. Średnica jest dwa razy dłuższa od promienia: $d=2r$, a więc $r=d:2$."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Okręgi rysujemy cyrklem: ostrze stawiamy w środku, a rozstaw cyrkla ustawiamy na długość promienia."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Średnica koła wynosi $14\\text{ cm}$. Ile wynosi promień?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Promień to połowa średnicy.",
+              "zapis": "r=14:2=7\\text{ cm}"
+            }
+          ],
+          "odpowiedz": "Promień ma $7\\text{ cm}$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Opisz, jak narysować okrąg o promieniu $3\\text{ cm}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zaznacz punkt $S$ – środek okręgu."
+            },
+            {
+              "id": "s2",
+              "tekst": "Rozstaw cyrkiel tak, aby odległość ostrza od grafitu wynosiła $3\\text{ cm}$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Wbij ostrze w $S$ i zakreśl pełny okrąg."
+            }
+          ],
+          "odpowiedz": "Otrzymany okrąg ma promień $3\\text{ cm}$ i średnicę $6\\text{ cm}$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Mylenie okręgu z kołem.",
+          "poprawnie": "Okrąg to sama linia, a koło – linia razem z wnętrzem."
+        },
+        {
+          "id": "e2",
+          "blad": "Uznanie, że średnica jest równa promieniowi albo połowie promienia.",
+          "poprawnie": "Średnica jest dwa razy dłuższa od promienia: $d=2r$."
+        }
+      ],
+      "prerekwizyty": [
+        "geometria.proste-odcinki"
+      ]
+    },
+    {
+      "id": "geometria.pola-wielokatow",
+      "tytul": "Pola prostokąta, równoległoboku, trójkąta i trapezu",
+      "tytulyKlasowe": {
+        "4": "Pola prostokąta i kwadratu"
+      },
+      "temat": "geometria",
+      "typ": "wzor",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.pole-prostokata"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.4.14"
+      ],
+      "synonimy": [
+        "pole prostokąta",
+        "pole kwadratu",
+        "jednostki pola",
+        "cm kwadratowe"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Pole figury to liczba kwadratów jednostkowych potrzebnych do jej pokrycia. Kwadrat o boku $1\\text{ cm}$ ma pole $1\\text{ cm}^2$ (jeden centymetr kwadratowy). Pole wyrażamy w jednostkach kwadratowych, np. $\\text{cm}^2$, $\\text{m}^2$."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "W klasie IV obliczamy pole prostokąta i kwadratu. Prostokąt $a\\times b$ można pokryć $b$ rzędami po $a$ kwadratów, więc jego pole to $a\\cdot b$. Kwadrat jest prostokątem o równych bokach."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "uwaga",
+          "tekst": "Obwód i pole to różne wielkości: obwód mierzy „drogę wokół” figury (jednostka długości), a pole – powierzchnię (jednostka kwadratowa). Boki muszą być w tej samej jednostce."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Pole prostokąta",
+          "zapis": "P=a\\cdot b",
+          "opis": "$a$ i $b$ to długości sąsiednich boków."
+        },
+        {
+          "id": "w2",
+          "nazwa": "Pole kwadratu",
+          "zapis": "P=a\\cdot a=a^2",
+          "opis": "$a$ to długość boku."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Oblicz pole prostokąta o bokach $8\\text{ cm}$ i $5\\text{ cm}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy długości boków.",
+              "zapis": "P=8\\cdot 5=40\\text{ cm}^2"
+            }
+          ],
+          "odpowiedz": "Pole wynosi $40\\text{ cm}^2$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Oblicz pole kwadratu o boku $9\\text{ cm}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy bok przez bok.",
+              "zapis": "P=9\\cdot 9=81\\text{ cm}^2"
+            }
+          ],
+          "odpowiedz": "Pole wynosi $81\\text{ cm}^2$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Pole prostokąta wynosi $48\\text{ cm}^2$, a jeden bok ma $6\\text{ cm}$. Ile ma drugi bok?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Ze wzoru $a\\cdot b=48$ i $a=6$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy pole przez znany bok.",
+              "zapis": "b=48:6=8\\text{ cm}"
+            }
+          ],
+          "odpowiedz": "Drugi bok ma $8\\text{ cm}$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Dodawanie boków zamiast mnożenia: $P=8+5=13$.",
+          "poprawnie": "Pole prostokąta to iloczyn: $8\\cdot 5=40$."
+        },
+        {
+          "id": "e2",
+          "blad": "Podanie pola w centymetrach zamiast w centymetrach kwadratowych.",
+          "poprawnie": "Pole zapisujemy w jednostkach kwadratowych: $40\\text{ cm}^2$."
+        }
+      ],
+      "prerekwizyty": [
+        "geometria.obwod"
+      ]
+    },
+    {
+      "id": "geometria.proste-odcinki",
+      "tytul": "Punkty, proste i odcinki",
+      "temat": "geometria",
+      "typ": "pojecie",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.proste"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.4.3"
+      ],
+      "synonimy": [
+        "proste równoległe",
+        "proste prostopadłe",
+        "odcinek",
+        "prosta"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Punkt oznaczamy wielką literą, np. $A$. Odcinek $AB$ to część prostej zawarta między punktami $A$ i $B$ (ma początek i koniec, więc można zmierzyć jego długość). Prosta nie ma początku ani końca i przedłuża się w obie strony."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Dwie proste są równoległe, gdy nie mają punktów wspólnych i w każdym miejscu są tak samo od siebie oddalone. Zapisujemy $k\\parallel l$."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "definicja",
+          "tekst": "Dwie proste są prostopadłe, gdy przecinają się pod kątem prostym ($90^\\circ$). Zapisujemy $k\\perp l$. Kąt prosty rysujemy i sprawdzamy ekierką."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "uwaga",
+          "tekst": "Odcinki są równoległe lub prostopadłe, jeśli takie są proste, na których leżą. Odcinki prostopadłe nie muszą się stykać na rysunku – wystarczy, że po przedłużeniu przecięłyby się pod kątem prostym."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Dany jest prostokąt $ABCD$ (wierzchołki podane kolejno). Wskaż pary boków równoległych i prostopadłych.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Naprzeciwległe boki prostokąta nie przecinają się.",
+              "zapis": "AB\\parallel DC\\text{ oraz }AD\\parallel BC"
+            },
+            {
+              "id": "s2",
+              "tekst": "Sąsiednie boki tworzą kąt prosty.",
+              "zapis": "AB\\perp BC\\text{ oraz }AD\\perp AB"
+            }
+          ],
+          "odpowiedz": "$AB\\parallel DC$, $AD\\parallel BC$, a np. $AB\\perp BC$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Opisz, jak narysować prostą prostopadłą do prostej $k$ przechodzącą przez punkt $P$ leżący poza prostą.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Przyłóż jeden bok ekierki, tworzący kąt prosty, do prostej $k$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Przesuwaj ekierkę po prostej $k$, aż drugi bok kąta prostego przejdzie przez punkt $P$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Narysuj linię wzdłuż tego boku. Jest ona prostopadła do prostej $k$."
+            }
+          ],
+          "odpowiedz": "Narysowana prosta przez $P$ jest prostopadła do $k$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uznanie, że odcinki prostopadłe muszą się stykać.",
+          "poprawnie": "Prostopadłość dotyczy prostych: odcinki leżą na prostych, które po przedłużeniu przecinają się pod kątem prostym."
+        },
+        {
+          "id": "e2",
+          "blad": "Nazwanie równoległymi prostych, które są tylko „blisko siebie”.",
+          "poprawnie": "Proste równoległe nigdy się nie przecinają i mają stałą odległość."
+        }
+      ]
+    },
+    {
+      "id": "geometria.wielokaty",
+      "tytul": "Wielokąty i wielokąty foremne",
+      "tytulyKlasowe": {
+        "4": "Wielokąty"
+      },
+      "temat": "geometria",
+      "typ": "pojecie",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.wielokaty"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.4.5"
+      ],
+      "synonimy": [
+        "trójkąt",
+        "czworokąt",
+        "pięciokąt",
+        "przekątna",
+        "wierzchołek",
+        "bok"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Wielokąt to figura płaska ograniczona zamkniętą linią łamaną złożoną z odcinków. Odcinki to boki, ich końce to wierzchołki, a kąty wewnątrz figury to kąty wielokąta. Wielokąt ma tyle samo boków, wierzchołków i kątów."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Nazwa wielokąta zależy od liczby boków: trójkąt ($3$), czworokąt ($4$), pięciokąt ($5$), sześciokąt ($6$). Kwadrat i prostokąt są czworokątami."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "definicja",
+          "tekst": "Przekątna wielokąta to odcinek łączący dwa wierzchołki, które nie są sąsiednie. Np. w czworokącie $ABCD$ przekątnymi są $AC$ i $BD$."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "uwaga",
+          "tekst": "Koło i okrąg nie są wielokątami, bo nie mają boków będących odcinkami."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Wypisz wszystkie przekątne pięciokąta $ABCDE$ (wierzchołki kolejno).",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Z wierzchołka $A$ prowadzimy odcinki do wierzchołków niesąsiednich: $C$ i $D$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Z $B$: do $D$ i $E$. Z $C$: do $E$ (odcinek $CA$ już mamy). Z $D$ do $B$ już mamy."
+            }
+          ],
+          "odpowiedz": "Przekątne to $AC$, $AD$, $BD$, $BE$, $CE$, czyli $5$ przekątnych."
+        },
+        {
+          "id": "p2",
+          "tresc": "Ile boków, wierzchołków i kątów ma sześciokąt?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Nazwa „sześciokąt” oznacza sześć kątów, a boków i wierzchołków jest tyle samo."
+            }
+          ],
+          "odpowiedz": "Sześciokąt ma $6$ boków, $6$ wierzchołków i $6$ kątów."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uznanie przekątnej za bok albo narysowanie odcinka między sąsiednimi wierzchołkami jako przekątnej.",
+          "poprawnie": "Przekątna łączy wierzchołki, które nie sąsiadują. Odcinki między sąsiednimi wierzchołkami to boki."
+        },
+        {
+          "id": "e2",
+          "blad": "Zaliczenie koła do wielokątów.",
+          "poprawnie": "Wielokąt ma boki będące odcinkami, a koło jest ograniczone okręgiem."
+        }
+      ],
+      "prerekwizyty": [
+        "geometria.katy"
+      ]
+    }
+  ]
+}

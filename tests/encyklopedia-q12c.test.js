@@ -7,6 +7,8 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { serializuj } from '../narzedzia/encyklopedia/generator.js';
 import { zbuduj } from '../narzedzia/encyklopedia/narzedzie.js';
+import { walidujHaslo } from '../narzedzia/encyklopedia/walidator.js';
+import { zagadnieniaProgramu, kodyWymagan } from '../narzedzia/encyklopedia/program.js';
 import { FORMAT_MATEMATYCZNY, TEMATY as TEMATY_SCHEMATU, KLASY as KLASY_SCHEMATU, TYPY as TYPY_SCHEMATU } from '../narzedzia/encyklopedia/schemat.js';
 import { normalizuj as normalizujNarzedzia, tokeny as tokenyNarzedzia } from '../narzedzia/encyklopedia/tekst.js';
 import * as L from '../public/js/encyklopedia/logika.js';
@@ -21,7 +23,10 @@ const program = json('../public/data/program.json');
 const demo = zbuduj({ katalog: sciezka('./dane/encyklopedia-demo') });
 assert.deepEqual(demo.bledy, [], 'hasło demonstracyjne musi być poprawne');
 const modelDemo = L.zbudujModel(program, demo.indeks, demo.mapa);
-const modelPusty = L.zbudujModel(program, json('../public/data/encyklopedia/indeks.json'), json('../public/data/encyklopedia/mapa.json'));
+// Pusty korpus: indeks i mapa zbudowane z programu bez żadnych haseł (publiczne dane mają już hasła klasy IV – Q12e).
+const pusty = zbuduj({ katalog: sciezka('./dane/encyklopedia-brak') });
+assert.deepEqual(pusty.bledy, []);
+const modelPusty = L.zbudujModel(program, pusty.indeks, pusty.mapa);
 const ID = 'liczby.demo-porownywanie';
 
 // ---------- format matematyczny ----------
@@ -433,4 +438,58 @@ test('CSS: przyciski dotykowe ≥ 48 px, brak zewnętrznych importów i poziomeg
 test('plik index.html, quiz.js i definicje.html pozostają bez zmian (brak podpięcia)', () => {
   const lista = execFileSync('git', ['status', '--porcelain', '--', 'public/index.html', 'public/js/quiz.js', 'public/js/rdzen', 'public/quiz.html', 'public/definicje.html', 'index.html'], { cwd: sciezka('../'), encoding: 'utf8' });
   assert.equal(lista.trim(), '');
+});
+
+// ---------- tytuły klasowe (Q12e) ----------
+
+const rzeczywiste = zbuduj({ program });
+const modelIV = L.zbudujModel(program, rzeczywiste.indeks, rzeczywiste.mapa);
+const ladowarkaIV = { haslo: async (id) => rzeczywiste.hasla.find((h) => h.id === id) ?? null };
+const POLE = 'geometria.pola-wielokatow';
+
+test('tytuły klasowe: walidator przyjmuje wariant dla klasy hasła i odrzuca błędne', () => {
+  const baza = rzeczywiste.hasla.find((h) => h.id === POLE);
+  const ocen = (tk) => walidujHaslo({ ...baza, tytulyKlasowe: tk }, { zagadnienia: zagadnieniaProgramu(program), kody: kodyWymagan(program) });
+  assert.deepEqual(ocen({ 4: 'Pola prostokąta' }), []);
+  assert.ok(ocen({ 5: 'Pola' }).some((b) => /klasa spoza/.test(b.komunikat)));
+  assert.ok(ocen({ 4: '' }).length);
+  assert.ok(ocen({ 4: 'Pole $x$' }).length);
+  assert.ok(ocen({ 4: baza.tytul }).some((b) => /równy tytułowi globalnemu/.test(b.komunikat)));
+  assert.ok(ocen({}).length);
+  assert.ok(ocen('x').length);
+});
+
+test('tytuły klasowe: 9 haseł IV ma wariant, tytuł globalny i ID bez zmian, indeks niesie warianty', () => {
+  const z = rzeczywiste.hasla.filter((h) => h.tytulyKlasowe);
+  assert.equal(z.length, 9);
+  const h = rzeczywiste.hasla.find((x) => x.id === POLE);
+  assert.equal(h.tytul, 'Pola prostokąta, równoległoboku, trójkąta i trapezu');
+  assert.equal(L.tytulHasla(modelIV.hasla.get(POLE), 4), 'Pola prostokąta i kwadratu');
+  assert.equal(L.tytulHasla(modelIV.hasla.get('geometria.obwod'), 4), 'Obwód wielokąta');
+  assert.equal(L.tytulHasla(modelIV.hasla.get(POLE), 5), h.tytul, 'klasa bez wariantu: tytuł globalny');
+  const wpis = rzeczywiste.indeks.hasla.find((x) => x.id === POLE);
+  assert.deepEqual(wpis.tytulyKlasowe, { 4: 'Pola prostokąta i kwadratu' });
+  assert.ok(wpis.frazyKlasowe[4].includes('pola prostokata i kwadratu') && !wpis.frazyKlasowe[4].some((f) => f.includes('trapezu')));
+  assert.ok(!('tytulyKlasowe' in rzeczywiste.indeks.hasla.find((x) => x.id === 'geometria.obwod')));
+});
+
+test('tytuły klasowe: wyszukiwanie w klasie używa tytułu klasowego', () => {
+  const ids = (q) => idHasel(trafienia(modelIV, q, { klasa: 4 }));
+  assert.ok(ids('kwadratu').includes(POLE));
+  assert.ok(ids('pola prostokata i kwadratu').includes(POLE));
+  assert.ok(!ids('trapezu').includes(POLE), 'tytuł globalny nie jest używany w klasie z wariantem');
+  assert.ok(ids('kolejnosc dzialan').includes('liczby.kolejnosc-dzialan'));
+  assert.ok(!ids('wyrazenia arytmetyczne').includes('liczby.kolejnosc-dzialan'));
+});
+
+test('tytuły klasowe: widok pokazuje tytuł klasowy w liście, nagłówku, okruszkach i opisie', async () => {
+  const v = widokDemo(modelIV, ladowarkaIV);
+  await v.pokaz(`#klasa=4&zag=kl4.pole-prostokata`);
+  assert.match(v.korzen.textContent, /Pola prostokąta i kwadratu/);
+  assert.doesNotMatch(v.korzen.textContent, /równoległoboku/);
+  assert.ok(linki(v.korzen).some((a) => a.includes(`haslo=${POLE}`)));
+  await v.pokaz(`#klasa=4&haslo=${POLE}`);
+  await czekaj();
+  assert.equal(v.korzen.querySelector('#enc-tytul').textContent, 'Pola prostokąta i kwadratu');
+  assert.doesNotMatch(v.korzen.textContent, /równoległoboku/);
 });

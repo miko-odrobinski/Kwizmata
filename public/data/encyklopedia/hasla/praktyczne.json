@@ -1,0 +1,246 @@
+{
+  "temat": "praktyczne",
+  "hasla": [
+    {
+      "id": "praktyczne.oszczedzanie",
+      "tytul": "Oszczędzanie",
+      "temat": "praktyczne",
+      "typ": "metoda",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.oszczedzanie"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.2.13"
+      ],
+      "synonimy": [
+        "oszczędności",
+        "odkładanie pieniędzy",
+        "budżet"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Oszczędzanie to odkładanie części pieniędzy na później, aby osiągnąć cel, np. kupić rower. Oszczędności to różnica między tym, co zarobiono lub otrzymano, a tym, co wydano: $\\text{oszczędności}=\\text{dochód}-\\text{wydatki}$."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Przy planowaniu oszczędzania sprawdzamy, ile jeszcze brakuje do celu (cel minus to, co już mamy), a potem dzielimy brakującą kwotę przez kwotę odkładaną regularnie, np. co tydzień. Jeśli dzielenie ma resztę, potrzebny jest jeszcze jeden okres."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Ustal cel i kwotę, którą już masz."
+        },
+        {
+          "id": "k2",
+          "tekst": "Oblicz, ile brakuje: cena celu minus oszczędności."
+        },
+        {
+          "id": "k3",
+          "tekst": "Podziel brakującą kwotę przez kwotę odkładaną w jednym okresie."
+        },
+        {
+          "id": "k4",
+          "tekst": "Jeśli jest reszta, dodaj jeszcze jeden okres."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zosia chce kupić rower za $360$ zł. Ma już $120$ zł i odkłada po $30$ zł tygodniowo. Po ilu tygodniach kupi rower?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obliczamy, ile brakuje.",
+              "zapis": "360-120=240\\text{ zł}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy przez kwotę odkładaną tygodniowo.",
+              "zapis": "240:30=8"
+            }
+          ],
+          "odpowiedz": "Po $8$ tygodniach."
+        },
+        {
+          "id": "p2",
+          "tresc": "Kuba dostaje $50$ zł kieszonkowego miesięcznie i wydaje $35$ zł. Ile zaoszczędzi w $6$ miesięcy?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Miesięczne oszczędności.",
+              "zapis": "50-35=15\\text{ zł}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Oszczędności w $6$ miesięcy.",
+              "zapis": "6\\cdot 15=90\\text{ zł}"
+            }
+          ],
+          "odpowiedz": "Kuba zaoszczędzi $90$ zł."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Dzielenie całej ceny celu przez kwotę odkładaną, bez odjęcia tego, co już zebrano.",
+          "poprawnie": "Najpierw oblicz, ile brakuje: $360-120=240$ zł."
+        },
+        {
+          "id": "e2",
+          "blad": "Zaokrąglenie czasu w dół, gdy dzielenie ma resztę (np. $250:30=8$ r $10$ i odpowiedź $8$ tygodni).",
+          "poprawnie": "Po $8$ tygodniach nadal brakuje $10$ zł, więc potrzeba $9$ tygodni."
+        }
+      ],
+      "prerekwizyty": [
+        "praktyczne.zakupy-cennik"
+      ]
+    },
+    {
+      "id": "praktyczne.zakupy-cennik",
+      "tytul": "Zakupy i cenniki",
+      "temat": "praktyczne",
+      "typ": "metoda",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.cennik",
+        "kl4.zakupy"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.35",
+        "M.IV-VI.5.1"
+      ],
+      "synonimy": [
+        "cena jednostkowa",
+        "koszt zakupów",
+        "reszta",
+        "cennik"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Cena jednostkowa to cena jednej sztuki lub jednej jednostki towaru (np. $1\\text{ kg}$). Koszt zakupu to cena jednostkowa pomnożona przez liczbę sztuk lub jednostek: $\\text{koszt}=\\text{cena}\\cdot\\text{ilość}$."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Reszta to różnica między kwotą, którą płacimy, a kosztem zakupów. Złotówka ma $100$ groszy. Cennik to tabela, w której każdemu towarowi przypisano cenę, więc przed liczeniem trzeba odnaleźć właściwy wiersz."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "wskazowka",
+          "tekst": "Aby sprawdzić, który zakup jest korzystniejszy, porównaj ceny za tę samą ilość, np. za $1\\text{ kg}$."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Przeczytaj, co kupujemy i w jakiej ilości. Odszukaj ceny w cenniku."
+        },
+        {
+          "id": "k2",
+          "tekst": "Dla każdego towaru oblicz koszt: cena razy ilość."
+        },
+        {
+          "id": "k3",
+          "tekst": "Dodaj koszty wszystkich towarów."
+        },
+        {
+          "id": "k4",
+          "tekst": "Jeśli pytanie dotyczy reszty, odejmij koszt od zapłaconej kwoty."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zeszyt kosztuje $4$ zł, a długopis $3$ zł. Kupiono $3$ zeszyty i $2$ długopisy i zapłacono banknotem $20$ zł. Ile reszty wydano?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Koszt zeszytów.",
+              "zapis": "3\\cdot 4=12\\text{ zł}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Koszt długopisów.",
+              "zapis": "2\\cdot 3=6\\text{ zł}"
+            },
+            {
+              "id": "s3",
+              "tekst": "Razem.",
+              "zapis": "12+6=18\\text{ zł}"
+            },
+            {
+              "id": "s4",
+              "tekst": "Reszta.",
+              "zapis": "20-18=2\\text{ zł}"
+            }
+          ],
+          "odpowiedz": "Wydano $2$ zł reszty."
+        },
+        {
+          "id": "p2",
+          "tresc": "Cennik sklepiku: zeszyt $4$ zł, długopis $3$ zł, zakładka $2$ zł. Ile kosztuje $5$ zeszytów, $3$ długopisy i $4$ zakładki?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obliczamy koszt każdej pozycji.",
+              "zapis": "5\\cdot 4=20\\text{, }3\\cdot 3=9\\text{, }4\\cdot 2=8"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dodajemy.",
+              "zapis": "20+9+8=37"
+            }
+          ],
+          "odpowiedz": "Zakupy kosztują $37$ zł."
+        },
+        {
+          "id": "p3",
+          "tresc": "Worek $5\\text{ kg}$ ziemniaków kosztuje $15$ zł, a worek $2\\text{ kg}$ kosztuje $7$ zł. Który zakup jest korzystniejszy?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Cena $1\\text{ kg}$ w większym worku.",
+              "zapis": "15:5=3\\text{ zł}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Cena $1\\text{ kg}$ w mniejszym worku.",
+              "zapis": "7:2=3{,}5\\text{ zł}"
+            },
+            {
+              "id": "s3",
+              "tekst": "Porównujemy ceny: $3\\lt 3{,}5$."
+            }
+          ],
+          "odpowiedz": "Korzystniej kupić worek $5\\text{ kg}$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Dodanie cen zamiast pomnożenia przez liczbę sztuk.",
+          "poprawnie": "Koszt $3$ zeszytów po $4$ zł to $3\\cdot 4=12$ zł, a nie $3+4$."
+        },
+        {
+          "id": "e2",
+          "blad": "Porównywanie cen za różne ilości towaru.",
+          "poprawnie": "Porównuj ceny za tę samą ilość, np. za $1\\text{ kg}$."
+        }
+      ],
+      "prerekwizyty": [
+        "liczby.dzialania-na-naturalnych"
+      ]
+    }
+  ]
+}

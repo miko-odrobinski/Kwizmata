@@ -210,25 +210,33 @@ test('format matematyczny: jedna specyfikacja ograniczonego TeX-a dla schematu i
   assert.deepEqual(sciezki(walidujHaslo(haslo({ wzory: [{ id: 'w', nazwa: 'x', zapis: '<b>x</b>' }] }), ctx)).includes('wzory[0].zapis'), true);
 });
 
-test('rodzaj: 100 uzupełnień zgodnych z wymaganiami i rozszerzeniami, pozostałe 254 bez zmian', () => {
-  const wpisy = (p) => p.klasy.flatMap((k) => k.dzialy.flatMap((d) => d.zagadnienia.map((z) => ({ klasa: k.klasa, ...z }))));
-  const wszystkie = wpisy(program);
-  // Rozszerzenia istnieją tylko w klasach VI–VIII i nie mają wymagań; żadne z klas IV–V nie jest rozszerzeniem.
+test('rodzaj: 354 przypisania mają poprawny rodzaj, planowane niezależne od rodzaju, klasy i wymagania spójne', () => {
+  const RODZAJE = ['obowiązkowe', 'utrwalające', 'rozszerzenie'];
+  const kody = kodyWymagan(program);
+  const wszystkie = przypisaniaProgramu(program);
+  assert.equal(wszystkie.length, 354);
+  // Każde przypisanie ma rodzaj z dozwolonej listy; status „planowane” nie jest rodzajem.
+  for (const z of wszystkie) assert.ok(RODZAJE.includes(z.rodzaj), `${z.klasa} ${z.id}: rodzaj „${z.rodzaj}”`);
+  // Rozszerzenie nie ma wymagań i występuje tylko w klasach VI–VIII; klasy IV–V nie mają rozszerzeń.
   const rozszerzenia = wszystkie.filter((z) => z.rodzaj === 'rozszerzenie');
   assert.equal(rozszerzenia.length, 8);
-  assert.ok(rozszerzenia.every((z) => z.klasa >= 6 && z.wymagania.length === 0), 'rozszerzenia bez wymagań, klasy VI–VIII');
+  assert.ok(rozszerzenia.every((z) => z.klasa >= 6 && z.wymagania.length === 0 && z.wymaganiaPlanowane.length === 0), 'rozszerzenia bez wymagań, klasy VI–VIII');
   assert.ok(wszystkie.filter((z) => z.klasa <= 5).every((z) => z.wymagania.length > 0 && z.rodzaj !== 'rozszerzenie'));
-  // Zagadnienie z wymaganiami nigdy nie jest rozszerzeniem, rozszerzenie nigdy obowiązkowe.
+  // Zagadnienie z wymaganiami nigdy nie jest rozszerzeniem; rozszerzenie nigdy nie jest obowiązkowe ani utrwalające.
   assert.ok(wszystkie.every((z) => (z.rodzaj === 'rozszerzenie') === (z.wymagania.length === 0)));
-  // 254 wpisy klas VI–VIII mają rodzaj taki, jak w zatwierdzonym HEAD (git: ad61559).
-  const wczesniej = JSON.parse(execFileSync('git', ['show', 'HEAD:public/data/program.json'], { cwd: fileURLToPath(new URL('..', import.meta.url)), encoding: 'utf8', maxBuffer: 1 << 25 }));
-  const stare = wpisy(wczesniej);
-  assert.equal(stare.filter((z) => z.rodzaj).length, 254);
-  const dawniej = new Map(stare.map((z) => [`${z.klasa}|${z.id}`, z]));
+  // Planowane wymagania są niezależne od rodzaju: istnieją w programie i nie powtarzają się wśród aktywnych.
+  const planowane = wszystkie.filter((z) => z.wymaganiaPlanowane.length);
+  assert.equal(planowane.length, 7);
+  for (const z of planowane) {
+    assert.ok(z.wymaganiaPlanowane.every((r) => kody.has(r) && !z.wymagania.includes(r)), `${z.klasa} ${z.id}`);
+    assert.ok(z.wymagania.length > 0 && z.rodzaj !== 'rozszerzenie', `${z.klasa} ${z.id}: planowane przy aktywnych wymaganiach`);
+  }
+  // Klasy i wymagania: komplet klas IV–VIII, aktywne kody istnieją, unikalne id w klasie, podstawa zgodna z klasą.
+  assert.deepEqual([...new Set(wszystkie.map((z) => z.klasa))], KLASY);
+  assert.equal(new Set(wszystkie.map((z) => `${z.klasa}|${z.id}`)).size, 354);
   for (const z of wszystkie) {
-    const s = dawniej.get(`${z.klasa}|${z.id}`);
-    if (s.rodzaj) assert.deepEqual(z, { ...s }, `${z.klasa} ${z.id}`);
-    else assert.deepEqual({ ...z, rodzaj: undefined }, { klasa: s.klasa, ...s, rodzaj: undefined }, `${z.klasa} ${z.id}`);
+    assert.ok(z.wymagania.every((r) => kody.has(r)), `${z.klasa} ${z.id}`);
+    assert.equal(z.podstawa, z.klasa === 4 ? 'pp2026' : 'pp2017', `${z.klasa} ${z.id}`);
   }
 });
 
@@ -244,15 +252,15 @@ test('determinizm: kolejność wejścia i powtórzenia nie zmieniają bajtów wy
   assert.deepEqual(r1.hasla.map((h) => h.id), r2.hasla.map((h) => h.id));
 });
 
-test('dane Encyklopedii: struktura katalogu, brak haseł w Q12a, indeks i mapa aktualne', () => {
+test('dane Encyklopedii: struktura katalogu, hasła klasy IV (Q12e), indeks i mapa aktualne', () => {
   const korzen = new URL('../public/data/encyklopedia/', import.meta.url);
   assert.deepEqual(readdirSync(korzen).sort(), ['format-matematyczny.json', 'hasla', 'indeks.json', 'mapa.json']);
-  assert.deepEqual(wczytajPliki().map((p) => p.plik), []);
+  assert.deepEqual(wczytajPliki().map((p) => p.plik), ['bryly.json', 'dane.json', 'geometria.json', 'liczby.json', 'miary.json', 'potegi-pierwiastki.json', 'praktyczne.json', 'proporcje.json', 'ulamki.json']);
   const { bledy, indeks, mapa } = zbuduj({ program });
   assert.deepEqual(bledy, []);
   assert.equal(wczytaj('../public/data/encyklopedia/indeks.json'), serializuj(indeks));
   assert.equal(wczytaj('../public/data/encyklopedia/mapa.json'), serializuj(mapa));
-  assert.equal(indeks.liczbaHasel, 0);
+  assert.equal(indeks.liczbaHasel, 28);
 });
 
 test('program.json: pole rodzaj uzupełnione we wszystkich 354 wpisach, reguła spójna z klasami VI–VIII', () => {

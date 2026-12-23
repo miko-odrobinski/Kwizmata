@@ -1,0 +1,724 @@
+{
+  "temat": "liczby",
+  "hasla": [
+    {
+      "id": "liczby.dzialania-na-naturalnych",
+      "tytul": "Działania na liczbach naturalnych",
+      "temat": "liczby",
+      "typ": "metoda",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.dodawanie-odejmowanie",
+        "kl4.mnozenie-dzielenie"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.10",
+        "M.IV-VI.1.9"
+      ],
+      "synonimy": [
+        "dodawanie pisemne",
+        "odejmowanie pisemne",
+        "mnożenie pisemne",
+        "dzielenie pisemne"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Działania na liczbach naturalnych to dodawanie, odejmowanie, mnożenie i dzielenie. W dodawaniu mamy składniki i sumę, w odejmowaniu – odjemną, odjemnik i różnicę, w mnożeniu – czynniki i iloczyn, a w dzieleniu – dzielną, dzielnik i iloraz."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Dodawanie i mnożenie są przemienne: $a+b=b+a$ oraz $a\\cdot b=b\\cdot a$. Dzięki temu możesz liczyć w dogodnej kolejności, np. $25\\cdot 7\\cdot 4=25\\cdot 4\\cdot 7=100\\cdot 7=700$."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "uwaga",
+          "tekst": "Działania odwrotne pozwalają sprawdzić wynik. Jeśli $a+b=c$, to $c-b=a$. Jeśli $a\\cdot b=c$, to $c:b=a$. Nie wolno dzielić przez $0$."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "W klasie IV liczymy pisemnie: dodajemy i odejmujemy liczby do miliona, mnożymy przez liczby jedno- i dwucyfrowe oraz dzielimy przez liczby jednocyfrowe."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Zapisz liczby jedna pod drugą tak, aby jedności były pod jednościami, dziesiątki pod dziesiątkami itd."
+        },
+        {
+          "id": "k2",
+          "tekst": "Dodawanie i odejmowanie wykonuj od prawej. Gdy suma w kolumnie jest równa $10$ lub więcej, przenieś $1$ do następnej kolumny. W odejmowaniu w razie potrzeby pożyczaj $1$ z sąsiedniej kolumny po lewej."
+        },
+        {
+          "id": "k3",
+          "tekst": "Mnożenie przez liczbę dwucyfrową: pomnóż przez cyfrę jedności, potem przez cyfrę dziesiątek (wynik przesuń o jedno miejsce w lewo) i dodaj oba wyniki."
+        },
+        {
+          "id": "k4",
+          "tekst": "Dzielenie: dziel kolejne cyfry dzielnej od lewej. Jeśli cyfra jest za mała, w ilorazie zapisz $0$ i dołącz następną cyfrę."
+        },
+        {
+          "id": "k5",
+          "tekst": "Sprawdź wynik działaniem odwrotnym lub szacowaniem."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Oblicz pisemnie $3427+5685$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Jedności: $7+5=12$, piszemy $2$ i przenosimy $1$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Dziesiątki: $2+8+1=11$, piszemy $1$ i przenosimy $1$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Setki: $4+6+1=11$, piszemy $1$ i przenosimy $1$."
+            },
+            {
+              "id": "s4",
+              "tekst": "Tysiące: $3+5+1=9$."
+            }
+          ],
+          "odpowiedz": "$3427+5685=9112$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Oblicz pisemnie $346\\cdot 27$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy przez jedności: $346\\cdot 7=2422$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Mnożymy przez dziesiątki: $346\\cdot 20=6920$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Dodajemy wyniki.",
+              "zapis": "2422+6920=9342"
+            }
+          ],
+          "odpowiedz": "$346\\cdot 27=9342$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Oblicz pisemnie $1848:6$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "$18:6=3$ – zapisujemy $3$ w ilorazie."
+            },
+            {
+              "id": "s2",
+              "tekst": "Spuszczamy $4$. Ponieważ $4:6=0$, w ilorazie zapisujemy $0$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Spuszczamy $8$: $48:6=8$."
+            },
+            {
+              "id": "s4",
+              "tekst": "Sprawdzamy: $308\\cdot 6=1848$."
+            }
+          ],
+          "odpowiedz": "$1848:6=308$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "W dzieleniu $1848:6$ pominięto zero w ilorazie i wyszło $38$.",
+          "poprawnie": "Gdy cyfra jest za mała do podzielenia, w ilorazie zapisujemy $0$. Wynik to $308$."
+        },
+        {
+          "id": "e2",
+          "blad": "W mnożeniu przez cyfrę dziesiątek nie przesunięto wyniku o jedno miejsce w lewo.",
+          "poprawnie": "Mnożymy przez $20$, a nie przez $2$, więc wynik cząstkowy kończy się zerem."
+        }
+      ],
+      "prerekwizyty": [
+        "liczby.zapis-liczb"
+      ]
+    },
+    {
+      "id": "liczby.dzielenie-z-reszta",
+      "tytul": "Dzielenie z resztą",
+      "temat": "liczby",
+      "typ": "metoda",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.dzielenie-z-reszta"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.13"
+      ],
+      "synonimy": [
+        "reszta z dzielenia",
+        "dzielenie z resztą"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Dzielenie z resztą stosujemy, gdy jedna liczba naturalna nie dzieli się bez reszty przez drugą. Wynikiem jest iloraz całkowity i reszta, która jest zawsze mniejsza od dzielnika."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Jeśli dzielimy liczbę $a$ przez $b$, to zapisujemy $a=b\\cdot q+r$, gdzie $q$ to iloraz, a $r$ to reszta oraz $0\\le r\\lt b$. Reszta równa $0$ oznacza, że liczba dzieli się bez reszty."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Znajdź największą wielokrotność dzielnika, która nie przekracza dzielnej. Liczba, przez którą mnożysz dzielnik, to iloraz."
+        },
+        {
+          "id": "k2",
+          "tekst": "Odejmij tę wielokrotność od dzielnej. Wynik to reszta."
+        },
+        {
+          "id": "k3",
+          "tekst": "Sprawdź, czy reszta jest mniejsza od dzielnika. Jeśli nie, iloraz jest za mały."
+        },
+        {
+          "id": "k4",
+          "tekst": "Sprawdź wynik: pomnóż iloraz przez dzielnik i dodaj resztę. Powinieneś otrzymać dzielną."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Podziel $59$ przez $8$ z resztą.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Największa wielokrotność liczby $8$ niewiększa od $59$ to $8\\cdot 7=56$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Reszta to różnica.",
+              "zapis": "59-56=3"
+            },
+            {
+              "id": "s3",
+              "tekst": "Sprawdzamy: $8\\cdot 7+3=59$."
+            }
+          ],
+          "odpowiedz": "$59:8=7$ i reszta $3$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Na wycieczkę jedzie $100$ osób. W jednym autokarze jest $28$ miejsc. Ile autokarów trzeba zamówić?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dzielimy z resztą.",
+              "zapis": "100:28=3\\text{, reszta }16"
+            },
+            {
+              "id": "s2",
+              "tekst": "Trzy autokary zabiorą $84$ osoby. Zostaje $16$ osób, dla których potrzebny jest jeszcze jeden autokar."
+            }
+          ],
+          "odpowiedz": "Trzeba zamówić $4$ autokary."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Zapis $59:8=6$ i reszta $11$.",
+          "poprawnie": "Reszta musi być mniejsza od dzielnika. Skoro $11\\gt 8$, iloraz jest za mały. Poprawnie: $7$ i reszta $3$."
+        },
+        {
+          "id": "e2",
+          "blad": "Podanie samego ilorazu w zadaniu o autokarach (odpowiedź $3$).",
+          "poprawnie": "Przeczytaj pytanie. Gdy zostaje reszta, często potrzebujemy jeszcze jednego pojemnika."
+        }
+      ],
+      "prerekwizyty": [
+        "liczby.dzialania-na-naturalnych"
+      ]
+    },
+    {
+      "id": "liczby.kolejnosc-dzialan",
+      "tytul": "Kolejność działań i wyrażenia arytmetyczne",
+      "tytulyKlasowe": {
+        "4": "Kolejność działań"
+      },
+      "temat": "liczby",
+      "typ": "metoda",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.kolejnosc-dzialan"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.36"
+      ],
+      "synonimy": [
+        "kolejność wykonywania działań",
+        "nawiasy w działaniach"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Wyrażenie arytmetyczne to zapis, w którym liczby połączono znakami działań, np. $48-6\\cdot 5+12:4$. Aby wynik był jednoznaczny, działania wykonujemy w ustalonej kolejności."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Najpierw wykonujemy działania w nawiasach. Potem mnożenie i dzielenie, a na końcu dodawanie i odejmowanie. Działania tego samego rodzaju wykonujemy od lewej do prawej."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Policz w nawiasach (od wewnętrznych do zewnętrznych)."
+        },
+        {
+          "id": "k2",
+          "tekst": "Wykonaj mnożenia i dzielenia od lewej do prawej."
+        },
+        {
+          "id": "k3",
+          "tekst": "Wykonaj dodawania i odejmowania od lewej do prawej."
+        },
+        {
+          "id": "k4",
+          "tekst": "Po każdym kroku przepisz resztę wyrażenia, aby nic nie zgubić."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Oblicz $48-6\\cdot 5+12:4$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożenie i dzielenie.",
+              "zapis": "48-30+3"
+            },
+            {
+              "id": "s2",
+              "tekst": "Odejmowanie i dodawanie od lewej.",
+              "zapis": "18+3=21"
+            }
+          ],
+          "odpowiedz": "Wynik to $21$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Oblicz $5\\cdot(17-9)-24:3$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Nawias.",
+              "zapis": "5\\cdot 8-24:3"
+            },
+            {
+              "id": "s2",
+              "tekst": "Mnożenie i dzielenie.",
+              "zapis": "40-8"
+            },
+            {
+              "id": "s3",
+              "tekst": "Odejmowanie.",
+              "zapis": "40-8=32"
+            }
+          ],
+          "odpowiedz": "Wynik to $32$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Oblicz $40:8\\cdot 5$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożenie i dzielenie mają ten sam „poziom”, więc liczymy od lewej.",
+              "zapis": "40:8=5"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dopiero teraz mnożymy.",
+              "zapis": "5\\cdot 5=25"
+            }
+          ],
+          "odpowiedz": "Wynik to $25$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "W wyrażeniu $40:8\\cdot 5$ najpierw obliczono $8\\cdot 5$ i wyszło $1$.",
+          "poprawnie": "Działania tego samego poziomu wykonujemy od lewej, więc wynik to $25$."
+        },
+        {
+          "id": "e2",
+          "blad": "W wyrażeniu $20-4+3$ najpierw dodano $4+3$.",
+          "poprawnie": "Odejmowanie i dodawanie wykonujemy od lewej: $16+3=19$."
+        }
+      ],
+      "prerekwizyty": [
+        "liczby.dzialania-na-naturalnych"
+      ]
+    },
+    {
+      "id": "liczby.porownywanie",
+      "tytul": "Porównywanie liczb",
+      "temat": "liczby",
+      "typ": "metoda",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.porownywanie",
+        "kl4.porownywanie-roznicowe"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.1",
+        "M.IV-VI.1.14"
+      ],
+      "synonimy": [
+        "porównywanie liczb naturalnych",
+        "o ile więcej",
+        "ile razy więcej"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Porównać dwie liczby naturalne znaczy ustalić, która jest większa, a która mniejsza, albo czy są równe. Używamy znaków $\\lt$ (mniejsze), $\\gt$ (większe) i $=$ (równe)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Liczba, która ma więcej cyfr, jest większa (o ile nie zaczyna się od zera). Gdy liczby mają tyle samo cyfr, porównujemy je cyfra po cyfrze od lewej strony. O wyniku decyduje pierwsza para różnych cyfr."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "definicja",
+          "tekst": "Porównywanie różnicowe odpowiada na pytanie „o ile jedna liczba jest większa od drugiej?” i wymaga odejmowania. Porównywanie ilorazowe odpowiada na pytanie „ile razy jedna liczba jest większa od drugiej?” i wymaga dzielenia."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Policz cyfry obu liczb. Dłuższa liczba jest większa."
+        },
+        {
+          "id": "k2",
+          "tekst": "Przy tej samej liczbie cyfr porównuj cyfry od lewej, od najwyższego miejsca."
+        },
+        {
+          "id": "k3",
+          "tekst": "Zatrzymaj się przy pierwszej różnej parze cyfr. Większa cyfra oznacza większą liczbę."
+        },
+        {
+          "id": "k4",
+          "tekst": "Gdy pytanie brzmi „o ile”, odejmij. Gdy brzmi „ile razy”, podziel większą liczbę przez mniejszą."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Porównaj liczby $48\\,306$ i $48\\,360$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Obie liczby mają pięć cyfr."
+            },
+            {
+              "id": "s2",
+              "tekst": "Cyfry $4$, $8$, $3$ są takie same. Różnią się dopiero cyfry dziesiątek: $0$ i $6$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Ponieważ $0\\lt 6$, pierwsza liczba jest mniejsza."
+            }
+          ],
+          "odpowiedz": "$48\\,306\\lt 48\\,360$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Ala ma $56$ naklejek, a Basia $8$. O ile naklejek Ala ma więcej niż Basia i ile razy więcej?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Porównanie różnicowe: odejmujemy.",
+              "zapis": "56-8=48"
+            },
+            {
+              "id": "s2",
+              "tekst": "Porównanie ilorazowe: dzielimy.",
+              "zapis": "56:8=7"
+            }
+          ],
+          "odpowiedz": "Ala ma o $48$ naklejek więcej, czyli $7$ razy więcej."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uznanie, że $9999\\gt 10\\,000$, bo cyfra $9$ jest największa.",
+          "poprawnie": "Liczba pięciocyfrowa jest większa od czterocyfrowej, więc $9999\\lt 10\\,000$."
+        },
+        {
+          "id": "e2",
+          "blad": "Mylenie pytań „o ile więcej” i „ile razy więcej”.",
+          "poprawnie": "„O ile” – odejmujemy, „ile razy” – dzielimy."
+        }
+      ],
+      "prerekwizyty": [
+        "liczby.zapis-liczb"
+      ],
+      "powiazane": [
+        "liczby.zapis-liczb"
+      ]
+    },
+    {
+      "id": "liczby.zaokraglanie-szacowanie",
+      "tytul": "Zaokrąglanie i szacowanie",
+      "temat": "liczby",
+      "typ": "metoda",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.szacowanie",
+        "kl4.zaokraglanie"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.1",
+        "M.IV-VI.1.37"
+      ],
+      "synonimy": [
+        "zaokrąglanie liczb",
+        "szacowanie wyników",
+        "przybliżanie"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Zaokrąglić liczbę to zastąpić ją liczbą bliską, ale „okrąglejszą”: z zerami na końcu. Wynik jest przybliżeniem, więc zapisujemy go ze znakiem $\\approx$."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Aby zaokrąglić do danego miejsca (do dziesiątek, setek, tysięcy), patrzymy na cyfrę stojącą tuż po prawej. Jeśli jest to $0,1,2,3,4$, cyfra zaokrąglanego miejsca zostaje, a dalsze cyfry zamieniamy na zera. Jeśli jest to $5,6,7,8,9$, zwiększamy cyfrę zaokrąglanego miejsca o $1$."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Szacowanie wyniku polega na zaokrągleniu liczb i wykonaniu działania na liczbach „okrągłych”. Pozwala szybko sprawdzić, czy dokładny wynik jest sensowny."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Ustal, do którego miejsca zaokrąglasz."
+        },
+        {
+          "id": "k2",
+          "tekst": "Spójrz na cyfrę po prawej stronie tego miejsca."
+        },
+        {
+          "id": "k3",
+          "tekst": "Zdecyduj: cyfra $0$–$4$ – zostaw, cyfra $5$–$9$ – zwiększ o $1$. Dalsze cyfry zamień na zera."
+        },
+        {
+          "id": "k4",
+          "tekst": "Przy szacowaniu zaokrąglij każdy składnik, wykonaj działanie i porównaj z dokładnym wynikiem."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zaokrąglij liczbę $3847$ do setek i do tysięcy.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Do setek: cyfra setek to $8$, a cyfra po prawej (dziesiątek) to $4$, więc $8$ zostaje.",
+              "zapis": "3847\\approx 3800"
+            },
+            {
+              "id": "s2",
+              "tekst": "Do tysięcy: cyfra tysięcy to $3$, a cyfra setek to $8$, więc $3$ zwiększamy o $1$.",
+              "zapis": "3847\\approx 4000"
+            }
+          ],
+          "odpowiedz": "$3847\\approx 3800$ i $3847\\approx 4000$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Zaokrąglij liczbę $7450$ do setek.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Cyfra po prawej miejsca setek to $5$, więc zwiększamy cyfrę setek o $1$.",
+              "zapis": "7450\\approx 7500"
+            }
+          ],
+          "odpowiedz": "$7450\\approx 7500$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Oszacuj wartość iloczynu $28\\cdot 41$ i sprawdź, jak blisko jest dokładny wynik.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zaokrąglamy do dziesiątek: $28\\approx 30$ i $41\\approx 40$."
+            },
+            {
+              "id": "s2",
+              "tekst": "Mnożymy liczby okrągłe.",
+              "zapis": "30\\cdot 40=1200"
+            },
+            {
+              "id": "s3",
+              "tekst": "Dokładny wynik to $28\\cdot 41=1148$, więc szacunek jest bliski."
+            }
+          ],
+          "odpowiedz": "$28\\cdot 41\\approx 1200$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Zaokrąglenie $1996$ do setek jako $1900$.",
+          "poprawnie": "Cyfra dziesiątek to $9$, więc setki zwiększamy: $1996\\approx 2000$."
+        },
+        {
+          "id": "e2",
+          "blad": "Patrzenie na złą cyfrę, np. przy zaokrąglaniu do setek sprawdzanie cyfry jedności.",
+          "poprawnie": "Patrzymy zawsze na cyfrę bezpośrednio po prawej od zaokrąglanego miejsca."
+        }
+      ],
+      "prerekwizyty": [
+        "liczby.dzialania-na-naturalnych",
+        "liczby.porownywanie",
+        "ulamki.ulamki-dziesietne"
+      ]
+    },
+    {
+      "id": "liczby.zapis-liczb",
+      "tytul": "Zapis liczb: dziesiętny i rzymski",
+      "temat": "liczby",
+      "typ": "pojecie",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.rzymskie"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.1.2"
+      ],
+      "synonimy": [
+        "system dziesiątkowy",
+        "cyfry rzymskie",
+        "liczby rzymskie"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Zapis dziesiętny to zapis liczby za pomocą cyfr $0,1,2,\\ldots,9$. O wartości cyfry decyduje miejsce, na którym stoi: w liczbie $3482$ cyfra $4$ stoi na miejscu setek, więc oznacza $400$."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Kolejne miejsca od prawej to: jedności, dziesiątki, setki, tysiące, dziesiątki tysięcy, setki tysięcy. Każde miejsce jest dziesięć razy „cenniejsze” od sąsiada po prawej. Liczbę $3482$ możemy rozłożyć tak: $3000+400+80+2$."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "definicja",
+          "tekst": "Liczby rzymskie zapisujemy literami: I $=1$, V $=5$, X $=10$, L $=50$, C $=100$, D $=500$, M $=1000$. W klasie IV zapisujemy nimi liczby od $1$ do $3000$."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Zasady zapisu rzymskiego: litery o mniejszej wartości stojące po większej dodajemy (VI $=5+1=6$, XXV $=25$). Litera o mniejszej wartości stojąca przed większą jest odejmowana (IV $=5-1=4$). Odejmujemy tylko: I przed V i X, X przed L i C, C przed D i M. Litery I, X, C, M można powtórzyć najwyżej trzy razy z rzędu; V, L i D nigdy się nie powtarzają."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "wskazowka",
+          "tekst": "Liczbę rzymską zapisuj rozkładając ją na tysiące, setki, dziesiątki i jedności, np. $1949=1000+900+40+9$. Każdy składnik zapisz osobno i połącz zapisy od lewej do prawej."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zapisz liczbę $1949$ cyframi rzymskimi.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Rozkładamy liczbę na składniki:",
+              "zapis": "1949=1000+900+40+9"
+            },
+            {
+              "id": "s2",
+              "tekst": "Zapisujemy każdy składnik: $1000$ to M, $900=1000-100$ to CM, $40=50-10$ to XL, $9=10-1$ to IX."
+            },
+            {
+              "id": "s3",
+              "tekst": "Łączymy zapisy od lewej do prawej."
+            }
+          ],
+          "odpowiedz": "$1949$ to MCMXLIX."
+        },
+        {
+          "id": "p2",
+          "tresc": "Odczytaj liczbę MMDCCXLVI.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dzielimy zapis na grupy: MM, DCC, XL, VI."
+            },
+            {
+              "id": "s2",
+              "tekst": "Obliczamy wartości grup: MM $=2000$, DCC $=500+100+100=700$, XL $=50-10=40$, VI $=5+1=6$."
+            },
+            {
+              "id": "s3",
+              "tekst": "Dodajemy wartości.",
+              "zapis": "2000+700+40+6=2746"
+            }
+          ],
+          "odpowiedz": "MMDCCXLVI to $2746$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Zapis liczby $4$ jako IIII albo liczby $99$ jako IC.",
+          "poprawnie": "$4$ to IV, a $99=90+9$ to XCIX. I można odjąć tylko od V i X."
+        },
+        {
+          "id": "e2",
+          "blad": "Zapis liczby $40$ jako XXXX.",
+          "poprawnie": "Litery można powtarzać najwyżej trzy razy z rzędu, więc $40$ to XL."
+        }
+      ],
+      "powiazane": [
+        "liczby.porownywanie"
+      ]
+    }
+  ]
+}

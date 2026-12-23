@@ -149,7 +149,12 @@ function pasuje(zap, slowaWpisu, frazyWpisu = []) {
   if (zap.slowa.length && zap.slowa.every((t) => slowaWpisu.some((s) => s.startsWith(t)))) return true;
   return frazyWpisu.some((f) => f.includes(zap.fraza));
 }
-export const pasujeHaslo = (zap, h) => pasuje(zap, [...h.szukaj, ...h.tagi], h.frazy);
+// Tytuł hasła dla klasy: wariant klasowy albo globalny.
+export const tytulHasla = (h, klasa) => h.tytulyKlasowe?.[klasa] ?? h.tytul;
+export const pasujeHaslo = (zap, h, klasa) => {
+  const kl = h.tytulyKlasowe?.[klasa] ? String(klasa) : null;
+  return pasuje(zap, [...(kl ? h.szukajKlasowe[kl] : h.szukaj), ...h.tagi], kl ? h.frazyKlasowe[kl] : h.frazy);
+};
 export const pasujeZagadnienie = (zap, z) => pasuje(zap, z.tokeny, [normalizuj(z.nazwa)]);
 
 // ---------- filtry ----------
@@ -173,7 +178,7 @@ export function wiersze(model, stan) {
         let hasla = z.hasla.map((id) => model.hasla.get(id)).filter((h) => h.klasy.includes(k.klasa));
         if (stan.temat) hasla = hasla.filter((h) => h.temat === stan.temat);
         const nazwaPasuje = Boolean(zap.fraza) && pasujeZagadnienie(zap, z);
-        if (zap.fraza && !nazwaPasuje) hasla = hasla.filter((h) => pasujeHaslo(zap, h));
+        if (zap.fraza && !nazwaPasuje) hasla = hasla.filter((h) => pasujeHaslo(zap, h, k.klasa));
         const maTresc = hasla.length > 0;
         if (zap.fraza && !nazwaPasuje && !maTresc) continue;
         if ((stan.temat || stan.tylko) && !maTresc) continue;

@@ -131,6 +131,16 @@ export function walidujHaslo(h, ctx) {
     if (!jestTekstem(h.tytul)) e('tytul', 'oczekiwano niepustego tekstu');
     else if (/[$<>]/.test(h.tytul)) e('tytul', 'tytuł nie może zawierać znaczników');
   }
+  const klasyTytulow = Array.isArray(h.klasy) ? h.klasy.map(String) : [];
+  if ('tytulyKlasowe' in h) {
+    if (!jestObiekt(h.tytulyKlasowe) || !Object.keys(h.tytulyKlasowe).length) e('tytulyKlasowe', 'oczekiwano niepustego obiektu {klasa: tytuł}');
+    else for (const [kl, t] of Object.entries(h.tytulyKlasowe)) {
+      if (!klasyTytulow.includes(kl)) e(`tytulyKlasowe.${kl}`, 'klasa spoza pola klasy hasła');
+      if (!jestTekstem(t)) e(`tytulyKlasowe.${kl}`, 'oczekiwano niepustego tekstu bez spacji na brzegach');
+      else if (/[$<>]/.test(t)) e(`tytulyKlasowe.${kl}`, 'tytuł nie może zawierać znaczników');
+      else if (t === h.tytul) e(`tytulyKlasowe.${kl}`, 'wariant jest równy tytułowi globalnemu – usuń go');
+    }
+  }
   if ('temat' in h && !TEMATY.includes(h.temat)) e('temat', `temat spoza listy: ${TEMATY.join(', ')}`);
   if ('typ' in h && !TYPY.includes(h.typ)) e('typ', `typ spoza listy: ${TYPY.join(', ')}`);
 

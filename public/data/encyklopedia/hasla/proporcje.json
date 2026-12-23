@@ -1,0 +1,107 @@
+{
+  "temat": "proporcje",
+  "hasla": [
+    {
+      "id": "proporcje.skala",
+      "tytul": "Skala",
+      "temat": "proporcje",
+      "typ": "metoda",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.skala"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.2.11"
+      ],
+      "synonimy": [
+        "skala mapy",
+        "plan i mapa",
+        "powiększenie",
+        "pomniejszenie"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Skala mówi, ile razy rysunek jest mniejszy lub większy od rzeczywistego obiektu. Skala $1:n$ oznacza, że $1\\text{ cm}$ na rysunku odpowiada $n\\text{ cm}$ w rzeczywistości. Jest to pomniejszenie. Skala $n:1$ to powiększenie."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Na mapie w skali $1:100\\,000$ jeden centymetr odpowiada $100\\,000\\text{ cm}$, czyli $1\\text{ km}$. W skali $1:50$ długość rzeczywistą dostajemy, mnożąc długość z rysunku przez $50$, a długość na rysunku – dzieląc długość rzeczywistą przez $50$."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Odczytaj skalę i zapisz, co znaczy $1\text{ cm}$ na rysunku."
+        },
+        {
+          "id": "k2",
+          "tekst": "Zamień jednostki tak, aby rysunek i rzeczywistość były w centymetrach."
+        },
+        {
+          "id": "k3",
+          "tekst": "Z rysunku do rzeczywistości mnóż przez $n$. Z rzeczywistości do rysunku dziel przez $n$."
+        },
+        {
+          "id": "k4",
+          "tekst": "Zamień wynik na dogodną jednostkę (m, km)."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Odcinek na planie ma $4\\text{ cm}$. Plan jest w skali $1:50$. Jaka jest rzeczywista długość?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Mnożymy przez $50$.",
+              "zapis": "4\\cdot 50=200\\text{ cm}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Zamieniamy na metry.",
+              "zapis": "200\\text{ cm}=2\\text{ m}"
+            }
+          ],
+          "odpowiedz": "Rzeczywista długość to $2\\text{ m}$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Dwa miasta są oddalone o $3\\text{ km}$. Jaką długość ma odcinek między nimi na mapie w skali $1:100\\,000$?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zamieniamy kilometry na centymetry.",
+              "zapis": "3\\text{ km}=3000\\text{ m}=300\\,000\\text{ cm}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dzielimy przez $100\\,000$.",
+              "zapis": "300\\,000:100\\,000=3"
+            }
+          ],
+          "odpowiedz": "Na mapie odcinek ma $3\\text{ cm}$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Dzielenie zamiast mnożenia przy obliczaniu odległości rzeczywistej.",
+          "poprawnie": "Z mapy do rzeczywistości mnożymy przez $n$, bo rzeczywistość jest większa od mapy."
+        },
+        {
+          "id": "e2",
+          "blad": "Pominięcie zamiany jednostek, np. wynik $200$ podany w metrach.",
+          "poprawnie": "Wynik mnożenia ma jednostkę rysunku (cm). Zamień na metry: $200\\text{ cm}=2\\text{ m}$."
+        }
+      ],
+      "prerekwizyty": [
+        "miary.jednostki-dlugosci-masy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "temat": "dane",
+  "hasla": [
+    {
+      "id": "dane.odczytywanie-danych",
+      "tytul": "Odczytywanie danych z tabel, diagramów i wykresów",
+      "tytulyKlasowe": {
+        "4": "Odczytywanie danych z tekstu i tabel"
+      },
+      "temat": "dane",
+      "typ": "metoda",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.tabela"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.5.1"
+      ],
+      "synonimy": [
+        "odczytywanie tabel",
+        "tabela danych",
+        "interpretacja danych"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Dane to informacje podane w tekście lub w tabeli, np. liczby osób, cen albo dni tygodnia. Tabela składa się z wierszy (poziomo) i kolumn (pionowo). Każda komórka zawiera jedną informację."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Aby poprawnie odczytać tabelę, przeczytaj tytuł i nagłówki wierszy i kolumn, a także jednostki. Dopiero potem szukaj potrzebnej komórki i wykonuj obliczenia: „ile razem” to dodawanie, „o ile więcej” – odejmowanie."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Przeczytaj pytanie i ustal, jakiej informacji szukasz."
+        },
+        {
+          "id": "k2",
+          "tekst": "Znajdź w tabeli odpowiedni wiersz i kolumnę."
+        },
+        {
+          "id": "k3",
+          "tekst": "Wypisz potrzebne liczby razem z jednostkami."
+        },
+        {
+          "id": "k4",
+          "tekst": "Wykonaj działanie i sprawdź, czy odpowiedź odpowiada na pytanie."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "W sklepiku szkolnym sprzedano bułki: poniedziałek – $18$, wtorek – $25$, środa – $20$, czwartek – $22$, piątek – $30$. Ile bułek sprzedano w ciągu tygodnia?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dodajemy dane ze wszystkich dni.",
+              "zapis": "18+25+20+22+30"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dodajemy po kolei: $43$, $63$, $85$, $115$."
+            }
+          ],
+          "odpowiedz": "W ciągu tygodnia sprzedano $115$ bułek."
+        },
+        {
+          "id": "p2",
+          "tresc": "W sklepiku sprzedano bułki: poniedziałek – $18$, wtorek – $25$, środa – $20$, czwartek – $22$, piątek – $30$. W który dzień sprzedano najwięcej bułek i o ile więcej niż w poniedziałek?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Największa liczba w tabeli to $30$ (piątek)."
+            },
+            {
+              "id": "s2",
+              "tekst": "Odejmujemy sprzedaż w poniedziałek.",
+              "zapis": "30-18=12"
+            }
+          ],
+          "odpowiedz": "Najwięcej sprzedano w piątek, o $12$ bułek więcej niż w poniedziałek."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Odczytanie liczby z niewłaściwego wiersza lub kolumny.",
+          "poprawnie": "Sprawdź nagłówki wiersza i kolumny, zanim odczytasz liczbę."
+        },
+        {
+          "id": "e2",
+          "blad": "Podanie sumy zamiast różnicy (albo odwrotnie).",
+          "poprawnie": "„Ile razem” – dodajemy, „o ile więcej” – odejmujemy."
+        }
+      ]
+    }
+  ]
+}

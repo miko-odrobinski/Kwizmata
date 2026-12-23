@@ -1,0 +1,383 @@
+{
+  "temat": "miary",
+  "hasla": [
+    {
+      "id": "miary.czas",
+      "tytul": "Obliczenia zegarowe i kalendarzowe",
+      "temat": "miary",
+      "typ": "metoda",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.kalendarz",
+        "kl4.zegar"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.2.8",
+        "M.IV-VI.2.9"
+      ],
+      "synonimy": [
+        "godziny i minuty",
+        "kalendarz",
+        "zegar",
+        "doba, tydzień, rok"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Czas mierzymy w sekundach, minutach, godzinach, dobach, tygodniach, miesiącach i latach. Zależności: $1\\text{ h}=60\\text{ min}$, $1\\text{ min}=60\\text{ s}$, doba ma $24$ godziny, tydzień $7$ dób, rok $12$ miesięcy."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Miesiące mają $30$ lub $31$ dni, a luty $28$ dni (w roku przestępnym $29$). Dni $30$ mają: kwiecień, czerwiec, wrzesień i listopad, pozostałe miesiące (poza lutym) mają $31$ dni. Rok zwykły ma $365$ dni, a przestępny $366$. Rok przestępny to rok podzielny przez $4$, np. $2024$."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "uwaga",
+          "tekst": "Godzina nie ma $100$ minut. Przy obliczeniach czasu nie używamy zasad dla ułamków dziesiętnych – po $59$ minutach następuje pełna godzina."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Godziny zapisujemy w systemie $24$-godzinnym: po $12\\!:\\!00$ w południe następuje $13\\!:\\!00$, $14\\!:\\!00$ itd. Np. $15\\!:\\!30$ to wpół do czwartej po południu."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Czas trwania: od godziny początkowej policz do pełnej godziny, potem do pełnych godzin, na końcu dodaj minuty."
+        },
+        {
+          "id": "k2",
+          "tekst": "Dodając czasy, dodaj osobno godziny i minuty. Jeśli minut jest $60$ lub więcej, zamień $60$ minut na $1$ godzinę."
+        },
+        {
+          "id": "k3",
+          "tekst": "Przy obliczaniu liczby dni między datami policz dni do końca miesiąca, a potem dni w kolejnym miesiącu. Dnia początkowego nie doliczaj."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Pociąg odjechał o $8\\!:\\!45$ i przyjechał o $11\\!:\\!20$. Ile trwała podróż?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Od $8\\!:\\!45$ do $9\\!:\\!00$ mija $15$ minut."
+            },
+            {
+              "id": "s2",
+              "tekst": "Od $9\\!:\\!00$ do $11\\!:\\!00$ mijają $2$ godziny."
+            },
+            {
+              "id": "s3",
+              "tekst": "Od $11\\!:\\!00$ do $11\\!:\\!20$ mija $20$ minut.",
+              "zapis": "15\\text{ min}+2\\text{ h}+20\\text{ min}=2\\text{ h }35\\text{ min}"
+            }
+          ],
+          "odpowiedz": "Podróż trwała $2$ godziny i $35$ minut."
+        },
+        {
+          "id": "p2",
+          "tresc": "Oblicz $3\\text{ h }45\\text{ min}+2\\text{ h }30\\text{ min}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dodajemy godziny i minuty osobno.",
+              "zapis": "5\\text{ h }75\\text{ min}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Zamieniamy $60$ minut na godzinę.",
+              "zapis": "75\\text{ min}=1\\text{ h }15\\text{ min}"
+            }
+          ],
+          "odpowiedz": "Wynik to $6\\text{ h }15\\text{ min}$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Ile dni minęło od $25$ marca do $8$ kwietnia tego samego roku?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Do końca marca: $31-25=6$ dni."
+            },
+            {
+              "id": "s2",
+              "tekst": "Od końca marca do $8$ kwietnia: $8$ dni.",
+              "zapis": "6+8=14"
+            }
+          ],
+          "odpowiedz": "Minęło $14$ dni."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Obliczenie czasu od $8\\!:\\!45$ do $9\\!:\\!15$ jako $70$ minut ($915-845$).",
+          "poprawnie": "Godzina ma $60$ minut: $15+15=30$ minut."
+        },
+        {
+          "id": "e2",
+          "blad": "Doliczanie dnia początkowego przy liczeniu dni między datami.",
+          "poprawnie": "Od $25$ marca do $26$ marca mija $1$ dzień, a nie $2$."
+        }
+      ],
+      "prerekwizyty": [
+        "miary.wyrazenia-dwumianowane"
+      ]
+    },
+    {
+      "id": "miary.jednostki-dlugosci-masy",
+      "tytul": "Jednostki długości i masy",
+      "temat": "miary",
+      "typ": "zestawienie",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.dlugosc",
+        "kl4.masa"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.2.2",
+        "M.IV-VI.2.7"
+      ],
+      "synonimy": [
+        "jednostki długości",
+        "jednostki masy",
+        "zamiana jednostek",
+        "metr",
+        "kilogram"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Długość mierzymy w milimetrach (mm), centymetrach (cm), decymetrach (dm), metrach (m) i kilometrach (km). Masę mierzymy w gramach (g), dekagramach (dag), kilogramach (kg) i tonach (t)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Przy zamianie na mniejszą jednostkę liczbę mnożymy (jednostek jest więcej), a przy zamianie na większą – dzielimy (jednostek jest mniej). Zawsze sprawdzaj, ile razy jedna jednostka mieści się w drugiej."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "uwaga",
+          "tekst": "Działania wykonujemy na liczbach zapisanych w tej samej jednostce. Przed dodaniem lub porównaniem zamień jednostki na wspólną."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Długość: metr i centymetr",
+          "zapis": "1\\text{ m}=100\\text{ cm}",
+          "opis": "Metr ma sto centymetrów; decymetr to dziesiąta część metra."
+        },
+        {
+          "id": "w2",
+          "nazwa": "Długość: centymetr i milimetr",
+          "zapis": "1\\text{ cm}=10\\text{ mm}",
+          "opis": "Centymetr ma dziesięć milimetrów."
+        },
+        {
+          "id": "w3",
+          "nazwa": "Długość: kilometr i metr",
+          "zapis": "1\\text{ km}=1000\\text{ m}",
+          "opis": "Kilometr ma tysiąc metrów."
+        },
+        {
+          "id": "w4",
+          "nazwa": "Masa: kilogram i gram",
+          "zapis": "1\\text{ kg}=1000\\text{ g}",
+          "opis": "Kilogram ma tysiąc gramów."
+        },
+        {
+          "id": "w5",
+          "nazwa": "Masa: kilogram i dekagram",
+          "zapis": "1\\text{ kg}=100\\text{ dag}",
+          "opis": "Jeden dekagram to dziesięć gramów: $1\\text{ dag}=10\\text{ g}$."
+        },
+        {
+          "id": "w6",
+          "nazwa": "Masa: tona i kilogram",
+          "zapis": "1\\text{ t}=1000\\text{ kg}",
+          "opis": "Tonę stosujemy do bardzo dużych mas."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zamień $3\\text{ km }250\\text{ m}$ na metry.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Kilometry zamieniamy na metry.",
+              "zapis": "3\\text{ km}=3\\cdot 1000\\text{ m}=3000\\text{ m}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Dodajemy resztę.",
+              "zapis": "3000\\text{ m}+250\\text{ m}=3250\\text{ m}"
+            }
+          ],
+          "odpowiedz": "$3\\text{ km }250\\text{ m}=3250\\text{ m}$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Zamień $4500\\text{ g}$ na kilogramy i $7\\text{ kg}$ na dekagramy.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "W kilogramie jest $1000\\text{ g}$, więc dzielimy: $4500:1000=4{,}5$."
+            },
+            {
+              "id": "s2",
+              "tekst": "W kilogramie jest $100\\text{ dag}$, więc mnożymy.",
+              "zapis": "7\\cdot 100=700"
+            }
+          ],
+          "odpowiedz": "$4500\\text{ g}=4{,}5\\text{ kg}$ oraz $7\\text{ kg}=700\\text{ dag}$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Przyjęcie, że $1\\text{ m}=10\\text{ cm}$ albo $1\\text{ km}=100\\text{ m}$.",
+          "poprawnie": "$1\\text{ m}=100\\text{ cm}$, a $1\\text{ km}=1000\\text{ m}$."
+        },
+        {
+          "id": "e2",
+          "blad": "Dodawanie liczb w różnych jednostkach bez zamiany, np. $2\\text{ m}+30\\text{ cm}=32$.",
+          "poprawnie": "Zamień na jedną jednostkę: $200\\text{ cm}+30\\text{ cm}=230\\text{ cm}$."
+        }
+      ],
+      "powiazane": [
+        "miary.wyrazenia-dwumianowane"
+      ]
+    },
+    {
+      "id": "miary.wyrazenia-dwumianowane",
+      "tytul": "Wyrażenia dwumianowane",
+      "temat": "miary",
+      "typ": "metoda",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.dwumianowane"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.2.10"
+      ],
+      "synonimy": [
+        "liczby mianowane",
+        "wyrażenie dwumianowane",
+        "dwie jednostki"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Wyrażenie dwumianowane to zapis miary za pomocą dwóch różnych jednostek tego samego rodzaju, np. $3\\text{ m }25\\text{ cm}$ albo $2\\text{ kg }300\\text{ g}$."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Aby dodawać i odejmować wyrażenia dwumianowane, możemy działać osobno na większych i mniejszych jednostkach, a gdy mniejszych jednostek jest za dużo lub za mało – „przenieść” jedną większą jednostkę. Możemy też zamienić wszystko na mniejszą jednostkę, obliczyć i zamienić z powrotem."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Wyrażenie dwumianowane można zapisać jako ułamek dziesiętny w większej jednostce, jeśli mniejsza jednostka jest podzielna przez $10$, $100$ lub $1000$: $3\\text{ m }25\\text{ cm}=3{,}25\\text{ m}$."
+        }
+      ],
+      "kroki": [
+        {
+          "id": "k1",
+          "tekst": "Sprawdź, ile mniejszych jednostek mieści się w większej (np. $100\text{ cm}$ w $1\text{ m}$)."
+        },
+        {
+          "id": "k2",
+          "tekst": "Działaj osobno na większych i mniejszych jednostkach."
+        },
+        {
+          "id": "k3",
+          "tekst": "Jeśli mniejszych jednostek jest tyle, ile w większej, zamień je na większą. Przy odejmowaniu, gdy brakuje, „pożycz” jedną większą."
+        },
+        {
+          "id": "k4",
+          "tekst": "Zapisz wynik jako wyrażenie dwumianowane lub ułamek dziesiętny."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Oblicz $2\\text{ km }350\\text{ m}+1\\text{ km }750\\text{ m}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Dodajemy kilometry i metry osobno.",
+              "zapis": "3\\text{ km }1100\\text{ m}"
+            },
+            {
+              "id": "s2",
+              "tekst": "$1100\\text{ m}$ to $1\\text{ km }100\\text{ m}$, więc dodajemy kilometr."
+            }
+          ],
+          "odpowiedz": "Wynik to $4\\text{ km }100\\text{ m}$."
+        },
+        {
+          "id": "p2",
+          "tresc": "Oblicz $5\\text{ kg}-2\\text{ kg }300\\text{ g}$.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Zamieniamy $1\\text{ kg}$ na gramy.",
+              "zapis": "5\\text{ kg}=4\\text{ kg }1000\\text{ g}"
+            },
+            {
+              "id": "s2",
+              "tekst": "Odejmujemy osobno kilogramy i gramy.",
+              "zapis": "(4-2)\\text{ kg }(1000-300)\\text{ g}"
+            }
+          ],
+          "odpowiedz": "Wynik to $2\\text{ kg }700\\text{ g}$."
+        },
+        {
+          "id": "p3",
+          "tresc": "Zapisz $4\\text{ m }7\\text{ cm}$ w metrach w postaci ułamka dziesiętnego.",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Centymetry to setne części metra. Liczba $7$ musi zająć dwa miejsca po przecinku: $07$."
+            }
+          ],
+          "odpowiedz": "$4\\text{ m }7\\text{ cm}=4{,}07\\text{ m}$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Zapis $4\\text{ m }7\\text{ cm}=4{,}7\\text{ m}$.",
+          "poprawnie": "Centymetry to setne części metra, więc $7\\text{ cm}=0{,}07\\text{ m}$ i wynik to $4{,}07\\text{ m}$."
+        },
+        {
+          "id": "e2",
+          "blad": "Pozostawienie wyniku $2\\text{ km }1100\\text{ m}$ po dodawaniu.",
+          "poprawnie": "Gdy mniejszych jednostek jest co najmniej tyle, ile mieści się w większej, przenieś je do większej: $1100\\text{ m}=1\\text{ km }100\\text{ m}$, więc wynik to $3\\text{ km }100\\text{ m}$."
+        }
+      ],
+      "prerekwizyty": [
+        "liczby.dzialania-na-naturalnych",
+        "miary.jednostki-dlugosci-masy"
+      ],
+      "powiazane": [
+        "miary.jednostki-dlugosci-masy"
+      ]
+    }
+  ]
+}

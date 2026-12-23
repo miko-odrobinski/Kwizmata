@@ -1,0 +1,94 @@
+{
+  "temat": "bryly",
+  "hasla": [
+    {
+      "id": "bryly.rozpoznawanie-bryl",
+      "tytul": "Prostopadłościan i rozpoznawanie brył",
+      "tytulyKlasowe": {
+        "4": "Prostopadłościan i graniastosłupy"
+      },
+      "temat": "bryly",
+      "typ": "pojecie",
+      "klasy": [
+        4
+      ],
+      "zagadnienia": [
+        "kl4.prostopadloscian"
+      ],
+      "wymaganiaPodstawy": [
+        "M.IV-VI.4.19"
+      ],
+      "synonimy": [
+        "prostopadłościan",
+        "sześcian",
+        "graniastosłup",
+        "ściany, krawędzie, wierzchołki"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Prostopadłościan to bryła ograniczona sześcioma prostokątami. Elementy bryły: ściany (płaskie powierzchnie), krawędzie (odcinki, w których spotykają się ściany) i wierzchołki (punkty, w których spotykają się krawędzie)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Prostopadłościan ma $6$ ścian, $12$ krawędzi i $8$ wierzchołków. Krawędzie dzielą się na trzy czwórki równoległych i równych krawędzi. Sześcian to prostopadłościan, którego wszystkie ściany są kwadratami."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "definicja",
+          "tekst": "Graniastosłup prosty ma dwie przystające podstawy będące wielokątami i prostokątne ściany boczne. Graniastosłup, którego podstawa ma $n$ boków, ma $2n$ wierzchołków, $3n$ krawędzi i $n+2$ ścian. Prostopadłościan jest graniastosłupem o podstawie prostokątnej."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Ile wierzchołków, krawędzi i ścian ma graniastosłup, którego podstawą jest trójkąt?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Podstawa ma $n=3$ boki."
+            },
+            {
+              "id": "s2",
+              "tekst": "Wierzchołki: $2\\cdot 3=6$. Krawędzie: $3\\cdot 3=9$. Ściany: $3+2=5$ (dwie podstawy i trzy ściany boczne)."
+            }
+          ],
+          "odpowiedz": "$6$ wierzchołków, $9$ krawędzi i $5$ ścian."
+        },
+        {
+          "id": "p2",
+          "tresc": "Wymiary prostopadłościanu wynoszą $4\\text{ cm}$, $3\\text{ cm}$ i $2\\text{ cm}$. Jaka jest suma długości wszystkich jego krawędzi?",
+          "kroki": [
+            {
+              "id": "s1",
+              "tekst": "Każdego z trzech wymiarów są po $4$ krawędzie."
+            },
+            {
+              "id": "s2",
+              "tekst": "Obliczamy.",
+              "zapis": "4\\cdot(4+3+2)=4\\cdot 9=36\\text{ cm}"
+            }
+          ],
+          "odpowiedz": "Suma długości krawędzi wynosi $36\\text{ cm}$."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Zapisanie, że sześcian ma $6$ krawędzi (pomylenie ścian z krawędziami).",
+          "poprawnie": "Sześcian ma $6$ ścian, $12$ krawędzi i $8$ wierzchołków."
+        },
+        {
+          "id": "e2",
+          "blad": "Zaliczenie prostokąta do brył.",
+          "poprawnie": "Prostokąt jest figurą płaską. Bryła ma trzy wymiary, np. długość, szerokość i wysokość."
+        }
+      ],
+      "prerekwizyty": [
+        "geometria.wielokaty"
+      ]
+    }
+  ]
+}

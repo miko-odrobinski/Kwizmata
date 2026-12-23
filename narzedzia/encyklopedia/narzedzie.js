@@ -11,9 +11,11 @@ import { waliduj } from './walidator.js';
 import { zbudujIndeks, zbudujMape, serializuj } from './generator.js';
 import { porownaj } from './tekst.js';
 import { FORMAT_MATEMATYCZNY } from './schemat.js';
+import { zbudujKatalog, raportMarkdown } from './katalog.js';
 
 const KORZEN = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const DANE = join(KORZEN, 'public', 'data');
+const KATALOG_DIR = join(KORZEN, 'narzedzia', 'encyklopedia', 'katalog');
 
 export function wczytajPliki(katalog = join(DANE, 'encyklopedia')) {
   const hasla = join(katalog, 'hasla');
@@ -27,7 +29,27 @@ export function zbuduj({ katalog = join(DANE, 'encyklopedia'), program } = {}) {
   return { bledy, hasla, indeks: zbudujIndeks(hasla, prog), mapa: zbudujMape(hasla, prog) };
 }
 
+// katalog / katalog-sprawdz – plan haseł (Q12d): katalog/katalog.json, katalog/raport.json i katalog/RAPORT.md.
+function komendaKatalog(komenda) {
+  const prog = JSON.parse(readFileSync(join(DANE, 'program.json'), 'utf8'));
+  const { bledy, katalog: kat, raport } = zbudujKatalog(prog);
+  for (const b of bledy) console.error(`${b.id} [${b.kod}] ${b.komunikat}`);
+  if (bledy.length) { console.error(`Błędy: ${bledy.length}`); return 1; }
+  const pliki = {
+    [join(KATALOG_DIR, 'katalog.json')]: serializuj(kat),
+    [join(KATALOG_DIR, 'raport.json')]: serializuj(raport),
+    [join(KATALOG_DIR, 'RAPORT.md')]: raportMarkdown(raport),
+  };
+  for (const [p, tresc] of Object.entries(pliki)) {
+    if (komenda === 'katalog') writeFileSync(p, tresc);
+    else if (!existsSync(p) || readFileSync(p, 'utf8') !== tresc) { console.error(`${p} jest nieaktualny – uruchom: npm run encyklopedia:katalog`); return 1; }
+  }
+  console.log(`OK: haseł ${kat.hasla.length}, przypisań ${raport.podsumowanie.przypisaniaPokryte}/${raport.podsumowanie.przypisania}`);
+  return 0;
+}
+
 function main(komenda) {
+  if (komenda === 'katalog' || komenda === 'katalog-sprawdz') return komendaKatalog(komenda);
   const katalog = join(DANE, 'encyklopedia');
   const { bledy, hasla, indeks, mapa } = zbuduj({ katalog });
   for (const b of bledy) console.error(`${b.plik} ${b.hasloId ?? '-'} ${b.sciezka} [${b.kod}] ${b.komunikat}`);

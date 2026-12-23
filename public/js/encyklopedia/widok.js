@@ -4,7 +4,7 @@
 
 import {
   KLASY, TEMATY, TYPY, RODZAJE, doHasha, filtryAktywne, wiersze, dzialyKlasy, podsumowanieKlas,
-  znajdzKlase, znajdzDzial, znajdzZagadnienie, trescDlaKlasy,
+  znajdzKlase, znajdzDzial, znajdzZagadnienie, trescDlaKlasy, tytulHasla,
 } from './logika.js';
 
 const RZYMSKIE = { 4: 'IV', 5: 'V', 6: 'VI', 7: 'VII', 8: 'VIII' };
@@ -128,7 +128,7 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
       a.appendChild(el(doc, 'small', { tekst: r.hasla.length ? opisLiczby.hasel(r.hasla.length) : 'Brak haseł' }));
       const li = el(doc, 'li', {}, a);
       for (const h of r.hasla.slice(0, 5)) {
-        li.appendChild(link(stan, { klasa: r.klasa, dzial: r.dzial.id, zag: r.zagadnienie.id, haslo: h.id }, h.tytul, { klasa: 'enc-haslo-link' }));
+        li.appendChild(link(stan, { klasa: r.klasa, dzial: r.dzial.id, zag: r.zagadnienie.id, haslo: h.id }, tytulHasla(h, r.klasa), { klasa: 'enc-haslo-link' }));
       }
       ul.appendChild(li);
     }
@@ -151,7 +151,7 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
     } else {
       const ul = el(doc, 'ul', { klasa: 'enc-lista' });
       for (const h of hasla) {
-        const a = link(stan, { haslo: h.id }, h.tytul, { klasa: 'enc-wiersz' });
+        const a = link(stan, { haslo: h.id }, tytulHasla(h, stan.klasa), { klasa: 'enc-wiersz' });
         a.appendChild(el(doc, 'small', { tekst: `${TYPY[h.typ] ?? h.typ} · ${TEMATY[h.temat] ?? h.temat}` }));
         ul.appendChild(el(doc, 'li', {}, a));
       }
@@ -244,7 +244,7 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
       for (const id of znane) {
         const w = model.hasla.get(id);
         const k = w.klasy.includes(stan.klasa) ? stan.klasa : w.klasy[0];
-        ul.appendChild(el(doc, 'li', {}, link(stan, { klasa: k, dzial: null, zag: null, haslo: id }, w.tytul, { klasa: 'enc-wiersz' })));
+        ul.appendChild(el(doc, 'li', {}, link(stan, { klasa: k, dzial: null, zag: null, haslo: id }, tytulHasla(w, k), { klasa: 'enc-wiersz' })));
       }
       return sekcja(tytul, ul);
     };
@@ -262,8 +262,9 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
       wrap.appendChild(link(stan, { haslo: null, klasa: null, dzial: null, zag: null }, 'Wróć do Encyklopedii', { klasa: 'enc-przycisk' }));
       return wrap;
     }
-    wrap.appendChild(okruszki(stan, wpis.tytul));
-    wrap.appendChild(naglowek(wpis.tytul));
+    const tytulWpisu = tytulHasla(wpis, stan.klasa);
+    wrap.appendChild(okruszki(stan, tytulWpisu));
+    wrap.appendChild(naglowek(tytulWpisu));
     if (uwagi.includes('klasa-poza-haslem')) wrap.appendChild(komunikat(`To hasło nie dotyczy podanej klasy – pokazano wersję dla: ${nazwaKlasy(stan.klasa)}.`, { rola: 'status' }));
     const miejsce = el(doc, 'div', { atr: { 'aria-busy': 'true' } });
     miejsce.appendChild(komunikat('Ładowanie hasła…', { rola: 'status' }));
@@ -301,7 +302,8 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
     let opis;
     if (stan.haslo) {
       wezel = await widokHasla(stan, uwagi, moj);
-      opis = model.hasla.get(stan.haslo)?.tytul ?? 'Nie znaleziono hasła';
+      const wpisOpisu = model.hasla.get(stan.haslo);
+      opis = wpisOpisu ? tytulHasla(wpisOpisu, stan.klasa) : 'Nie znaleziono hasła';
     } else if (stan.zag && stan.klasa) {
       wezel = widokZagadnienia(stan);
       opis = znajdzZagadnienie(model, stan.klasa, stan.zag).zagadnienie.nazwa;

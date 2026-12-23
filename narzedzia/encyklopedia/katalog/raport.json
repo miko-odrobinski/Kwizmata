@@ -1,0 +1,1226 @@
+{
+  "wersja": 1,
+  "podsumowanie": {
+    "hasla": 72,
+    "przypisania": 354,
+    "unikalneZagadnienia": 129,
+    "zagadnieniaZHaslem": 129,
+    "przypisaniaPokryte": 354,
+    "haslaWspolneDlaWielu": 64,
+    "haslaJednoklasowe": 8,
+    "haslaZPlanowanymiWymaganiami": 4,
+    "haslaWymagajaceGrafiki": 32
+  },
+  "haslaNaKlase": {
+    "4": {
+      "razem": 28,
+      "etap": 28,
+      "jednoklasowe": 0,
+      "wspolne": 28,
+      "przypisania": 36,
+      "wedlugRodzaju": {
+        "obowiazkowe": 36,
+        "utrwalajace": 0,
+        "rozszerzajace": 0
+      },
+      "planowane": 0
+    },
+    "5": {
+      "razem": 42,
+      "etap": 15,
+      "jednoklasowe": 0,
+      "wspolne": 42,
+      "przypisania": 64,
+      "wedlugRodzaju": {
+        "obowiazkowe": 29,
+        "utrwalajace": 35,
+        "rozszerzajace": 0
+      },
+      "planowane": 0
+    },
+    "6": {
+      "razem": 53,
+      "etap": 11,
+      "jednoklasowe": 0,
+      "wspolne": 53,
+      "przypisania": 88,
+      "wedlugRodzaju": {
+        "obowiazkowe": 23,
+        "utrwalajace": 63,
+        "rozszerzajace": 2
+      },
+      "planowane": 3
+    },
+    "7": {
+      "razem": 42,
+      "etap": 10,
+      "jednoklasowe": 0,
+      "wspolne": 42,
+      "przypisania": 64,
+      "wedlugRodzaju": {
+        "obowiazkowe": 39,
+        "utrwalajace": 24,
+        "rozszerzajace": 1
+      },
+      "planowane": 2
+    },
+    "8": {
+      "razem": 63,
+      "etap": 8,
+      "jednoklasowe": 8,
+      "wspolne": 55,
+      "przypisania": 102,
+      "wedlugRodzaju": {
+        "obowiazkowe": 56,
+        "utrwalajace": 41,
+        "rozszerzajace": 5
+      },
+      "planowane": 2
+    }
+  },
+  "wspolne": [
+    {
+      "id": "algebra.mnozenie-dwumianow",
+      "klasy": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "algebra.wyrazenia-algebraiczne",
+      "klasy": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "bryly.objetosc-prostopadloscianu",
+      "klasy": [
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "bryly.rozpoznawanie-bryl",
+      "klasy": [
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "bryly.siatki",
+      "klasy": [
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "calkowite.dzialania-calkowite",
+      "klasy": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "calkowite.liczby-calkowite",
+      "klasy": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "calkowite.wartosc-bezwzgledna",
+      "klasy": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "dane.odczytywanie-danych",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "dane.srednia-arytmetyczna",
+      "klasy": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "dane.zbieranie-i-diagramy",
+      "klasy": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "geometria.czworokaty",
+      "klasy": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "geometria.katy",
+      "klasy": [
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "geometria.katy-przy-prostych",
+      "klasy": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "geometria.obwod",
+      "klasy": [
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "geometria.okrag-kolo",
+      "klasy": [
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "geometria.pitagoras",
+      "klasy": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "geometria.pola-figur-zlozonych",
+      "klasy": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "geometria.pola-wielokatow",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "geometria.proste-odcinki",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "geometria.przystawanie-trojkatow",
+      "klasy": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "geometria.trojkaty",
+      "klasy": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "geometria.wielokaty",
+      "klasy": [
+        4,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "liczby.dzialania-na-naturalnych",
+      "klasy": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "liczby.dzielenie-z-reszta",
+      "klasy": [
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "liczby.kolejnosc-dzialan",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "liczby.liczby-wymierne",
+      "klasy": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "liczby.os-liczbowa",
+      "klasy": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "liczby.porownywanie",
+      "klasy": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "liczby.zaokraglanie-szacowanie",
+      "klasy": [
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "liczby.zapis-liczb",
+      "klasy": [
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "liczby.zbiory-liczb",
+      "klasy": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "miary.czas",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "miary.jednostki-dlugosci-masy",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "miary.jednostki-pola-objetosci",
+      "klasy": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "miary.wyrazenia-dwumianowane",
+      "klasy": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "podzielnosc.cechy-podzielnosci",
+      "klasy": [
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "podzielnosc.liczby-pierwsze-rozklad",
+      "klasy": [
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "podzielnosc.nwd-nww",
+      "klasy": [
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "potegi-pierwiastki.dzialania-na-pierwiastkach",
+      "klasy": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "potegi-pierwiastki.dzialania-na-potegach",
+      "klasy": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "potegi-pierwiastki.notacja-wykladnicza",
+      "klasy": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "potegi-pierwiastki.pierwiastki",
+      "klasy": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "potegi-pierwiastki.potegi",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "praktyczne.oszczedzanie",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "praktyczne.zadania-wieloetapowe",
+      "klasy": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "praktyczne.zakupy-cennik",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "procenty.procent-i-obliczanie",
+      "klasy": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "procenty.zmiana-procentowa",
+      "klasy": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "proporcje.droga-predkosc-czas",
+      "klasy": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "proporcje.proporcjonalnosc",
+      "klasy": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "proporcje.skala",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "rownania.proste-rownania",
+      "klasy": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "rownania.przeksztalcanie-wzorow",
+      "klasy": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "uklad.punkty-odcinki",
+      "klasy": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ulamki.dodawanie-odejmowanie",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ulamki.dzialania-dziesietne",
+      "klasy": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ulamki.liczby-mieszane",
+      "klasy": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "ulamki.mnozenie-dzielenie",
+      "klasy": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ulamki.porownywanie-ulamkow",
+      "klasy": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "ulamki.skracanie-rozszerzanie",
+      "klasy": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "ulamki.ulamek-jako-czesc",
+      "klasy": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "ulamki.ulamek-liczby",
+      "klasy": [
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "ulamki.ulamki-dziesietne",
+      "klasy": [
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "planowane": [
+    {
+      "id": "geometria.katy",
+      "planowane": [
+        {
+          "zagadnienie": "kl6.mierzenie-katow",
+          "klasy": [
+            6
+          ],
+          "wymagania": [
+            "M.IV-VI.VIII.2",
+            "M.IV-VI.VIII.3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geometria.proste-odcinki",
+      "planowane": [
+        {
+          "zagadnienie": "kl4.proste",
+          "klasy": [
+            7,
+            8
+          ],
+          "wymagania": [
+            "M.VII-VIII.VIII.2"
+          ]
+        },
+        {
+          "zagadnienie": "kl6.punkty-i-odcinki",
+          "klasy": [
+            6
+          ],
+          "wymagania": [
+            "M.IV-VI.VII.3",
+            "M.IV-VI.VII.4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "praktyczne.zadania-wieloetapowe",
+      "planowane": [
+        {
+          "zagadnienie": "kl6.zadania-wieloetapowe",
+          "klasy": [
+            6
+          ],
+          "wymagania": [
+            "M.IV-VI.XIV.7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uklad.punkty-odcinki",
+      "planowane": [
+        {
+          "zagadnienie": "kl7.uklad-punkty",
+          "klasy": [
+            7,
+            8
+          ],
+          "wymagania": [
+            "M.VII-VIII.X.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "wymagajaceGrafiki": [
+    {
+      "id": "bryly.graniastoslupy-ostroslupy",
+      "grafika": "graniastosłupy i ostrosłupy z wysokościami i siatkami"
+    },
+    {
+      "id": "bryly.objetosc-prostopadloscianu",
+      "grafika": "prostopadłościan z wymiarami i kostkami jednostkowymi"
+    },
+    {
+      "id": "bryly.rozpoznawanie-bryl",
+      "grafika": "bryły: prostopadłościan, graniastosłupy, ostrosłupy, walec, stożek, kula"
+    },
+    {
+      "id": "bryly.siatki",
+      "grafika": "siatki prostopadłościanu, graniastosłupów i ostrosłupów"
+    },
+    {
+      "id": "calkowite.liczby-calkowite",
+      "grafika": "oś liczbowa i termometr z liczbami ujemnymi"
+    },
+    {
+      "id": "calkowite.wartosc-bezwzgledna",
+      "grafika": "odległość od zera na osi liczbowej"
+    },
+    {
+      "id": "dane.odczytywanie-danych",
+      "grafika": "tabela, diagram słupkowy, wykres liniowy"
+    },
+    {
+      "id": "dane.zbieranie-i-diagramy",
+      "grafika": "diagramy tworzone krok po kroku"
+    },
+    {
+      "id": "geometria.czworokaty",
+      "grafika": "rodzina czworokątów (kwadrat, prostokąt, romb, równoległobok, trapez)"
+    },
+    {
+      "id": "geometria.dlugosc-okregu-pole-kola",
+      "grafika": "koło z promieniem i obwodem"
+    },
+    {
+      "id": "geometria.dowody",
+      "grafika": "rysunek pomocniczy do dowodu"
+    },
+    {
+      "id": "geometria.katy",
+      "grafika": "kąty ostre, proste, rozwarte; kątomierz"
+    },
+    {
+      "id": "geometria.katy-przy-prostych",
+      "grafika": "proste przecięte siecznymi z oznaczonymi kątami"
+    },
+    {
+      "id": "geometria.katy-w-okregu",
+      "grafika": "okrąg z kątami środkowym i wpisanym oraz styczną"
+    },
+    {
+      "id": "geometria.luk-wycinek-pierscien",
+      "grafika": "wycinek koła i pierścień kołowy"
+    },
+    {
+      "id": "geometria.obwod",
+      "grafika": "wielokąty z oznaczonymi bokami"
+    },
+    {
+      "id": "geometria.okrag-kolo",
+      "grafika": "promień, średnica, cięciwa, łuk"
+    },
+    {
+      "id": "geometria.pitagoras",
+      "grafika": "trójkąt prostokątny z kwadratami na bokach"
+    },
+    {
+      "id": "geometria.pola-figur-zlozonych",
+      "grafika": "figury złożone z podziałem na części"
+    },
+    {
+      "id": "geometria.pola-wielokatow",
+      "grafika": "figury z zaznaczoną podstawą i wysokością"
+    },
+    {
+      "id": "geometria.proste-odcinki",
+      "grafika": "proste równoległe i prostopadłe, odcinki"
+    },
+    {
+      "id": "geometria.przystawanie-trojkatow",
+      "grafika": "pary trójkątów przystających"
+    },
+    {
+      "id": "geometria.symetralna-dwusieczna",
+      "grafika": "konstrukcje symetralnej i dwusiecznej"
+    },
+    {
+      "id": "geometria.symetria",
+      "grafika": "figury z osiami i środkiem symetrii"
+    },
+    {
+      "id": "geometria.trojkaty",
+      "grafika": "rodzaje trójkątów, wysokości, kąty trójkąta"
+    },
+    {
+      "id": "geometria.wielokaty",
+      "grafika": "przykłady wielokątów i wielokątów foremnych"
+    },
+    {
+      "id": "liczby.os-liczbowa",
+      "grafika": "oś liczbowa z zaznaczonymi liczbami naturalnymi i ułamkami"
+    },
+    {
+      "id": "liczby.zbiory-liczb",
+      "grafika": "oś liczbowa z zaznaczonymi przedziałami"
+    },
+    {
+      "id": "miary.czas",
+      "grafika": "tarcza zegara i fragment kalendarza"
+    },
+    {
+      "id": "proporcje.skala",
+      "grafika": "plan lub mapa ze skalą liniową"
+    },
+    {
+      "id": "uklad.punkty-odcinki",
+      "grafika": "układ współrzędnych z punktami i odcinkami"
+    },
+    {
+      "id": "ulamki.ulamek-jako-czesc",
+      "grafika": "modele części całości (figury podzielone na równe części)"
+    }
+  ],
+  "brakujace": {
+    "zagadnieniaBezHasla": [],
+    "wymaganiaBezZagadnien": [
+      "M.IV-VI.4.21"
+    ],
+    "wymaganiaTylkoPlanowane": [],
+    "wymaganiaBezPokrycia": [
+      "M.IV-VI.4.21",
+      "M.IV-VI.IX.7",
+      "M.IV-VI.VII.3",
+      "M.IV-VI.VII.4",
+      "M.IV-VI.VIII.2",
+      "M.IV-VI.VIII.3",
+      "M.IV-VI.X.3",
+      "M.IV-VI.X.4",
+      "M.IV-VI.XIV.7",
+      "M.VII-VIII.VIII.2",
+      "M.VII-VIII.X.3"
+    ]
+  },
+  "duplikaty": {
+    "nazwyZagadnienWProgramie": [
+      [
+        "kl5.siatki",
+        "kl6.siatki"
+      ]
+    ],
+    "zagadnieniaWWieluHaslach": [],
+    "bledyKatalogu": []
+  },
+  "osierocone": [],
+  "niezgodnosci": {
+    "rodzajPierwszegoWystapieniaInnyNizObowiazkowy": [
+      {
+        "zagadnienie": "kl6.inne-procenty",
+        "klasa": 6,
+        "rodzaj": "rozszerzenie"
+      },
+      {
+        "zagadnienie": "kl6.proporcjonalnosc",
+        "klasa": 6,
+        "rodzaj": "rozszerzenie"
+      },
+      {
+        "zagadnienie": "kl7.liczby-wymierne",
+        "klasa": 7,
+        "rodzaj": "rozszerzenie"
+      },
+      {
+        "zagadnienie": "kl8.katy-w-okregu",
+        "klasa": 8,
+        "rodzaj": "rozszerzenie"
+      },
+      {
+        "zagadnienie": "kl8.luk-wycinek",
+        "klasa": 8,
+        "rodzaj": "rozszerzenie"
+      },
+      {
+        "zagadnienie": "kl8.pierscien",
+        "klasa": 8,
+        "rodzaj": "rozszerzenie"
+      },
+      {
+        "zagadnienie": "kl8.styczna",
+        "klasa": 8,
+        "rodzaj": "rozszerzenie"
+      }
+    ],
+    "obowiazkowePoUtrwalajacym": [
+      {
+        "zagadnienie": "kl4.pole-prostokata",
+        "rodzaje": {
+          "4": "obowiązkowe",
+          "5": "utrwalające",
+          "6": "utrwalające",
+          "7": "obowiązkowe",
+          "8": "obowiązkowe"
+        }
+      },
+      {
+        "zagadnienie": "kl4.prostopadloscian",
+        "rodzaje": {
+          "4": "obowiązkowe",
+          "5": "utrwalające",
+          "6": "utrwalające",
+          "8": "obowiązkowe"
+        }
+      },
+      {
+        "zagadnienie": "kl4.tabela",
+        "rodzaje": {
+          "4": "obowiązkowe",
+          "5": "utrwalające",
+          "6": "utrwalające",
+          "7": "obowiązkowe",
+          "8": "obowiązkowe"
+        }
+      },
+      {
+        "zagadnienie": "kl5.diagramy",
+        "rodzaje": {
+          "5": "obowiązkowe",
+          "6": "utrwalające",
+          "7": "obowiązkowe",
+          "8": "obowiązkowe"
+        }
+      },
+      {
+        "zagadnienie": "kl5.katy-przylegle",
+        "rodzaje": {
+          "5": "obowiązkowe",
+          "6": "utrwalające",
+          "7": "obowiązkowe",
+          "8": "obowiązkowe"
+        }
+      },
+      {
+        "zagadnienie": "kl5.katy-trojkata",
+        "rodzaje": {
+          "5": "obowiązkowe",
+          "6": "utrwalające",
+          "7": "obowiązkowe",
+          "8": "obowiązkowe"
+        }
+      },
+      {
+        "zagadnienie": "kl5.objetosc",
+        "rodzaje": {
+          "5": "obowiązkowe",
+          "6": "utrwalające",
+          "8": "obowiązkowe"
+        }
+      },
+      {
+        "zagadnienie": "kl5.pole-rownolegloboku",
+        "rodzaje": {
+          "5": "obowiązkowe",
+          "6": "utrwalające",
+          "7": "obowiązkowe",
+          "8": "obowiązkowe"
+        }
+      },
+      {
+        "zagadnienie": "kl5.pole-trapezu",
+        "rodzaje": {
+          "5": "obowiązkowe",
+          "6": "utrwalające",
+          "7": "obowiązkowe",
+          "8": "obowiązkowe"
+        }
+      },
+      {
+        "zagadnienie": "kl5.pole-trojkata",
+        "rodzaje": {
+          "5": "obowiązkowe",
+          "6": "utrwalające",
+          "7": "obowiązkowe",
+          "8": "obowiązkowe"
+        }
+      },
+      {
+        "zagadnienie": "kl5.rozpoznawanie-bryl",
+        "rodzaje": {
+          "5": "obowiązkowe",
+          "6": "utrwalające",
+          "8": "obowiązkowe"
+        }
+      },
+      {
+        "zagadnienie": "kl5.trojkaty",
+        "rodzaje": {
+          "5": "obowiązkowe",
+          "6": "utrwalające",
+          "7": "obowiązkowe",
+          "8": "obowiązkowe"
+        }
+      }
+    ],
+    "prefiksIdInnyNizPierwszaKlasa": [],
+    "haslaZLukamiKlas": [
+      {
+        "id": "bryly.objetosc-prostopadloscianu",
+        "klasy": [
+          5,
+          6,
+          8
+        ]
+      },
+      {
+        "id": "bryly.rozpoznawanie-bryl",
+        "klasy": [
+          4,
+          5,
+          6,
+          8
+        ]
+      },
+      {
+        "id": "bryly.siatki",
+        "klasy": [
+          5,
+          6,
+          8
+        ]
+      },
+      {
+        "id": "geometria.katy",
+        "klasy": [
+          4,
+          5,
+          6,
+          8
+        ]
+      },
+      {
+        "id": "geometria.obwod",
+        "klasy": [
+          4,
+          5,
+          6,
+          8
+        ]
+      },
+      {
+        "id": "geometria.okrag-kolo",
+        "klasy": [
+          4,
+          5,
+          6,
+          8
+        ]
+      },
+      {
+        "id": "geometria.wielokaty",
+        "klasy": [
+          4,
+          7,
+          8
+        ]
+      },
+      {
+        "id": "liczby.dzielenie-z-reszta",
+        "klasy": [
+          4,
+          5,
+          6,
+          8
+        ]
+      },
+      {
+        "id": "liczby.zaokraglanie-szacowanie",
+        "klasy": [
+          4,
+          5,
+          6,
+          8
+        ]
+      },
+      {
+        "id": "liczby.zapis-liczb",
+        "klasy": [
+          4,
+          5,
+          6,
+          8
+        ]
+      },
+      {
+        "id": "podzielnosc.cechy-podzielnosci",
+        "klasy": [
+          5,
+          6,
+          8
+        ]
+      },
+      {
+        "id": "podzielnosc.liczby-pierwsze-rozklad",
+        "klasy": [
+          5,
+          6,
+          8
+        ]
+      },
+      {
+        "id": "podzielnosc.nwd-nww",
+        "klasy": [
+          5,
+          6,
+          8
+        ]
+      },
+      {
+        "id": "ulamki.ulamek-liczby",
+        "klasy": [
+          5,
+          6,
+          8
+        ]
+      }
+    ],
+    "prerekwizytPozniejszegoEtapu": []
+  },
+  "kolejnoscTworzenia": [
+    {
+      "etap": 4,
+      "hasla": [
+        "liczby.zapis-liczb",
+        "liczby.dzialania-na-naturalnych",
+        "liczby.dzielenie-z-reszta",
+        "liczby.kolejnosc-dzialan",
+        "liczby.porownywanie",
+        "ulamki.ulamek-jako-czesc",
+        "ulamki.liczby-mieszane",
+        "ulamki.skracanie-rozszerzanie",
+        "ulamki.dodawanie-odejmowanie",
+        "ulamki.porownywanie-ulamkow",
+        "ulamki.ulamki-dziesietne",
+        "liczby.zaokraglanie-szacowanie",
+        "ulamki.dzialania-dziesietne",
+        "miary.jednostki-dlugosci-masy",
+        "miary.wyrazenia-dwumianowane",
+        "miary.czas",
+        "proporcje.skala",
+        "potegi-pierwiastki.potegi",
+        "geometria.proste-odcinki",
+        "geometria.katy",
+        "geometria.okrag-kolo",
+        "geometria.wielokaty",
+        "geometria.obwod",
+        "geometria.pola-wielokatow",
+        "bryly.rozpoznawanie-bryl",
+        "dane.odczytywanie-danych",
+        "praktyczne.zakupy-cennik",
+        "praktyczne.oszczedzanie"
+      ]
+    },
+    {
+      "etap": 5,
+      "hasla": [
+        "liczby.os-liczbowa",
+        "podzielnosc.cechy-podzielnosci",
+        "podzielnosc.liczby-pierwsze-rozklad",
+        "podzielnosc.nwd-nww",
+        "ulamki.mnozenie-dzielenie",
+        "ulamki.ulamek-liczby",
+        "miary.jednostki-pola-objetosci",
+        "calkowite.liczby-calkowite",
+        "calkowite.wartosc-bezwzgledna",
+        "calkowite.dzialania-calkowite",
+        "geometria.czworokaty",
+        "geometria.katy-przy-prostych",
+        "geometria.trojkaty",
+        "bryly.objetosc-prostopadloscianu",
+        "bryly.siatki"
+      ]
+    },
+    {
+      "etap": 6,
+      "hasla": [
+        "liczby.liczby-wymierne",
+        "liczby.zbiory-liczb",
+        "procenty.procent-i-obliczanie",
+        "procenty.zmiana-procentowa",
+        "algebra.wyrazenia-algebraiczne",
+        "rownania.proste-rownania",
+        "proporcje.proporcjonalnosc",
+        "proporcje.droga-predkosc-czas",
+        "geometria.pola-figur-zlozonych",
+        "dane.zbieranie-i-diagramy",
+        "praktyczne.zadania-wieloetapowe"
+      ]
+    },
+    {
+      "etap": 7,
+      "hasla": [
+        "algebra.mnozenie-dwumianow",
+        "rownania.przeksztalcanie-wzorow",
+        "potegi-pierwiastki.dzialania-na-potegach",
+        "potegi-pierwiastki.notacja-wykladnicza",
+        "potegi-pierwiastki.pierwiastki",
+        "potegi-pierwiastki.dzialania-na-pierwiastkach",
+        "geometria.pitagoras",
+        "geometria.przystawanie-trojkatow",
+        "uklad.punkty-odcinki",
+        "dane.srednia-arytmetyczna"
+      ]
+    },
+    {
+      "etap": 8,
+      "hasla": [
+        "geometria.dlugosc-okregu-pole-kola",
+        "geometria.dowody",
+        "geometria.katy-w-okregu",
+        "geometria.luk-wycinek-pierscien",
+        "geometria.symetralna-dwusieczna",
+        "geometria.symetria",
+        "bryly.graniastoslupy-ostroslupy",
+        "dane.prawdopodobienstwo"
+      ]
+    }
+  ]
+}
