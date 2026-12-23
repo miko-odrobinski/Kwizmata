@@ -763,9 +763,9 @@ dialog h2 {
 .zagadnienia { margin: 4px 0 8px; padding: 0; list-style: none; }
 .zagadnienie { margin: 0 0 6px; padding: 0; }
 .zagadnienie-nazwa { display: block; padding: 10px 12px; color: var(--tekst-pomocniczy); font-size: 0.95rem; overflow-wrap: anywhere; }
-.zagadnienie-link { display: block; min-height: 44px; padding: 10px 12px; border-left: 3px solid #5b9bd5; border-radius: 4px; background-color: rgba(91, 155, 213, 0.1); color: #a9cff0; font-size: 0.95rem; text-decoration: none; overflow-wrap: anywhere; -webkit-tap-highlight-color: rgba(91, 155, 213, 0.3); }
-.zagadnienie-link:active { background-color: rgba(91, 155, 213, 0.32); }
-.zagadnienie-link:focus-visible { outline: 2px solid #a9cff0; outline-offset: 2px; background-color: rgba(91, 155, 213, 0.22); }
+.zagadnienie-link { display: block; min-height: 44px; padding: 10px 12px; border-left: 3px solid rgba(212, 175, 55, 0.6); border-radius: 4px; background-color: rgba(242, 214, 117, 0.07); color: #e6d9ae; font-size: 0.95rem; text-decoration: none; overflow-wrap: anywhere; -webkit-tap-highlight-color: rgba(242, 214, 117, 0.25); }
+.zagadnienie-link:active { background-color: rgba(242, 214, 117, 0.22); }
+.zagadnienie-link:focus-visible { outline: 2px solid var(--jasne-zloto); outline-offset: 2px; background-color: rgba(242, 214, 117, 0.14); }
 @media (hover: hover) {
-  .zagadnienie-link:hover { background-color: rgba(91, 155, 213, 0.22); color: #cfe6fa; }
+  .zagadnienie-link:hover { background-color: rgba(242, 214, 117, 0.14); color: var(--jasne-zloto); border-left-color: var(--zloto); }
 }
