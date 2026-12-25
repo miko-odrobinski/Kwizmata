@@ -1,0 +1,506 @@
+{
+  "temat": "pomiary",
+  "hasla": [
+    {
+      "id": "pomiary.informacje-i-wykresy",
+      "tytul": "Informacje z tabel i wykresów",
+      "temat": "pomiary",
+      "typ": "metoda",
+      "klasy": [
+        7,
+        8
+      ],
+      "zagadnienia": [
+        "fiz7.informacje-i-wykresy",
+        "fiz8.informacje-i-wykresy"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.I.1",
+        "F.VII-VIII.I.8"
+      ],
+      "synonimy": [
+        "odczytywanie wykresów",
+        "tabela",
+        "proporcjonalność prosta",
+        "zależność rosnąca i malejąca"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Zależność jest rosnąca, gdy większym wartościom jednej wielkości odpowiadają większe wartości drugiej, a malejąca, gdy mniejsze."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Wielkości są wprost proporcjonalne, gdy ich iloraz jest stały. Wykresem jest wtedy prosta (półprosta) przechodząca przez punkt (0, 0)."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Z tekstu, tabeli, diagramu, wykresu lub schematu wybierasz informacje ważne dla zjawiska: jakie wielkości występują, w jakich jednostkach i jak się zmieniają."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Te same informacje można przedstawić w różnych postaciach: słowami, w tabeli, na wykresie albo na schemacie blokowym."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "wskazowka",
+          "tekst": "Czytaj kolejno: tytuł, osie i jednostki, skalę, a dopiero potem kształt linii."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Tabela: czas 2 s → droga 6 m, czas 4 s → 12 m, czas 6 s → 18 m. Jaka to zależność i jaka będzie droga po 10 s?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Oblicz ilorazy: 6 : 2 = 12 : 4 = 18 : 6 = 3 – są stałe."
+            },
+            {
+              "id": "k2",
+              "tekst": "Droga jest wprost proporcjonalna do czasu."
+            },
+            {
+              "id": "k3",
+              "tekst": "Po 10 s: 3 · 10 = 30."
+            }
+          ],
+          "odpowiedz": "Zależność proporcjonalna; po 10 s droga wynosi 30 m."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Każdą rosnącą zależność nazywam proporcjonalnością.",
+          "poprawnie": "Proporcjonalność prosta wymaga stałego ilorazu i wykresu przez punkt (0, 0)."
+        },
+        {
+          "id": "e2",
+          "blad": "Odczytuję liczby bez sprawdzenia jednostek na osiach.",
+          "poprawnie": "Najpierw odczytaj, jakie wielkości i jednostki są na osiach oraz ile wynosi jedna działka."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "pomiary/wykres-proporcjonalnosc.svg",
+          "opis": "Wykres drogi od czasu: linia prosta przez początek układu i punkty 2 s – 6 m, 4 s – 12 m, 6 s – 18 m.",
+          "podpis": "Prosta przez punkt (0, 0) oznacza proporcjonalność prostą."
+        }
+      ]
+    },
+    {
+      "id": "pomiary.zjawisko-i-czynniki",
+      "tytul": "Zjawisko i czynniki, które na nie wpływają",
+      "temat": "pomiary",
+      "typ": "metoda",
+      "klasy": [
+        7,
+        8
+      ],
+      "zagadnienia": [
+        "fiz7.zjawisko-i-czynniki",
+        "fiz8.zjawisko-i-czynniki"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.I.2"
+      ],
+      "synonimy": [
+        "czynniki istotne",
+        "czynniki nieistotne",
+        "badanie zjawiska",
+        "zmienna"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Zjawisko fizyczne to zmiana zachodząca w przyrodzie lub technice, np. topnienie, ruch, świecenie. Ciało lub substancja to to, co w zjawisku uczestniczy."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Czynnik istotny to taki, którego zmiana wpływa na przebieg zjawiska. Czynnik nieistotny można pominąć w badanej sytuacji."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Aby sprawdzić, czy czynnik jest istotny, zmień tylko jego, a pozostałe warunki utrzymaj stałe, i porównaj wyniki."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Czy czas wysychania szmatki zależy od temperatury?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Przygotuj dwie jednakowe szmatki zmoczone taką samą ilością wody."
+            },
+            {
+              "id": "k2",
+              "tekst": "Rozłóż je tak samo: jedną w cieple, drugą w chłodzie (bez różnic w przewiewie)."
+            },
+            {
+              "id": "k3",
+              "tekst": "Porównaj czasy wysychania."
+            }
+          ],
+          "odpowiedz": "Jeśli różni się tylko temperatura, a czasy są różne, temperatura jest czynnikiem istotnym."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            7
+          ],
+          "tresc": "Kolor kulki toczącej się po pochylni – czy trzeba go mierzyć, badając czas staczania?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Zastanów się, czy barwa zmienia siły działające na kulkę."
+            },
+            {
+              "id": "k2",
+              "tekst": "Barwa ich nie zmienia."
+            }
+          ],
+          "odpowiedz": "Nie, kolor jest nieistotny."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Zmieniam kilka czynników naraz i wyciągam wniosek o jednym.",
+          "poprawnie": "Zmieniaj jeden czynnik, resztę trzymaj stałą."
+        },
+        {
+          "id": "e2",
+          "blad": "Mylę zjawisko z przedmiotem (np. „lód” jako zjawisko).",
+          "poprawnie": "Lód to ciało, a topnienie to zjawisko."
+        }
+      ],
+      "powiazane": [
+        "pomiary.doswiadczenia-i-bezpieczenstwo"
+      ]
+    },
+    {
+      "id": "pomiary.doswiadczenia-i-bezpieczenstwo",
+      "tytul": "Doświadczenia, przyrządy i bezpieczeństwo",
+      "temat": "pomiary",
+      "typ": "metoda",
+      "klasy": [
+        7,
+        8
+      ],
+      "zagadnienia": [
+        "fiz7.doswiadczenia-i-bezpieczenstwo",
+        "fiz8.doswiadczenia-i-bezpieczenstwo"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.I.3",
+        "F.VII-VIII.I.4",
+        "F.VII-VIII.I.9"
+      ],
+      "synonimy": [
+        "przyrządy",
+        "BHP",
+        "opis doświadczenia",
+        "pomiar",
+        "bezpieczeństwo"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Doświadczenie to celowe wywołanie zjawiska i pomiar lub obserwacja w ustalonych warunkach."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Opis doświadczenia zawiera: cel, przyrządy, kolejne kroki, wyniki i wniosek. Po opisie inna osoba powinna umieć je powtórzyć."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Typowe przyrządy i ich rola: linijka i taśma miernicza – długość, stoper – czas, waga – masa, cylinder miarowy – objętość, siłomierz – siła, termometr – temperatura."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Zasady bezpieczeństwa: przeczytaj instrukcję, pracuj przy uporządkowanym stanowisku, nie dotykaj gorących przedmiotów i odsłoniętych przewodów, nie kieruj lasera w oczy, o uszkodzeniach i wypadkach od razu mów nauczycielowi."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "tekst",
+          "klasy": [
+            7
+          ],
+          "tekst": "W doświadczeniach z ogniem i gorącą wodą nie zostawiaj palnika bez nadzoru i nie nalewaj cieczy po sam brzeg."
+        },
+        {
+          "id": "b6",
+          "rodzaj": "tekst",
+          "klasy": [
+            8
+          ],
+          "tekst": "W doświadczeniach z prądem korzystaj tylko z bezpiecznych źródeł (bateria, zasilacz szkolny). Nigdy z gniazdka sieciowego. Obwód łącz przy wyłączonym zasilaniu."
+        },
+        {
+          "id": "b7",
+          "rodzaj": "wskazowka",
+          "tekst": "Czas krótkiego, powtarzającego się ruchu mierz dla wielu powtórzeń i dziel przez ich liczbę."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Jak dokładniej zmierzyć czas staczania się kulki po pochylni?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Puść kulkę pięć razy z tego samego miejsca i zmierz czasy: 1,8 s; 1,7 s; 1,9 s; 1,8 s; 1,8 s."
+            },
+            {
+              "id": "k2",
+              "tekst": "Dodaj czasy i podziel przez 5: 9,0 s : 5."
+            }
+          ],
+          "odpowiedz": "Średni czas to 1,8 s."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Odczytuję cylinder miarowy, patrząc z góry.",
+          "poprawnie": "Oko ma być na wysokości poziomu cieczy."
+        },
+        {
+          "id": "e2",
+          "blad": "Robię jeden pomiar i uznaję go za pewny.",
+          "poprawnie": "Powtórz pomiar i oblicz średnią."
+        }
+      ],
+      "powiazane": [
+        "pomiary.niepewnosc-i-cyfry"
+      ]
+    },
+    {
+      "id": "pomiary.niepewnosc-i-cyfry",
+      "tytul": "Niepewność pomiaru i cyfry znaczące",
+      "temat": "pomiary",
+      "typ": "metoda",
+      "klasy": [
+        7,
+        8
+      ],
+      "zagadnienia": [
+        "fiz7.niepewnosc-i-cyfry",
+        "fiz8.niepewnosc-i-cyfry"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.I.5",
+        "F.VII-VIII.I.6"
+      ],
+      "synonimy": [
+        "niepewność pomiarowa",
+        "błąd pomiaru",
+        "zaokrąglanie",
+        "cyfry znaczące",
+        "dokładność"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Niepewność pomiaru mówi, w jakim przedziale prawdopodobnie leży mierzona wartość. Dla pojedynczego pomiaru przyrządem przyjmuje się zwykle najmniejszą działkę."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Cyfry znaczące to cyfry liczby liczone od pierwszej różnej od zera; zera na końcu po przecinku też są znaczące."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Wynik zapisujemy z niepewnością i jednostką, np. (4,3 ± 0,1) cm, co oznacza przedział od 4,2 cm do 4,4 cm."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Zaokrąglanie do n cyfr znaczących: zostaw n cyfr; jeśli następna to 5 lub więcej, zwiększ ostatnią o 1."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "wskazowka",
+          "tekst": "Wynik obliczeń zaokrąglaj dopiero na końcu, a nie po każdym kroku."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zaokrąglij 3,4567 m do 3 cyfr znaczących.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Trzy pierwsze cyfry to 3,45."
+            },
+            {
+              "id": "k2",
+              "tekst": "Następna cyfra to 6, więc zaokrąglamy w górę."
+            }
+          ],
+          "odpowiedz": "3,46 m."
+        },
+        {
+          "id": "p2",
+          "tresc": "Ile cyfr znaczących ma 0,00320?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Zera na początku pomijamy."
+            },
+            {
+              "id": "k2",
+              "tekst": "Liczymy 3, 2 i końcowe 0."
+            }
+          ],
+          "odpowiedz": "3 cyfry znaczące."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Zapisuję wynik bez jednostki lub niepewności.",
+          "poprawnie": "Podaj wartość, niepewność i jednostkę."
+        },
+        {
+          "id": "e2",
+          "blad": "Zapisuję więcej cyfr, niż pozwala przyrząd.",
+          "poprawnie": "Liczba cyfr wyniku nie może sugerować większej dokładności niż miał pomiar."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "pomiary/linijka-niepewnosc.svg",
+          "opis": "Pręt leży przy linijce z podziałką co 1 mm; jego koniec wypada przy 4,3 cm. Wynik zapisujemy jako 4,3 cm z niepewnością 0,1 cm."
+        }
+      ]
+    },
+    {
+      "id": "pomiary.przedrostki",
+      "tytul": "Przedrostki i przeliczanie jednostek",
+      "temat": "pomiary",
+      "typ": "zestawienie",
+      "klasy": [
+        7,
+        8
+      ],
+      "zagadnienia": [
+        "fiz7.przedrostki",
+        "fiz8.przedrostki"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.I.7"
+      ],
+      "synonimy": [
+        "mega",
+        "kilo",
+        "hekto",
+        "centy",
+        "mili",
+        "mikro",
+        "przeliczanie jednostek"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Przedrostek zmienia jednostkę o potęgę dziesiątki: mega (M) = 1 000 000, kilo (k) = 1000, hekto (h) = 100, centy (c) = 0,01, mili (m) = 0,001, mikro (µ) = 0,000001."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Aby zamienić na jednostkę mniejszą, liczbę mnożymy, a na większą – dzielimy."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Przedrostka nie należy mylić z jednostką: „m” przed jednostką to mili, a samo „m” to metr."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "klasy": [
+            7
+          ],
+          "tresc": "Ile gramów ma 2,5 kg?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "1 kg = 1000 g."
+            },
+            {
+              "id": "k2",
+              "tekst": "2,5 · 1000 = 2500."
+            }
+          ],
+          "odpowiedz": "2500 g."
+        },
+        {
+          "id": "p2",
+          "klasy": [
+            8
+          ],
+          "tresc": "Ile amperów ma 250 mA?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "1 mA = 0,001 A."
+            },
+            {
+              "id": "k2",
+              "tekst": "250 · 0,001 = 0,25."
+            }
+          ],
+          "odpowiedz": "0,25 A."
+        },
+        {
+          "id": "p3",
+          "klasy": [
+            7
+          ],
+          "tresc": "Zamień 4 hPa na Pa.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "h oznacza 100."
+            },
+            {
+              "id": "k2",
+              "tekst": "4 · 100 = 400."
+            }
+          ],
+          "odpowiedz": "400 Pa."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Mylę mili (m) z mega (M).",
+          "poprawnie": "Wielka litera M to milion, mała m to jedna tysięczna."
+        },
+        {
+          "id": "e2",
+          "blad": "Przy zamianie na mniejszą jednostkę dzielę.",
+          "poprawnie": "Mniejsza jednostka mieści się więcej razy, więc mnożysz."
+        }
+      ]
+    }
+  ]
+}

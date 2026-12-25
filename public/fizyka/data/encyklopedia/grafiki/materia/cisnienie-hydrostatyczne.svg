@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" width="320" height="190" role="img">
+<title>Ciśnienie rośnie z głębokością</title>
+<desc>Butelka z wodą z trzema otworami: z najniższego woda wypływa z największą prędkością, a najdalej sięga strumień środkowy.</desc>
+<rect x="40" y="15" width="60" height="155" fill="none" stroke="#222222" stroke-width="2"/><rect x="40" y="30" width="60" height="140" fill="#bbdefb" stroke="none" stroke-width="0"/><path d="M40 15 L40 170 L100 170 L100 15" fill="none" stroke="#222222" stroke-width="2.5"/><path d="M100 55 Q154 55 208 172" fill="none" stroke="#1f5fa8" stroke-width="3"/><path d="M100 95 Q171 95 242 172" fill="none" stroke="#1f5fa8" stroke-width="3"/><path d="M100 135 Q162 135 225 172" fill="none" stroke="#1f5fa8" stroke-width="3"/><line x1="10" y1="172" x2="310" y2="172" stroke="#222222" stroke-width="2"/><text x="210" y="60" font-size="15" text-anchor="middle" fill="#222222" font-weight="bold" font-family="Arial, Helvetica, sans-serif">p = ρ · g · h</text>
+</svg>

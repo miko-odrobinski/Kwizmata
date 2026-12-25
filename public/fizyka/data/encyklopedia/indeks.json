@@ -1,0 +1,2674 @@
+{
+  "wersja": 1,
+  "liczbaHasel": 63,
+  "hasla": [
+    {
+      "id": "cieplo.energia-wewnetrzna",
+      "tytul": "Energia wewnętrzna, ciepło i praca",
+      "temat": "cieplo",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.energia-wewnetrzna"
+      ],
+      "synonimy": [
+        "ciepło",
+        "praca a energia wewnętrzna",
+        "ruch cząsteczek",
+        "teoria cząsteczkowa"
+      ],
+      "frazy": [
+        "cieplo",
+        "energia wewnetrzna, cieplo i praca",
+        "praca a energia wewnetrzna",
+        "ruch czasteczek",
+        "teoria czasteczkowa"
+      ],
+      "szukaj": [
+        "a",
+        "cieplo",
+        "czasteczek",
+        "czasteczkowa",
+        "energia",
+        "i",
+        "praca",
+        "ruch",
+        "teoria",
+        "wewnetrzna"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "cieplo.przewodnictwo-i-konwekcja",
+      "tytul": "Przewodnictwo cieplne i konwekcja",
+      "temat": "cieplo",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.przewodnictwo-i-konwekcja"
+      ],
+      "synonimy": [
+        "przewodnik ciepła",
+        "izolator cieplny",
+        "prądy konwekcyjne",
+        "izolacja termiczna"
+      ],
+      "frazy": [
+        "izolacja termiczna",
+        "izolator cieplny",
+        "prady konwekcyjne",
+        "przewodnictwo cieplne i konwekcja",
+        "przewodnik ciepla"
+      ],
+      "szukaj": [
+        "ciepla",
+        "cieplne",
+        "cieplny",
+        "i",
+        "izolacja",
+        "izolator",
+        "konwekcja",
+        "konwekcyjne",
+        "prady",
+        "przewodnictwo",
+        "przewodnik",
+        "termiczna"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "cieplo.stany-skupienia",
+      "tytul": "Zmiany stanów skupienia",
+      "temat": "cieplo",
+      "typ": "zestawienie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.stany-skupienia"
+      ],
+      "synonimy": [
+        "topnienie",
+        "krzepnięcie",
+        "parowanie",
+        "skraplanie",
+        "sublimacja",
+        "resublimacja",
+        "wrzenie"
+      ],
+      "frazy": [
+        "krzepniecie",
+        "parowanie",
+        "resublimacja",
+        "skraplanie",
+        "sublimacja",
+        "topnienie",
+        "wrzenie",
+        "zmiany stanow skupienia"
+      ],
+      "szukaj": [
+        "krzepniecie",
+        "parowanie",
+        "resublimacja",
+        "skraplanie",
+        "skupienia",
+        "stanow",
+        "sublimacja",
+        "topnienie",
+        "wrzenie",
+        "zmiany"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "cieplo.temperatura",
+      "tytul": "Temperatura i skale temperatur",
+      "temat": "cieplo",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.temperatura"
+      ],
+      "synonimy": [
+        "Celsjusz",
+        "Kelvin",
+        "równowaga termiczna",
+        "zero bezwzględne"
+      ],
+      "frazy": [
+        "celsjusz",
+        "kelvin",
+        "rownowaga termiczna",
+        "temperatura i skale temperatur",
+        "zero bezwzgledne"
+      ],
+      "szukaj": [
+        "bezwzgledne",
+        "celsjusz",
+        "i",
+        "kelvin",
+        "rownowaga",
+        "skale",
+        "temperatur",
+        "temperatura",
+        "termiczna",
+        "zero"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "dynamika.ciezar-i-spadek",
+      "tytul": "Siła ciężkości i spadek swobodny",
+      "temat": "dynamika",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.ciezar-i-spadek"
+      ],
+      "synonimy": [
+        "ciężar",
+        "przyspieszenie grawitacyjne",
+        "g",
+        "spadek swobodny",
+        "masa a ciężar"
+      ],
+      "frazy": [
+        "ciezar",
+        "g",
+        "masa a ciezar",
+        "przyspieszenie grawitacyjne",
+        "sila ciezkosci i spadek swobodny",
+        "spadek swobodny"
+      ],
+      "szukaj": [
+        "a",
+        "ciezar",
+        "ciezkosci",
+        "g",
+        "grawitacyjne",
+        "i",
+        "masa",
+        "przyspieszenie",
+        "sila",
+        "spadek",
+        "swobodny"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "dynamika.druga-zasada",
+      "tytul": "Masa, bezwładność i druga zasada dynamiki",
+      "temat": "dynamika",
+      "typ": "twierdzenie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.druga-zasada"
+      ],
+      "synonimy": [
+        "II zasada dynamiki",
+        "F = m a",
+        "bezwładność i masa"
+      ],
+      "frazy": [
+        "bezwladnosc i masa",
+        "f = m a",
+        "ii zasada dynamiki",
+        "masa, bezwladnosc i druga zasada dynamiki"
+      ],
+      "szukaj": [
+        "a",
+        "bezwladnosc",
+        "druga",
+        "dynamiki",
+        "f",
+        "i",
+        "ii",
+        "m",
+        "masa",
+        "zasada"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "dynamika.pierwsza-zasada",
+      "tytul": "Pierwsza zasada dynamiki",
+      "temat": "dynamika",
+      "typ": "twierdzenie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.pierwsza-zasada"
+      ],
+      "synonimy": [
+        "I zasada dynamiki",
+        "zasada bezwładności",
+        "bezwładność"
+      ],
+      "frazy": [
+        "bezwladnosc",
+        "i zasada dynamiki",
+        "pierwsza zasada dynamiki",
+        "zasada bezwladnosci"
+      ],
+      "szukaj": [
+        "bezwladnosc",
+        "bezwladnosci",
+        "dynamiki",
+        "i",
+        "pierwsza",
+        "zasada"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "dynamika.pomiar-sily",
+      "tytul": "Wyznaczanie siły siłomierzem i wagą",
+      "temat": "dynamika",
+      "typ": "metoda",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.pomiar-sily"
+      ],
+      "synonimy": [
+        "siłomierz",
+        "dynamometr",
+        "waga",
+        "skala przyrządu"
+      ],
+      "frazy": [
+        "dynamometr",
+        "silomierz",
+        "skala przyrzadu",
+        "waga",
+        "wyznaczanie sily silomierzem i waga"
+      ],
+      "szukaj": [
+        "dynamometr",
+        "i",
+        "przyrzadu",
+        "silomierz",
+        "silomierzem",
+        "sily",
+        "skala",
+        "waga",
+        "wyznaczanie"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "dynamika.sila-jako-wektor",
+      "tytul": "Siła jako wektor i rodzaje sił",
+      "temat": "dynamika",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.sila-jako-wektor"
+      ],
+      "synonimy": [
+        "wektor",
+        "siła ciężkości",
+        "siła nacisku",
+        "siła sprężystości",
+        "opory ruchu",
+        "tarcie",
+        "niuton"
+      ],
+      "frazy": [
+        "niuton",
+        "opory ruchu",
+        "sila ciezkosci",
+        "sila jako wektor i rodzaje sil",
+        "sila nacisku",
+        "sila sprezystosci",
+        "tarcie",
+        "wektor"
+      ],
+      "szukaj": [
+        "ciezkosci",
+        "i",
+        "jako",
+        "nacisku",
+        "niuton",
+        "opory",
+        "rodzaje",
+        "ruchu",
+        "sil",
+        "sila",
+        "sprezystosci",
+        "tarcie",
+        "wektor"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "dynamika.sila-wypadkowa",
+      "tytul": "Siła wypadkowa i siły równoważące się",
+      "temat": "dynamika",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.sila-wypadkowa"
+      ],
+      "synonimy": [
+        "wypadkowa",
+        "równowaga sił",
+        "składanie sił"
+      ],
+      "frazy": [
+        "rownowaga sil",
+        "sila wypadkowa i sily rownowazace sie",
+        "skladanie sil",
+        "wypadkowa"
+      ],
+      "szukaj": [
+        "i",
+        "rownowaga",
+        "rownowazace",
+        "sie",
+        "sil",
+        "sila",
+        "sily",
+        "skladanie",
+        "wypadkowa"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "dynamika.trzecia-zasada",
+      "tytul": "Trzecia zasada dynamiki",
+      "temat": "dynamika",
+      "typ": "twierdzenie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.trzecia-zasada"
+      ],
+      "synonimy": [
+        "III zasada dynamiki",
+        "akcja i reakcja",
+        "wzajemne oddziaływanie"
+      ],
+      "frazy": [
+        "akcja i reakcja",
+        "iii zasada dynamiki",
+        "trzecia zasada dynamiki",
+        "wzajemne oddzialywanie"
+      ],
+      "szukaj": [
+        "akcja",
+        "dynamiki",
+        "i",
+        "iii",
+        "oddzialywanie",
+        "reakcja",
+        "trzecia",
+        "wzajemne",
+        "zasada"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "elektrycznosc.bezpieczenstwo-elektryczne",
+      "tytul": "Domowa instalacja i bezpieczeństwo",
+      "temat": "elektrycznosc",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.bezpieczenstwo-elektryczne"
+      ],
+      "synonimy": [
+        "bezpiecznik",
+        "porażenie",
+        "zwarcie",
+        "izolacja",
+        "instalacja domowa"
+      ],
+      "frazy": [
+        "bezpiecznik",
+        "domowa instalacja i bezpieczenstwo",
+        "instalacja domowa",
+        "izolacja",
+        "porazenie",
+        "zwarcie"
+      ],
+      "szukaj": [
+        "bezpieczenstwo",
+        "bezpiecznik",
+        "domowa",
+        "i",
+        "instalacja",
+        "izolacja",
+        "porazenie",
+        "zwarcie"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "elektrycznosc.elektryzowanie",
+      "tytul": "Elektryzowanie ciał",
+      "temat": "elektrycznosc",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.elektryzowanie"
+      ],
+      "synonimy": [
+        "potarcie",
+        "dotyk",
+        "elektrony",
+        "ładunek dodatni i ujemny"
+      ],
+      "frazy": [
+        "dotyk",
+        "elektrony",
+        "elektryzowanie cial",
+        "ladunek dodatni i ujemny",
+        "potarcie"
+      ],
+      "szukaj": [
+        "cial",
+        "dodatni",
+        "dotyk",
+        "elektrony",
+        "elektryzowanie",
+        "i",
+        "ladunek",
+        "potarcie",
+        "ujemny"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "elektrycznosc.indukcja-i-elektroskop",
+      "tytul": "Indukcja elektrostatyczna i elektroskop",
+      "temat": "elektrycznosc",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.indukcja-i-elektroskop"
+      ],
+      "synonimy": [
+        "indukcja elektrostatyczna",
+        "elektroskop",
+        "listki"
+      ],
+      "frazy": [
+        "elektroskop",
+        "indukcja elektrostatyczna",
+        "indukcja elektrostatyczna i elektroskop",
+        "listki"
+      ],
+      "szukaj": [
+        "elektroskop",
+        "elektrostatyczna",
+        "i",
+        "indukcja",
+        "listki"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "elektrycznosc.ladunek-elementarny",
+      "tytul": "Ładunek elektryczny i ładunek elementarny",
+      "temat": "elektrycznosc",
+      "typ": "wzor",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.ladunek-elementarny"
+      ],
+      "synonimy": [
+        "kulomb",
+        "elektron",
+        "kwant ładunku"
+      ],
+      "frazy": [
+        "elektron",
+        "kulomb",
+        "kwant ladunku",
+        "ladunek elektryczny i ladunek elementarny"
+      ],
+      "szukaj": [
+        "elektron",
+        "elektryczny",
+        "elementarny",
+        "i",
+        "kulomb",
+        "kwant",
+        "ladunek",
+        "ladunku"
+      ]
+    },
+    {
+      "id": "elektrycznosc.napiecie",
+      "tytul": "Napięcie elektryczne",
+      "temat": "elektrycznosc",
+      "typ": "wzor",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.napiecie"
+      ],
+      "synonimy": [
+        "wolt",
+        "woltomierz",
+        "napięcie źródła"
+      ],
+      "frazy": [
+        "napiecie elektryczne",
+        "napiecie zrodla",
+        "wolt",
+        "woltomierz"
+      ],
+      "szukaj": [
+        "elektryczne",
+        "napiecie",
+        "wolt",
+        "woltomierz",
+        "zrodla"
+      ]
+    },
+    {
+      "id": "elektrycznosc.obwody",
+      "tytul": "Obwody, schematy i mierniki",
+      "temat": "elektrycznosc",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.obwody"
+      ],
+      "synonimy": [
+        "schemat obwodu",
+        "symbole",
+        "wyłącznik",
+        "mierniki",
+        "opornik",
+        "żarówka"
+      ],
+      "frazy": [
+        "mierniki",
+        "obwody, schematy i mierniki",
+        "opornik",
+        "schemat obwodu",
+        "symbole",
+        "wylacznik",
+        "zarowka"
+      ],
+      "szukaj": [
+        "i",
+        "mierniki",
+        "obwodu",
+        "obwody",
+        "opornik",
+        "schemat",
+        "schematy",
+        "symbole",
+        "wylacznik",
+        "zarowka"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "elektrycznosc.oddzialywanie-ladunkow",
+      "tytul": "Oddziaływanie ładunków",
+      "temat": "elektrycznosc",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.oddzialywanie-ladunkow"
+      ],
+      "synonimy": [
+        "przyciąganie i odpychanie",
+        "ładunki jednoimienne",
+        "różnoimienne"
+      ],
+      "frazy": [
+        "ladunki jednoimienne",
+        "oddzialywanie ladunkow",
+        "przyciaganie i odpychanie",
+        "roznoimienne"
+      ],
+      "szukaj": [
+        "i",
+        "jednoimienne",
+        "ladunki",
+        "ladunkow",
+        "oddzialywanie",
+        "odpychanie",
+        "przyciaganie",
+        "roznoimienne"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "elektrycznosc.opor",
+      "tytul": "Opór elektryczny",
+      "temat": "elektrycznosc",
+      "typ": "wzor",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.opor"
+      ],
+      "synonimy": [
+        "opór elektryczny",
+        "om",
+        "prawo Ohma",
+        "rezystancja"
+      ],
+      "frazy": [
+        "om",
+        "opor elektryczny",
+        "prawo ohma",
+        "rezystancja"
+      ],
+      "szukaj": [
+        "elektryczny",
+        "ohma",
+        "om",
+        "opor",
+        "prawo",
+        "rezystancja"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "elektrycznosc.praca-i-moc-pradu",
+      "tytul": "Praca i moc prądu, przemiany energii",
+      "temat": "elektrycznosc",
+      "typ": "wzor",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.praca-i-moc-pradu"
+      ],
+      "synonimy": [
+        "moc prądu",
+        "energia elektryczna",
+        "kWh",
+        "odbiorniki",
+        "źródła energii"
+      ],
+      "frazy": [
+        "energia elektryczna",
+        "kwh",
+        "moc pradu",
+        "odbiorniki",
+        "praca i moc pradu, przemiany energii",
+        "zrodla energii"
+      ],
+      "szukaj": [
+        "elektryczna",
+        "energia",
+        "energii",
+        "i",
+        "kwh",
+        "moc",
+        "odbiorniki",
+        "praca",
+        "pradu",
+        "przemiany",
+        "zrodla"
+      ]
+    },
+    {
+      "id": "elektrycznosc.prad-i-natezenie",
+      "tytul": "Prąd elektryczny i natężenie",
+      "temat": "elektrycznosc",
+      "typ": "wzor",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.prad-i-natezenie"
+      ],
+      "synonimy": [
+        "prąd elektryczny",
+        "amper",
+        "amperomierz",
+        "kierunek prądu",
+        "jony"
+      ],
+      "frazy": [
+        "amper",
+        "amperomierz",
+        "jony",
+        "kierunek pradu",
+        "prad elektryczny",
+        "prad elektryczny i natezenie"
+      ],
+      "szukaj": [
+        "amper",
+        "amperomierz",
+        "elektryczny",
+        "i",
+        "jony",
+        "kierunek",
+        "natezenie",
+        "prad",
+        "pradu"
+      ]
+    },
+    {
+      "id": "elektrycznosc.przewodniki-i-izolatory",
+      "tytul": "Przewodniki i izolatory",
+      "temat": "elektrycznosc",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.przewodniki-i-izolatory"
+      ],
+      "synonimy": [
+        "przewodnik prądu",
+        "izolator",
+        "dielektryk",
+        "jony"
+      ],
+      "frazy": [
+        "dielektryk",
+        "izolator",
+        "jony",
+        "przewodnik pradu",
+        "przewodniki i izolatory"
+      ],
+      "szukaj": [
+        "dielektryk",
+        "i",
+        "izolator",
+        "izolatory",
+        "jony",
+        "pradu",
+        "przewodnik",
+        "przewodniki"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "energia.moc",
+      "tytul": "Moc",
+      "temat": "energia",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.moc"
+      ],
+      "synonimy": [
+        "wat",
+        "W",
+        "kilowat",
+        "szybkość pracy"
+      ],
+      "frazy": [
+        "kilowat",
+        "moc",
+        "szybkosc pracy",
+        "w",
+        "wat"
+      ],
+      "szukaj": [
+        "kilowat",
+        "moc",
+        "pracy",
+        "szybkosc",
+        "w",
+        "wat"
+      ]
+    },
+    {
+      "id": "energia.praca",
+      "tytul": "Praca mechaniczna",
+      "temat": "energia",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.praca"
+      ],
+      "synonimy": [
+        "praca mechaniczna",
+        "dżul",
+        "J"
+      ],
+      "frazy": [
+        "dzul",
+        "j",
+        "praca mechaniczna"
+      ],
+      "szukaj": [
+        "dzul",
+        "j",
+        "mechaniczna",
+        "praca"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "energia.rodzaje-energii",
+      "tytul": "Energia kinetyczna i potencjalna",
+      "temat": "energia",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.rodzaje-energii"
+      ],
+      "synonimy": [
+        "energia kinetyczna",
+        "energia potencjalna grawitacji",
+        "energia potencjalna sprężystości",
+        "Ek",
+        "Ep"
+      ],
+      "frazy": [
+        "ek",
+        "energia kinetyczna",
+        "energia kinetyczna i potencjalna",
+        "energia potencjalna grawitacji",
+        "energia potencjalna sprezystosci",
+        "ep"
+      ],
+      "szukaj": [
+        "ek",
+        "energia",
+        "ep",
+        "grawitacji",
+        "i",
+        "kinetyczna",
+        "potencjalna",
+        "sprezystosci"
+      ]
+    },
+    {
+      "id": "energia.zasada-zachowania-energii",
+      "tytul": "Zasada zachowania energii",
+      "temat": "energia",
+      "typ": "twierdzenie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.zasada-zachowania-energii"
+      ],
+      "synonimy": [
+        "przemiany energii",
+        "zachowanie energii",
+        "energia mechaniczna"
+      ],
+      "frazy": [
+        "energia mechaniczna",
+        "przemiany energii",
+        "zachowanie energii",
+        "zasada zachowania energii"
+      ],
+      "szukaj": [
+        "energia",
+        "energii",
+        "mechaniczna",
+        "przemiany",
+        "zachowania",
+        "zachowanie",
+        "zasada"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "fale.drgania",
+      "tytul": "Ruch drgający i wahadło",
+      "temat": "fale",
+      "typ": "wzor",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.drgania"
+      ],
+      "synonimy": [
+        "wahadło",
+        "okres drgań",
+        "częstotliwość",
+        "amplituda",
+        "herc"
+      ],
+      "frazy": [
+        "amplituda",
+        "czestotliwosc",
+        "herc",
+        "okres drgan",
+        "ruch drgajacy i wahadlo",
+        "wahadlo"
+      ],
+      "szukaj": [
+        "amplituda",
+        "czestotliwosc",
+        "drgajacy",
+        "drgan",
+        "herc",
+        "i",
+        "okres",
+        "ruch",
+        "wahadlo"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "fale.dzwiek",
+      "tytul": "Dźwięk, wysokość i głośność",
+      "temat": "fale",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.dzwiek"
+      ],
+      "synonimy": [
+        "fala dźwiękowa",
+        "wysokość dźwięku",
+        "głośność",
+        "źródła dźwięku",
+        "kamerton"
+      ],
+      "frazy": [
+        "dzwiek, wysokosc i glosnosc",
+        "fala dzwiekowa",
+        "glosnosc",
+        "kamerton",
+        "wysokosc dzwieku",
+        "zrodla dzwieku"
+      ],
+      "szukaj": [
+        "dzwiek",
+        "dzwiekowa",
+        "dzwieku",
+        "fala",
+        "glosnosc",
+        "i",
+        "kamerton",
+        "wysokosc",
+        "zrodla"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "fale.fale-mechaniczne",
+      "tytul": "Fale mechaniczne",
+      "temat": "fale",
+      "typ": "wzor",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.fale-mechaniczne"
+      ],
+      "synonimy": [
+        "fala",
+        "długość fali",
+        "prędkość fali",
+        "grzbiet i dolina"
+      ],
+      "frazy": [
+        "dlugosc fali",
+        "fala",
+        "fale mechaniczne",
+        "grzbiet i dolina",
+        "predkosc fali"
+      ],
+      "szukaj": [
+        "dlugosc",
+        "dolina",
+        "fala",
+        "fale",
+        "fali",
+        "grzbiet",
+        "i",
+        "mechaniczne",
+        "predkosc"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "fale.infra-i-ultradzwieki",
+      "tytul": "Infradźwięki i ultradźwięki",
+      "temat": "fale",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.infra-i-ultradzwieki"
+      ],
+      "synonimy": [
+        "ultradźwięki",
+        "infradźwięki",
+        "USG",
+        "echolokacja",
+        "sonar"
+      ],
+      "frazy": [
+        "echolokacja",
+        "infradzwieki",
+        "infradzwieki i ultradzwieki",
+        "sonar",
+        "ultradzwieki",
+        "usg"
+      ],
+      "szukaj": [
+        "echolokacja",
+        "i",
+        "infradzwieki",
+        "sonar",
+        "ultradzwieki",
+        "usg"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "fale.wykres-drgan",
+      "tytul": "Wykres drgań: amplituda i okres",
+      "temat": "fale",
+      "typ": "metoda",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.wykres-drgan"
+      ],
+      "synonimy": [
+        "wykres położenia od czasu",
+        "amplituda z wykresu",
+        "okres z wykresu"
+      ],
+      "frazy": [
+        "amplituda z wykresu",
+        "okres z wykresu",
+        "wykres drgan: amplituda i okres",
+        "wykres polozenia od czasu"
+      ],
+      "szukaj": [
+        "amplituda",
+        "czasu",
+        "drgan",
+        "i",
+        "od",
+        "okres",
+        "polozenia",
+        "wykres",
+        "wykresu",
+        "z"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "kinematyka.predkosc",
+      "tytul": "Prędkość i jej jednostki",
+      "temat": "kinematyka",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.predkosc"
+      ],
+      "synonimy": [
+        "szybkość",
+        "km/h",
+        "m/s",
+        "prędkość średnia",
+        "droga i czas"
+      ],
+      "frazy": [
+        "droga i czas",
+        "km/h",
+        "m/s",
+        "predkosc i jej jednostki",
+        "predkosc srednia",
+        "szybkosc"
+      ],
+      "szukaj": [
+        "czas",
+        "droga",
+        "h",
+        "i",
+        "jednostki",
+        "jej",
+        "km",
+        "m",
+        "predkosc",
+        "s",
+        "srednia",
+        "szybkosc"
+      ]
+    },
+    {
+      "id": "kinematyka.przyspieszenie",
+      "tytul": "Ruch jednostajnie zmienny i przyspieszenie",
+      "temat": "kinematyka",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.przyspieszenie"
+      ],
+      "synonimy": [
+        "ruch jednostajnie przyspieszony",
+        "ruch jednostajnie opóźniony",
+        "opóźnienie",
+        "zmiana prędkości"
+      ],
+      "frazy": [
+        "opoznienie",
+        "ruch jednostajnie opozniony",
+        "ruch jednostajnie przyspieszony",
+        "ruch jednostajnie zmienny i przyspieszenie",
+        "zmiana predkosci"
+      ],
+      "szukaj": [
+        "i",
+        "jednostajnie",
+        "opoznienie",
+        "opozniony",
+        "predkosci",
+        "przyspieszenie",
+        "przyspieszony",
+        "ruch",
+        "zmiana",
+        "zmienny"
+      ]
+    },
+    {
+      "id": "kinematyka.ruch-jednostajny",
+      "tytul": "Ruch jednostajny prostoliniowy",
+      "temat": "kinematyka",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.ruch-jednostajny"
+      ],
+      "synonimy": [
+        "ruch ze stałą prędkością",
+        "jednostajny prostoliniowy"
+      ],
+      "frazy": [
+        "jednostajny prostoliniowy",
+        "ruch jednostajny prostoliniowy",
+        "ruch ze stala predkoscia"
+      ],
+      "szukaj": [
+        "jednostajny",
+        "predkoscia",
+        "prostoliniowy",
+        "ruch",
+        "stala",
+        "ze"
+      ]
+    },
+    {
+      "id": "kinematyka.wykresy-predkosci",
+      "tytul": "Przyspieszenie z wykresu prędkości",
+      "temat": "kinematyka",
+      "typ": "metoda",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.wykresy-predkosci"
+      ],
+      "synonimy": [
+        "wykres prędkości od czasu",
+        "przyspieszenie z wykresu"
+      ],
+      "frazy": [
+        "przyspieszenie z wykresu",
+        "przyspieszenie z wykresu predkosci",
+        "wykres predkosci od czasu"
+      ],
+      "szukaj": [
+        "czasu",
+        "od",
+        "predkosci",
+        "przyspieszenie",
+        "wykres",
+        "wykresu",
+        "z"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "kinematyka.wykresy-ruchu",
+      "tytul": "Wykresy drogi i prędkości od czasu",
+      "temat": "kinematyka",
+      "typ": "metoda",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.wykresy-ruchu"
+      ],
+      "synonimy": [
+        "wykres s(t)",
+        "wykres v(t)",
+        "ruch odcinkami jednostajny",
+        "postój"
+      ],
+      "frazy": [
+        "postoj",
+        "ruch odcinkami jednostajny",
+        "wykres s(t)",
+        "wykres v(t)",
+        "wykresy drogi i predkosci od czasu"
+      ],
+      "szukaj": [
+        "czasu",
+        "drogi",
+        "i",
+        "jednostajny",
+        "od",
+        "odcinkami",
+        "postoj",
+        "predkosci",
+        "ruch",
+        "s",
+        "t",
+        "v",
+        "wykres",
+        "wykresy"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "kinematyka.wyznaczanie-predkosci",
+      "tytul": "Doświadczalne wyznaczanie prędkości",
+      "temat": "kinematyka",
+      "typ": "metoda",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.wyznaczanie-predkosci"
+      ],
+      "synonimy": [
+        "doświadczenie z prędkością",
+        "pomiar prędkości",
+        "analiza wideo",
+        "stoper"
+      ],
+      "frazy": [
+        "analiza wideo",
+        "doswiadczalne wyznaczanie predkosci",
+        "doswiadczenie z predkoscia",
+        "pomiar predkosci",
+        "stoper"
+      ],
+      "szukaj": [
+        "analiza",
+        "doswiadczalne",
+        "doswiadczenie",
+        "pomiar",
+        "predkosci",
+        "predkoscia",
+        "stoper",
+        "wideo",
+        "wyznaczanie",
+        "z"
+      ]
+    },
+    {
+      "id": "kinematyka.wzglednosc-tor-droga",
+      "tytul": "Względność ruchu, tor i droga",
+      "temat": "kinematyka",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.wzglednosc-tor-droga"
+      ],
+      "synonimy": [
+        "układ odniesienia",
+        "spoczynek i ruch",
+        "tor ruchu",
+        "przemieszczenie a droga"
+      ],
+      "frazy": [
+        "przemieszczenie a droga",
+        "spoczynek i ruch",
+        "tor ruchu",
+        "uklad odniesienia",
+        "wzglednosc ruchu, tor i droga"
+      ],
+      "szukaj": [
+        "a",
+        "droga",
+        "i",
+        "odniesienia",
+        "przemieszczenie",
+        "ruch",
+        "ruchu",
+        "spoczynek",
+        "tor",
+        "uklad",
+        "wzglednosc"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "magnetyzm.elektromagnes-i-silnik",
+      "tytul": "Elektromagnes i silnik elektryczny",
+      "temat": "magnetyzm",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.elektromagnes-i-silnik"
+      ],
+      "synonimy": [
+        "elektromagnes",
+        "zwojnica",
+        "silnik elektryczny",
+        "rdzeń"
+      ],
+      "frazy": [
+        "elektromagnes",
+        "elektromagnes i silnik elektryczny",
+        "rdzen",
+        "silnik elektryczny",
+        "zwojnica"
+      ],
+      "szukaj": [
+        "elektromagnes",
+        "elektryczny",
+        "i",
+        "rdzen",
+        "silnik",
+        "zwojnica"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "magnetyzm.magnesy-i-kompas",
+      "tytul": "Magnesy, igła magnetyczna i kompas",
+      "temat": "magnetyzm",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.magnesy-i-kompas"
+      ],
+      "synonimy": [
+        "bieguny magnesu",
+        "kompas",
+        "igła magnetyczna",
+        "pole magnetyczne Ziemi"
+      ],
+      "frazy": [
+        "bieguny magnesu",
+        "igla magnetyczna",
+        "kompas",
+        "magnesy, igla magnetyczna i kompas",
+        "pole magnetyczne ziemi"
+      ],
+      "szukaj": [
+        "bieguny",
+        "i",
+        "igla",
+        "kompas",
+        "magnesu",
+        "magnesy",
+        "magnetyczna",
+        "magnetyczne",
+        "pole",
+        "ziemi"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "magnetyzm.materialy-magnetyczne",
+      "tytul": "Magnesy a materiały magnetyczne",
+      "temat": "magnetyzm",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.materialy-magnetyczne"
+      ],
+      "synonimy": [
+        "żelazo",
+        "stal",
+        "namagnesowanie",
+        "ferromagnetyk"
+      ],
+      "frazy": [
+        "ferromagnetyk",
+        "magnesy a materialy magnetyczne",
+        "namagnesowanie",
+        "stal",
+        "zelazo"
+      ],
+      "szukaj": [
+        "a",
+        "ferromagnetyk",
+        "magnesy",
+        "magnetyczne",
+        "materialy",
+        "namagnesowanie",
+        "stal",
+        "zelazo"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "magnetyzm.przewodnik-z-pradem",
+      "tytul": "Przewodnik z prądem i igła magnetyczna",
+      "temat": "magnetyzm",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.przewodnik-z-pradem"
+      ],
+      "synonimy": [
+        "doświadczenie Oersteda",
+        "igła przy przewodniku",
+        "pole magnetyczne prądu"
+      ],
+      "frazy": [
+        "doswiadczenie oersteda",
+        "igla przy przewodniku",
+        "pole magnetyczne pradu",
+        "przewodnik z pradem i igla magnetyczna"
+      ],
+      "szukaj": [
+        "doswiadczenie",
+        "i",
+        "igla",
+        "magnetyczna",
+        "magnetyczne",
+        "oersteda",
+        "pole",
+        "pradem",
+        "pradu",
+        "przewodnik",
+        "przewodniku",
+        "przy",
+        "z"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "materia.cisnienie-atmosferyczne",
+      "tytul": "Ciśnienie atmosferyczne",
+      "temat": "materia",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.cisnienie-atmosferyczne"
+      ],
+      "synonimy": [
+        "atmosfera",
+        "barometr",
+        "hPa",
+        "ciśnienie powietrza"
+      ],
+      "frazy": [
+        "atmosfera",
+        "barometr",
+        "cisnienie atmosferyczne",
+        "cisnienie powietrza",
+        "hpa"
+      ],
+      "szukaj": [
+        "atmosfera",
+        "atmosferyczne",
+        "barometr",
+        "cisnienie",
+        "hpa",
+        "powietrza"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "materia.cisnienie-hydrostatyczne",
+      "tytul": "Ciśnienie hydrostatyczne",
+      "temat": "materia",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.cisnienie-hydrostatyczne"
+      ],
+      "synonimy": [
+        "ciśnienie słupa cieczy",
+        "głębokość",
+        "hydrostatyka"
+      ],
+      "frazy": [
+        "cisnienie hydrostatyczne",
+        "cisnienie slupa cieczy",
+        "glebokosc",
+        "hydrostatyka"
+      ],
+      "szukaj": [
+        "cieczy",
+        "cisnienie",
+        "glebokosc",
+        "hydrostatyczne",
+        "hydrostatyka",
+        "slupa"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "materia.cisnienie-i-parcie",
+      "tytul": "Siła parcia i ciśnienie",
+      "temat": "materia",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.cisnienie-i-parcie"
+      ],
+      "synonimy": [
+        "parcie",
+        "nacisk",
+        "paskal",
+        "hPa",
+        "kPa"
+      ],
+      "frazy": [
+        "hpa",
+        "kpa",
+        "nacisk",
+        "parcie",
+        "paskal",
+        "sila parcia i cisnienie"
+      ],
+      "szukaj": [
+        "cisnienie",
+        "hpa",
+        "i",
+        "kpa",
+        "nacisk",
+        "parcia",
+        "parcie",
+        "paskal",
+        "sila"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "materia.gestosc",
+      "tytul": "Masa i gęstość",
+      "temat": "materia",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.gestosc"
+      ],
+      "synonimy": [
+        "gęstość substancji",
+        "masa",
+        "objętość",
+        "g/cm³",
+        "kg/m³"
+      ],
+      "frazy": [
+        "g/cm³",
+        "gestosc substancji",
+        "kg/m³",
+        "masa",
+        "masa i gestosc",
+        "objetosc"
+      ],
+      "szukaj": [
+        "cm",
+        "g",
+        "gestosc",
+        "i",
+        "kg",
+        "m",
+        "masa",
+        "objetosc",
+        "substancji"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "materia.napiecie-powierzchniowe",
+      "tytul": "Siły międzycząsteczkowe i napięcie powierzchniowe",
+      "temat": "materia",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.napiecie-powierzchniowe"
+      ],
+      "synonimy": [
+        "siły międzycząsteczkowe",
+        "krople",
+        "spójność",
+        "menisk"
+      ],
+      "frazy": [
+        "krople",
+        "menisk",
+        "sily miedzyczasteczkowe",
+        "sily miedzyczasteczkowe i napiecie powierzchniowe",
+        "spojnosc"
+      ],
+      "szukaj": [
+        "i",
+        "krople",
+        "menisk",
+        "miedzyczasteczkowe",
+        "napiecie",
+        "powierzchniowe",
+        "sily",
+        "spojnosc"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "materia.prawo-pascala",
+      "tytul": "Prawo Pascala",
+      "temat": "materia",
+      "typ": "twierdzenie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.prawo-pascala"
+      ],
+      "synonimy": [
+        "prasa hydrauliczna",
+        "hydraulika",
+        "przenoszenie ciśnienia"
+      ],
+      "frazy": [
+        "hydraulika",
+        "prasa hydrauliczna",
+        "prawo pascala",
+        "przenoszenie cisnienia"
+      ],
+      "szukaj": [
+        "cisnienia",
+        "hydrauliczna",
+        "hydraulika",
+        "pascala",
+        "prasa",
+        "prawo",
+        "przenoszenie"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "materia.wypor-i-plywanie",
+      "tytul": "Siła wyporu i pływanie ciał",
+      "temat": "materia",
+      "typ": "twierdzenie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.wypor-i-plywanie"
+      ],
+      "synonimy": [
+        "prawo Archimedesa",
+        "siła wyporu",
+        "pływanie",
+        "tonięcie"
+      ],
+      "frazy": [
+        "plywanie",
+        "prawo archimedesa",
+        "sila wyporu",
+        "sila wyporu i plywanie cial",
+        "toniecie"
+      ],
+      "szukaj": [
+        "archimedesa",
+        "cial",
+        "i",
+        "plywanie",
+        "prawo",
+        "sila",
+        "toniecie",
+        "wyporu"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "optyka.barwy-i-laser",
+      "tytul": "Światło białe, rozszczepienie i laser",
+      "temat": "optyka",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.barwy-i-laser"
+      ],
+      "synonimy": [
+        "rozszczepienie światła",
+        "pryzmat",
+        "widmo",
+        "światło białe",
+        "laser",
+        "tęcza"
+      ],
+      "frazy": [
+        "laser",
+        "pryzmat",
+        "rozszczepienie swiatla",
+        "swiatlo biale",
+        "swiatlo biale, rozszczepienie i laser",
+        "tecza",
+        "widmo"
+      ],
+      "szukaj": [
+        "biale",
+        "i",
+        "laser",
+        "pryzmat",
+        "rozszczepienie",
+        "swiatla",
+        "swiatlo",
+        "tecza",
+        "widmo"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "optyka.cien-i-polcien",
+      "tytul": "Prostoliniowe rozchodzenie się światła, cień i półcień",
+      "temat": "optyka",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.cien-i-polcien"
+      ],
+      "synonimy": [
+        "prostoliniowe rozchodzenie się światła",
+        "cień",
+        "półcień",
+        "zaćmienie"
+      ],
+      "frazy": [
+        "cien",
+        "polcien",
+        "prostoliniowe rozchodzenie sie swiatla",
+        "prostoliniowe rozchodzenie sie swiatla, cien i polcien",
+        "zacmienie"
+      ],
+      "szukaj": [
+        "cien",
+        "i",
+        "polcien",
+        "prostoliniowe",
+        "rozchodzenie",
+        "sie",
+        "swiatla",
+        "zacmienie"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "optyka.fale-elektromagnetyczne",
+      "tytul": "Fale elektromagnetyczne",
+      "temat": "optyka",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.fale-elektromagnetyczne"
+      ],
+      "synonimy": [
+        "radiowe",
+        "mikrofale",
+        "podczerwień",
+        "nadfiolet",
+        "rentgen",
+        "gamma",
+        "widmo elektromagnetyczne"
+      ],
+      "frazy": [
+        "fale elektromagnetyczne",
+        "gamma",
+        "mikrofale",
+        "nadfiolet",
+        "podczerwien",
+        "radiowe",
+        "rentgen",
+        "widmo elektromagnetyczne"
+      ],
+      "szukaj": [
+        "elektromagnetyczne",
+        "fale",
+        "gamma",
+        "mikrofale",
+        "nadfiolet",
+        "podczerwien",
+        "radiowe",
+        "rentgen",
+        "widmo"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "optyka.odbicie-i-rozproszenie",
+      "tytul": "Odbicie i rozproszenie światła",
+      "temat": "optyka",
+      "typ": "twierdzenie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.odbicie-i-rozproszenie"
+      ],
+      "synonimy": [
+        "prawo odbicia",
+        "kąt padania",
+        "kąt odbicia",
+        "normalna",
+        "rozproszenie"
+      ],
+      "frazy": [
+        "kat odbicia",
+        "kat padania",
+        "normalna",
+        "odbicie i rozproszenie swiatla",
+        "prawo odbicia",
+        "rozproszenie"
+      ],
+      "szukaj": [
+        "i",
+        "kat",
+        "normalna",
+        "odbicia",
+        "odbicie",
+        "padania",
+        "prawo",
+        "rozproszenie",
+        "swiatla"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "optyka.soczewki",
+      "tytul": "Soczewki skupiające i rozpraszające",
+      "temat": "optyka",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.soczewki"
+      ],
+      "synonimy": [
+        "soczewka skupiająca",
+        "soczewka rozpraszająca",
+        "ognisko",
+        "lupa"
+      ],
+      "frazy": [
+        "lupa",
+        "ognisko",
+        "soczewka rozpraszajaca",
+        "soczewka skupiajaca",
+        "soczewki skupiajace i rozpraszajace"
+      ],
+      "szukaj": [
+        "i",
+        "lupa",
+        "ognisko",
+        "rozpraszajaca",
+        "rozpraszajace",
+        "skupiajaca",
+        "skupiajace",
+        "soczewka",
+        "soczewki"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "optyka.wady-wzroku",
+      "tytul": "Wady wzroku i ich korekcja",
+      "temat": "optyka",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.wady-wzroku"
+      ],
+      "synonimy": [
+        "krótkowzroczność",
+        "dalekowzroczność",
+        "okulary",
+        "korekcja"
+      ],
+      "frazy": [
+        "dalekowzrocznosc",
+        "korekcja",
+        "krotkowzrocznosc",
+        "okulary",
+        "wady wzroku i ich korekcja"
+      ],
+      "szukaj": [
+        "dalekowzrocznosc",
+        "i",
+        "ich",
+        "korekcja",
+        "krotkowzrocznosc",
+        "okulary",
+        "wady",
+        "wzroku"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "optyka.zalamanie",
+      "tytul": "Załamanie światła",
+      "temat": "optyka",
+      "typ": "twierdzenie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.zalamanie"
+      ],
+      "synonimy": [
+        "załamanie światła",
+        "ośrodek",
+        "kąt załamania",
+        "normalna"
+      ],
+      "frazy": [
+        "kat zalamania",
+        "normalna",
+        "osrodek",
+        "zalamanie swiatla"
+      ],
+      "szukaj": [
+        "kat",
+        "normalna",
+        "osrodek",
+        "swiatla",
+        "zalamania",
+        "zalamanie"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "optyka.zwierciadla-kuliste",
+      "tytul": "Zwierciadła kuliste (sferyczne)",
+      "temat": "optyka",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.zwierciadla-kuliste"
+      ],
+      "synonimy": [
+        "zwierciadło wklęsłe",
+        "zwierciadło wypukłe",
+        "ognisko",
+        "oś optyczna"
+      ],
+      "frazy": [
+        "ognisko",
+        "os optyczna",
+        "zwierciadla kuliste (sferyczne)",
+        "zwierciadlo wklesle",
+        "zwierciadlo wypukle"
+      ],
+      "szukaj": [
+        "kuliste",
+        "ognisko",
+        "optyczna",
+        "os",
+        "sferyczne",
+        "wklesle",
+        "wypukle",
+        "zwierciadla",
+        "zwierciadlo"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "optyka.zwierciadlo-plaskie",
+      "tytul": "Obraz w zwierciadle płaskim",
+      "temat": "optyka",
+      "typ": "metoda",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.zwierciadlo-plaskie"
+      ],
+      "synonimy": [
+        "lustro płaskie",
+        "obraz pozorny",
+        "konstrukcja obrazu"
+      ],
+      "frazy": [
+        "konstrukcja obrazu",
+        "lustro plaskie",
+        "obraz pozorny",
+        "obraz w zwierciadle plaskim"
+      ],
+      "szukaj": [
+        "konstrukcja",
+        "lustro",
+        "obraz",
+        "obrazu",
+        "plaskie",
+        "plaskim",
+        "pozorny",
+        "w",
+        "zwierciadle"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "pomiary.doswiadczenia-i-bezpieczenstwo",
+      "tytul": "Doświadczenia, przyrządy i bezpieczeństwo",
+      "temat": "pomiary",
+      "typ": "metoda",
+      "klasy": [
+        7,
+        8
+      ],
+      "zagadnienia": [
+        "fiz7.doswiadczenia-i-bezpieczenstwo",
+        "fiz8.doswiadczenia-i-bezpieczenstwo"
+      ],
+      "synonimy": [
+        "przyrządy",
+        "BHP",
+        "opis doświadczenia",
+        "pomiar",
+        "bezpieczeństwo"
+      ],
+      "frazy": [
+        "bezpieczenstwo",
+        "bhp",
+        "doswiadczenia, przyrzady i bezpieczenstwo",
+        "opis doswiadczenia",
+        "pomiar",
+        "przyrzady"
+      ],
+      "szukaj": [
+        "bezpieczenstwo",
+        "bhp",
+        "doswiadczenia",
+        "i",
+        "opis",
+        "pomiar",
+        "przyrzady"
+      ],
+      "frazyKlasowe": {
+        "7": [
+          "bezpieczenstwo",
+          "bhp",
+          "doswiadczenia, przyrzady i bezpieczenstwo",
+          "opis doswiadczenia",
+          "pomiar",
+          "przyrzady"
+        ],
+        "8": [
+          "bezpieczenstwo",
+          "bhp",
+          "doswiadczenia, przyrzady i bezpieczenstwo",
+          "opis doswiadczenia",
+          "pomiar",
+          "przyrzady"
+        ]
+      },
+      "szukajKlasowe": {
+        "7": [
+          "bezpieczenstwo",
+          "bhp",
+          "doswiadczenia",
+          "i",
+          "opis",
+          "pomiar",
+          "przyrzady"
+        ],
+        "8": [
+          "bezpieczenstwo",
+          "bhp",
+          "doswiadczenia",
+          "i",
+          "opis",
+          "pomiar",
+          "przyrzady"
+        ]
+      }
+    },
+    {
+      "id": "pomiary.informacje-i-wykresy",
+      "tytul": "Informacje z tabel i wykresów",
+      "temat": "pomiary",
+      "typ": "metoda",
+      "klasy": [
+        7,
+        8
+      ],
+      "zagadnienia": [
+        "fiz7.informacje-i-wykresy",
+        "fiz8.informacje-i-wykresy"
+      ],
+      "synonimy": [
+        "odczytywanie wykresów",
+        "tabela",
+        "proporcjonalność prosta",
+        "zależność rosnąca i malejąca"
+      ],
+      "frazy": [
+        "informacje z tabel i wykresow",
+        "odczytywanie wykresow",
+        "proporcjonalnosc prosta",
+        "tabela",
+        "zaleznosc rosnaca i malejaca"
+      ],
+      "szukaj": [
+        "i",
+        "informacje",
+        "malejaca",
+        "odczytywanie",
+        "proporcjonalnosc",
+        "prosta",
+        "rosnaca",
+        "tabel",
+        "tabela",
+        "wykresow",
+        "z",
+        "zaleznosc"
+      ],
+      "grafikiKlasy": [
+        7,
+        8
+      ],
+      "frazyKlasowe": {
+        "7": [
+          "informacje z tabel i wykresow",
+          "odczytywanie wykresow",
+          "proporcjonalnosc prosta",
+          "tabela",
+          "zaleznosc rosnaca i malejaca"
+        ],
+        "8": [
+          "informacje z tabel i wykresow",
+          "odczytywanie wykresow",
+          "proporcjonalnosc prosta",
+          "tabela",
+          "zaleznosc rosnaca i malejaca"
+        ]
+      },
+      "szukajKlasowe": {
+        "7": [
+          "i",
+          "informacje",
+          "malejaca",
+          "odczytywanie",
+          "proporcjonalnosc",
+          "prosta",
+          "rosnaca",
+          "tabel",
+          "tabela",
+          "wykresow",
+          "z",
+          "zaleznosc"
+        ],
+        "8": [
+          "i",
+          "informacje",
+          "malejaca",
+          "odczytywanie",
+          "proporcjonalnosc",
+          "prosta",
+          "rosnaca",
+          "tabel",
+          "tabela",
+          "wykresow",
+          "z",
+          "zaleznosc"
+        ]
+      }
+    },
+    {
+      "id": "pomiary.niepewnosc-i-cyfry",
+      "tytul": "Niepewność pomiaru i cyfry znaczące",
+      "temat": "pomiary",
+      "typ": "metoda",
+      "klasy": [
+        7,
+        8
+      ],
+      "zagadnienia": [
+        "fiz7.niepewnosc-i-cyfry",
+        "fiz8.niepewnosc-i-cyfry"
+      ],
+      "synonimy": [
+        "niepewność pomiarowa",
+        "błąd pomiaru",
+        "zaokrąglanie",
+        "cyfry znaczące",
+        "dokładność"
+      ],
+      "frazy": [
+        "blad pomiaru",
+        "cyfry znaczace",
+        "dokladnosc",
+        "niepewnosc pomiarowa",
+        "niepewnosc pomiaru i cyfry znaczace",
+        "zaokraglanie"
+      ],
+      "szukaj": [
+        "blad",
+        "cyfry",
+        "dokladnosc",
+        "i",
+        "niepewnosc",
+        "pomiarowa",
+        "pomiaru",
+        "zaokraglanie",
+        "znaczace"
+      ],
+      "grafikiKlasy": [
+        7,
+        8
+      ],
+      "frazyKlasowe": {
+        "7": [
+          "blad pomiaru",
+          "cyfry znaczace",
+          "dokladnosc",
+          "niepewnosc pomiarowa",
+          "niepewnosc pomiaru i cyfry znaczace",
+          "zaokraglanie"
+        ],
+        "8": [
+          "blad pomiaru",
+          "cyfry znaczace",
+          "dokladnosc",
+          "niepewnosc pomiarowa",
+          "niepewnosc pomiaru i cyfry znaczace",
+          "zaokraglanie"
+        ]
+      },
+      "szukajKlasowe": {
+        "7": [
+          "blad",
+          "cyfry",
+          "dokladnosc",
+          "i",
+          "niepewnosc",
+          "pomiarowa",
+          "pomiaru",
+          "zaokraglanie",
+          "znaczace"
+        ],
+        "8": [
+          "blad",
+          "cyfry",
+          "dokladnosc",
+          "i",
+          "niepewnosc",
+          "pomiarowa",
+          "pomiaru",
+          "zaokraglanie",
+          "znaczace"
+        ]
+      }
+    },
+    {
+      "id": "pomiary.przedrostki",
+      "tytul": "Przedrostki i przeliczanie jednostek",
+      "temat": "pomiary",
+      "typ": "zestawienie",
+      "klasy": [
+        7,
+        8
+      ],
+      "zagadnienia": [
+        "fiz7.przedrostki",
+        "fiz8.przedrostki"
+      ],
+      "synonimy": [
+        "mega",
+        "kilo",
+        "hekto",
+        "centy",
+        "mili",
+        "mikro",
+        "przeliczanie jednostek"
+      ],
+      "frazy": [
+        "centy",
+        "hekto",
+        "kilo",
+        "mega",
+        "mikro",
+        "mili",
+        "przedrostki i przeliczanie jednostek",
+        "przeliczanie jednostek"
+      ],
+      "szukaj": [
+        "centy",
+        "hekto",
+        "i",
+        "jednostek",
+        "kilo",
+        "mega",
+        "mikro",
+        "mili",
+        "przedrostki",
+        "przeliczanie"
+      ],
+      "frazyKlasowe": {
+        "7": [
+          "centy",
+          "hekto",
+          "kilo",
+          "mega",
+          "mikro",
+          "mili",
+          "przedrostki i przeliczanie jednostek",
+          "przeliczanie jednostek"
+        ],
+        "8": [
+          "centy",
+          "hekto",
+          "kilo",
+          "mega",
+          "mikro",
+          "mili",
+          "przedrostki i przeliczanie jednostek",
+          "przeliczanie jednostek"
+        ]
+      },
+      "szukajKlasowe": {
+        "7": [
+          "centy",
+          "hekto",
+          "i",
+          "jednostek",
+          "kilo",
+          "mega",
+          "mikro",
+          "mili",
+          "przedrostki",
+          "przeliczanie"
+        ],
+        "8": [
+          "centy",
+          "hekto",
+          "i",
+          "jednostek",
+          "kilo",
+          "mega",
+          "mikro",
+          "mili",
+          "przedrostki",
+          "przeliczanie"
+        ]
+      }
+    },
+    {
+      "id": "pomiary.zjawisko-i-czynniki",
+      "tytul": "Zjawisko i czynniki, które na nie wpływają",
+      "temat": "pomiary",
+      "typ": "metoda",
+      "klasy": [
+        7,
+        8
+      ],
+      "zagadnienia": [
+        "fiz7.zjawisko-i-czynniki",
+        "fiz8.zjawisko-i-czynniki"
+      ],
+      "synonimy": [
+        "czynniki istotne",
+        "czynniki nieistotne",
+        "badanie zjawiska",
+        "zmienna"
+      ],
+      "frazy": [
+        "badanie zjawiska",
+        "czynniki istotne",
+        "czynniki nieistotne",
+        "zjawisko i czynniki, ktore na nie wplywaja",
+        "zmienna"
+      ],
+      "szukaj": [
+        "badanie",
+        "czynniki",
+        "i",
+        "istotne",
+        "ktore",
+        "na",
+        "nie",
+        "nieistotne",
+        "wplywaja",
+        "zjawiska",
+        "zjawisko",
+        "zmienna"
+      ],
+      "frazyKlasowe": {
+        "7": [
+          "badanie zjawiska",
+          "czynniki istotne",
+          "czynniki nieistotne",
+          "zjawisko i czynniki, ktore na nie wplywaja",
+          "zmienna"
+        ],
+        "8": [
+          "badanie zjawiska",
+          "czynniki istotne",
+          "czynniki nieistotne",
+          "zjawisko i czynniki, ktore na nie wplywaja",
+          "zmienna"
+        ]
+      },
+      "szukajKlasowe": {
+        "7": [
+          "badanie",
+          "czynniki",
+          "i",
+          "istotne",
+          "ktore",
+          "na",
+          "nie",
+          "nieistotne",
+          "wplywaja",
+          "zjawiska",
+          "zjawisko",
+          "zmienna"
+        ],
+        "8": [
+          "badanie",
+          "czynniki",
+          "i",
+          "istotne",
+          "ktore",
+          "na",
+          "nie",
+          "nieistotne",
+          "wplywaja",
+          "zjawiska",
+          "zjawisko",
+          "zmienna"
+        ]
+      }
+    }
+  ],
+  "tematy": {
+    "pomiary": "Pomiary i doświadczenia",
+    "kinematyka": "Ruch",
+    "dynamika": "Siły i dynamika",
+    "energia": "Praca i energia",
+    "cieplo": "Ciepło",
+    "materia": "Materia i ciśnienie",
+    "elektrycznosc": "Elektryczność",
+    "magnetyzm": "Magnetyzm",
+    "fale": "Drgania i fale",
+    "optyka": "Optyka"
+  },
+  "rodzaje": {
+    "obowiazkowe": "Obowiązkowe",
+    "rozszerzenie": "Fakultatywne"
+  }
+}

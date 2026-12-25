@@ -21,6 +21,21 @@ export const RODZAJE = {
 };
 const RODZAJ_Z_PROGRAMU = Object.fromEntries(Object.entries(RODZAJE).filter(([, v]) => v.program).map(([k, v]) => [v.program, k]));
 
+// Inny przedmiot niesie własne tematy i etykiety rodzajów w indeksie (indeks.tematy, indeks.rodzaje).
+// Indeks matematyki ich nie ma, więc słowniki powyżej zostają bez zmian.
+export function ustawSlowniki({ tematy, rodzaje } = {}) {
+  if (tematy) {
+    for (const k of Object.keys(TEMATY)) delete TEMATY[k];
+    Object.assign(TEMATY, tematy);
+  }
+  if (rodzaje) {
+    for (const k of Object.keys(RODZAJE)) {
+      if (rodzaje[k]) RODZAJE[k] = { ...RODZAJE[k], etykieta: rodzaje[k] };
+      else delete RODZAJE[k];
+    }
+  }
+}
+
 // ---------- tekst ----------
 // Te same reguły co narzedzia/encyklopedia/tekst.js (indeks jest budowany tą normalizacją).
 export function normalizuj(tekst) {

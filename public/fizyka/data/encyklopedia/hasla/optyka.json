@@ -1,0 +1,687 @@
+{
+  "temat": "optyka",
+  "hasla": [
+    {
+      "id": "optyka.cien-i-polcien",
+      "tytul": "Prostoliniowe rozchodzenie się światła, cień i półcień",
+      "temat": "optyka",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.cien-i-polcien"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.IX.1",
+        "F.VII-VIII.IX.12a"
+      ],
+      "synonimy": [
+        "prostoliniowe rozchodzenie się światła",
+        "cień",
+        "półcień",
+        "zaćmienie"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "W ośrodku jednorodnym światło rozchodzi się po liniach prostych. Za nieprzezroczystą przeszkodą powstaje cień (brak światła), a przy źródle rozciągłym także półcień (dociera tylko część światła)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Zaćmienie Słońca: Księżyc między Słońcem a Ziemią rzuca cień na Ziemię."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie: ustaw w jednej linii źródło i kartony z otworkami – światło widać tylko przy wyrównaniu otworów."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Dlaczego przy jednej żarówce cień jest ostry, a przy dwóch ma obrzeża jaśniejsze?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Dwie żarówki to dwa źródła."
+            },
+            {
+              "id": "k2",
+              "tekst": "Miejsca oświetlone tylko przez jedną to półcień."
+            }
+          ],
+          "odpowiedz": "Powstaje półcień."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że światło zagina się, omijając przeszkodę w cieniu.",
+          "poprawnie": "Światło biegnie prosto."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "optyka/cien-i-polcien.svg",
+          "opis": "Rozciągłe źródło światła, przeszkoda i ekran: za przeszkodą jest obszar cienia w środku i półcienia po bokach."
+        }
+      ]
+    },
+    {
+      "id": "optyka.odbicie-i-rozproszenie",
+      "tytul": "Odbicie i rozproszenie światła",
+      "temat": "optyka",
+      "typ": "twierdzenie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.odbicie-i-rozproszenie"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.IX.2",
+        "F.VII-VIII.IX.3"
+      ],
+      "synonimy": [
+        "prawo odbicia",
+        "kąt padania",
+        "kąt odbicia",
+        "normalna",
+        "rozproszenie"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Prawo odbicia: kąt odbicia jest równy kątowi padania; promienie padający, odbity i normalna leżą w jednej płaszczyźnie. Kąty mierzy się od normalnej."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Na powierzchni sferycznej prawo odbicia obowiązuje w każdym punkcie względem normalnej (wzdłuż promienia kuli)."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Chropowata powierzchnia rozprasza światło: równoległe promienie odbijają się w różne strony, dlatego widzimy przedmioty z różnych miejsc."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Prawo odbicia",
+          "zapis": "\\angle α=\\angle β"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Promień pada pod kątem 25° do zwierciadła (od powierzchni). Jaki jest kąt odbicia?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Kąt padania od normalnej: 90° − 25° = 65°."
+            },
+            {
+              "id": "k2",
+              "tekst": "Kąt odbicia = 65°."
+            }
+          ],
+          "odpowiedz": "65°."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Mierzę kąty od powierzchni.",
+          "poprawnie": "Kąty padania i odbicia mierzymy od normalnej."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "optyka/odbicie.svg",
+          "opis": "Promień padający i odbity od płaskiego zwierciadła tworzą z normalną równe kąty po 40 stopni.",
+          "podpis": "α = β (kąty mierzymy od normalnej)."
+        },
+        {
+          "id": "g2",
+          "plik": "optyka/rozproszenie.svg",
+          "opis": "Równoległe promienie padają na chropowatą powierzchnię i odbijają się w różnych kierunkach."
+        }
+      ]
+    },
+    {
+      "id": "optyka.zwierciadlo-plaskie",
+      "tytul": "Obraz w zwierciadle płaskim",
+      "temat": "optyka",
+      "typ": "metoda",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.zwierciadlo-plaskie"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.IX.4",
+        "F.VII-VIII.IX.5",
+        "F.VII-VIII.IX.12a"
+      ],
+      "synonimy": [
+        "lustro płaskie",
+        "obraz pozorny",
+        "konstrukcja obrazu"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Obraz w zwierciadle płaskim jest pozorny, prosty, tej samej wielkości i leży za lustrem w tej samej odległości co przedmiot przed nim."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Konstrukcja: narysuj z punktu przedmiotu dwa promienie do lustra, odbij je zgodnie z prawem odbicia, a następnie przedłuż promienie odbite za lustro. Ich przecięcie to obraz pozorny."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie: ustaw świeczkę przed szybą, a drugą (niezapaloną) za nią tak, by pokryła się z obrazem, i zmierz odległości."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Przedmiot stoi 30 cm od lustra. Jaka jest odległość przedmiot–obraz?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Obraz jest 30 cm za lustrem."
+            },
+            {
+              "id": "k2",
+              "tekst": "30 + 30."
+            }
+          ],
+          "odpowiedz": "60 cm."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że obraz jest na powierzchni lustra.",
+          "poprawnie": "Obraz leży za lustrem (pozornie)."
+        },
+        {
+          "id": "e2",
+          "blad": "Uważam obraz pozorny za możliwy do rzucenia na ekran.",
+          "poprawnie": "Pozornego obrazu nie da się zebrać na ekranie."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "optyka/obraz-w-lustrze.svg",
+          "opis": "Konstrukcja obrazu punktu: dwa promienie od przedmiotu odbijają się od lustra, a ich przedłużenia za lustrem przecinają się w obrazie pozornym po drugiej stronie, w tej samej odległości."
+        }
+      ],
+      "prerekwizyty": [
+        "optyka.odbicie-i-rozproszenie"
+      ]
+    },
+    {
+      "id": "optyka.zwierciadla-kuliste",
+      "tytul": "Zwierciadła kuliste (sferyczne)",
+      "temat": "optyka",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.zwierciadla-kuliste"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.IX.2",
+        "F.VII-VIII.IX.4"
+      ],
+      "synonimy": [
+        "zwierciadło wklęsłe",
+        "zwierciadło wypukłe",
+        "ognisko",
+        "oś optyczna"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Zwierciadło sferyczne to fragment powierzchni kuli: wklęsłe (odbija wewnętrzną stroną) lub wypukłe (zewnętrzną)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Wklęsłe skupia promienie równoległe do osi w ognisku F (zastosowania: reflektory, teleskopy). Wypukłe je rozprasza – przedłużenia promieni odbitych przecinają się w ognisku pozornym za lustrem (lusterka na zakrętach, szerokie pole widzenia)."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Zgodnie z odwracalnością biegu promieni żarówka umieszczona w ognisku zwierciadła wklęsłego daje wiązkę w przybliżeniu równoległą."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Dlaczego sklepy i skrzyżowania używają luster wypukłych?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Obejmują duży obszar."
+            },
+            {
+              "id": "k2",
+              "tekst": "Obraz jest pomniejszony."
+            }
+          ],
+          "odpowiedz": "Dają szerokie pole widzenia."
+        },
+        {
+          "id": "p2",
+          "tresc": "Świecący punkt S leży na osi zwierciadła wklęsłego, dalej niż środek krzywizny C. Gdzie przetną się po odbiciu dwa promienie z punktu S?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Pierwszy promień biegnie wzdłuż osi: pada prostopadle na zwierciadło i wraca po osi."
+            },
+            {
+              "id": "k2",
+              "tekst": "Drugi promień trafia w punkt A zwierciadła. Normalna w punkcie A to prosta AC."
+            },
+            {
+              "id": "k3",
+              "tekst": "Po drugiej stronie normalnej odmierz kąt odbicia równy kątowi padania i poprowadź promień odbity."
+            },
+            {
+              "id": "k4",
+              "tekst": "Promień odbity przecina oś między ogniskiem F a środkiem C."
+            }
+          ],
+          "odpowiedz": "W punkcie S′ na osi między F i C; tam powstaje obraz punktu S."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że zwierciadło wypukłe skupia światło.",
+          "poprawnie": "Rozprasza promienie równoległe do osi."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "optyka/zwierciadlo-wklesle.svg",
+          "opis": "Promienie równoległe do osi optycznej po odbiciu od zwierciadła wklęsłego skupiają się w ognisku F."
+        }
+      ],
+      "prerekwizyty": [
+        "optyka.odbicie-i-rozproszenie"
+      ]
+    },
+    {
+      "id": "optyka.zalamanie",
+      "tytul": "Załamanie światła",
+      "temat": "optyka",
+      "typ": "twierdzenie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.zalamanie"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.IX.6",
+        "F.VII-VIII.IX.12a"
+      ],
+      "synonimy": [
+        "załamanie światła",
+        "ośrodek",
+        "kąt załamania",
+        "normalna"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Załamanie to zmiana kierunku światła na granicy ośrodków, w których ma różne prędkości."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Gdy światło wchodzi do ośrodka, w którym biegnie wolniej (np. z powietrza do wody lub szkła), załamuje się w stronę normalnej, a odwrotnie – od normalnej. Przy padaniu wzdłuż normalnej kierunek się nie zmienia."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Skutki: pozorne „złamanie” łyżki w szklance, płytsze dno basenu. Doświadczenie: skieruj wiązkę światła na naczynie z wodą i kroplą mleka."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Promień przechodzi ze szkła do powietrza. Jak się załamie?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "W powietrzu światło biegnie szybciej."
+            }
+          ],
+          "odpowiedz": "Od normalnej."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że promień zawsze załamuje się w stronę normalnej.",
+          "poprawnie": "To zależy od tego, w którym ośrodku światło jest wolniejsze."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "optyka/zalamanie.svg",
+          "opis": "Promień z powietrza wchodzi do wody i załamuje się w stronę normalnej: kąt załamania jest mniejszy od kąta padania."
+        }
+      ]
+    },
+    {
+      "id": "optyka.soczewki",
+      "tytul": "Soczewki skupiające i rozpraszające",
+      "temat": "optyka",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.soczewki"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.IX.7",
+        "F.VII-VIII.IX.12a"
+      ],
+      "synonimy": [
+        "soczewka skupiająca",
+        "soczewka rozpraszająca",
+        "ognisko",
+        "lupa"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Soczewka skupiająca (grubsza w środku) skupia promienie równoległe do osi w ognisku. Rozpraszająca (cieńsza w środku) rozbiega je tak, jakby wychodziły z ogniska po stronie, z której padają."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Skupiająca: lupa, aparat, projektor. Rozpraszająca: okulary dla krótkowidzów."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie: lupą skup światło dalekiego okna na kartce – odległość od lupy do plamki to ogniskowa. Soczewka skupiająca może dawać obraz rzeczywisty (na ekranie) lub pozorny powiększony (lupa). Obraz świecy: ustaw na jednej linii świecę, soczewkę skupiającą i ekran, świecę dalej od soczewki niż ogniskowa. Przesuwaj ekran, aż zobaczysz ostry, odwrócony obraz płomienia. Płomień zapalaj tylko pod opieką nauczyciela."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Po przejściu przez soczewkę promienie równoległe rozbiegają się. Jaka to soczewka?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Przedłużenia przecinają się po stronie padania."
+            }
+          ],
+          "odpowiedz": "Rozpraszająca."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że każda soczewka skupia światło.",
+          "poprawnie": "Rozpraszająca je rozbiega."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "optyka/soczewki.svg",
+          "opis": "Góra: soczewka skupiająca skupia promienie równoległe w ognisku za soczewką. Dół: soczewka rozpraszająca je rozbiega."
+        }
+      ],
+      "prerekwizyty": [
+        "optyka.zalamanie"
+      ]
+    },
+    {
+      "id": "optyka.wady-wzroku",
+      "tytul": "Wady wzroku i ich korekcja",
+      "temat": "optyka",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.wady-wzroku"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.IX.8"
+      ],
+      "synonimy": [
+        "krótkowzroczność",
+        "dalekowzroczność",
+        "okulary",
+        "korekcja"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "uwaga",
+          "tekst": "Treść fakultatywna: o tym, czy i w jakim zakresie ją realizować, decyduje nauczyciel."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Krótkowzroczność: obraz dalekich przedmiotów powstaje przed siatkówką. Dalekowzroczność: obraz bliskich przedmiotów powstawałby za siatkówką."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Krótkowzroczność koryguje się soczewkami rozpraszającymi, dalekowzroczność – skupiającymi. Soczewka zmienia bieg promieni tak, by obraz powstał na siatkówce."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Uczeń dobrze czyta z bliska, a nie widzi tablicy. Jakich potrzebuje szkieł?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Kłopot z daleka to krótkowzroczność."
+            }
+          ],
+          "odpowiedz": "Rozpraszających."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Zamieniam: skupiające dla krótkowidza.",
+          "poprawnie": "Krótkowidz – rozpraszające, dalekowidz – skupiające."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "optyka/wady-wzroku.svg",
+          "opis": "Góra: w oku krótkowzrocznym promienie od dalekiego przedmiotu skupiają się przed siatkówką. Dół: w oku dalekowzrocznym promienie od bliskiego przedmiotu skupiałyby się za siatkówką."
+        }
+      ],
+      "prerekwizyty": [
+        "optyka.soczewki"
+      ]
+    },
+    {
+      "id": "optyka.barwy-i-laser",
+      "tytul": "Światło białe, rozszczepienie i laser",
+      "temat": "optyka",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.barwy-i-laser"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.IX.9",
+        "F.VII-VIII.IX.10",
+        "F.VII-VIII.IX.12b"
+      ],
+      "synonimy": [
+        "rozszczepienie światła",
+        "pryzmat",
+        "widmo",
+        "światło białe",
+        "laser",
+        "tęcza"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Światło białe jest mieszaniną barw. Pryzmat je rozszczepia, bo różne barwy załamują się różnie (fiolet najsilniej, czerwień najsłabiej)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Światło lasera jest jednobarwne: po przejściu przez pryzmat załamuje się, ale się nie rozszczepia. Tęcza powstaje przez rozszczepienie światła w kroplach wody."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie: latarką i pryzmatem w ciemnym pokoju uzyskaj pas barw na ekranie. Nie patrz w Słońce ani w laser."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Czy wiązka lasera da tęczę w pryzmacie?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Laser ma jedną barwę."
+            }
+          ],
+          "odpowiedz": "Nie – tylko zmieni kierunek."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że pryzmat „maluje” światło.",
+          "poprawnie": "Barwy były już w świetle białym."
+        },
+        {
+          "id": "e2",
+          "blad": "Celuję laserem w oczy.",
+          "poprawnie": "Nigdy nie kieruj lasera w oczy."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "optyka/pryzmat.svg",
+          "opis": "Światło białe po przejściu przez pryzmat rozdziela się na barwy od czerwonej, która załamuje się najsłabiej, do fioletowej, która załamuje się najsilniej."
+        }
+      ],
+      "prerekwizyty": [
+        "optyka.zalamanie"
+      ]
+    },
+    {
+      "id": "optyka.fale-elektromagnetyczne",
+      "tytul": "Fale elektromagnetyczne",
+      "temat": "optyka",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.fale-elektromagnetyczne"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.IX.11"
+      ],
+      "synonimy": [
+        "radiowe",
+        "mikrofale",
+        "podczerwień",
+        "nadfiolet",
+        "rentgen",
+        "gamma",
+        "widmo elektromagnetyczne"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "uwaga",
+          "tekst": "Treść fakultatywna: o tym, czy i w jakim zakresie ją realizować, decyduje nauczyciel."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Fale elektromagnetyczne nie potrzebują ośrodka i w próżni rozchodzą się z tą samą prędkością (około 300 000 km/s)."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Od najmniejszej częstotliwości: radiowe (radio, telewizja), mikrofale (kuchenka, Wi-Fi, telefony), podczerwień (pilot, kamera termowizyjna), światło widzialne, nadfiolet (lampy UV, opalenizna), rentgenowskie (prześwietlenia), gamma (medycyna, sterylizacja)."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Promieniowanie nadfioletowe, rentgenowskie i gamma może szkodzić, dlatego stosuje się ochronę."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Które fale służą do prześwietleń kości?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Potrzebna duża przenikliwość."
+            }
+          ],
+          "odpowiedz": "Rentgenowskie."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam dźwięk za falę elektromagnetyczną.",
+          "poprawnie": "Dźwięk to fala mechaniczna i potrzebuje ośrodka."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "optyka/widmo-fal.svg",
+          "opis": "Zestawienie od najmniejszej częstotliwości: radiowe, mikrofale, podczerwień, światło widzialne, nadfiolet, rentgenowskie, gamma – częstotliwość rośnie w dół listy.",
+          "podpis": "Częstotliwość rośnie w kierunku strzałki."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,614 @@
+{
+  "temat": "materia",
+  "hasla": [
+    {
+      "id": "materia.gestosc",
+      "tytul": "Masa i gęstość",
+      "temat": "materia",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.gestosc"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.V.1",
+        "F.VII-VIII.V.2",
+        "F.VII-VIII.V.9a"
+      ],
+      "synonimy": [
+        "gęstość substancji",
+        "masa",
+        "objętość",
+        "g/cm³",
+        "kg/m³"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Masa to miara bezwładności ciała, jednostka kg. Gęstość to masa jednostki objętości; jednostki: kg/m³ i g/cm³ (1 g/cm³ = 1000 kg/m³)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Ciała stałe i ciecze mają zwykle dużą gęstość, gazy małą, bo cząsteczki gazu są daleko od siebie."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Wyznaczanie gęstości: masę odczytaj z wagi; objętość prostopadłościanu oblicz z wymiarów (a · b · c), a objętość ciała nieregularnego jako przyrost poziomu wody w cylindrze miarowym."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Gęstość",
+          "zapis": "ρ=\\frac{m}{V}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Masa",
+          "zapis": "m=ρ\\cdot V"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Ciało ma masę 540 g i objętość 200 cm³. Jaka jest gęstość?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "ρ = 540 : 200."
+            }
+          ],
+          "odpowiedz": "2,7 g/cm³."
+        },
+        {
+          "id": "p2",
+          "tresc": "Kamień o masie 52 g po zanurzeniu zmienia poziom wody z 50 cm³ na 70 cm³. Jaka jest jego gęstość?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "V = 70 − 50 = 20 cm³."
+            },
+            {
+              "id": "k2",
+              "tekst": "ρ = 52 : 20."
+            }
+          ],
+          "odpowiedz": "2,6 g/cm³."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Objętość kamienia czytam jako końcowy odczyt cylindra.",
+          "poprawnie": "Odejmij odczyt początkowy."
+        },
+        {
+          "id": "e2",
+          "blad": "Zamieniam g/cm³ na kg/m³, dzieląc przez 1000.",
+          "poprawnie": "Mnożymy przez 1000."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "materia/gestosc-cylinder.svg",
+          "opis": "Dwa cylindry miarowe: przed zanurzeniem kamienia woda sięga 50 cm³, po zanurzeniu 70 cm³; kamień ma objętość 20 cm³."
+        }
+      ]
+    },
+    {
+      "id": "materia.napiecie-powierzchniowe",
+      "tytul": "Siły międzycząsteczkowe i napięcie powierzchniowe",
+      "temat": "materia",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.napiecie-powierzchniowe"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.V.8",
+        "F.VII-VIII.V.9c"
+      ],
+      "synonimy": [
+        "siły międzycząsteczkowe",
+        "krople",
+        "spójność",
+        "menisk"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "uwaga",
+          "tekst": "Treść fakultatywna: o tym, czy i w jakim zakresie ją realizować, decyduje nauczyciel."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Między cząsteczkami działają siły przyciągania. Na powierzchni cieczy powodują napięcie powierzchniowe: powierzchnia zachowuje się jak napięta błona i dąży do jak najmniejszej."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Przykłady: kuliste krople na woskowanym liściu, igła leżąca na wodzie, sklejone mokre szybki, tworzenie kropel przy kranie. Detergent zmniejsza napięcie powierzchniowe."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie: połóż ostrożnie spinacz na wodzie, a potem dodaj obok niego kroplę płynu do naczyń."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Dlaczego mała stalowa igła może leżeć na wodzie, choć stal jest gęstsza od wody?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Utrzymuje ją napięcie powierzchniowe, a nie wypór."
+            },
+            {
+              "id": "k2",
+              "tekst": "Powierzchnia ugina się, lecz nie pęka."
+            }
+          ],
+          "odpowiedz": "Dzięki napięciu powierzchniowemu."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że igła pływa, bo jest lżejsza od wody.",
+          "poprawnie": "Stal tonie po przebiciu powierzchni; utrzymuje ją napięcie powierzchniowe."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "materia/napiecie-powierzchniowe.svg",
+          "opis": "Na woskowanym liściu kropla ma kształt zbliżony do kulistego, a na czystym szkle rozlewa się płasko."
+        }
+      ]
+    },
+    {
+      "id": "materia.cisnienie-i-parcie",
+      "tytul": "Siła parcia i ciśnienie",
+      "temat": "materia",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.cisnienie-i-parcie"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.V.3"
+      ],
+      "synonimy": [
+        "parcie",
+        "nacisk",
+        "paskal",
+        "hPa",
+        "kPa"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Parcie to siła działająca prostopadle na powierzchnię. Ciśnienie to parcie przypadające na jednostkę pola. Jednostka: paskal (1 Pa = 1 N/m²)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Ta sama siła na mniejszej powierzchni daje większe ciśnienie (nóż, igła), na większej – mniejsze (narty, gąsienice)."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "1 cm² = 0,0001 m²; 1 hPa = 100 Pa; 1 kPa = 1000 Pa."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Ciśnienie",
+          "zapis": "p=\\frac{F}{S}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Parcie",
+          "zapis": "F=p\\cdot S"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Siła 200 N działa na powierzchnię 0,5 m². Jakie jest ciśnienie?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "p = 200 : 0,5."
+            }
+          ],
+          "odpowiedz": "400 Pa."
+        },
+        {
+          "id": "p2",
+          "tresc": "Klocek naciska 30 N na 20 cm². Jakie ciśnienie?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "S = 0,002 m²."
+            },
+            {
+              "id": "k2",
+              "tekst": "p = 30 : 0,002."
+            }
+          ],
+          "odpowiedz": "15000 Pa."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Nie zamieniam cm² na m².",
+          "poprawnie": "1 cm² to 0,0001 m²."
+        },
+        {
+          "id": "e2",
+          "blad": "Mylę ciśnienie z siłą.",
+          "poprawnie": "Ciśnienie to siła na jednostkę powierzchni."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "materia/parcie-i-cisnienie.svg",
+          "opis": "Ten sam klocek na dużej ścianie wywiera małe ciśnienie, a ustawiony na małej ścianie większe, choć siła nacisku jest ta sama."
+        }
+      ]
+    },
+    {
+      "id": "materia.cisnienie-atmosferyczne",
+      "tytul": "Ciśnienie atmosferyczne",
+      "temat": "materia",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.cisnienie-atmosferyczne"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.V.4",
+        "F.VII-VIII.V.9b"
+      ],
+      "synonimy": [
+        "atmosfera",
+        "barometr",
+        "hPa",
+        "ciśnienie powietrza"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Ciśnienie atmosferyczne to ciśnienie wywierane przez powietrze otaczające Ziemię. Przy powierzchni morza wynosi około 1013 hPa."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Maleje wraz z wysokością. Mierzy się je barometrem."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenia: odwrócona szklanka z wodą przykryta kartką; zgniatanie puszki po napoju po odpompowaniu powietrza; picie przez słomkę."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Dlaczego po wyssaniu części powietrza ze słomki napój się w niej podnosi?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "W słomce ciśnienie maleje."
+            },
+            {
+              "id": "k2",
+              "tekst": "Powietrze na powierzchnię napoju naciska mocniej."
+            }
+          ],
+          "odpowiedz": "Atmosfera wtłacza napój do słomki."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że słomka „ciągnie” napój bez udziału powietrza.",
+          "poprawnie": "Napój wpycha do góry ciśnienie atmosferyczne."
+        },
+        {
+          "id": "e2",
+          "blad": "Uważam, że ciśnienie działa tylko z góry.",
+          "poprawnie": "Działa we wszystkich kierunkach."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "materia/cisnienie-atmosferyczne.svg",
+          "opis": "Odwrócona szklanka pełna wody przykryta kartką: ciśnienie atmosferyczne naciska kartkę od dołu i woda nie wypływa."
+        }
+      ]
+    },
+    {
+      "id": "materia.prawo-pascala",
+      "tytul": "Prawo Pascala",
+      "temat": "materia",
+      "typ": "twierdzenie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.prawo-pascala"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.V.5",
+        "F.VII-VIII.V.9d"
+      ],
+      "synonimy": [
+        "prasa hydrauliczna",
+        "hydraulika",
+        "przenoszenie ciśnienia"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Prawo Pascala: zwiększenie ciśnienia zewnętrznego powoduje jednakowy przyrost ciśnienia w całej objętości cieczy lub gazu."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Wykorzystują to prasy, podnośniki i hamulce hydrauliczne. Na dużym tłoku ten sam przyrost ciśnienia daje dużą siłę."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie: balonik lub woreczek z wodą z wieloma dziurkami ściśnięty w jednym miejscu – woda tryska we wszystkie strony."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Prasa hydrauliczna",
+          "zapis": "\\frac{F_{1}}{S_{1}}=\\frac{F_{2}}{S_{2}}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Na tłok 2 cm² działa 50 N. Jaką siłę daje tłok 20 cm²?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "p = 50 : 2 = 25 (N/cm²)."
+            },
+            {
+              "id": "k2",
+              "tekst": "F = 25 · 20."
+            }
+          ],
+          "odpowiedz": "500 N."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że przyrost ciśnienia na dużym tłoku jest większy.",
+          "poprawnie": "Jest taki sam; różna jest siła."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "materia/prasa-hydrauliczna.svg",
+          "opis": "Naczynie z cieczą i dwoma tłokami: na mały tłok działa mała siła, a duży tłok wywiera siłę dużą, bo przyrost ciśnienia jest taki sam."
+        }
+      ],
+      "prerekwizyty": [
+        "materia.cisnienie-i-parcie"
+      ]
+    },
+    {
+      "id": "materia.cisnienie-hydrostatyczne",
+      "tytul": "Ciśnienie hydrostatyczne",
+      "temat": "materia",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.cisnienie-hydrostatyczne"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.V.6",
+        "F.VII-VIII.V.9d"
+      ],
+      "synonimy": [
+        "ciśnienie słupa cieczy",
+        "głębokość",
+        "hydrostatyka"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Ciśnienie hydrostatyczne to ciśnienie wywierane przez słup cieczy. Zależy od jej gęstości i głębokości, nie zależy od kształtu naczynia."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Im głębiej, tym większe ciśnienie (dlatego zapora u dołu jest grubsza). W wodzie 10 m głębokości to około 100 kPa dodatkowego ciśnienia."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie: butelka z trzema otworami na różnych wysokościach – z najniższego woda wypływa z największą prędkością. Zasięg strumienia zależy też od wysokości otworu nad podłożem, dlatego najdalej nie musi sięgać strumień z najniższego otworu."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Ciśnienie hydrostatyczne",
+          "zapis": "p=ρ\\cdot g\\cdot h"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Jakie ciśnienie hydrostatyczne jest na głębokości 3 m w wodzie (1000 kg/m³, g = 10 N/kg)?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "p = 1000 · 10 · 3."
+            }
+          ],
+          "odpowiedz": "30000 Pa = 30 kPa."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że w szerszym naczyniu ciśnienie na dnie jest większe.",
+          "poprawnie": "Przy tej samej wysokości i cieczy ciśnienie jest takie samo."
+        },
+        {
+          "id": "e2",
+          "blad": "Wstawiam wysokość w cm.",
+          "poprawnie": "Użyj metrów."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "materia/cisnienie-hydrostatyczne.svg",
+          "opis": "Butelka z wodą stoi na podłożu i ma trzy otwory: z najniższego woda wypływa z największą prędkością, a najdalej sięga strumień środkowy."
+        }
+      ],
+      "prerekwizyty": [
+        "materia.cisnienie-i-parcie"
+      ]
+    },
+    {
+      "id": "materia.wypor-i-plywanie",
+      "tytul": "Siła wyporu i pływanie ciał",
+      "temat": "materia",
+      "typ": "twierdzenie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.wypor-i-plywanie"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.V.7",
+        "F.VII-VIII.V.9e"
+      ],
+      "synonimy": [
+        "prawo Archimedesa",
+        "siła wyporu",
+        "pływanie",
+        "tonięcie"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Prawo Archimedesa: na ciało zanurzone w płynie działa siła wyporu skierowana w górę, o wartości równej ciężarowi wypartego płynu."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Warunek pływania: jeśli wypór (przy całkowitym zanurzeniu) jest większy od ciężaru, ciało wypływa; równy – zawisa; mniejszy – tonie. Ciała pływają, gdy ich średnia gęstość jest mniejsza od gęstości cieczy."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie: zawieś ciało na siłomierzu, odczytaj w powietrzu i po zanurzeniu; różnica to siła wyporu. Zbierz wodę przelaną z naczynia przelewowego i porównaj jej ciężar."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Siła wyporu",
+          "zapis": "F_{w}=ρ\\cdot g\\cdot V",
+          "opis": "$ρ$ – gęstość płynu, $V$ – objętość zanurzonej części."
+        },
+        {
+          "id": "w2",
+          "nazwa": "Z siłomierza",
+          "zapis": "F_{w}=G_{1}-G_{2}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Ciało o objętości 2 dm³ zanurzono całkowicie w wodzie. Jaki wypór?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "V = 0,002 m³."
+            },
+            {
+              "id": "k2",
+              "tekst": "Fw = 1000 · 10 · 0,002."
+            }
+          ],
+          "odpowiedz": "20 N."
+        },
+        {
+          "id": "p2",
+          "tresc": "Siłomierz pokazuje 8 N w powietrzu i 5 N w wodzie. Jaki wypór?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Fw = 8 − 5."
+            }
+          ],
+          "odpowiedz": "3 N."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Do wzoru wstawiam gęstość ciała.",
+          "poprawnie": "Potrzebna jest gęstość płynu i objętość wypartej cieczy."
+        },
+        {
+          "id": "e2",
+          "blad": "Uważam, że ciężkie ciała zawsze toną.",
+          "poprawnie": "Liczy się średnia gęstość, nie sama masa."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "materia/sila-wyporu.svg",
+          "opis": "Siłomierz pokazuje 8 N w powietrzu i 5 N, gdy ciało zanurzone w wodzie; różnica 3 N to siła wyporu."
+        }
+      ],
+      "prerekwizyty": [
+        "materia.cisnienie-hydrostatyczne"
+      ]
+    }
+  ]
+}

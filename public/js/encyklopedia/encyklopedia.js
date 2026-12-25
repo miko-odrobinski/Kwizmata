@@ -1,7 +1,7 @@
 // Punkt wejścia Encyklopedii: wczytuje dane, łączy kontrolki (szukanie, filtry) z adresem (#…) i widokiem.
 
 import { wczytajPodstawy, utworzLadowarkeHasel } from './dane.js';
-import { zbudujModel, odczytajStan, doHasha, znajdzKlase, znajdzDzial, filtryAktywne, TEMATY, RODZAJE, KLASY } from './logika.js';
+import { zbudujModel, odczytajStan, doHasha, znajdzKlase, znajdzDzial, filtryAktywne, ustawSlowniki, TEMATY, RODZAJE, KLASY } from './logika.js';
 import { utworzWidok, nazwaKlasy, el } from './widok.js';
 import { utworzRenderer } from './matematyka.js';
 import { utworzNawigacje } from '../aplikacja/nawigacja-kompendium.js';
@@ -31,6 +31,7 @@ async function start() {
     korzen.appendChild(b);
     return;
   }
+  ustawSlowniki(dane.indeks);
   const model = zbudujModel(dane.program, dane.indeks, dane.mapa, dane.plan);
   const widok = utworzWidok({
     doc, model, renderer: utworzRenderer(dane.format), ladowarka: utworzLadowarkeHasel(pobierz), korzen, stanEl: $('enc-stan'),
@@ -67,7 +68,7 @@ async function start() {
     ({ stan, uwagi } = odczytajStan(location.hash, model));
     synchronizuj();
     wstecz.disabled = !nawigacja.moznaWrocic();
-    doc.title = 'Kompendium matematyczne – Kwizmata';
+    doc.title = doc.body.dataset.tytul ?? 'Kompendium matematyczne – Kwizmata';
     return widok.pokaz(stan, uwagi, { fokus, odswiez: () => odswiez(false) });
   }
 

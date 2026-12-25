@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; script-src 'self'; style-src 'self'" />
+  <meta name="theme-color" content="#0B0B0F" />
+  <title>Kwizmata – quiz z fizyki</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <script type="module" src="../js/quiz.js"></script>
+</head>
+<body data-przedmiot="fizyka" data-menu="../fizyka.html">
+  <noscript><p>Quiz wymaga włączonego JavaScriptu.</p></noscript>
+  <main class="quiz-container">
+    <h1>Quiz z fizyki</h1>
+
+    <section id="ekran-konfiguracja">
+      <form id="konfiguracja" autocomplete="off">
+        <fieldset>
+          <legend>Klasa</legend>
+          <div class="rzad klasy">
+            <label class="wybor"><input type="radio" name="klasa" value="7" checked /><span>VII</span></label>
+            <label class="wybor"><input type="radio" name="klasa" value="8" /><span>VIII</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Działy</legend>
+          <label class="wybor"><input type="checkbox" id="wszystkie" checked /><span>Wszystkie działy</span></label>
+          <div id="dzialy"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Liczba pytań</legend>
+          <div class="rzad" id="liczby"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Poziom trudności</legend>
+          <div class="rzad">
+            <label class="wybor"><input type="radio" name="poziom" value="1" checked /><span class="gwiazdki" aria-hidden="true">✦</span><span>Łatwy</span></label>
+            <label class="wybor"><input type="radio" name="poziom" value="2" /><span class="gwiazdki" aria-hidden="true">✦✦</span><span>Średni</span></label>
+            <label class="wybor"><input type="radio" name="poziom" value="3" /><span class="gwiazdki" aria-hidden="true">✦✦✦</span><span>Trudny</span></label>
+          </div>
+        </fieldset>
+
+        <p id="blad" class="incorrect" role="alert"></p>
+        <p class="podpowiedz">Na każde pytanie przypadają 2 minuty.</p>
+        <button type="submit" id="generuj" class="glowny" disabled>Rozpocznij quiz</button>
+      </form>
+    </section>
+
+    <section id="ekran-braki" hidden>
+      <p id="braki-opis" role="alert"></p>
+      <button type="button" id="rozpocznij-mimo" class="glowny"></button>
+      <button type="button" id="wroc">Wróć do konfiguracji</button>
+    </section>
+
+    <section id="ekran-quiz" hidden>
+      <div id="pasek">
+        <span id="time-left" role="timer"></span>
+        <span id="postep"></span>
+        <span class="linia" aria-hidden="true"><i id="linia-postepu"></i></span>
+      </div>
+
+      <div id="result" role="status"></div>
+      <button type="button" id="nowy-quiz-gora" class="glowny" hidden>Nowy quiz</button>
+
+      <form id="quiz-form" autocomplete="off"></form>
+
+      <div class="button-row">
+        <button type="button" id="send-button" class="glowny">Zakończ quiz</button>
+        <button type="button" id="nowy-quiz" class="glowny" hidden>Nowy quiz</button>
+      </div>
+    </section>
+
+    <dialog id="potwierdzenie" aria-labelledby="potwierdz-tytul">
+      <h2 id="potwierdz-tytul">Zakończyć quiz?</h2>
+      <p id="potwierdz-opis"></p>
+      <button type="button" id="potwierdz-nie" class="glowny">Wróć do pytań</button>
+      <button type="button" id="potwierdz-tak" class="grozny">Zakończ</button>
+    </dialog>
+
+    <dialog id="wyjscie" aria-labelledby="wyjscie-opis">
+      <p id="wyjscie-opis">Czy na pewno chcesz opuścić quiz?
+        Twój postęp zostanie utracony.</p>
+      <button type="button" id="zostan" class="glowny" autofocus>Zostań w quizie</button>
+      <button type="button" id="opusc" class="grozny">Opuść quiz</button>
+    </dialog>
+
+    <!-- Przycisk na dole -->
+    <button type="button" class="do-menu">‹ Wróć do menu</button>
+  </main>
+</body>
+</html>

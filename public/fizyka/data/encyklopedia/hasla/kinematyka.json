@@ -1,0 +1,581 @@
+{
+  "temat": "kinematyka",
+  "hasla": [
+    {
+      "id": "kinematyka.wzglednosc-tor-droga",
+      "tytul": "Względność ruchu, tor i droga",
+      "temat": "kinematyka",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.wzglednosc-tor-droga"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.II.1",
+        "F.VII-VIII.II.2"
+      ],
+      "synonimy": [
+        "układ odniesienia",
+        "spoczynek i ruch",
+        "tor ruchu",
+        "przemieszczenie a droga"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Ruch to zmiana położenia ciała względem innego ciała (układu odniesienia) w czasie."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Tor to linia, po której porusza się ciało. Droga to długość przebytego odcinka toru."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Ruch jest względny: pasażer w pociągu spoczywa względem wagonu, a porusza się względem peronu."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Tor może być prostoliniowy (winda) lub krzywoliniowy (kamień na sznurku)."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Biegacz obiega raz bieżnię o długości 400 m i wraca na start. Jaką drogę przebył?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Droga to długość toru."
+            },
+            {
+              "id": "k2",
+              "tekst": "Jedno okrążenie ma 400 m."
+            }
+          ],
+          "odpowiedz": "400 m, choć punkt końcowy pokrywa się ze startem."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uznaję, że droga to odległość w linii prostej od startu.",
+          "poprawnie": "Droga to długość całego toru."
+        },
+        {
+          "id": "e2",
+          "blad": "Mówię „ciało spoczywa” bez podania, względem czego.",
+          "poprawnie": "Zawsze wskaż ciało odniesienia."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "kinematyka/tor-i-droga.svg",
+          "opis": "Z punktu A do punktu B prowadzi kręta ścieżka (tor). Długość ścieżki to droga, a przerywany odcinek AB to odległość w linii prostej."
+        }
+      ]
+    },
+    {
+      "id": "kinematyka.predkosc",
+      "tytul": "Prędkość i jej jednostki",
+      "temat": "kinematyka",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.predkosc"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.II.3",
+        "F.VII-VIII.II.4"
+      ],
+      "synonimy": [
+        "szybkość",
+        "km/h",
+        "m/s",
+        "prędkość średnia",
+        "droga i czas"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Wartość prędkości w ruchu prostoliniowym to droga przebyta w jednostce czasu. Prędkość jest wektorem, ma też kierunek i zwrot."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Jednostką SI jest m/s. 1 m/s = 3,6 km/h: aby z m/s otrzymać km/h, mnożymy przez 3,6, a odwrotnie – dzielimy."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Jednostki czasu: 1 min = 60 s, 1 h = 60 min = 3600 s. Przed obliczeniami ujednolić jednostki."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Prędkość",
+          "zapis": "v=\\frac{s}{t}",
+          "opis": "$v$ – prędkość, $s$ – droga, $t$ – czas."
+        },
+        {
+          "id": "w2",
+          "nazwa": "Droga",
+          "zapis": "s=v\\cdot t"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Czas",
+          "zapis": "t=\\frac{s}{v}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Rowerzysta przejechał 900 m w 3 minuty. Jaka jest jego prędkość w m/s i km/h?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "3 min = 180 s."
+            },
+            {
+              "id": "k2",
+              "tekst": "v = 900 : 180 = 5 m/s."
+            },
+            {
+              "id": "k3",
+              "tekst": "5 · 3,6 = 18 km/h."
+            }
+          ],
+          "odpowiedz": "5 m/s, czyli 18 km/h."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Dzielę drogę w metrach przez czas w minutach i podaję m/s.",
+          "poprawnie": "Zamień minuty na sekundy (lub użyj m/min)."
+        },
+        {
+          "id": "e2",
+          "blad": "Zamieniam km/h na m/s mnożąc przez 3,6.",
+          "poprawnie": "Z km/h na m/s dzielimy przez 3,6."
+        }
+      ],
+      "powiazane": [
+        "kinematyka.ruch-jednostajny",
+        "kinematyka.wyznaczanie-predkosci"
+      ]
+    },
+    {
+      "id": "kinematyka.ruch-jednostajny",
+      "tytul": "Ruch jednostajny prostoliniowy",
+      "temat": "kinematyka",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.ruch-jednostajny"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.II.5"
+      ],
+      "synonimy": [
+        "ruch ze stałą prędkością",
+        "jednostajny prostoliniowy"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Ruch jednostajny to ruch, w którym droga przebyta w jednostkowych przedziałach czasu jest stała."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "W ruchu jednostajnym prostoliniowym prędkość ma stałą wartość, a droga jest wprost proporcjonalna do czasu."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Na wykresie drogi od czasu taki ruch daje ukośną prostą, a na wykresie prędkości od czasu – linię poziomą."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Droga w ruchu jednostajnym",
+          "zapis": "s=v\\cdot t"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Ciało w ruchu jednostajnym przebywa 6 m w 2 s. Ile przebędzie w 10 s?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "v = 6 : 2 = 3 m/s."
+            },
+            {
+              "id": "k2",
+              "tekst": "s = 3 · 10 = 30 m."
+            }
+          ],
+          "odpowiedz": "30 m."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uznaję ruch za jednostajny, bo odbywa się po prostej.",
+          "poprawnie": "Jednostajność dotyczy równych dróg w równych czasach, nie kształtu toru."
+        }
+      ],
+      "prerekwizyty": [
+        "kinematyka.predkosc"
+      ]
+    },
+    {
+      "id": "kinematyka.wykresy-ruchu",
+      "tytul": "Wykresy drogi i prędkości od czasu",
+      "temat": "kinematyka",
+      "typ": "metoda",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.wykresy-ruchu"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.II.6"
+      ],
+      "synonimy": [
+        "wykres s(t)",
+        "wykres v(t)",
+        "ruch odcinkami jednostajny",
+        "postój"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Ruch odcinkami jednostajny składa się z części, w których prędkość jest stała, ale może się różnić między odcinkami."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Na wykresie s(t): nachylenie prostej pokazuje prędkość, odcinek poziomy to postój. Na wykresie v(t) droga to pole pod wykresem (prostokąt: v · Δt)."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Aby narysować wykres: zrób tabelę czas–droga (lub czas–prędkość), dobierz skalę, podpisz osie z jednostkami, zaznacz punkty i połącz je."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Prędkość z wykresu s(t)",
+          "zapis": "v=\\frac{\\text{zmiana drogi}}{\\text{zmiana czasu}}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Droga z wykresu v(t)",
+          "zapis": "s=v\\cdot t",
+          "opis": "Dla odcinka o stałej prędkości."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Na wykresie s(t): 0–4 s droga rośnie od 0 do 12 m, 4–7 s stoi na 12 m, 7–10 s rośnie do 24 m. Jakie są prędkości?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "I odcinek: 12 : 4 = 3 m/s."
+            },
+            {
+              "id": "k2",
+              "tekst": "II odcinek: droga się nie zmienia, więc 0 m/s."
+            },
+            {
+              "id": "k3",
+              "tekst": "III odcinek: (24 − 12) : 3 = 4 m/s."
+            }
+          ],
+          "odpowiedz": "3 m/s, 0 m/s, 4 m/s."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Czytam z poziomego odcinka s(t), że ciało jedzie ze stałą prędkością.",
+          "poprawnie": "Poziomy odcinek s(t) to postój."
+        },
+        {
+          "id": "e2",
+          "blad": "Obliczam prędkość z s(t) jako droga końcowa : czas końcowy na każdym odcinku.",
+          "poprawnie": "Licz przyrost drogi przez przyrost czasu na danym odcinku."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "kinematyka/droga-od-czasu.svg",
+          "opis": "Wykres drogi od czasu z trzema odcinkami: od 0 do 4 s droga rośnie do 12 m, od 4 do 7 s nie zmienia się, od 7 do 10 s rośnie do 24 m."
+        }
+      ],
+      "prerekwizyty": [
+        "kinematyka.predkosc"
+      ]
+    },
+    {
+      "id": "kinematyka.przyspieszenie",
+      "tytul": "Ruch jednostajnie zmienny i przyspieszenie",
+      "temat": "kinematyka",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.przyspieszenie"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.II.7",
+        "F.VII-VIII.II.8"
+      ],
+      "synonimy": [
+        "ruch jednostajnie przyspieszony",
+        "ruch jednostajnie opóźniony",
+        "opóźnienie",
+        "zmiana prędkości"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Ruch jednostajnie przyspieszony: wartość prędkości rośnie w jednostkowych przedziałach czasu o tę samą wartość. Jednostajnie opóźniony: maleje o tę samą wartość."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Przyspieszenie to zmiana prędkości w jednostce czasu. Jednostka: m/s²."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Przyspieszenie 2 m/s² oznacza, że w każdej sekundzie prędkość zmienia się o 2 m/s. W ruchu opóźnionym przyspieszenie ma zwrot przeciwny do prędkości."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Zmiana prędkości",
+          "zapis": "Δv=a\\cdot Δt"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Przyspieszenie",
+          "zapis": "a=\\frac{Δv}{Δt}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Samochód przyspiesza od 10 m/s do 22 m/s w 4 s. Jakie ma przyspieszenie?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Δv = 22 − 10 = 12 m/s."
+            },
+            {
+              "id": "k2",
+              "tekst": "a = 12 : 4 = 3 m/s²."
+            }
+          ],
+          "odpowiedz": "3 m/s²."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Dzielę prędkość końcową przez czas, pomijając początkową.",
+          "poprawnie": "Liczy się zmiana prędkości: końcowa minus początkowa."
+        },
+        {
+          "id": "e2",
+          "blad": "Zapisuję przyspieszenie w m/s.",
+          "poprawnie": "Jednostką przyspieszenia jest m/s²."
+        }
+      ],
+      "prerekwizyty": [
+        "kinematyka.predkosc"
+      ]
+    },
+    {
+      "id": "kinematyka.wykresy-predkosci",
+      "tytul": "Przyspieszenie z wykresu prędkości",
+      "temat": "kinematyka",
+      "typ": "metoda",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.wykresy-predkosci"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.II.9"
+      ],
+      "synonimy": [
+        "wykres prędkości od czasu",
+        "przyspieszenie z wykresu"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "uwaga",
+          "tekst": "Treść fakultatywna: o tym, czy i w jakim zakresie ją realizować, decyduje nauczyciel."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Wykres v(t) pokazuje, jak zmienia się prędkość w czasie. W ruchu jednostajnie zmiennym jest to odcinek ukośny."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Z wykresu odczytujesz prędkość na początku i na końcu przedziału, obliczasz Δv i dzielisz przez Δt. Linia opadająca oznacza ruch opóźniony."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Przyspieszenie z wykresu",
+          "zapis": "a=\\frac{v_{2}-v_{1}}{t_{2}-t_{1}}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Na wykresie v(t) prędkość rośnie od 2 m/s do 10 m/s w czasie 4 s. Jakie jest przyspieszenie?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Δv = 10 − 2 = 8 m/s."
+            },
+            {
+              "id": "k2",
+              "tekst": "a = 8 : 4 = 2 m/s²."
+            }
+          ],
+          "odpowiedz": "2 m/s²."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Traktuję poziomy odcinek v(t) jako postój.",
+          "poprawnie": "Poziomy odcinek v(t) powyżej zera to ruch ze stałą prędkością."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "kinematyka/predkosc-od-czasu.svg",
+          "opis": "Wykres prędkości od czasu: od 0 do 4 s prędkość rośnie równomiernie od 2 do 10 m/s, potem od 4 do 8 s jest stała i wynosi 10 m/s."
+        }
+      ],
+      "prerekwizyty": [
+        "kinematyka.przyspieszenie"
+      ]
+    },
+    {
+      "id": "kinematyka.wyznaczanie-predkosci",
+      "tytul": "Doświadczalne wyznaczanie prędkości",
+      "temat": "kinematyka",
+      "typ": "metoda",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.wyznaczanie-predkosci"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.II.18b"
+      ],
+      "synonimy": [
+        "doświadczenie z prędkością",
+        "pomiar prędkości",
+        "analiza wideo",
+        "stoper"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Prędkość wyznacza się doświadczalnie przez pomiar drogi i czasu (albo analizę nagrania wideo) i obliczenie ich ilorazu."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Przebieg: wyznacz na torze odcinek o znanej długości, zmierz czas przejazdu kilka razy, oblicz średni czas i prędkość v = s : t."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Z nagrania obok przymiaru odczytujesz położenia na kolejnych klatkach; klatki są w równych odstępach czasu."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Prędkość z pomiaru",
+          "zapis": "v=\\frac{s}{t}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Autko przejechało 1,2 m w czasach 2,4 s, 2,6 s i 2,5 s. Jaka jest jego prędkość?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Średni czas: (2,4 + 2,6 + 2,5) : 3 = 2,5 s."
+            },
+            {
+              "id": "k2",
+              "tekst": "v = 1,2 : 2,5 = 0,48 m/s."
+            }
+          ],
+          "odpowiedz": "0,48 m/s."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Liczę prędkość dla każdego czasu i dodaję wyniki.",
+          "poprawnie": "Oblicz średni czas (albo średnią z prędkości), nie sumę."
+        },
+        {
+          "id": "e2",
+          "blad": "Zapisuję centymetry i sekundy, a wynik podaję w m/s.",
+          "poprawnie": "Zamień centymetry na metry przed dzieleniem."
+        }
+      ],
+      "prerekwizyty": [
+        "kinematyka.predkosc"
+      ]
+    }
+  ]
+}

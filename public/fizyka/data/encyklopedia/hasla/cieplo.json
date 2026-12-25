@@ -1,0 +1,357 @@
+{
+  "temat": "cieplo",
+  "hasla": [
+    {
+      "id": "cieplo.temperatura",
+      "tytul": "Temperatura i skale temperatur",
+      "temat": "cieplo",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.temperatura"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.IV.1",
+        "F.VII-VIII.IV.2"
+      ],
+      "synonimy": [
+        "Celsjusz",
+        "Kelvin",
+        "równowaga termiczna",
+        "zero bezwzględne"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Temperatura opisuje, czy ciała są w równowadze termicznej. Ciała o równej temperaturze po zetknięciu nie wymieniają ciepła netto."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Skala Kelvina ma ten sam rozmiar działki co Celsjusza, a zero kelwinów to zero bezwzględne (−273,15 °C)."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Ciepło przepływa samorzutnie od ciała o wyższej temperaturze do ciała o niższej. Zmiana temperatury o 1 °C to zmiana o 1 K."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Przeliczenie",
+          "zapis": "T=t+273{,}15",
+          "opis": "$T$ w kelwinach, $t$ w stopniach Celsjusza. W szkolnych obliczeniach często $273$."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Ile to kelwinów: 27 °C? Przyjmij T = t + 273.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "T = 27 + 273."
+            }
+          ],
+          "odpowiedz": "300 K."
+        },
+        {
+          "id": "p2",
+          "tresc": "Ile stopni Celsjusza to 250 K?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "t = 250 − 273."
+            }
+          ],
+          "odpowiedz": "−23 °C."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Piszę „°K”.",
+          "poprawnie": "Jednostką jest K, bez znaku stopnia."
+        },
+        {
+          "id": "e2",
+          "blad": "Uważam, że przyrost o 5 °C to przyrost o 278 K.",
+          "poprawnie": "Przyrost temperatury jest taki sam w obu skalach."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "cieplo/skale-temperatur.svg",
+          "opis": "Termometr z dwiema skalami: 100 °C odpowiada 373 K, 0 °C odpowiada 273 K, a minus 273 °C odpowiada 0 K."
+        }
+      ]
+    },
+    {
+      "id": "cieplo.energia-wewnetrzna",
+      "tytul": "Energia wewnętrzna, ciepło i praca",
+      "temat": "cieplo",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.energia-wewnetrzna"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.IV.3",
+        "F.VII-VIII.IV.4",
+        "F.VII-VIII.IV.8c"
+      ],
+      "synonimy": [
+        "ciepło",
+        "praca a energia wewnętrzna",
+        "ruch cząsteczek",
+        "teoria cząsteczkowa"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Energia wewnętrzna to suma energii ruchu cząsteczek i ich oddziaływań. Ciepło to energia przekazywana z powodu różnicy temperatur."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Im wyższa temperatura, tym większa średnia energia kinetyczna chaotycznego ruchu cząsteczek."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Energię wewnętrzną można zmienić na dwa sposoby: wykonując pracę (np. tarcie, sprężanie, kucie) lub przekazując ciepło."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenia: potrzyj dłonie (praca) – ogrzeją się; wstaw łyżkę do gorącej herbaty (ciepło) – nagrzeje się."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Dlaczego pompka rowerowa nagrzewa się przy pompowaniu?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Tłok spręża powietrze – wykonuje pracę."
+            },
+            {
+              "id": "k2",
+              "tekst": "Praca zwiększa energię wewnętrzną gazu, który ogrzewa pompkę."
+            }
+          ],
+          "odpowiedz": "Bo energia wewnętrzna rośnie przez wykonanie pracy."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Mówię, że ciało „ma ciepło”.",
+          "poprawnie": "Ciało ma energię wewnętrzną; ciepło to energia przekazywana."
+        },
+        {
+          "id": "e2",
+          "blad": "Uważam, że temperatura i energia wewnętrzna to to samo.",
+          "poprawnie": "Więcej wody przy tej samej temperaturze ma większą energię wewnętrzną."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "cieplo/energia-wewnetrzna.svg",
+          "opis": "Energię wewnętrzną można zwiększyć na dwa sposoby: przez pracę, np. tarcie, oraz przez przekaz ciepła, np. z płomienia."
+        }
+      ],
+      "prerekwizyty": [
+        "cieplo.temperatura"
+      ]
+    },
+    {
+      "id": "cieplo.przewodnictwo-i-konwekcja",
+      "tytul": "Przewodnictwo cieplne i konwekcja",
+      "temat": "cieplo",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.przewodnictwo-i-konwekcja"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.IV.5",
+        "F.VII-VIII.IV.6",
+        "F.VII-VIII.IV.8b"
+      ],
+      "synonimy": [
+        "przewodnik ciepła",
+        "izolator cieplny",
+        "prądy konwekcyjne",
+        "izolacja termiczna"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Przewodnictwo cieplne to przekaz energii między cząsteczkami bez przenoszenia materii. Konwekcja to przenoszenie energii z przepływającą cieczą lub gazem."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Dobre przewodniki: metale. Izolatory: styropian, drewno, wełna, nieruchome powietrze. Izolacja cieplna ogranicza straty energii w budynkach i termosach."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Cieplejsza ciecz lub gaz są zwykle mniej gęste i unoszą się, chłodniejsze opadają – powstaje prąd konwekcyjny."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Pokaz konwekcji: wrzuć kryształek barwnika do wody ogrzewanej od dołu i obserwuj ruch zabarwionej cieczy."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie: ogrzewaj równocześnie jednakowe pręty z metalu, drewna i plastiku i sprawdź, który koniec nagrzeje się pierwszy."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Dlaczego czajnik ma plastikową rączkę?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Plastik słabo przewodzi ciepło."
+            },
+            {
+              "id": "k2",
+              "tekst": "Ręka się nie parzy."
+            }
+          ],
+          "odpowiedz": "Jest izolatorem."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że metal jest „zimniejszy” niż drewno w tym samym pokoju.",
+          "poprawnie": "Mają tę samą temperaturę; metal szybciej odbiera ciepło z dłoni."
+        },
+        {
+          "id": "e2",
+          "blad": "Konwekcję przypisuję ciałom stałym.",
+          "poprawnie": "Konwekcja wymaga przepływu materii."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "cieplo/konwekcja.svg",
+          "opis": "Garnek z wodą ogrzewany od dołu: ogrzana woda płynie w górę przy środku, a chłodniejsza opada przy ściankach."
+        }
+      ],
+      "prerekwizyty": [
+        "cieplo.energia-wewnetrzna"
+      ]
+    },
+    {
+      "id": "cieplo.stany-skupienia",
+      "tytul": "Zmiany stanów skupienia",
+      "temat": "cieplo",
+      "typ": "zestawienie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.stany-skupienia"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.IV.7",
+        "F.VII-VIII.IV.8a"
+      ],
+      "synonimy": [
+        "topnienie",
+        "krzepnięcie",
+        "parowanie",
+        "skraplanie",
+        "sublimacja",
+        "resublimacja",
+        "wrzenie"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Topnienie: stały → ciekły. Krzepnięcie: ciekły → stały. Parowanie: ciekły → gazowy. Skraplanie: gazowy → ciekły. Sublimacja: stały → gazowy. Resublimacja: gazowy → stały."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Wrzenie to gwałtowne parowanie w całej objętości cieczy, w określonej temperaturze (zależnej od ciśnienia)."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Podczas topnienia i wrzenia czystej substancji dostarczane ciepło nie zmienia temperatury – energia zmienia układ cząsteczek."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenia: ogrzewaj lód z wodą i mierz temperaturę; obserwuj wrzenie wody; nad parującą wodą trzymaj chłodny talerzyk, by zobaczyć skraplanie."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Na zimnej szybie w domu pojawiają się kropelki. Jakie to zjawisko?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Para wodna styka się z zimną powierzchnią."
+            },
+            {
+              "id": "k2",
+              "tekst": "Zmienia się z gazu w ciecz."
+            }
+          ],
+          "odpowiedz": "Skraplanie."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że wrząca woda jest coraz gorętsza, gdy grzeję dłużej.",
+          "poprawnie": "Przy stałym ciśnieniu temperatura wrzenia się nie zmienia."
+        },
+        {
+          "id": "e2",
+          "blad": "Mylę sublimację z resublimacją.",
+          "poprawnie": "Sublimacja idzie od stałego do gazu, resublimacja odwrotnie."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "cieplo/przemiany-stanow.svg",
+          "opis": "Trzy stany: stały, ciekły, gazowy. Topnienie i krzepnięcie łączą stały z ciekłym, parowanie i skraplanie ciekły z gazowym, sublimacja i resublimacja stały z gazowym."
+        },
+        {
+          "id": "g2",
+          "plik": "cieplo/topnienie.svg",
+          "opis": "Wykres temperatury ogrzewanego lodu: rośnie od minus 20 do 0 stopni, przez 4 minuty topnienia pozostaje 0 stopni, potem rośnie.",
+          "podpis": "Pozioma część to topnienie: temperatura nie rośnie mimo dostarczania ciepła."
+        }
+      ]
+    }
+  ]
+}

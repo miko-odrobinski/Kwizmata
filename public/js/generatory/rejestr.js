@@ -64,7 +64,8 @@ const WEDLUG_ID = new Map(GENERATORY.map((g) => [g.id, g]));
 // dzięki czemu silnik wymienia go w "braki".
 // Ta sama klasa może mieć osobne wpisy dla różnych podstaw ("wersjaPodstawy",
 // domyślnie z nagłówka programu); bez "wersja" wybierany jest pierwszy.
-export function generatoryZProgramu(program, { klasa, dzialy, wersja } = {}) {
+// "wedlugId" pozwala innemu przedmiotowi użyć tego samego mapowania z własnym zestawem generatorów.
+export function generatoryZProgramu(program, { klasa, dzialy, wersja } = {}, wedlugId = WEDLUG_ID) {
   const opisKlasy = program.klasy.find((k) => k.klasa === klasa
     && (!wersja || (k.wersjaPodstawy ?? program.wersjaPodstawy) === wersja));
   const dostepne = opisKlasy?.dzialy ?? [];
@@ -73,7 +74,7 @@ export function generatoryZProgramu(program, { klasa, dzialy, wersja } = {}) {
   for (const dzial of dostepne.filter((d) => wybrane.includes(d.id))) {
     for (const zagadnienie of dzial.zagadnienia) {
       for (const id of zagadnienie.generatory) {
-        const g = WEDLUG_ID.get(id);
+        const g = wedlugId.get(id);
         generatory.push(
           g
             // "poziomy" z programu zawęża poziomy dostępne w danej klasie.

@@ -142,7 +142,8 @@ export function walidujHaslo(h, ctx) {
       else if (t === h.tytul) e(`tytulyKlasowe.${kl}`, 'wariant jest równy tytułowi globalnemu – usuń go');
     }
   }
-  if ('temat' in h && !TEMATY.includes(h.temat)) e('temat', `temat spoza listy: ${TEMATY.join(', ')}`);
+  const tematy = ctx?.tematy ?? TEMATY;
+  if ('temat' in h && !tematy.includes(h.temat)) e('temat', `temat spoza listy: ${tematy.join(', ')}`);
   if ('typ' in h && !TYPY.includes(h.typ)) e('typ', `typ spoza listy: ${TYPY.join(', ')}`);
 
   let klasy = [];
@@ -296,7 +297,7 @@ export function walidujHaslo(h, ctx) {
 // Zwraca { bledy: [{plik, hasloId, sciezka, kod, komunikat}], hasla: [...] } – posortowane deterministycznie.
 export function waliduj(pliki, program, opcje = {}) {
   const bledy = [];
-  const ctx = { zagadnienia: zagadnieniaProgramu(program), kody: kodyWymagan(program), czytajGrafike: opcje.czytajGrafike };
+  const ctx = { zagadnienia: zagadnieniaProgramu(program), kody: kodyWymagan(program), czytajGrafike: opcje.czytajGrafike, tematy: opcje.tematy };
   const dodaj = (plik, hasloId, b) => bledy.push({ plik, hasloId: hasloId ?? null, sciezka: b.sciezka ?? '', kod: b.kod, komunikat: b.komunikat });
   const hasla = [];
   const idy = new Map();

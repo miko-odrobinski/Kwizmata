@@ -1,0 +1,357 @@
+{
+  "temat": "energia",
+  "hasla": [
+    {
+      "id": "energia.praca",
+      "tytul": "Praca mechaniczna",
+      "temat": "energia",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.praca"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.III.1"
+      ],
+      "synonimy": [
+        "praca mechaniczna",
+        "dżul",
+        "J"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Praca mechaniczna jest wykonywana, gdy siła powoduje przemieszczenie ciała w swoim kierunku. Jednostka: dżul (1 J = 1 N · 1 m)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Jeśli ciało stoi albo siła jest prostopadła do kierunku ruchu, ta siła nie wykonuje pracy. Zapisany niżej wzór dotyczy siły o kierunku zgodnym z przesunięciem."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Praca",
+          "zapis": "W=F\\cdot s"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Siła 50 N przesuwa skrzynię o 4 m w swoim kierunku. Jaką pracę wykonała?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "W = F · s = 50 · 4."
+            }
+          ],
+          "odpowiedz": "200 J."
+        },
+        {
+          "id": "p2",
+          "tresc": "Plecak o masie 8 kg podniesiono o 1,5 m. Jaką pracę wykonano? (g = 10 N/kg)",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "F = 8 · 10 = 80 N."
+            },
+            {
+              "id": "k2",
+              "tekst": "W = 80 · 1,5."
+            }
+          ],
+          "odpowiedz": "120 J."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Twierdzę, że trzymając ciężar nieruchomo wykonuję pracę mechaniczną.",
+          "poprawnie": "Bez przemieszczenia praca na tym ciele wynosi zero."
+        },
+        {
+          "id": "e2",
+          "blad": "Wstawiam masę zamiast siły.",
+          "poprawnie": "Siłę ciężkości obliczamy: m · g."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "energia/praca-sily.svg",
+          "opis": "Skrzynia przesunięta o drogę s w kierunku działania siły F; praca to iloczyn siły i drogi."
+        }
+      ]
+    },
+    {
+      "id": "energia.moc",
+      "tytul": "Moc",
+      "temat": "energia",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.moc"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.III.2"
+      ],
+      "synonimy": [
+        "wat",
+        "W",
+        "kilowat",
+        "szybkość pracy"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Moc to praca wykonana w jednostce czasu. Jednostka: wat (1 W = 1 J/s); 1 kW = 1000 W."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Urządzenie o większej mocy wykonuje tę samą pracę szybciej. Mocy nie należy mylić z energią ani pracą."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Moc",
+          "zapis": "P=\\frac{W}{t}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Praca z mocy",
+          "zapis": "W=P\\cdot t"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Silnik wykonał 1800 J w 6 s. Jaką ma moc?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "P = W : t = 1800 : 6."
+            }
+          ],
+          "odpowiedz": "300 W."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uznaję, że większa praca zawsze oznacza większą moc.",
+          "poprawnie": "O mocy decyduje także czas."
+        },
+        {
+          "id": "e2",
+          "blad": "Podaję czas w minutach do wzoru z watami.",
+          "poprawnie": "Zamień minuty na sekundy."
+        }
+      ],
+      "prerekwizyty": [
+        "energia.praca"
+      ]
+    },
+    {
+      "id": "energia.rodzaje-energii",
+      "tytul": "Energia kinetyczna i potencjalna",
+      "temat": "energia",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.rodzaje-energii"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.III.3",
+        "F.VII-VIII.III.4"
+      ],
+      "synonimy": [
+        "energia kinetyczna",
+        "energia potencjalna grawitacji",
+        "energia potencjalna sprężystości",
+        "Ek",
+        "Ep"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Energia to zdolność do wykonania pracy. Jednostka: dżul."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Energia kinetyczna – związana z ruchem. Energia potencjalna grawitacji – z wysokością nad wybranym poziomem. Potencjalna sprężystości – z odkształceniem sprężystym."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Praca wykonana nad ciałem zmienia jego energię. Jeśli podnosisz ciało ze stałą prędkością, wykonana praca równa jest przyrostowi energii potencjalnej."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Zmianę energii kinetycznej obliczamy jako różnicę wartości końcowej i początkowej, a nie przez podstawienie różnicy prędkości."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Energia potencjalna grawitacji (zmiana)",
+          "zapis": "ΔE_{p}=m\\cdot g\\cdot h"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Energia kinetyczna",
+          "zapis": "E_{k}=\\frac{m\\cdot v^{2}}{2}"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Praca a energia",
+          "zapis": "W=ΔE"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Ciało o masie 2 kg porusza się z prędkością 3 m/s. Jaka jest jego energia kinetyczna?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "v² = 9."
+            },
+            {
+              "id": "k2",
+              "tekst": "Ek = 2 · 9 : 2."
+            }
+          ],
+          "odpowiedz": "9 J."
+        },
+        {
+          "id": "p2",
+          "tresc": "O ile rośnie Ep ciała 5 kg podniesionego o 2 m? (g = 10 N/kg)",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "ΔEp = 5 · 10 · 2."
+            }
+          ],
+          "odpowiedz": "100 J."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Przy dwukrotnie większej prędkości energia rośnie dwa razy.",
+          "poprawnie": "Rośnie cztery razy, bo v jest w kwadracie."
+        },
+        {
+          "id": "e2",
+          "blad": "Mylę energię potencjalną sprężystości z grawitacyjną.",
+          "poprawnie": "Sprężysta wynika z odkształcenia, grawitacyjna z położenia."
+        }
+      ],
+      "prerekwizyty": [
+        "energia.praca"
+      ]
+    },
+    {
+      "id": "energia.zasada-zachowania-energii",
+      "tytul": "Zasada zachowania energii",
+      "temat": "energia",
+      "typ": "twierdzenie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.zasada-zachowania-energii"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.III.5"
+      ],
+      "synonimy": [
+        "przemiany energii",
+        "zachowanie energii",
+        "energia mechaniczna"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Zasada zachowania energii: energia nie powstaje i nie znika, może zmieniać formy lub przechodzić z ciała na ciało. W układzie izolowanym całkowita energia jest stała."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Bez oporów energia mechaniczna (kinetyczna + potencjalna) jest stała. Z oporami część zamienia się w energię wewnętrzną i dźwięk."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "W wahadle w skrajnych położeniach przeważa energia potencjalna, w najniższym – kinetyczna."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Bez oporów",
+          "zapis": "E_{k}+E_{p}=\\text{const}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Spadek z wysokości h (start z spoczynku)",
+          "zapis": "m\\cdot g\\cdot h=\\frac{m\\cdot v^{2}}{2}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Kulka spada z 5 m bez oporów. Jaką ma prędkość przy ziemi? (g = 10 m/s²)",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "v² = 2 · g · h = 100."
+            },
+            {
+              "id": "k2",
+              "tekst": "v = 10 m/s."
+            }
+          ],
+          "odpowiedz": "10 m/s."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że energia „znika” przy tarciu.",
+          "poprawnie": "Zamienia się w energię wewnętrzną."
+        },
+        {
+          "id": "e2",
+          "blad": "Wynik zależy mi od masy przy spadku bez oporów.",
+          "poprawnie": "Masa skraca się po obu stronach."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "energia/wahadlo-energia.svg",
+          "opis": "Wahadło: w skrajnych położeniach energia potencjalna jest największa, a w najniższym kinetyczna."
+        }
+      ],
+      "prerekwizyty": [
+        "energia.rodzaje-energii"
+      ]
+    }
+  ]
+}

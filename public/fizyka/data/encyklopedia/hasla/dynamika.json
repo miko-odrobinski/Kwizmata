@@ -1,0 +1,590 @@
+{
+  "temat": "dynamika",
+  "hasla": [
+    {
+      "id": "dynamika.sila-jako-wektor",
+      "tytul": "Siła jako wektor i rodzaje sił",
+      "temat": "dynamika",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.sila-jako-wektor"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.II.10",
+        "F.VII-VIII.II.11"
+      ],
+      "synonimy": [
+        "wektor",
+        "siła ciężkości",
+        "siła nacisku",
+        "siła sprężystości",
+        "opory ruchu",
+        "tarcie",
+        "niuton"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Siła jest miarą oddziaływania ciała na inne ciało. Jest wielkością wektorową: ma wartość, kierunek, zwrot i punkt przyłożenia. Jednostka: niuton (N)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Przykłady: siła ciężkości (przyciąganie Ziemi), siła nacisku (ciało na podłoże), siła sprężystości (rozciągnięta sprężyna), siły oporu ruchu (tarcie, opór powietrza – przeciwne do ruchu)."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Na rysunku siłę przedstawia strzałka przyłożona do ciała, na które działa; długość strzałki (w skali) pokazuje wartość."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "W skali 1 cm ↔ 10 N siła ma strzałkę 3 cm. Jaka jest jej wartość?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Jeden centymetr to 10 N."
+            },
+            {
+              "id": "k2",
+              "tekst": "3 · 10 = 30."
+            }
+          ],
+          "odpowiedz": "30 N."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Rysuję siłę nacisku ciała na stół jako działającą na ciało.",
+          "poprawnie": "Siła nacisku działa na stół (na podłoże)."
+        },
+        {
+          "id": "e2",
+          "blad": "Podaję tylko wartość siły.",
+          "poprawnie": "Do opisu potrzebne są też kierunek, zwrot i punkt przyłożenia."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "dynamika/wektor-sily.svg",
+          "opis": "Sanki ciągnięte w prawo. Strzałka siły ma punkt przyłożenia na sankach, kierunek poziomy, zwrot w prawo i wartość 30 N."
+        }
+      ]
+    },
+    {
+      "id": "dynamika.sila-wypadkowa",
+      "tytul": "Siła wypadkowa i siły równoważące się",
+      "temat": "dynamika",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.sila-wypadkowa"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.II.12"
+      ],
+      "synonimy": [
+        "wypadkowa",
+        "równowaga sił",
+        "składanie sił"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Siła wypadkowa to siła, która działając sama, dałaby taki sam skutek jak wszystkie siły razem."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Siły równoważą się, gdy działają na to samo ciało i ich wypadkowa jest równa zeru."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Dla sił o jednakowym kierunku: o tym samym zwrocie wartości dodajemy, o przeciwnym – odejmujemy od większej mniejszą; wypadkowa ma zwrot większej."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Jak narysować siły: 1) zaznacz ciało i punkt przyłożenia; 2) wybierz skalę, np. 1 cm ↔ 10 N; 3) od punktu przyłożenia narysuj strzałkę każdej siły w jej kierunku i ze zwrotem, o długości zgodnej ze skalą; 4) wypadkową sił o jednym kierunku narysuj osobną strzałką. Siły równoważące się mają ten sam kierunek i wartość, przeciwne zwroty i działają na to samo ciało."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Zwroty zgodne",
+          "zapis": "F_{w}=F_{1}+F_{2}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Zwroty przeciwne",
+          "zapis": "F_{w}=F_{1}-F_{2}",
+          "opis": "Przy $F_{1} \\ge F_{2}$, zwrot jak $F_{1}$."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "W prawo działa 40 N, w lewo 15 N. Jaka jest wypadkowa?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "40 − 15 = 25 N."
+            },
+            {
+              "id": "k2",
+              "tekst": "Większa siła działa w prawo."
+            }
+          ],
+          "odpowiedz": "25 N w prawo."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Dodaję wartości sił o przeciwnych zwrotach.",
+          "poprawnie": "Siły przeciwne odejmujemy."
+        },
+        {
+          "id": "e2",
+          "blad": "Siły na dwóch różnych ciałach uznaję za równoważące.",
+          "poprawnie": "Równoważą się tylko siły działające na to samo ciało."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "dynamika/sila-wypadkowa.svg",
+          "opis": "Na skrzynię działa w prawo siła 40 N, a w lewo siła 15 N. Wypadkowa ma 25 N i zwrot w prawo."
+        }
+      ],
+      "prerekwizyty": [
+        "dynamika.sila-jako-wektor"
+      ]
+    },
+    {
+      "id": "dynamika.pierwsza-zasada",
+      "tytul": "Pierwsza zasada dynamiki",
+      "temat": "dynamika",
+      "typ": "twierdzenie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.pierwsza-zasada"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.II.14",
+        "F.VII-VIII.II.18a"
+      ],
+      "synonimy": [
+        "I zasada dynamiki",
+        "zasada bezwładności",
+        "bezwładność"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Pierwsza zasada dynamiki: jeśli na ciało nie działają siły lub działające siły się równoważą, to ciało pozostaje w spoczynku albo porusza się ruchem jednostajnym prostoliniowym."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Bezwładność to dążenie ciała do zachowania swojego stanu ruchu. Dlatego pasażerowie pochylają się przy hamowaniu."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie: szybko wyszarpnij kartkę spod monety – moneta prawie nie zmieni położenia. Wózek na bardzo gładkim torze po popchnięciu toczy się niemal ze stałą prędkością."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Spadochroniarz opada ze stałą prędkością. Co można powiedzieć o siłach?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Ruch jest jednostajny prostoliniowy."
+            },
+            {
+              "id": "k2",
+              "tekst": "Zatem siła wypadkowa jest zerowa."
+            }
+          ],
+          "odpowiedz": "Opór powietrza równoważy ciężar."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że do ruchu jednostajnego potrzebna jest siła w kierunku ruchu.",
+          "poprawnie": "Siła jest potrzebna do zmiany prędkości; przy równowadze sił ciało porusza się dalej."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "dynamika/rownowaga-spadochron.svg",
+          "opis": "Spadochroniarz opada ze stałą prędkością: siła oporu powietrza w górę i siła ciężkości w dół mają równe długości."
+        }
+      ],
+      "prerekwizyty": [
+        "dynamika.sila-wypadkowa"
+      ]
+    },
+    {
+      "id": "dynamika.druga-zasada",
+      "tytul": "Masa, bezwładność i druga zasada dynamiki",
+      "temat": "dynamika",
+      "typ": "twierdzenie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.druga-zasada"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.II.15",
+        "F.VII-VIII.II.18a"
+      ],
+      "synonimy": [
+        "II zasada dynamiki",
+        "F = m a",
+        "bezwładność i masa"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Druga zasada dynamiki: przyspieszenie ciała jest wprost proporcjonalne do siły wypadkowej i odwrotnie proporcjonalne do masy; ma zwrot taki jak siła."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Masa jest miarą bezwładności ciała."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie: ten sam wózek ciągnij różnymi siłami – większa siła daje większe przyspieszenie. Potem tą samą siłą ciągnij wózek obciążony – przyspieszenie maleje."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Druga zasada dynamiki",
+          "zapis": "F=m\\cdot a",
+          "opis": "$F$ to siła wypadkowa."
+        },
+        {
+          "id": "w2",
+          "nazwa": "Przyspieszenie",
+          "zapis": "a=\\frac{F}{m}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Na wózek o masie 4 kg działa siła ciągnąca 20 N, a opory wynoszą 8 N. Jakie ma przyspieszenie?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Wypadkowa: 20 − 8 = 12 N."
+            },
+            {
+              "id": "k2",
+              "tekst": "a = 12 : 4 = 3 m/s²."
+            }
+          ],
+          "odpowiedz": "3 m/s²."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Do wzoru wstawiam tylko siłę ciągnącą, pomijając opory.",
+          "poprawnie": "Wstawiamy siłę wypadkową."
+        },
+        {
+          "id": "e2",
+          "blad": "Mylę masę (kg) z siłą ciężkości (N).",
+          "poprawnie": "Masa to własność ciała; siła ciężkości to siła."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "dynamika/druga-zasada.svg",
+          "opis": "Ta sama siła działa na lekki i ciężki wózek: lekki ma większe przyspieszenie, ciężki mniejsze."
+        }
+      ],
+      "prerekwizyty": [
+        "dynamika.sila-wypadkowa",
+        "kinematyka.przyspieszenie"
+      ]
+    },
+    {
+      "id": "dynamika.trzecia-zasada",
+      "tytul": "Trzecia zasada dynamiki",
+      "temat": "dynamika",
+      "typ": "twierdzenie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.trzecia-zasada"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.II.13",
+        "F.VII-VIII.II.18a"
+      ],
+      "synonimy": [
+        "III zasada dynamiki",
+        "akcja i reakcja",
+        "wzajemne oddziaływanie"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Trzecia zasada dynamiki: jeśli ciało A działa na ciało B siłą, to ciało B działa na A siłą o tej samej wartości i tym samym kierunku, lecz przeciwnym zwrocie."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Obie siły powstają w tym samym oddziaływaniu i działają na różne ciała, więc się nie równoważą."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie: połącz dwa siłomierze i pociągnij – oba pokażą tę samą wartość. Dwoje uczniów na deskorolkach odpychających się odjeżdża w przeciwne strony."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Piłka o masie 0,5 kg uderza w ścianę siłą 30 N. Jaką siłą ściana działa na piłkę?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "To oddziaływanie piłka–ściana."
+            },
+            {
+              "id": "k2",
+              "tekst": "Wartości obu sił są równe."
+            }
+          ],
+          "odpowiedz": "30 N, w stronę od ściany."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że cięższe ciało działa większą siłą.",
+          "poprawnie": "Siły wzajemne są równe; różne są skutki (przyspieszenia)."
+        },
+        {
+          "id": "e2",
+          "blad": "Nazywam parą akcja–reakcja ciężar książki i siłę stołu.",
+          "poprawnie": "Te dwie siły działają na tę samą książkę. Para to nacisk książki na stół i siła stołu na książkę."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "dynamika/trzecia-zasada.svg",
+          "opis": "Dwoje łyżwiarzy odpycha się: na każdego działa siła o tej samej wartości i przeciwnym zwrocie."
+        }
+      ]
+    },
+    {
+      "id": "dynamika.ciezar-i-spadek",
+      "tytul": "Siła ciężkości i spadek swobodny",
+      "temat": "dynamika",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.ciezar-i-spadek"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.II.16",
+        "F.VII-VIII.II.17"
+      ],
+      "synonimy": [
+        "ciężar",
+        "przyspieszenie grawitacyjne",
+        "g",
+        "spadek swobodny",
+        "masa a ciężar"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Siła ciężkości to siła, którą Ziemia (lub inne ciało niebieskie) przyciąga ciało. Zależy od masy i przyspieszenia grawitacyjnego g."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Spadek swobodny to ruch pod działaniem samej siły ciężkości (bez oporów) – jednostajnie przyspieszony z przyspieszeniem g, niezależnym od masy."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Na Ziemi g ≈ 9,81 m/s², w zadaniach szkolnych zwykle przyjmuje się 10 m/s² (10 N/kg). W powietrzu lekkie i duże ciała hamują opory."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Siła ciężkości",
+          "zapis": "F=m\\cdot g"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Prędkość po czasie t (start z spoczynku)",
+          "zapis": "v=g\\cdot t"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Ile wynosi siła ciężkości działająca na plecak o masie 6 kg? (g = 10 N/kg)",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "F = m · g = 6 · 10."
+            }
+          ],
+          "odpowiedz": "60 N."
+        },
+        {
+          "id": "p2",
+          "tresc": "Jaką prędkość ma kamień po 3 s spadku swobodnego? (g = 10 m/s²)",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "v = g · t = 10 · 3."
+            }
+          ],
+          "odpowiedz": "30 m/s."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Sądzę, że cięższy kamień spada swobodnie szybciej.",
+          "poprawnie": "Bez oporów powietrza przyspieszenie nie zależy od masy."
+        },
+        {
+          "id": "e2",
+          "blad": "Zapisuję masę w niutonach.",
+          "poprawnie": "Masę podajemy w kilogramach, siłę w niutonach."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "dynamika/spadek-swobodny.svg",
+          "opis": "Kulka w kolejnych sekundach spada coraz niżej; odległości między kolejnymi położeniami rosną, bo prędkość rośnie."
+        }
+      ],
+      "prerekwizyty": [
+        "dynamika.druga-zasada"
+      ]
+    },
+    {
+      "id": "dynamika.pomiar-sily",
+      "tytul": "Wyznaczanie siły siłomierzem i wagą",
+      "temat": "dynamika",
+      "typ": "metoda",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "fiz7.pomiar-sily"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.II.18c"
+      ],
+      "synonimy": [
+        "siłomierz",
+        "dynamometr",
+        "waga",
+        "skala przyrządu"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Wartość siły wyznacza się siłomierzem (rozciągnięcie sprężyny) albo z masy odczytanej na wadze: F = m · g."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Przed pomiarem sprawdź, czy siłomierz wskazuje zero. Nie przekraczaj zakresu. Odczytaj wartość jednej działki, a potem wynik."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Siła ciężkości z odczytu wagi",
+          "zapis": "F=m\\cdot g"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Odczyt ze skali",
+          "zapis": "F=n\\cdot d",
+          "opis": "$n$ – liczba działek, $d$ – wartość działki."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Działka siłomierza to 0,5 N, a wskaźnik stoi na 7. działce. Jaka to siła?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "F = 7 · 0,5."
+            }
+          ],
+          "odpowiedz": "3,5 N."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Trzymam siłomierz poziomo przy ważeniu ciała.",
+          "poprawnie": "Siłę ciężkości mierzymy z siłomierzem zawieszonym pionowo."
+        },
+        {
+          "id": "e2",
+          "blad": "Odczytuję liczbę działek jako niutony.",
+          "poprawnie": "Uwzględnij wartość jednej działki."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "dynamika/silomierz.svg",
+          "opis": "Siłomierz sprężynowy z zawieszonym ciężarkiem: wskaźnik pokazuje wartość siły na skali w niutonach."
+        }
+      ]
+    }
+  ]
+}

@@ -12,6 +12,10 @@ import { czesciRysunku, odpowiedzLiterowa } from './generatory/rysunki.js';
 const LITERY = ['A', 'B', 'C', 'D'];
 const $ = (id) => document.getElementById(id);
 
+// Strona innego przedmiotu (body data-przedmiot, data-menu) korzysta z tego samego quizu; bez atrybutów to matematyka.
+const MENU = document.body.dataset.menu ?? 'matematyka.html';
+let przedmiot; // undefined = matematyka (domyślne argumenty logiki)
+let rysunkiPytania; // inny przedmiot podaje własne rysunki
 let program = null;
 let encyklopedia = null; // { mapa, indeks } – opcjonalne: bez nich quiz działa jak dotąd, tylko bez linków
 let pytania = [];
@@ -82,7 +86,7 @@ function odswiezWszystkie() {
 function pokazDzialy() {
   const poprzednie = new Map(polaDzialow().map((p) => [p.value, p.checked]));
   $('dzialy').replaceChildren(
-    ...dzialyDoWyboru(program, wybranyPoziom(), wybranaKlasa()).map((d) => {
+    ...dzialyDoWyboru(program, wybranyPoziom(), wybranaKlasa(), przedmiot).map((d) => {
       const pole = element('div', 'dzial');
       const etykieta = element('label', 'wybor');
       const input = element('input');
@@ -139,7 +143,7 @@ function generuj(zdarzenie) {
   try {
     wynik = przygotujQuiz(program, {
       dzialy, liczba, poziom: wybranyPoziom(), klasa: wybranaKlasa(),
-    });
+    }, undefined, przedmiot);
   } catch (blad) {
     console.error(blad);
     $('blad').textContent = 'Nie udało się przygotować pytań. Spróbuj ponownie.';
@@ -165,7 +169,7 @@ function kartaPytania(pytanie, i) {
   const karta = element('fieldset', 'question');
   karta.id = `pytanie-${i}`;
   karta.append(element('legend', '', `Pytanie ${i + 1} z ${pytania.length}`), wzor('p', 'tresc', pytanie.tresc));
-  karta.append(...czesciRysunku(pytanie, element));
+  karta.append(...(rysunkiPytania ? rysunkiPytania(pytanie, element) : czesciRysunku(pytanie, element)));
   pytanie.odpowiedzi.forEach((odpowiedz, j) => {
     const etykieta = element('label', 'wybor option-line');
     const input = element('input');
@@ -309,8 +313,8 @@ function opuscQuiz() {
   window.removeEventListener('beforeunload', ostrzezPrzedWyjsciem);
   nowyQuiz();
   // Menu zastępuje wpis-strażnika, więc nie zostaje on w historii.
-  if (history.state?.straz) location.replace('matematyka.html');
-  else location.href = 'matematyka.html';
+  if (history.state?.straz) location.replace(MENU);
+  else location.href = MENU;
 }
 
 // --- Start ---
@@ -354,9 +358,14 @@ async function uruchom() {
   document.addEventListener('visibilitychange', tik);
   window.addEventListener('pageshow', tik);
   // Skrypt MathJax ładuje się asynchronicznie i może być gotowy po quizie.
-  $('MathJax-script').addEventListener('load', () => window.MathJax.startup.promise.then(skladajWzory));
+  $('MathJax-script')?.addEventListener('load', () => window.MathJax.startup.promise.then(skladajWzory));
 
   try {
+    if (document.body.dataset.przedmiot === 'fizyka') {
+      const modul = await import('../fizyka/js/przedmiot.js');
+      przedmiot = modul.FIZYKA;
+      rysunkiPytania = modul.czesciRysunku;
+    }
     const odpowiedz = await fetch('data/program.json');
     if (!odpowiedz.ok) throw new Error(`HTTP ${odpowiedz.status}`);
     program = await odpowiedz.json();

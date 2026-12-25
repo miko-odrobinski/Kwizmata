@@ -1,0 +1,287 @@
+{
+  "temat": "magnetyzm",
+  "hasla": [
+    {
+      "id": "magnetyzm.magnesy-i-kompas",
+      "tytul": "Magnesy, igła magnetyczna i kompas",
+      "temat": "magnetyzm",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.magnesy-i-kompas"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VII.1",
+        "F.VII-VIII.VII.2",
+        "F.VII-VIII.VII.7a"
+      ],
+      "synonimy": [
+        "bieguny magnesu",
+        "kompas",
+        "igła magnetyczna",
+        "pole magnetyczne Ziemi"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Magnes stały ma dwa bieguny: północny (N) i południowy (S). Jednoimienne się odpychają, różnoimienne przyciągają. Po przełamaniu magnesu każda część ma oba bieguny."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Igła kompasu to mały magnes; jej koniec N wskazuje w przybliżeniu geograficzną północ. Ziemia jest jak wielki magnes: w pobliżu geograficznej północy leży biegun magnetyczny o charakterze S, a w pobliżu południowego – o charakterze N."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie: zbliżaj różne bieguny magnesu do igły i obserwuj, który koniec się przyciąga."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Północny biegun magnesu zbliżono do północnego końca igły. Co się stanie?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Bieguny jednoimienne."
+            }
+          ],
+          "odpowiedz": "Koniec igły zostanie odepchnięty."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Nazywam bieguny magnesu „plusem” i „minusem”.",
+          "poprawnie": "Bieguny magnetyczne to N i S, nie ładunki."
+        },
+        {
+          "id": "e2",
+          "blad": "Sądzę, że można oddzielić sam biegun N.",
+          "poprawnie": "Każdy kawałek magnesu ma oba bieguny."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "magnetyzm/bieguny-magnesow.svg",
+          "opis": "Magnesy sztabkowe: bieguny jednoimienne N i N odpychają się, różnoimienne N i S przyciągają."
+        }
+      ]
+    },
+    {
+      "id": "magnetyzm.materialy-magnetyczne",
+      "tytul": "Magnesy a materiały magnetyczne",
+      "temat": "magnetyzm",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.materialy-magnetyczne"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VII.3"
+      ],
+      "synonimy": [
+        "żelazo",
+        "stal",
+        "namagnesowanie",
+        "ferromagnetyk"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Materiały magnetyczne, np. żelazo (i stal), nikiel, kobalt, są silnie przyciągane przez magnes. Miedź, aluminium, drewno, plastik praktycznie nie."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Żelazny przedmiot przy magnesie sam się namagnesowuje i może przyciągać kolejne. Magnetyzm działa przez cienkie niemagnetyczne przegrody, np. papier."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Zastosowania: sortowanie stali w recyklingu, uszczelki drzwi lodówek, zamknięcia, dźwigi na złomowisku (elektromagnesy)."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Magnes przyciąga spinacz, a ten drugi spinacz. Dlaczego?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Pierwszy spinacz się namagnesował."
+            }
+          ],
+          "odpowiedz": "Działa jak mały magnes."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że magnes przyciąga każdy metal.",
+          "poprawnie": "Miedzi i aluminium praktycznie nie przyciąga."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "magnetyzm/namagnesowanie.svg",
+          "opis": "Magnes przyciąga stalowe spinacze; spinacz przy magnesie sam się namagnesowuje i przyciąga kolejny. Miedzianej blaszki nie przyciąga."
+        }
+      ],
+      "prerekwizyty": [
+        "magnetyzm.magnesy-i-kompas"
+      ]
+    },
+    {
+      "id": "magnetyzm.przewodnik-z-pradem",
+      "tytul": "Przewodnik z prądem i igła magnetyczna",
+      "temat": "magnetyzm",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.przewodnik-z-pradem"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VII.4",
+        "F.VII-VIII.VII.7b"
+      ],
+      "synonimy": [
+        "doświadczenie Oersteda",
+        "igła przy przewodniku",
+        "pole magnetyczne prądu"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Przewodnik, w którym płynie prąd, oddziałuje magnetycznie: odchyla pobliską igłę magnetyczną."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Odchylenie znika po wyłączeniu prądu, zmienia zwrot po zmianie kierunku prądu i rośnie przy większym natężeniu."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie: nad igłą kompasu rozciągnij równolegle przewód i na krótko połącz go z baterią przez opornik lub żarówkę. Nie używaj napięcia sieci."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zmieniono bieguny baterii w obwodzie nad kompasem. Co się stanie z igłą?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Kierunek prądu się odwrócił."
+            }
+          ],
+          "odpowiedz": "Odchyli się w przeciwną stronę."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że przewód działa na igłę, bo jest z miedzi.",
+          "poprawnie": "Działa prąd; sama miedź nie jest magnetyczna."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "magnetyzm/igla-i-przewodnik.svg",
+          "opis": "Po lewej bez prądu igła kompasu jest równoległa do przewodnika; po prawej przy płynącym prądzie odchyla się w bok."
+        }
+      ],
+      "prerekwizyty": [
+        "magnetyzm.magnesy-i-kompas"
+      ]
+    },
+    {
+      "id": "magnetyzm.elektromagnes-i-silnik",
+      "tytul": "Elektromagnes i silnik elektryczny",
+      "temat": "magnetyzm",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.elektromagnes-i-silnik"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VII.5",
+        "F.VII-VIII.VII.6"
+      ],
+      "synonimy": [
+        "elektromagnes",
+        "zwojnica",
+        "silnik elektryczny",
+        "rdzeń"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "uwaga",
+          "tekst": "Treść fakultatywna: o tym, czy i w jakim zakresie ją realizować, decyduje nauczyciel."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Elektromagnes to zwojnica z prądem, zwykle z żelaznym rdzeniem. Działa, gdy płynie prąd, a jego bieguny zależą od kierunku prądu."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Siłę elektromagnesu zwiększa więcej zwojów, większy prąd i żelazny rdzeń. Zastosowania: dźwigi, dzwonki, zamki, przekaźniki, głośniki."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Silniki elektryczne działają dzięki oddziaływaniu magnetycznemu: elektromagnesy i magnesy przyciągają się i odpychają, obracając wirnik."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Co się zmieni w elektromagnesie po odwróceniu baterii?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Zmienia się kierunek prądu."
+            }
+          ],
+          "odpowiedz": "Bieguny N i S zamieniają się miejscami."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że elektromagnes działa też bez prądu jak zwykły magnes.",
+          "poprawnie": "Bez prądu prawie nie przyciąga."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "magnetyzm/elektromagnes.svg",
+          "opis": "Zwojnica nawinięta na żelazny gwóźdź połączona z baterią i wyłącznikiem przyciąga spinacze, gdy płynie prąd."
+        }
+      ],
+      "prerekwizyty": [
+        "magnetyzm.przewodnik-z-pradem"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1273 @@
+{
+  "przedmiot": "fizyka",
+  "wersjaPodstawy": "pp2017",
+  "zrodlo": {
+    "publikator": "Dz.U. 2017 poz. 356, zał. nr 2 w brzmieniu nadanym przez Dz.U. 2024 poz. 996 (FIZYKA)",
+    "zmiany": [
+      "Dz.U. 2024 poz. 996 – nowe brzmienie załącznika nr 2 od 1.09.2024",
+      "Dz.U. 2025 poz. 378 i 1052 – bez zmian w fizyce",
+      "Dz.U. 2026 poz. 378, § 4 ust. 2 – podstawa z 2017 r. obowiązuje w klasach VII–VIII w roku 2026/2027 (klasa VIII do 2029/2030)"
+    ],
+    "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/996/text.pdf",
+    "urlStosowania": "https://api.sejm.gov.pl/eli/acts/DU/2026/378/text.pdf"
+  },
+  "uwagaPodzial": "Podstawa programowa określa wymagania fizyki łącznie dla klas VII–VIII. Podział na klasy w Kwizmacie jest dydaktyczny, a nie urzędowy.",
+  "wymagania": {
+    "F.VII-VIII.I.1": {
+      "opis": "wyodrębnianie informacji z tekstów, tabel, diagramów, wykresów i schematów"
+    },
+    "F.VII-VIII.I.2": {
+      "opis": "wyodrębnianie zjawiska z kontekstu, czynniki istotne i nieistotne"
+    },
+    "F.VII-VIII.I.3": {
+      "opis": "przeprowadzanie obserwacji, pomiarów i doświadczeń na podstawie opisu"
+    },
+    "F.VII-VIII.I.4": {
+      "opis": "opis przebiegu doświadczenia, kluczowe kroki i rola przyrządów"
+    },
+    "F.VII-VIII.I.5": {
+      "opis": "niepewność pomiarowa i zapis wyniku z jednostką i niepewnością"
+    },
+    "F.VII-VIII.I.6": {
+      "opis": "obliczenia i zaokrąglanie do zadanej liczby cyfr znaczących"
+    },
+    "F.VII-VIII.I.7": {
+      "opis": "przeliczanie wielokrotności i podwielokrotności (mikro–mega)"
+    },
+    "F.VII-VIII.I.8": {
+      "opis": "rozpoznawanie zależności rosnącej, malejącej i proporcjonalności prostej"
+    },
+    "F.VII-VIII.I.9": {
+      "opis": "zasady bezpieczeństwa podczas obserwacji, pomiarów i doświadczeń"
+    },
+    "F.VII-VIII.II.1": {
+      "opis": "względność ruchu"
+    },
+    "F.VII-VIII.II.2": {
+      "opis": "tor i droga"
+    },
+    "F.VII-VIII.II.3": {
+      "opis": "przeliczanie jednostek czasu"
+    },
+    "F.VII-VIII.II.4": {
+      "opis": "prędkość w ruchu prostoliniowym, jednostki, związek prędkości z drogą i czasem"
+    },
+    "F.VII-VIII.II.5": {
+      "opis": "ruch jednostajny"
+    },
+    "F.VII-VIII.II.6": {
+      "opis": "wykresy drogi i prędkości od czasu dla ruchu odcinkami jednostajnego"
+    },
+    "F.VII-VIII.II.7": {
+      "opis": "ruch jednostajnie przyspieszony i jednostajnie opóźniony"
+    },
+    "F.VII-VIII.II.8": {
+      "opis": "przyspieszenie i związek Δv = a·Δt"
+    },
+    "F.VII-VIII.II.9": {
+      "opis": "zmiana prędkości i przyspieszenie z wykresu prędkości od czasu",
+      "fakultatywne": true
+    },
+    "F.VII-VIII.II.10": {
+      "opis": "siła jako wielkość wektorowa i jej jednostka"
+    },
+    "F.VII-VIII.II.11": {
+      "opis": "rodzaje sił: ciężkości, nacisku, sprężystości, oporów ruchu"
+    },
+    "F.VII-VIII.II.12": {
+      "opis": "siła wypadkowa i siły równoważące się"
+    },
+    "F.VII-VIII.II.13": {
+      "opis": "trzecia zasada dynamiki"
+    },
+    "F.VII-VIII.II.14": {
+      "opis": "pierwsza zasada dynamiki"
+    },
+    "F.VII-VIII.II.15": {
+      "opis": "masa, bezwładność i druga zasada dynamiki"
+    },
+    "F.VII-VIII.II.16": {
+      "opis": "spadek swobodny"
+    },
+    "F.VII-VIII.II.17": {
+      "opis": "siła ciężkości, masa i przyspieszenie grawitacyjne"
+    },
+    "F.VII-VIII.II.18a": {
+      "opis": "doświadczenia ilustrujące zasady dynamiki"
+    },
+    "F.VII-VIII.II.18b": {
+      "opis": "doświadczalne wyznaczanie prędkości"
+    },
+    "F.VII-VIII.II.18c": {
+      "opis": "doświadczalne wyznaczanie wartości siły"
+    },
+    "F.VII-VIII.III.1": {
+      "opis": "praca mechaniczna"
+    },
+    "F.VII-VIII.III.2": {
+      "opis": "moc"
+    },
+    "F.VII-VIII.III.3": {
+      "opis": "energia kinetyczna, potencjalna grawitacji i sprężystości; praca a zmiana energii"
+    },
+    "F.VII-VIII.III.4": {
+      "opis": "zmiana energii potencjalnej grawitacji i energii kinetycznej"
+    },
+    "F.VII-VIII.III.5": {
+      "opis": "zasada zachowania energii"
+    },
+    "F.VII-VIII.IV.1": {
+      "opis": "temperatura i równowaga termiczna"
+    },
+    "F.VII-VIII.IV.2": {
+      "opis": "skale Celsjusza i Kelvina"
+    },
+    "F.VII-VIII.IV.3": {
+      "opis": "zmiana energii wewnętrznej przez pracę i ciepło"
+    },
+    "F.VII-VIII.IV.4": {
+      "opis": "temperatura a średnia energia kinetyczna cząsteczek"
+    },
+    "F.VII-VIII.IV.5": {
+      "opis": "przewodnictwo cieplne i izolacja"
+    },
+    "F.VII-VIII.IV.6": {
+      "opis": "konwekcja"
+    },
+    "F.VII-VIII.IV.7": {
+      "opis": "zmiany stanów skupienia; topnienie i wrzenie"
+    },
+    "F.VII-VIII.IV.8a": {
+      "opis": "doświadczenia: topnienie, wrzenie, skraplanie"
+    },
+    "F.VII-VIII.IV.8b": {
+      "opis": "doświadczenie: przewodnictwo cieplne materiałów"
+    },
+    "F.VII-VIII.IV.8c": {
+      "opis": "doświadczenia: wzrost temperatury wskutek ciepła lub pracy"
+    },
+    "F.VII-VIII.V.1": {
+      "opis": "masa i gęstość; gęstość a budowa mikroskopowa"
+    },
+    "F.VII-VIII.V.2": {
+      "opis": "obliczenia: gęstość, masa, objętość"
+    },
+    "F.VII-VIII.V.3": {
+      "opis": "siła parcia i ciśnienie"
+    },
+    "F.VII-VIII.V.4": {
+      "opis": "ciśnienie atmosferyczne"
+    },
+    "F.VII-VIII.V.5": {
+      "opis": "prawo Pascala"
+    },
+    "F.VII-VIII.V.6": {
+      "opis": "ciśnienie hydrostatyczne"
+    },
+    "F.VII-VIII.V.7": {
+      "opis": "siła wyporu, prawo Archimedesa, warunek pływania"
+    },
+    "F.VII-VIII.V.8": {
+      "opis": "siły międzycząsteczkowe, napięcie powierzchniowe, krople",
+      "fakultatywne": true
+    },
+    "F.VII-VIII.V.9a": {
+      "opis": "doświadczalne wyznaczanie gęstości"
+    },
+    "F.VII-VIII.V.9b": {
+      "opis": "demonstracja istnienia ciśnienia atmosferycznego"
+    },
+    "F.VII-VIII.V.9c": {
+      "opis": "demonstracja konwekcji i napięcia powierzchniowego",
+      "fakultatywne": true
+    },
+    "F.VII-VIII.V.9d": {
+      "opis": "demonstracja prawa Pascala i ciśnienia hydrostatycznego"
+    },
+    "F.VII-VIII.V.9e": {
+      "opis": "demonstracja prawa Archimedesa i wyznaczanie siły wyporu"
+    },
+    "F.VII-VIII.VI.1": {
+      "opis": "elektryzowanie przez potarcie i dotyk; przemieszczanie elektronów"
+    },
+    "F.VII-VIII.VI.2": {
+      "opis": "oddziaływanie ładunków"
+    },
+    "F.VII-VIII.VI.3": {
+      "opis": "przewodniki i izolatory"
+    },
+    "F.VII-VIII.VI.4": {
+      "opis": "indukcja elektrostatyczna"
+    },
+    "F.VII-VIII.VI.5": {
+      "opis": "działanie elektroskopu"
+    },
+    "F.VII-VIII.VI.6": {
+      "opis": "ładunek jako wielokrotność ładunku elementarnego"
+    },
+    "F.VII-VIII.VI.7": {
+      "opis": "przepływ prądu: elektrony swobodne i jony"
+    },
+    "F.VII-VIII.VI.8": {
+      "opis": "natężenie prądu, ładunek i czas"
+    },
+    "F.VII-VIII.VI.9": {
+      "opis": "napięcie elektryczne"
+    },
+    "F.VII-VIII.VI.10": {
+      "opis": "praca i moc prądu"
+    },
+    "F.VII-VIII.VI.11": {
+      "opis": "przemiany energii elektrycznej; źródła i odbiorniki"
+    },
+    "F.VII-VIII.VI.12": {
+      "opis": "opór elektryczny; związek napięcia, natężenia i oporu"
+    },
+    "F.VII-VIII.VI.13": {
+      "opis": "schematy obwodów i symbole elementów"
+    },
+    "F.VII-VIII.VI.14": {
+      "opis": "izolacja, bezpieczniki i bezpieczeństwo w sieci domowej",
+      "fakultatywne": true
+    },
+    "F.VII-VIII.VI.15a": {
+      "opis": "doświadczenia: elektryzowanie i elektroskop"
+    },
+    "F.VII-VIII.VI.15b": {
+      "opis": "doświadczenie: oddziaływanie ciał naelektryzowanych"
+    },
+    "F.VII-VIII.VI.15c": {
+      "opis": "doświadczenie: przewodnik czy izolator"
+    },
+    "F.VII-VIII.VI.15d": {
+      "opis": "łączenie obwodu według schematu i odczyt mierników"
+    },
+    "F.VII-VIII.VI.15e": {
+      "opis": "wyznaczanie oporu z pomiarów napięcia i natężenia"
+    },
+    "F.VII-VIII.VII.1": {
+      "opis": "bieguny magnesów i ich oddziaływanie"
+    },
+    "F.VII-VIII.VII.2": {
+      "opis": "igła magnetyczna, kompas, bieguny magnetyczne Ziemi"
+    },
+    "F.VII-VIII.VII.3": {
+      "opis": "oddziaływanie magnesów na materiały magnetyczne"
+    },
+    "F.VII-VIII.VII.4": {
+      "opis": "igła magnetyczna przy przewodniku z prądem"
+    },
+    "F.VII-VIII.VII.5": {
+      "opis": "budowa, działanie i zastosowania elektromagnesu",
+      "fakultatywne": true
+    },
+    "F.VII-VIII.VII.6": {
+      "opis": "oddziaływanie magnetyczne w silnikach elektrycznych",
+      "fakultatywne": true
+    },
+    "F.VII-VIII.VII.7a": {
+      "opis": "doświadczenie: igła magnetyczna przy magnesie"
+    },
+    "F.VII-VIII.VII.7b": {
+      "opis": "doświadczenie: wpływ przewodnika z prądem na igłę"
+    },
+    "F.VII-VIII.VIII.1": {
+      "opis": "ruch okresowy wahadła; amplituda, okres, częstotliwość"
+    },
+    "F.VII-VIII.VIII.2": {
+      "opis": "amplituda i okres z wykresu położenia od czasu"
+    },
+    "F.VII-VIII.VIII.3": {
+      "opis": "fala mechaniczna przenosi energię, nie materię"
+    },
+    "F.VII-VIII.VIII.4": {
+      "opis": "wielkości opisujące fale i związki między nimi"
+    },
+    "F.VII-VIII.VIII.5": {
+      "opis": "fale dźwiękowe w powietrzu i źródła dźwięku"
+    },
+    "F.VII-VIII.VIII.6": {
+      "opis": "wysokość i głośność dźwięku"
+    },
+    "F.VII-VIII.VIII.7": {
+      "opis": "dźwięki słyszalne, ultradźwięki, infradźwięki",
+      "fakultatywne": true
+    },
+    "F.VII-VIII.VIII.8a": {
+      "opis": "doświadczalne wyznaczanie okresu i częstotliwości"
+    },
+    "F.VII-VIII.VIII.8b": {
+      "opis": "demonstracja dźwięków o różnych częstotliwościach"
+    },
+    "F.VII-VIII.IX.1": {
+      "opis": "prostoliniowe rozchodzenie się światła; cień i półcień"
+    },
+    "F.VII-VIII.IX.2": {
+      "opis": "odbicie od powierzchni płaskiej i sferycznej"
+    },
+    "F.VII-VIII.IX.3": {
+      "opis": "rozproszenie światła"
+    },
+    "F.VII-VIII.IX.4": {
+      "opis": "promienie odbite od zwierciadeł; skupianie w zwierciadle wklęsłym"
+    },
+    "F.VII-VIII.IX.5": {
+      "opis": "konstrukcja obrazu pozornego w zwierciadle płaskim"
+    },
+    "F.VII-VIII.IX.6": {
+      "opis": "załamanie światła"
+    },
+    "F.VII-VIII.IX.7": {
+      "opis": "soczewki skupiające i rozpraszające; ognisko"
+    },
+    "F.VII-VIII.IX.8": {
+      "opis": "krótkowzroczność, dalekowzroczność i korekcja soczewkami",
+      "fakultatywne": true
+    },
+    "F.VII-VIII.IX.9": {
+      "opis": "światło białe i rozszczepienie"
+    },
+    "F.VII-VIII.IX.10": {
+      "opis": "światło lasera jako jednobarwne"
+    },
+    "F.VII-VIII.IX.11": {
+      "opis": "rodzaje fal elektromagnetycznych i zastosowania",
+      "fakultatywne": true
+    },
+    "F.VII-VIII.IX.12a": {
+      "opis": "doświadczenia: prostoliniowość, załamanie, obrazy w zwierciadłach i soczewkach"
+    },
+    "F.VII-VIII.IX.12b": {
+      "opis": "doświadczenie: rozszczepienie światła w pryzmacie"
+    }
+  },
+  "klasy": [
+    {
+      "klasa": 7,
+      "wersjaPodstawy": "pp2017",
+      "dzialy": [
+        {
+          "id": "pomiary",
+          "nazwa": "Pomiary i doświadczenia",
+          "zagadnienia": [
+            {
+              "id": "fiz7.informacje-i-wykresy",
+              "nazwa": "Informacje z tabel i wykresów",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.I.1",
+                "F.VII-VIII.I.8"
+              ],
+              "generatory": [
+                "fiz7.informacje-i-wykresy.pojecia",
+                "fiz7.informacje-i-wykresy.dane"
+              ]
+            },
+            {
+              "id": "fiz7.zjawisko-i-czynniki",
+              "nazwa": "Zjawisko i czynniki, które na nie wpływają",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.I.2"
+              ],
+              "generatory": [
+                "fiz7.zjawisko-i-czynniki.pojecia"
+              ]
+            },
+            {
+              "id": "fiz7.doswiadczenia-i-bezpieczenstwo",
+              "nazwa": "Doświadczenia, przyrządy i bezpieczeństwo",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.I.3",
+                "F.VII-VIII.I.4",
+                "F.VII-VIII.I.9"
+              ],
+              "generatory": [
+                "fiz7.doswiadczenia-i-bezpieczenstwo.pojecia"
+              ]
+            },
+            {
+              "id": "fiz7.niepewnosc-i-cyfry",
+              "nazwa": "Niepewność pomiaru i cyfry znaczące",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.I.5",
+                "F.VII-VIII.I.6"
+              ],
+              "generatory": [
+                "fiz7.niepewnosc-i-cyfry.pojecia",
+                "fiz7.niepewnosc-i-cyfry.oblicz"
+              ]
+            },
+            {
+              "id": "fiz7.przedrostki",
+              "nazwa": "Przedrostki i przeliczanie jednostek",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.I.7"
+              ],
+              "generatory": [
+                "fiz7.przedrostki.oblicz"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ruch",
+          "nazwa": "Ruch",
+          "zagadnienia": [
+            {
+              "id": "fiz7.wzglednosc-tor-droga",
+              "nazwa": "Względność ruchu, tor i droga",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.II.1",
+                "F.VII-VIII.II.2"
+              ],
+              "generatory": [
+                "fiz7.wzglednosc-tor-droga.pojecia"
+              ]
+            },
+            {
+              "id": "fiz7.predkosc",
+              "nazwa": "Prędkość i jej jednostki",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.II.3",
+                "F.VII-VIII.II.4"
+              ],
+              "generatory": [
+                "fiz7.predkosc.pojecia",
+                "fiz7.predkosc.oblicz"
+              ]
+            },
+            {
+              "id": "fiz7.ruch-jednostajny",
+              "nazwa": "Ruch jednostajny prostoliniowy",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.II.5"
+              ],
+              "generatory": [
+                "fiz7.ruch-jednostajny.pojecia",
+                "fiz7.ruch-jednostajny.oblicz"
+              ]
+            },
+            {
+              "id": "fiz7.wykresy-ruchu",
+              "nazwa": "Wykresy drogi i prędkości od czasu",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.II.6"
+              ],
+              "generatory": [
+                "fiz7.wykresy-ruchu.wykres",
+                "fiz7.wykresy-ruchu.pojecia"
+              ]
+            },
+            {
+              "id": "fiz7.przyspieszenie",
+              "nazwa": "Ruch jednostajnie zmienny i przyspieszenie",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.II.7",
+                "F.VII-VIII.II.8"
+              ],
+              "generatory": [
+                "fiz7.przyspieszenie.pojecia",
+                "fiz7.przyspieszenie.oblicz"
+              ]
+            },
+            {
+              "id": "fiz7.wykresy-predkosci",
+              "nazwa": "Przyspieszenie z wykresu prędkości",
+              "rodzaj": "rozszerzenie",
+              "wymagania": [
+                "F.VII-VIII.II.9"
+              ],
+              "generatory": [
+                "fiz7.wykresy-predkosci.wykres"
+              ]
+            },
+            {
+              "id": "fiz7.wyznaczanie-predkosci",
+              "nazwa": "Doświadczalne wyznaczanie prędkości",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.II.18b"
+              ],
+              "generatory": [
+                "fiz7.wyznaczanie-predkosci.pojecia",
+                "fiz7.wyznaczanie-predkosci.oblicz"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sily",
+          "nazwa": "Siły i dynamika",
+          "zagadnienia": [
+            {
+              "id": "fiz7.sila-jako-wektor",
+              "nazwa": "Siła jako wektor i rodzaje sił",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.II.10",
+                "F.VII-VIII.II.11"
+              ],
+              "generatory": [
+                "fiz7.sila-jako-wektor.pojecia"
+              ]
+            },
+            {
+              "id": "fiz7.sila-wypadkowa",
+              "nazwa": "Siła wypadkowa i siły równoważące się",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.II.12"
+              ],
+              "generatory": [
+                "fiz7.sila-wypadkowa.pojecia",
+                "fiz7.sila-wypadkowa.oblicz"
+              ]
+            },
+            {
+              "id": "fiz7.pierwsza-zasada",
+              "nazwa": "Pierwsza zasada dynamiki",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.II.14",
+                "F.VII-VIII.II.18a"
+              ],
+              "generatory": [
+                "fiz7.pierwsza-zasada.pojecia"
+              ]
+            },
+            {
+              "id": "fiz7.druga-zasada",
+              "nazwa": "Masa, bezwładność i druga zasada dynamiki",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.II.15",
+                "F.VII-VIII.II.18a"
+              ],
+              "generatory": [
+                "fiz7.druga-zasada.pojecia",
+                "fiz7.druga-zasada.oblicz"
+              ]
+            },
+            {
+              "id": "fiz7.trzecia-zasada",
+              "nazwa": "Trzecia zasada dynamiki",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.II.13",
+                "F.VII-VIII.II.18a"
+              ],
+              "generatory": [
+                "fiz7.trzecia-zasada.pojecia"
+              ]
+            },
+            {
+              "id": "fiz7.ciezar-i-spadek",
+              "nazwa": "Siła ciężkości i spadek swobodny",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.II.16",
+                "F.VII-VIII.II.17"
+              ],
+              "generatory": [
+                "fiz7.ciezar-i-spadek.pojecia",
+                "fiz7.ciezar-i-spadek.oblicz"
+              ]
+            },
+            {
+              "id": "fiz7.pomiar-sily",
+              "nazwa": "Wyznaczanie siły siłomierzem i wagą",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.II.18c"
+              ],
+              "generatory": [
+                "fiz7.pomiar-sily.pojecia",
+                "fiz7.pomiar-sily.oblicz"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "energia",
+          "nazwa": "Praca, moc, energia",
+          "zagadnienia": [
+            {
+              "id": "fiz7.praca",
+              "nazwa": "Praca mechaniczna",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.III.1"
+              ],
+              "generatory": [
+                "fiz7.praca.pojecia",
+                "fiz7.praca.oblicz"
+              ]
+            },
+            {
+              "id": "fiz7.moc",
+              "nazwa": "Moc",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.III.2"
+              ],
+              "generatory": [
+                "fiz7.moc.pojecia",
+                "fiz7.moc.oblicz"
+              ]
+            },
+            {
+              "id": "fiz7.rodzaje-energii",
+              "nazwa": "Energia kinetyczna i potencjalna",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.III.3",
+                "F.VII-VIII.III.4"
+              ],
+              "generatory": [
+                "fiz7.rodzaje-energii.pojecia",
+                "fiz7.rodzaje-energii.oblicz"
+              ]
+            },
+            {
+              "id": "fiz7.zasada-zachowania-energii",
+              "nazwa": "Zasada zachowania energii",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.III.5"
+              ],
+              "generatory": [
+                "fiz7.zasada-zachowania-energii.pojecia",
+                "fiz7.zasada-zachowania-energii.oblicz"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cieplo",
+          "nazwa": "Zjawiska cieplne",
+          "zagadnienia": [
+            {
+              "id": "fiz7.temperatura",
+              "nazwa": "Temperatura i skale temperatur",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.IV.1",
+                "F.VII-VIII.IV.2"
+              ],
+              "generatory": [
+                "fiz7.temperatura.pojecia",
+                "fiz7.temperatura.oblicz"
+              ]
+            },
+            {
+              "id": "fiz7.energia-wewnetrzna",
+              "nazwa": "Energia wewnętrzna, ciepło i praca",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.IV.3",
+                "F.VII-VIII.IV.4",
+                "F.VII-VIII.IV.8c"
+              ],
+              "generatory": [
+                "fiz7.energia-wewnetrzna.pojecia"
+              ]
+            },
+            {
+              "id": "fiz7.przewodnictwo-i-konwekcja",
+              "nazwa": "Przewodnictwo cieplne i konwekcja",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.IV.5",
+                "F.VII-VIII.IV.6",
+                "F.VII-VIII.IV.8b"
+              ],
+              "generatory": [
+                "fiz7.przewodnictwo-i-konwekcja.pojecia"
+              ]
+            },
+            {
+              "id": "fiz7.stany-skupienia",
+              "nazwa": "Zmiany stanów skupienia",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.IV.7",
+                "F.VII-VIII.IV.8a"
+              ],
+              "generatory": [
+                "fiz7.stany-skupienia.pojecia",
+                "fiz7.stany-skupienia.wykres"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "materia",
+          "nazwa": "Właściwości materii",
+          "zagadnienia": [
+            {
+              "id": "fiz7.gestosc",
+              "nazwa": "Masa i gęstość",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.V.1",
+                "F.VII-VIII.V.2",
+                "F.VII-VIII.V.9a"
+              ],
+              "generatory": [
+                "fiz7.gestosc.pojecia",
+                "fiz7.gestosc.oblicz"
+              ]
+            },
+            {
+              "id": "fiz7.napiecie-powierzchniowe",
+              "nazwa": "Siły międzycząsteczkowe i napięcie powierzchniowe",
+              "rodzaj": "rozszerzenie",
+              "wymagania": [
+                "F.VII-VIII.V.8",
+                "F.VII-VIII.V.9c"
+              ],
+              "generatory": [
+                "fiz7.napiecie-powierzchniowe.pojecia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cisnienie",
+          "nazwa": "Ciśnienie i wypór",
+          "zagadnienia": [
+            {
+              "id": "fiz7.cisnienie-i-parcie",
+              "nazwa": "Siła parcia i ciśnienie",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.V.3"
+              ],
+              "generatory": [
+                "fiz7.cisnienie-i-parcie.pojecia",
+                "fiz7.cisnienie-i-parcie.oblicz"
+              ]
+            },
+            {
+              "id": "fiz7.cisnienie-atmosferyczne",
+              "nazwa": "Ciśnienie atmosferyczne",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.V.4",
+                "F.VII-VIII.V.9b"
+              ],
+              "generatory": [
+                "fiz7.cisnienie-atmosferyczne.pojecia"
+              ]
+            },
+            {
+              "id": "fiz7.prawo-pascala",
+              "nazwa": "Prawo Pascala",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.V.5",
+                "F.VII-VIII.V.9d"
+              ],
+              "generatory": [
+                "fiz7.prawo-pascala.pojecia",
+                "fiz7.prawo-pascala.oblicz"
+              ]
+            },
+            {
+              "id": "fiz7.cisnienie-hydrostatyczne",
+              "nazwa": "Ciśnienie hydrostatyczne",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.V.6",
+                "F.VII-VIII.V.9d"
+              ],
+              "generatory": [
+                "fiz7.cisnienie-hydrostatyczne.pojecia",
+                "fiz7.cisnienie-hydrostatyczne.oblicz"
+              ]
+            },
+            {
+              "id": "fiz7.wypor-i-plywanie",
+              "nazwa": "Siła wyporu i pływanie ciał",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.V.7",
+                "F.VII-VIII.V.9e"
+              ],
+              "generatory": [
+                "fiz7.wypor-i-plywanie.pojecia",
+                "fiz7.wypor-i-plywanie.oblicz"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klasa": 8,
+      "wersjaPodstawy": "pp2017",
+      "dzialy": [
+        {
+          "id": "pomiary",
+          "nazwa": "Pomiary i doświadczenia",
+          "zagadnienia": [
+            {
+              "id": "fiz8.informacje-i-wykresy",
+              "nazwa": "Informacje z tabel i wykresów",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.I.1",
+                "F.VII-VIII.I.8"
+              ],
+              "generatory": [
+                "fiz8.informacje-i-wykresy.pojecia",
+                "fiz8.informacje-i-wykresy.dane"
+              ]
+            },
+            {
+              "id": "fiz8.zjawisko-i-czynniki",
+              "nazwa": "Zjawisko i czynniki, które na nie wpływają",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.I.2"
+              ],
+              "generatory": [
+                "fiz8.zjawisko-i-czynniki.pojecia"
+              ]
+            },
+            {
+              "id": "fiz8.doswiadczenia-i-bezpieczenstwo",
+              "nazwa": "Doświadczenia, przyrządy i bezpieczeństwo",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.I.3",
+                "F.VII-VIII.I.4",
+                "F.VII-VIII.I.9"
+              ],
+              "generatory": [
+                "fiz8.doswiadczenia-i-bezpieczenstwo.pojecia"
+              ]
+            },
+            {
+              "id": "fiz8.niepewnosc-i-cyfry",
+              "nazwa": "Niepewność pomiaru i cyfry znaczące",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.I.5",
+                "F.VII-VIII.I.6"
+              ],
+              "generatory": [
+                "fiz8.niepewnosc-i-cyfry.pojecia",
+                "fiz8.niepewnosc-i-cyfry.oblicz"
+              ]
+            },
+            {
+              "id": "fiz8.przedrostki",
+              "nazwa": "Przedrostki i przeliczanie jednostek",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.I.7"
+              ],
+              "generatory": [
+                "fiz8.przedrostki.oblicz"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "elektrostatyka",
+          "nazwa": "Elektrostatyka",
+          "zagadnienia": [
+            {
+              "id": "fiz8.elektryzowanie",
+              "nazwa": "Elektryzowanie ciał",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.VI.1",
+                "F.VII-VIII.VI.15a"
+              ],
+              "generatory": [
+                "fiz8.elektryzowanie.pojecia"
+              ]
+            },
+            {
+              "id": "fiz8.oddzialywanie-ladunkow",
+              "nazwa": "Oddziaływanie ładunków",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.VI.2",
+                "F.VII-VIII.VI.15b"
+              ],
+              "generatory": [
+                "fiz8.oddzialywanie-ladunkow.pojecia"
+              ]
+            },
+            {
+              "id": "fiz8.przewodniki-i-izolatory",
+              "nazwa": "Przewodniki i izolatory",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.VI.3",
+                "F.VII-VIII.VI.15c"
+              ],
+              "generatory": [
+                "fiz8.przewodniki-i-izolatory.pojecia"
+              ]
+            },
+            {
+              "id": "fiz8.indukcja-i-elektroskop",
+              "nazwa": "Indukcja elektrostatyczna i elektroskop",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.VI.4",
+                "F.VII-VIII.VI.5",
+                "F.VII-VIII.VI.15a"
+              ],
+              "generatory": [
+                "fiz8.indukcja-i-elektroskop.pojecia"
+              ]
+            },
+            {
+              "id": "fiz8.ladunek-elementarny",
+              "nazwa": "Ładunek elektryczny i ładunek elementarny",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.VI.6"
+              ],
+              "generatory": [
+                "fiz8.ladunek-elementarny.pojecia",
+                "fiz8.ladunek-elementarny.oblicz"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prad",
+          "nazwa": "Prąd elektryczny",
+          "zagadnienia": [
+            {
+              "id": "fiz8.prad-i-natezenie",
+              "nazwa": "Prąd elektryczny i natężenie",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.VI.7",
+                "F.VII-VIII.VI.8"
+              ],
+              "generatory": [
+                "fiz8.prad-i-natezenie.pojecia",
+                "fiz8.prad-i-natezenie.oblicz"
+              ]
+            },
+            {
+              "id": "fiz8.napiecie",
+              "nazwa": "Napięcie elektryczne",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.VI.9"
+              ],
+              "generatory": [
+                "fiz8.napiecie.pojecia",
+                "fiz8.napiecie.oblicz"
+              ]
+            },
+            {
+              "id": "fiz8.opor",
+              "nazwa": "Opór elektryczny",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.VI.12",
+                "F.VII-VIII.VI.15e"
+              ],
+              "generatory": [
+                "fiz8.opor.pojecia",
+                "fiz8.opor.oblicz"
+              ]
+            },
+            {
+              "id": "fiz8.obwody",
+              "nazwa": "Obwody, schematy i mierniki",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.VI.13",
+                "F.VII-VIII.VI.15d"
+              ],
+              "generatory": [
+                "fiz8.obwody.pojecia"
+              ]
+            },
+            {
+              "id": "fiz8.praca-i-moc-pradu",
+              "nazwa": "Praca i moc prądu, przemiany energii",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.VI.10",
+                "F.VII-VIII.VI.11"
+              ],
+              "generatory": [
+                "fiz8.praca-i-moc-pradu.pojecia",
+                "fiz8.praca-i-moc-pradu.oblicz"
+              ]
+            },
+            {
+              "id": "fiz8.bezpieczenstwo-elektryczne",
+              "nazwa": "Domowa instalacja i bezpieczeństwo",
+              "rodzaj": "rozszerzenie",
+              "wymagania": [
+                "F.VII-VIII.VI.14"
+              ],
+              "generatory": [
+                "fiz8.bezpieczenstwo-elektryczne.pojecia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "magnetyzm",
+          "nazwa": "Magnetyzm",
+          "zagadnienia": [
+            {
+              "id": "fiz8.magnesy-i-kompas",
+              "nazwa": "Magnesy, igła magnetyczna i kompas",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.VII.1",
+                "F.VII-VIII.VII.2",
+                "F.VII-VIII.VII.7a"
+              ],
+              "generatory": [
+                "fiz8.magnesy-i-kompas.pojecia"
+              ]
+            },
+            {
+              "id": "fiz8.materialy-magnetyczne",
+              "nazwa": "Magnesy a materiały magnetyczne",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.VII.3"
+              ],
+              "generatory": [
+                "fiz8.materialy-magnetyczne.pojecia"
+              ]
+            },
+            {
+              "id": "fiz8.przewodnik-z-pradem",
+              "nazwa": "Przewodnik z prądem i igła magnetyczna",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.VII.4",
+                "F.VII-VIII.VII.7b"
+              ],
+              "generatory": [
+                "fiz8.przewodnik-z-pradem.pojecia"
+              ]
+            },
+            {
+              "id": "fiz8.elektromagnes-i-silnik",
+              "nazwa": "Elektromagnes i silnik elektryczny",
+              "rodzaj": "rozszerzenie",
+              "wymagania": [
+                "F.VII-VIII.VII.5",
+                "F.VII-VIII.VII.6"
+              ],
+              "generatory": [
+                "fiz8.elektromagnes-i-silnik.pojecia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fale",
+          "nazwa": "Drgania i fale",
+          "zagadnienia": [
+            {
+              "id": "fiz8.drgania",
+              "nazwa": "Ruch drgający i wahadło",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.VIII.1",
+                "F.VII-VIII.VIII.8a"
+              ],
+              "generatory": [
+                "fiz8.drgania.pojecia",
+                "fiz8.drgania.oblicz"
+              ]
+            },
+            {
+              "id": "fiz8.wykres-drgan",
+              "nazwa": "Wykres drgań: amplituda i okres",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.VIII.2"
+              ],
+              "generatory": [
+                "fiz8.wykres-drgan.wykres"
+              ]
+            },
+            {
+              "id": "fiz8.fale-mechaniczne",
+              "nazwa": "Fale mechaniczne",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.VIII.3",
+                "F.VII-VIII.VIII.4"
+              ],
+              "generatory": [
+                "fiz8.fale-mechaniczne.pojecia",
+                "fiz8.fale-mechaniczne.oblicz"
+              ]
+            },
+            {
+              "id": "fiz8.dzwiek",
+              "nazwa": "Dźwięk, wysokość i głośność",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.VIII.5",
+                "F.VII-VIII.VIII.6",
+                "F.VII-VIII.VIII.8b"
+              ],
+              "generatory": [
+                "fiz8.dzwiek.pojecia"
+              ]
+            },
+            {
+              "id": "fiz8.infra-i-ultradzwieki",
+              "nazwa": "Infradźwięki i ultradźwięki",
+              "rodzaj": "rozszerzenie",
+              "wymagania": [
+                "F.VII-VIII.VIII.7"
+              ],
+              "generatory": [
+                "fiz8.infra-i-ultradzwieki.pojecia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "optyka",
+          "nazwa": "Optyka",
+          "zagadnienia": [
+            {
+              "id": "fiz8.cien-i-polcien",
+              "nazwa": "Prostoliniowe rozchodzenie się światła, cień i półcień",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.IX.1",
+                "F.VII-VIII.IX.12a"
+              ],
+              "generatory": [
+                "fiz8.cien-i-polcien.pojecia"
+              ]
+            },
+            {
+              "id": "fiz8.odbicie-i-rozproszenie",
+              "nazwa": "Odbicie i rozproszenie światła",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.IX.2",
+                "F.VII-VIII.IX.3"
+              ],
+              "generatory": [
+                "fiz8.odbicie-i-rozproszenie.pojecia",
+                "fiz8.odbicie-i-rozproszenie.oblicz"
+              ]
+            },
+            {
+              "id": "fiz8.zwierciadlo-plaskie",
+              "nazwa": "Obraz w zwierciadle płaskim",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.IX.4",
+                "F.VII-VIII.IX.5",
+                "F.VII-VIII.IX.12a"
+              ],
+              "generatory": [
+                "fiz8.zwierciadlo-plaskie.pojecia",
+                "fiz8.zwierciadlo-plaskie.oblicz"
+              ]
+            },
+            {
+              "id": "fiz8.zwierciadla-kuliste",
+              "nazwa": "Zwierciadła kuliste (sferyczne)",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.IX.2",
+                "F.VII-VIII.IX.4"
+              ],
+              "generatory": [
+                "fiz8.zwierciadla-kuliste.pojecia"
+              ]
+            },
+            {
+              "id": "fiz8.zalamanie",
+              "nazwa": "Załamanie światła",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.IX.6",
+                "F.VII-VIII.IX.12a"
+              ],
+              "generatory": [
+                "fiz8.zalamanie.pojecia"
+              ]
+            },
+            {
+              "id": "fiz8.soczewki",
+              "nazwa": "Soczewki skupiające i rozpraszające",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.IX.7",
+                "F.VII-VIII.IX.12a"
+              ],
+              "generatory": [
+                "fiz8.soczewki.pojecia"
+              ]
+            },
+            {
+              "id": "fiz8.wady-wzroku",
+              "nazwa": "Wady wzroku i ich korekcja",
+              "rodzaj": "rozszerzenie",
+              "wymagania": [
+                "F.VII-VIII.IX.8"
+              ],
+              "generatory": [
+                "fiz8.wady-wzroku.pojecia"
+              ]
+            },
+            {
+              "id": "fiz8.barwy-i-laser",
+              "nazwa": "Światło białe, rozszczepienie i laser",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "F.VII-VIII.IX.9",
+                "F.VII-VIII.IX.10",
+                "F.VII-VIII.IX.12b"
+              ],
+              "generatory": [
+                "fiz8.barwy-i-laser.pojecia"
+              ]
+            },
+            {
+              "id": "fiz8.fale-elektromagnetyczne",
+              "nazwa": "Fale elektromagnetyczne",
+              "rodzaj": "rozszerzenie",
+              "wymagania": [
+                "F.VII-VIII.IX.11"
+              ],
+              "generatory": [
+                "fiz8.fale-elektromagnetyczne.pojecia"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

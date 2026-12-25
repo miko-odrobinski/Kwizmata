@@ -1,0 +1,933 @@
+{
+  "temat": "elektrycznosc",
+  "hasla": [
+    {
+      "id": "elektrycznosc.elektryzowanie",
+      "tytul": "Elektryzowanie ciał",
+      "temat": "elektrycznosc",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.elektryzowanie"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VI.1",
+        "F.VII-VIII.VI.15a"
+      ],
+      "synonimy": [
+        "potarcie",
+        "dotyk",
+        "elektrony",
+        "ładunek dodatni i ujemny"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Ciało jest naelektryzowane, gdy ma nadmiar lub niedobór elektronów: nadmiar daje ładunek ujemny, niedobór – dodatni."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Elektryzowanie przez potarcie: elektrony przechodzą z jednego ciała na drugie, więc ciała zyskują ładunki przeciwnych znaków. Przez dotyk: część ładunku przechodzi na drugie ciało i oba mają ładunek tego samego znaku."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Protony i neutrony nie przemieszczają się – są w jądrach."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie: potrzyj plastikową linijkę o wełnę i zbliż do skrawków papieru; dotknij nią kulki elektroskopu i obserwuj listki."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Pałeczka potarta o futro ma ładunek ujemny. Jaki ładunek ma futro?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Elektrony przeszły na pałeczkę."
+            },
+            {
+              "id": "k2",
+              "tekst": "Futro ma ich niedobór."
+            }
+          ],
+          "odpowiedz": "Dodatni."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że przez tarcie przemieszczają się protony.",
+          "poprawnie": "Przemieszczają się elektrony."
+        },
+        {
+          "id": "e2",
+          "blad": "Uważam, że tarcie tworzy ładunek z niczego.",
+          "poprawnie": "Ładunek jest rozdzielany; łączny ładunek się nie zmienia."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "elektrycznosc/elektryzowanie.svg",
+          "opis": "Przed potarciem oba ciała są obojętne. Po potarciu elektrony przeszły z wełny na pałeczkę: pałeczka jest ujemna, wełna dodatnia."
+        }
+      ],
+      "powiazane": [
+        "elektrycznosc.oddzialywanie-ladunkow"
+      ]
+    },
+    {
+      "id": "elektrycznosc.oddzialywanie-ladunkow",
+      "tytul": "Oddziaływanie ładunków",
+      "temat": "elektrycznosc",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.oddzialywanie-ladunkow"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VI.2",
+        "F.VII-VIII.VI.15b"
+      ],
+      "synonimy": [
+        "przyciąganie i odpychanie",
+        "ładunki jednoimienne",
+        "różnoimienne"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Ładunki jednoimienne (ten sam znak) odpychają się, różnoimienne (przeciwne) przyciągają."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Siła oddziaływania jest tym większa, im większe są ładunki i im mniejsza odległość. Naelektryzowane ciało przyciąga też lekkie ciała obojętne, bo ładunki w nich się rozsuwają."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie: zawieś dwa naładowane balony obok siebie; potem zbliż do jednego pałeczkę z ładunkiem przeciwnym."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Balon A odpycha się od balonu B. Co wiadomo o ich ładunkach?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Odpychanie występuje tylko dla tego samego znaku."
+            }
+          ],
+          "odpowiedz": "Mają ładunki tego samego znaku."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Z przyciągania wnioskuję, że oba ciała są naładowane przeciwnie.",
+          "poprawnie": "Naładowane ciało przyciąga też obojętne; pewne jest dopiero odpychanie."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "elektrycznosc/oddzialywanie-ladunkow.svg",
+          "opis": "Ładunki jednoimienne odpychają się, a różnoimienne przyciągają."
+        }
+      ],
+      "prerekwizyty": [
+        "elektrycznosc.elektryzowanie"
+      ]
+    },
+    {
+      "id": "elektrycznosc.przewodniki-i-izolatory",
+      "tytul": "Przewodniki i izolatory",
+      "temat": "elektrycznosc",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.przewodniki-i-izolatory"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VI.3",
+        "F.VII-VIII.VI.15c"
+      ],
+      "synonimy": [
+        "przewodnik prądu",
+        "izolator",
+        "dielektryk",
+        "jony"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Przewodnik ma swobodne nośniki ładunku (elektrony w metalach, jony w roztworach). Izolator ma ich bardzo mało."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Przewodniki: miedź, aluminium, żelazo, grafit, woda z solą. Izolatory: guma, szkło, plastik, suche drewno, porcelana, olej."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie: w obwód baterii z żarówką włącz badany przedmiot – świeci przy przewodniku."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Dlaczego przewód miedziany powlekany jest plastikiem?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Miedź przewodzi, plastik nie."
+            },
+            {
+              "id": "k2",
+              "tekst": "Otoczka chroni przed porażeniem i zwarciem."
+            }
+          ],
+          "odpowiedz": "Plastik jest izolatorem."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że czysta destylowana woda przewodzi tak dobrze jak słona.",
+          "poprawnie": "Przewodnictwo wody rośnie, gdy są w niej jony."
+        },
+        {
+          "id": "e2",
+          "blad": "Traktuję każdy wynik z suchego drewna jako prawdę dla mokrego.",
+          "poprawnie": "Wilgoć i domieszki mogą zmieniać przewodnictwo."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "elektrycznosc/przewodnik-izolator.svg",
+          "opis": "Obwód z baterią i żarówką z przerwą, w którą wkłada się badany przedmiot; jeśli żarówka świeci, przedmiot przewodzi."
+        }
+      ]
+    },
+    {
+      "id": "elektrycznosc.indukcja-i-elektroskop",
+      "tytul": "Indukcja elektrostatyczna i elektroskop",
+      "temat": "elektrycznosc",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.indukcja-i-elektroskop"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VI.4",
+        "F.VII-VIII.VI.5",
+        "F.VII-VIII.VI.15a"
+      ],
+      "synonimy": [
+        "indukcja elektrostatyczna",
+        "elektroskop",
+        "listki"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Indukcja elektrostatyczna to rozsunięcie ładunków w przewodniku pod wpływem ładunku z zewnątrz, bez dotyku."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Elektroskop to przyrząd do wykrywania ładunku: kulka, metalowy pręt i listki w izolowanej obudowie."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Gdy ładujesz kulkę, ładunek trafia na listki; mają ten sam znak, więc się odpychają i rozchylają. Im większy ładunek, tym większe rozchylenie."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Gdy tylko zbliżysz naładowaną pałeczkę (bez dotyku), listki rozchylą się z powodu indukcji i opadną po odsunięciu pałeczki."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Dodatnią pałeczkę zbliżono (bez dotyku) do jednego końca metalowego pręta. Jaki ładunek zbiera się na bliższym końcu?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Elektrony są przyciągane przez dodatni ładunek."
+            }
+          ],
+          "odpowiedz": "Ujemny; na dalszym dodatni."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że przez indukcję ciało zyskuje ładunek całkowity.",
+          "poprawnie": "Ładunek tylko się przemieszcza, dopóki nie ma kontaktu z innym ciałem."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "elektrycznosc/elektroskop.svg",
+          "opis": "Elektroskop: metalowa kulka, pręt i dwa listki w szklanej obudowie; po naładowaniu listki rozchylają się, bo mają ładunki tego samego znaku."
+        },
+        {
+          "id": "g2",
+          "plik": "elektrycznosc/indukcja.svg",
+          "opis": "Dodatnia pałeczka obok metalowego pręta przyciąga elektrony na bliższy koniec; na dalszym końcu zostaje ładunek dodatni."
+        }
+      ],
+      "prerekwizyty": [
+        "elektrycznosc.oddzialywanie-ladunkow"
+      ]
+    },
+    {
+      "id": "elektrycznosc.ladunek-elementarny",
+      "tytul": "Ładunek elektryczny i ładunek elementarny",
+      "temat": "elektrycznosc",
+      "typ": "wzor",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.ladunek-elementarny"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VI.6"
+      ],
+      "synonimy": [
+        "kulomb",
+        "elektron",
+        "kwant ładunku"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Ładunek elementarny e ≈ 1,6·10⁻¹⁹ C to najmniejsza porcja ładunku; elektron ma ładunek −e, proton +e."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Jednostką ładunku jest kulomb (C)."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Ładunek każdego ciała jest całkowitą wielokrotnością e: Q = n · e, gdzie n to liczba nadmiarowych (lub brakujących) elektronów."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Ładunek ciała",
+          "zapis": "Q=n\\cdot e"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Liczba ładunków",
+          "zapis": "n=\\frac{Q}{e}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Ciało ma nadmiar 5 elektronów. Jaki ma ładunek?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Każdy elektron wnosi −e."
+            },
+            {
+              "id": "k2",
+              "tekst": "5 · (−e)."
+            }
+          ],
+          "odpowiedz": "−5e, czyli około −8·10⁻¹⁹ C."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Zapisuję ładunek 2,5e.",
+          "poprawnie": "Liczba elektronów jest całkowita."
+        },
+        {
+          "id": "e2",
+          "blad": "Mylę kulomb (C) ze stopniem Celsjusza.",
+          "poprawnie": "C oznacza kulomb, °C stopień Celsjusza."
+        }
+      ],
+      "prerekwizyty": [
+        "elektrycznosc.elektryzowanie"
+      ]
+    },
+    {
+      "id": "elektrycznosc.prad-i-natezenie",
+      "tytul": "Prąd elektryczny i natężenie",
+      "temat": "elektrycznosc",
+      "typ": "wzor",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.prad-i-natezenie"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VI.7",
+        "F.VII-VIII.VI.8"
+      ],
+      "synonimy": [
+        "prąd elektryczny",
+        "amper",
+        "amperomierz",
+        "kierunek prądu",
+        "jony"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Prąd elektryczny to uporządkowany ruch ładunków: w metalach elektronów swobodnych, w roztworach i gazach także jonów."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Natężenie prądu to ładunek przepływający przez przekrój w jednostce czasu. Jednostka: amper (1 A = 1 C/s)."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Umowny kierunek prądu biegnie od bieguna dodatniego do ujemnego (przeciwnie do ruchu elektronów w metalu)."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Natężenie mierzy się amperomierzem włączonym szeregowo."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Natężenie prądu",
+          "zapis": "I=\\frac{q}{t}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Ładunek",
+          "zapis": "q=I\\cdot t"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Przez przewód w 10 s przepłynęło 25 C. Jakie jest natężenie?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "I = 25 : 10."
+            }
+          ],
+          "odpowiedz": "2,5 A."
+        },
+        {
+          "id": "p2",
+          "tresc": "Prąd 0,5 A płynie 2 minuty. Jaki ładunek przepłynął?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "t = 120 s."
+            },
+            {
+              "id": "k2",
+              "tekst": "q = 0,5 · 120."
+            }
+          ],
+          "odpowiedz": "60 C."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Liczę czas w minutach przy amperach.",
+          "poprawnie": "Zamień minuty na sekundy."
+        },
+        {
+          "id": "e2",
+          "blad": "Włączam amperomierz równolegle.",
+          "poprawnie": "Amperomierz włączamy szeregowo."
+        }
+      ]
+    },
+    {
+      "id": "elektrycznosc.napiecie",
+      "tytul": "Napięcie elektryczne",
+      "temat": "elektrycznosc",
+      "typ": "wzor",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.napiecie"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VI.9"
+      ],
+      "synonimy": [
+        "wolt",
+        "woltomierz",
+        "napięcie źródła"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Napięcie elektryczne to energia potrzebna do przeniesienia jednostkowego ładunku między dwoma punktami obwodu. Jednostka: wolt (1 V = 1 J/C)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Woltomierz włącza się równolegle do elementu, na którym mierzymy napięcie. Źródło (bateria, zasilacz) wytwarza napięcie."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Napięcie",
+          "zapis": "U=\\frac{W}{q}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Energia",
+          "zapis": "W=U\\cdot q"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Przy przeniesieniu 4 C zużyto 48 J. Jakie jest napięcie?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "U = 48 : 4."
+            }
+          ],
+          "odpowiedz": "12 V."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Mylę napięcie z natężeniem.",
+          "poprawnie": "Napięcie to energia na ładunek (V), natężenie to ładunek na czas (A)."
+        },
+        {
+          "id": "e2",
+          "blad": "Włączam woltomierz szeregowo.",
+          "poprawnie": "Woltomierz włączamy równolegle."
+        }
+      ],
+      "prerekwizyty": [
+        "elektrycznosc.prad-i-natezenie"
+      ]
+    },
+    {
+      "id": "elektrycznosc.opor",
+      "tytul": "Opór elektryczny",
+      "temat": "elektrycznosc",
+      "typ": "wzor",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.opor"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VI.12",
+        "F.VII-VIII.VI.15e"
+      ],
+      "synonimy": [
+        "opór elektryczny",
+        "om",
+        "prawo Ohma",
+        "rezystancja"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Opór elektryczny to własność przewodnika utrudniająca przepływ prądu. Jednostka: om (1 Ω = 1 V/A)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Dla przewodnika o stałym oporze natężenie jest wprost proporcjonalne do napięcia."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Wyznaczanie oporu: zmierz napięcie na przewodniku woltomierzem (równolegle) i natężenie amperomierzem (szeregowo), oblicz R = U : I."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Opór",
+          "zapis": "R=\\frac{U}{I}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Natężenie",
+          "zapis": "I=\\frac{U}{R}"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Napięcie",
+          "zapis": "U=R\\cdot I"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Na oporniku 6 V płynie 0,3 A. Jaki jest opór?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "R = 6 : 0,3."
+            }
+          ],
+          "odpowiedz": "20 Ω."
+        },
+        {
+          "id": "p2",
+          "tresc": "Opornik 50 Ω pod napięciem 10 V – jaki prąd?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "I = 10 : 50."
+            }
+          ],
+          "odpowiedz": "0,2 A."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Liczę R jako I : U.",
+          "poprawnie": "R = U : I."
+        },
+        {
+          "id": "e2",
+          "blad": "Podstawiam miliampery jak ampery.",
+          "poprawnie": "1 mA = 0,001 A."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "elektrycznosc/schemat-obwodu.svg",
+          "opis": "Obwód: bateria, zamknięty wyłącznik, amperomierz szeregowo z opornikiem i woltomierz dołączony równolegle do opornika.",
+          "podpis": "Amperomierz (A) włączamy szeregowo, woltomierz (V) równolegle."
+        }
+      ],
+      "prerekwizyty": [
+        "elektrycznosc.napiecie"
+      ]
+    },
+    {
+      "id": "elektrycznosc.obwody",
+      "tytul": "Obwody, schematy i mierniki",
+      "temat": "elektrycznosc",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.obwody"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VI.13",
+        "F.VII-VIII.VI.15d"
+      ],
+      "synonimy": [
+        "schemat obwodu",
+        "symbole",
+        "wyłącznik",
+        "mierniki",
+        "opornik",
+        "żarówka"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Obwód elektryczny tworzą: źródło energii, przewody, odbiornik i często wyłącznik oraz mierniki. Prąd płynie tylko w obwodzie zamkniętym."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Na schemacie elementy rysuje się symbolami. Amperomierz włączamy szeregowo, woltomierz równolegle. Odbiorniki to np. żarówka, brzęczyk, silnik, dioda, grzejnik, opornik."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Łączenie obwodu: ułóż elementy jak na schemacie, łącz przy wyłączonym zasilaniu, sprawdź bieguny mierników i zakresy, włącz i odczytaj wskazania (wartość działki · liczba działek)."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Dioda przewodzi prąd tylko w jednym kierunku, więc ważny jest sposób jej włączenia."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "tekst",
+          "tekst": "Jak narysować schemat: 1) wypisz elementy obwodu; 2) narysuj ich symbole na bokach prostokąta; 3) połącz je prostymi przewodami bez przerw (przerwę oznacza tylko otwarty wyłącznik); 4) amperomierz wstaw w szereg z odbiornikiem, a woltomierz w osobnej gałęzi równolegle do niego; 5) przy źródle zaznacz bieguny + i −."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zakres amperomierza 3 A ma 30 działek, a wskazówka stoi na 14. Jaki to prąd?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Działka: 3 : 30 = 0,1 A."
+            },
+            {
+              "id": "k2",
+              "tekst": "14 · 0,1."
+            }
+          ],
+          "odpowiedz": "1,4 A."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Podłączam amperomierz bezpośrednio do biegunów źródła.",
+          "poprawnie": "Może dojść do zwarcia; amperomierz musi być szeregowo z odbiornikiem."
+        },
+        {
+          "id": "e2",
+          "blad": "Uważam, że przy otwartym wyłączniku żarówka świeci, bo jest bateria.",
+          "poprawnie": "Przerwa w obwodzie zatrzymuje prąd."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "elektrycznosc/symbole-obwodu.svg",
+          "opis": "Symbole: źródło (dwie kreski różnej długości), żarówka (koło z krzyżykiem), opornik (prostokąt), wyłącznik (przerwa z ukośną kreską), amperomierz i woltomierz (koło z literą A lub V)."
+        },
+        {
+          "id": "g2",
+          "plik": "elektrycznosc/schemat-obwodu.svg",
+          "opis": "Obwód: bateria, zamknięty wyłącznik, amperomierz szeregowo z opornikiem i woltomierz dołączony równolegle do opornika.",
+          "podpis": "Amperomierz (A) włączamy szeregowo, woltomierz (V) równolegle."
+        }
+      ],
+      "prerekwizyty": [
+        "elektrycznosc.prad-i-natezenie"
+      ]
+    },
+    {
+      "id": "elektrycznosc.praca-i-moc-pradu",
+      "tytul": "Praca i moc prądu, przemiany energii",
+      "temat": "elektrycznosc",
+      "typ": "wzor",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.praca-i-moc-pradu"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VI.10",
+        "F.VII-VIII.VI.11"
+      ],
+      "synonimy": [
+        "moc prądu",
+        "energia elektryczna",
+        "kWh",
+        "odbiorniki",
+        "źródła energii"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Praca prądu to energia elektryczna zamieniona w odbiorniku na inne formy. Moc to praca w jednostce czasu (wat)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Źródła energii elektrycznej: baterie, akumulatory, zasilacze, prądnice, ogniwa fotowoltaiczne. Odbiorniki zamieniają ją na światło, ciepło, ruch (energię mechaniczną), dźwięk."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Na rachunkach stosuje się kilowatogodzinę: 1 kWh = 1000 W · 3600 s = 3 600 000 J."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Moc prądu",
+          "zapis": "P=U\\cdot I"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Praca prądu",
+          "zapis": "W=P\\cdot t=U\\cdot I\\cdot t"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Żarówka 12 V pobiera 2 A. Jaką ma moc?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "P = 12 · 2."
+            }
+          ],
+          "odpowiedz": "24 W."
+        },
+        {
+          "id": "p2",
+          "tresc": "Grzejnik 1,5 kW pracuje 4 h. Ile energii w kWh?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "E = 1,5 · 4."
+            }
+          ],
+          "odpowiedz": "6 kWh."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Traktuję kWh jako jednostkę mocy.",
+          "poprawnie": "kWh to energia, kW to moc."
+        },
+        {
+          "id": "e2",
+          "blad": "Liczę pracę z mocą w kW i czasem w sekundach, podając dżule.",
+          "poprawnie": "Zamień kW na W."
+        }
+      ],
+      "prerekwizyty": [
+        "elektrycznosc.napiecie"
+      ]
+    },
+    {
+      "id": "elektrycznosc.bezpieczenstwo-elektryczne",
+      "tytul": "Domowa instalacja i bezpieczeństwo",
+      "temat": "elektrycznosc",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.bezpieczenstwo-elektryczne"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VI.14"
+      ],
+      "synonimy": [
+        "bezpiecznik",
+        "porażenie",
+        "zwarcie",
+        "izolacja",
+        "instalacja domowa"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "uwaga",
+          "tekst": "Treść fakultatywna: o tym, czy i w jakim zakresie ją realizować, decyduje nauczyciel."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Bezpiecznik przeciążeniowy przerywa obwód, gdy natężenie prądu przekroczy dopuszczalną wartość, chroniąc przewody przed przegrzaniem."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Izolacja przewodów chroni przed porażeniem i zwarciem. Nie używaj urządzeń z uszkodzonym kablem, nie dotykaj ich mokrymi rękami, nie wkładaj przedmiotów do gniazdek."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Gdy bezpiecznik się wyłączy, sprawdź, czy nie podłączono zbyt wielu dużych odbiorników. W razie porażenia najpierw odłącz zasilanie i wezwij pomoc; nie dotykaj poszkodowanego, gdy jest pod napięciem."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Czajnik i piekarnik włączone razem wyłączają bezpiecznik. Dlaczego?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Prądy odbiorników równoległych się dodają."
+            },
+            {
+              "id": "k2",
+              "tekst": "Suma przekracza wartość bezpiecznika."
+            }
+          ],
+          "odpowiedz": "Przeciążenie obwodu."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Zastępuję przepalony bezpiecznik drutem.",
+          "poprawnie": "To grozi pożarem – nigdy tak nie rób."
+        },
+        {
+          "id": "e2",
+          "blad": "Ratuję porażonego, chwytając go rękami.",
+          "poprawnie": "Najpierw odłącz prąd."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "elektrycznosc/bezpiecznik.svg",
+          "opis": "W instalacji domowej bezpiecznik jest włączony w przewód przed odbiornikami; przy zbyt dużym prądzie przerywa obwód."
+        }
+      ],
+      "prerekwizyty": [
+        "elektrycznosc.praca-i-moc-pradu"
+      ]
+    }
+  ]
+}

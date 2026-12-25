@@ -10,19 +10,26 @@ export const PODSTAWY = Object.freeze({ 4: 'pp2026', 5: 'pp2017', 6: 'pp2017', 7
 export const LICZBY_PYTAN = Object.freeze([20, 25, 30]);
 export const CZAS_NA_PYTANIE_MS = 2 * 60 * 1000;
 
-const ZAIMPLEMENTOWANE = new Set(GENERATORY.map((g) => g.id));
+// Przedmiot: klasy z podstawami, identyfikatory generatorów i ich dobór. Domyślnie matematyka;
+// inny przedmiot (public/<przedmiot>/js/przedmiot.js) przekazuje własny opis do tych samych funkcji.
+const MATEMATYKA = Object.freeze({
+  podstawy: PODSTAWY,
+  zaimplementowane: new Set(GENERATORY.map((g) => g.id)),
+  generatoryZProgramu,
+});
 
 // Numer i wersja podstawy w postaci, której oczekuje rejestr. Program bez
 // "wersjaPodstawy" ma po jednym wpisie na klasę.
-function wyborKlasy(program, klasa) {
-  if (!Object.hasOwn(PODSTAWY, klasa)) throw new RangeError(`Klasa niedostępna: ${klasa}`);
-  return { klasa, wersja: program.wersjaPodstawy && PODSTAWY[klasa] };
+function wyborKlasy(program, klasa, { podstawy }) {
+  if (!Object.hasOwn(podstawy, klasa)) throw new RangeError(`Klasa niedostępna: ${klasa}`);
+  return { klasa, wersja: program.wersjaPodstawy && podstawy[klasa] };
 }
 
 // Działy klasy i zagadnienia, które mają generatory na danym poziomie.
 // Działy bez żadnego takiego zagadnienia są pomijane.
-export function dzialyDoWyboru(program, poziom, klasa = KLASA) {
-  const { wersja } = wyborKlasy(program, klasa);
+export function dzialyDoWyboru(program, poziom, klasa = KLASA, przedmiot = MATEMATYKA) {
+  const { wersja } = wyborKlasy(program, klasa, przedmiot);
+  const ZAIMPLEMENTOWANE = przedmiot.zaimplementowane;
   const opis = program.klasy.find((k) => k.klasa === klasa
     && (!wersja || (k.wersjaPodstawy ?? program.wersjaPodstawy) === wersja));
   return (opis?.dzialy ?? [])
@@ -39,10 +46,10 @@ export function dzialyDoWyboru(program, poziom, klasa = KLASA) {
     .filter((d) => d.zagadnienia.length > 0);
 }
 
-export function przygotujQuiz(program, { dzialy, liczba, poziom, klasa = KLASA }, los = utworzLosowanie()) {
+export function przygotujQuiz(program, { dzialy, liczba, poziom, klasa = KLASA }, los = utworzLosowanie(), przedmiot = MATEMATYKA) {
   if (!LICZBY_PYTAN.includes(liczba)) throw new RangeError(`Nieprawidłowa liczba pytań: ${liczba}`);
   if (!dzialy?.length) throw new RangeError('Nie wybrano działu');
-  const wybor = generatoryZProgramu(program, { ...wyborKlasy(program, klasa), dzialy });
+  const wybor = przedmiot.generatoryZProgramu(program, { ...wyborKlasy(program, klasa, przedmiot), dzialy });
   return dobierzPytania({ ...wybor, liczba, poziom, los });
 }
 

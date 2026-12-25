@@ -1,0 +1,407 @@
+{
+  "temat": "fale",
+  "hasla": [
+    {
+      "id": "fale.drgania",
+      "tytul": "Ruch drgający i wahadło",
+      "temat": "fale",
+      "typ": "wzor",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.drgania"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VIII.1",
+        "F.VII-VIII.VIII.8a"
+      ],
+      "synonimy": [
+        "wahadło",
+        "okres drgań",
+        "częstotliwość",
+        "amplituda",
+        "herc"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Ruch drgający to ruch powtarzający się wokół położenia równowagi. Amplituda: największe wychylenie. Okres T: czas jednego pełnego drgania. Częstotliwość f: liczba drgań w sekundzie (Hz)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Pełne drganie wahadła to droga z jednego skrajnego położenia do drugiego i z powrotem. W położeniu równowagi prędkość jest największa."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Wyznaczanie okresu: zmierz czas np. 20 pełnych drgań i podziel przez 20; częstotliwość to odwrotność okresu."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Okres",
+          "zapis": "T=\\frac{t}{n}",
+          "opis": "$n$ – liczba pełnych drgań w czasie $t$."
+        },
+        {
+          "id": "w2",
+          "nazwa": "Częstotliwość",
+          "zapis": "f=\\frac{1}{T}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Wahadło wykonało 20 drgań w 30 s. Jaki ma okres i częstotliwość?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "T = 30 : 20 = 1,5 s."
+            },
+            {
+              "id": "k2",
+              "tekst": "f = 20 : 30 ≈ 0,67 Hz."
+            }
+          ],
+          "odpowiedz": "T = 1,5 s, f ≈ 0,67 Hz."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Liczę jako okres czas w jedną stronę.",
+          "poprawnie": "Okres to czas pełnego drgania (tam i z powrotem)."
+        },
+        {
+          "id": "e2",
+          "blad": "Mylę amplitudę z okresem.",
+          "poprawnie": "Amplituda to wychylenie (długość), okres to czas."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "fale/wahadlo.svg",
+          "opis": "Wahadło: linia pionowa to położenie równowagi, a wychylenie do skrajnego położenia to amplituda. Pełne drganie to droga tam i z powrotem."
+        }
+      ]
+    },
+    {
+      "id": "fale.wykres-drgan",
+      "tytul": "Wykres drgań: amplituda i okres",
+      "temat": "fale",
+      "typ": "metoda",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.wykres-drgan"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VIII.2"
+      ],
+      "synonimy": [
+        "wykres położenia od czasu",
+        "amplituda z wykresu",
+        "okres z wykresu"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Wykres x(t) drgań ma kształt fali: pokazuje wychylenie ciała od położenia równowagi w kolejnych chwilach."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Amplitudę odczytujesz jako największą odległość od osi (poziomu zera), a okres jako czas między kolejnymi grzbietami. Częstotliwość to 1 : T."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Częstotliwość z okresu",
+          "zapis": "f=\\frac{1}{T}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Na wykresie grzbiety są w chwilach 0 s, 2 s i 4 s, a największe wychylenie to 4 cm. Jaka jest amplituda i okres?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "A = 4 cm."
+            },
+            {
+              "id": "k2",
+              "tekst": "Między grzbietami mija 2 s."
+            }
+          ],
+          "odpowiedz": "A = 4 cm, T = 2 s."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Jako amplitudę biorę odległość od grzbietu do doliny.",
+          "poprawnie": "Amplituda to odległość od zera do grzbietu (połowa)."
+        },
+        {
+          "id": "e2",
+          "blad": "Jako okres biorę czas od grzbietu do doliny.",
+          "poprawnie": "To pół okresu."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "fale/wykres-drgan.svg",
+          "opis": "Wykres położenia od czasu w kształcie fali: ciało startuje w wychyleniu 4 cm, po 1 s osiąga minus 4 cm, po 2 s wraca do 4 cm; zapis trwa 4 s.",
+          "podpis": "Amplituda 4 cm, okres 2 s."
+        }
+      ],
+      "prerekwizyty": [
+        "fale.drgania"
+      ]
+    },
+    {
+      "id": "fale.fale-mechaniczne",
+      "tytul": "Fale mechaniczne",
+      "temat": "fale",
+      "typ": "wzor",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.fale-mechaniczne"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VIII.3",
+        "F.VII-VIII.VIII.4"
+      ],
+      "synonimy": [
+        "fala",
+        "długość fali",
+        "prędkość fali",
+        "grzbiet i dolina"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Fala mechaniczna to rozchodzenie się drgań w ośrodku materialnym; przenosi energię, nie materię na duże odległości."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Długość fali λ to odległość między sąsiednimi grzbietami."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Cząstki ośrodka drgają wokół swoich położeń. W próżni fala mechaniczna się nie rozchodzi."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Związek podstawowy",
+          "zapis": "v=λ\\cdot f"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Z okresem",
+          "zapis": "v=\\frac{λ}{T}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Fala ma długość 2 m i częstotliwość 3 Hz. Jaka jest jej prędkość?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "v = λ · f = 2 · 3."
+            }
+          ],
+          "odpowiedz": "6 m/s."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Uważam, że spławik płynie razem z falą do brzegu.",
+          "poprawnie": "Spławik drga prawie w miejscu."
+        },
+        {
+          "id": "e2",
+          "blad": "Dzielę λ przez f.",
+          "poprawnie": "v = λ · f."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "fale/fala-mechaniczna.svg",
+          "opis": "Fala poprzeczna: długość fali to odległość między sąsiednimi grzbietami, a amplituda to wychylenie od położenia równowagi."
+        }
+      ],
+      "prerekwizyty": [
+        "fale.drgania"
+      ]
+    },
+    {
+      "id": "fale.dzwiek",
+      "tytul": "Dźwięk, wysokość i głośność",
+      "temat": "fale",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.dzwiek"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VIII.5",
+        "F.VII-VIII.VIII.6",
+        "F.VII-VIII.VIII.8b"
+      ],
+      "synonimy": [
+        "fala dźwiękowa",
+        "wysokość dźwięku",
+        "głośność",
+        "źródła dźwięku",
+        "kamerton"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Dźwięk powstaje, gdy drga ciało (struna, membrana, struny głosowe); drgania przenoszą się jako zagęszczenia i rozrzedzenia powietrza."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Wysokość dźwięku zależy od częstotliwości (większa – wyższy), a głośność od amplitudy drgań i energii fali."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "W próżni dźwięk się nie rozchodzi. Doświadczenie: linijka wysunięta poza blat drga szybciej przy krótszym wysunięciu i daje wyższy dźwięk; struny o różnej długości dają różne wysokości."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Ten sam kamerton uderzasz słabo i mocno. Co się zmienia?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Częstotliwość zależy od kamertonu."
+            },
+            {
+              "id": "k2",
+              "tekst": "Mocniejsze uderzenie zwiększa amplitudę."
+            }
+          ],
+          "odpowiedz": "Zmienia się głośność, nie wysokość."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Mylę głośność z wysokością.",
+          "poprawnie": "Wysokość to częstotliwość, głośność to amplituda."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "fale/dzwiek-wysokosc-glosnosc.svg",
+          "opis": "Trzy przebiegi: pierwszy o małej częstotliwości i amplitudzie, drugi o większej częstotliwości (wyższy dźwięk), trzeci o większej amplitudzie (głośniejszy)."
+        }
+      ],
+      "prerekwizyty": [
+        "fale.fale-mechaniczne"
+      ]
+    },
+    {
+      "id": "fale.infra-i-ultradzwieki",
+      "tytul": "Infradźwięki i ultradźwięki",
+      "temat": "fale",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "fiz8.infra-i-ultradzwieki"
+      ],
+      "wymaganiaPodstawy": [
+        "F.VII-VIII.VIII.7"
+      ],
+      "synonimy": [
+        "ultradźwięki",
+        "infradźwięki",
+        "USG",
+        "echolokacja",
+        "sonar"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "uwaga",
+          "tekst": "Treść fakultatywna: o tym, czy i w jakim zakresie ją realizować, decyduje nauczyciel."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Człowiek słyszy w przybliżeniu od 20 Hz do 20 000 Hz. Niżej leżą infradźwięki, wyżej ultradźwięki."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Infradźwięki: trzęsienia ziemi, silny wiatr, duże maszyny; wykrywanie zjawisk geologicznych. Ultradźwięki: nietoperze, delfiny, USG, sonar, myjki ultradźwiękowe."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Czy człowiek usłyszy dźwięk 30 kHz?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "30 kHz = 30 000 Hz."
+            },
+            {
+              "id": "k2",
+              "tekst": "To więcej niż 20 000 Hz."
+            }
+          ],
+          "odpowiedz": "Nie, to ultradźwięk."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Zamieniam kHz na Hz, dzieląc przez 1000.",
+          "poprawnie": "1 kHz = 1000 Hz, więc mnożymy."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "fale/zakresy-slyszenia.svg",
+          "opis": "Oś częstotliwości: poniżej 20 Hz infradźwięki, od 20 Hz do 20 kHz dźwięki słyszalne, powyżej 20 kHz ultradźwięki."
+        }
+      ],
+      "prerekwizyty": [
+        "fale.dzwiek"
+      ]
+    }
+  ]
+}

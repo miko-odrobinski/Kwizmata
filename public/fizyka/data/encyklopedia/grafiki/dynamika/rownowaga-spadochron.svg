@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" width="320" height="190" role="img">
+<title>Równowaga sił</title>
+<desc>Spadochroniarz opada ze stałą prędkością: siła oporu powietrza w górę i siła ciężkości w dół mają równe długości.</desc>
+<path d="M110 50 Q160 0 210 50 Z" fill="#e3f2fd" stroke="#1f5fa8" stroke-width="2"/><line x1="110" y1="50" x2="160" y2="92" stroke="#222222" stroke-width="2"/><line x1="210" y1="50" x2="160" y2="92" stroke="#222222" stroke-width="2"/><circle cx="160" cy="100" r="9" fill="#cccccc" stroke="#222222" stroke-width="2"/><line x1="160" y1="100" x2="160.0" y2="46.0" stroke="#1f5fa8" stroke-width="4"/><polygon points="160,40 155.2,49.9 164.8,49.9" fill="#1f5fa8"/><line x1="160" y1="100" x2="160.0" y2="154.0" stroke="#b3261e" stroke-width="4"/><polygon points="160,160 164.8,150.1 155.2,150.1" fill="#b3261e"/><text x="215" y="90" font-size="12" text-anchor="start" fill="#1f5fa8" font-family="Arial, Helvetica, sans-serif">opór F = 700 N</text><text x="215" y="150" font-size="12" text-anchor="start" fill="#b3261e" font-family="Arial, Helvetica, sans-serif">ciężar 700 N</text>
+</svg>

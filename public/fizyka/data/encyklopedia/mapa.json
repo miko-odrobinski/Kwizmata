@@ -1,0 +1,1217 @@
+{
+  "wersja": 1,
+  "zagadnienia": {
+    "fiz7.ciezar-i-spadek": {
+      "hasla": [
+        "dynamika.ciezar-i-spadek"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.II.16",
+            "F.VII-VIII.II.17"
+          ],
+          "hasla": [
+            "dynamika.ciezar-i-spadek"
+          ]
+        }
+      }
+    },
+    "fiz7.cisnienie-atmosferyczne": {
+      "hasla": [
+        "materia.cisnienie-atmosferyczne"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.V.4",
+            "F.VII-VIII.V.9b"
+          ],
+          "hasla": [
+            "materia.cisnienie-atmosferyczne"
+          ]
+        }
+      }
+    },
+    "fiz7.cisnienie-hydrostatyczne": {
+      "hasla": [
+        "materia.cisnienie-hydrostatyczne"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.V.6",
+            "F.VII-VIII.V.9d"
+          ],
+          "hasla": [
+            "materia.cisnienie-hydrostatyczne"
+          ]
+        }
+      }
+    },
+    "fiz7.cisnienie-i-parcie": {
+      "hasla": [
+        "materia.cisnienie-i-parcie"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.V.3"
+          ],
+          "hasla": [
+            "materia.cisnienie-i-parcie"
+          ]
+        }
+      }
+    },
+    "fiz7.doswiadczenia-i-bezpieczenstwo": {
+      "hasla": [
+        "pomiary.doswiadczenia-i-bezpieczenstwo"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.I.3",
+            "F.VII-VIII.I.4",
+            "F.VII-VIII.I.9"
+          ],
+          "hasla": [
+            "pomiary.doswiadczenia-i-bezpieczenstwo"
+          ]
+        }
+      }
+    },
+    "fiz7.druga-zasada": {
+      "hasla": [
+        "dynamika.druga-zasada"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.II.15",
+            "F.VII-VIII.II.18a"
+          ],
+          "hasla": [
+            "dynamika.druga-zasada"
+          ]
+        }
+      }
+    },
+    "fiz7.energia-wewnetrzna": {
+      "hasla": [
+        "cieplo.energia-wewnetrzna"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.IV.3",
+            "F.VII-VIII.IV.4",
+            "F.VII-VIII.IV.8c"
+          ],
+          "hasla": [
+            "cieplo.energia-wewnetrzna"
+          ]
+        }
+      }
+    },
+    "fiz7.gestosc": {
+      "hasla": [
+        "materia.gestosc"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.V.1",
+            "F.VII-VIII.V.2",
+            "F.VII-VIII.V.9a"
+          ],
+          "hasla": [
+            "materia.gestosc"
+          ]
+        }
+      }
+    },
+    "fiz7.informacje-i-wykresy": {
+      "hasla": [
+        "pomiary.informacje-i-wykresy"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.I.1",
+            "F.VII-VIII.I.8"
+          ],
+          "hasla": [
+            "pomiary.informacje-i-wykresy"
+          ]
+        }
+      }
+    },
+    "fiz7.moc": {
+      "hasla": [
+        "energia.moc"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.III.2"
+          ],
+          "hasla": [
+            "energia.moc"
+          ]
+        }
+      }
+    },
+    "fiz7.napiecie-powierzchniowe": {
+      "hasla": [
+        "materia.napiecie-powierzchniowe"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "rozszerzenie",
+          "wymagania": [
+            "F.VII-VIII.V.8",
+            "F.VII-VIII.V.9c"
+          ],
+          "hasla": [
+            "materia.napiecie-powierzchniowe"
+          ]
+        }
+      }
+    },
+    "fiz7.niepewnosc-i-cyfry": {
+      "hasla": [
+        "pomiary.niepewnosc-i-cyfry"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.I.5",
+            "F.VII-VIII.I.6"
+          ],
+          "hasla": [
+            "pomiary.niepewnosc-i-cyfry"
+          ]
+        }
+      }
+    },
+    "fiz7.pierwsza-zasada": {
+      "hasla": [
+        "dynamika.pierwsza-zasada"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.II.14",
+            "F.VII-VIII.II.18a"
+          ],
+          "hasla": [
+            "dynamika.pierwsza-zasada"
+          ]
+        }
+      }
+    },
+    "fiz7.pomiar-sily": {
+      "hasla": [
+        "dynamika.pomiar-sily"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.II.18c"
+          ],
+          "hasla": [
+            "dynamika.pomiar-sily"
+          ]
+        }
+      }
+    },
+    "fiz7.praca": {
+      "hasla": [
+        "energia.praca"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.III.1"
+          ],
+          "hasla": [
+            "energia.praca"
+          ]
+        }
+      }
+    },
+    "fiz7.prawo-pascala": {
+      "hasla": [
+        "materia.prawo-pascala"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.V.5",
+            "F.VII-VIII.V.9d"
+          ],
+          "hasla": [
+            "materia.prawo-pascala"
+          ]
+        }
+      }
+    },
+    "fiz7.predkosc": {
+      "hasla": [
+        "kinematyka.predkosc"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.II.3",
+            "F.VII-VIII.II.4"
+          ],
+          "hasla": [
+            "kinematyka.predkosc"
+          ]
+        }
+      }
+    },
+    "fiz7.przedrostki": {
+      "hasla": [
+        "pomiary.przedrostki"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.I.7"
+          ],
+          "hasla": [
+            "pomiary.przedrostki"
+          ]
+        }
+      }
+    },
+    "fiz7.przewodnictwo-i-konwekcja": {
+      "hasla": [
+        "cieplo.przewodnictwo-i-konwekcja"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.IV.5",
+            "F.VII-VIII.IV.6",
+            "F.VII-VIII.IV.8b"
+          ],
+          "hasla": [
+            "cieplo.przewodnictwo-i-konwekcja"
+          ]
+        }
+      }
+    },
+    "fiz7.przyspieszenie": {
+      "hasla": [
+        "kinematyka.przyspieszenie"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.II.7",
+            "F.VII-VIII.II.8"
+          ],
+          "hasla": [
+            "kinematyka.przyspieszenie"
+          ]
+        }
+      }
+    },
+    "fiz7.rodzaje-energii": {
+      "hasla": [
+        "energia.rodzaje-energii"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.III.3",
+            "F.VII-VIII.III.4"
+          ],
+          "hasla": [
+            "energia.rodzaje-energii"
+          ]
+        }
+      }
+    },
+    "fiz7.ruch-jednostajny": {
+      "hasla": [
+        "kinematyka.ruch-jednostajny"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.II.5"
+          ],
+          "hasla": [
+            "kinematyka.ruch-jednostajny"
+          ]
+        }
+      }
+    },
+    "fiz7.sila-jako-wektor": {
+      "hasla": [
+        "dynamika.sila-jako-wektor"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.II.10",
+            "F.VII-VIII.II.11"
+          ],
+          "hasla": [
+            "dynamika.sila-jako-wektor"
+          ]
+        }
+      }
+    },
+    "fiz7.sila-wypadkowa": {
+      "hasla": [
+        "dynamika.sila-wypadkowa"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.II.12"
+          ],
+          "hasla": [
+            "dynamika.sila-wypadkowa"
+          ]
+        }
+      }
+    },
+    "fiz7.stany-skupienia": {
+      "hasla": [
+        "cieplo.stany-skupienia"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.IV.7",
+            "F.VII-VIII.IV.8a"
+          ],
+          "hasla": [
+            "cieplo.stany-skupienia"
+          ]
+        }
+      }
+    },
+    "fiz7.temperatura": {
+      "hasla": [
+        "cieplo.temperatura"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.IV.1",
+            "F.VII-VIII.IV.2"
+          ],
+          "hasla": [
+            "cieplo.temperatura"
+          ]
+        }
+      }
+    },
+    "fiz7.trzecia-zasada": {
+      "hasla": [
+        "dynamika.trzecia-zasada"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.II.13",
+            "F.VII-VIII.II.18a"
+          ],
+          "hasla": [
+            "dynamika.trzecia-zasada"
+          ]
+        }
+      }
+    },
+    "fiz7.wykresy-predkosci": {
+      "hasla": [
+        "kinematyka.wykresy-predkosci"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "rozszerzenie",
+          "wymagania": [
+            "F.VII-VIII.II.9"
+          ],
+          "hasla": [
+            "kinematyka.wykresy-predkosci"
+          ]
+        }
+      }
+    },
+    "fiz7.wykresy-ruchu": {
+      "hasla": [
+        "kinematyka.wykresy-ruchu"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.II.6"
+          ],
+          "hasla": [
+            "kinematyka.wykresy-ruchu"
+          ]
+        }
+      }
+    },
+    "fiz7.wypor-i-plywanie": {
+      "hasla": [
+        "materia.wypor-i-plywanie"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.V.7",
+            "F.VII-VIII.V.9e"
+          ],
+          "hasla": [
+            "materia.wypor-i-plywanie"
+          ]
+        }
+      }
+    },
+    "fiz7.wyznaczanie-predkosci": {
+      "hasla": [
+        "kinematyka.wyznaczanie-predkosci"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.II.18b"
+          ],
+          "hasla": [
+            "kinematyka.wyznaczanie-predkosci"
+          ]
+        }
+      }
+    },
+    "fiz7.wzglednosc-tor-droga": {
+      "hasla": [
+        "kinematyka.wzglednosc-tor-droga"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.II.1",
+            "F.VII-VIII.II.2"
+          ],
+          "hasla": [
+            "kinematyka.wzglednosc-tor-droga"
+          ]
+        }
+      }
+    },
+    "fiz7.zasada-zachowania-energii": {
+      "hasla": [
+        "energia.zasada-zachowania-energii"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.III.5"
+          ],
+          "hasla": [
+            "energia.zasada-zachowania-energii"
+          ]
+        }
+      }
+    },
+    "fiz7.zjawisko-i-czynniki": {
+      "hasla": [
+        "pomiary.zjawisko-i-czynniki"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.I.2"
+          ],
+          "hasla": [
+            "pomiary.zjawisko-i-czynniki"
+          ]
+        }
+      }
+    },
+    "fiz8.barwy-i-laser": {
+      "hasla": [
+        "optyka.barwy-i-laser"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.IX.9",
+            "F.VII-VIII.IX.10",
+            "F.VII-VIII.IX.12b"
+          ],
+          "hasla": [
+            "optyka.barwy-i-laser"
+          ]
+        }
+      }
+    },
+    "fiz8.bezpieczenstwo-elektryczne": {
+      "hasla": [
+        "elektrycznosc.bezpieczenstwo-elektryczne"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "rozszerzenie",
+          "wymagania": [
+            "F.VII-VIII.VI.14"
+          ],
+          "hasla": [
+            "elektrycznosc.bezpieczenstwo-elektryczne"
+          ]
+        }
+      }
+    },
+    "fiz8.cien-i-polcien": {
+      "hasla": [
+        "optyka.cien-i-polcien"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.IX.1",
+            "F.VII-VIII.IX.12a"
+          ],
+          "hasla": [
+            "optyka.cien-i-polcien"
+          ]
+        }
+      }
+    },
+    "fiz8.doswiadczenia-i-bezpieczenstwo": {
+      "hasla": [
+        "pomiary.doswiadczenia-i-bezpieczenstwo"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.I.3",
+            "F.VII-VIII.I.4",
+            "F.VII-VIII.I.9"
+          ],
+          "hasla": [
+            "pomiary.doswiadczenia-i-bezpieczenstwo"
+          ]
+        }
+      }
+    },
+    "fiz8.drgania": {
+      "hasla": [
+        "fale.drgania"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.VIII.1",
+            "F.VII-VIII.VIII.8a"
+          ],
+          "hasla": [
+            "fale.drgania"
+          ]
+        }
+      }
+    },
+    "fiz8.dzwiek": {
+      "hasla": [
+        "fale.dzwiek"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.VIII.5",
+            "F.VII-VIII.VIII.6",
+            "F.VII-VIII.VIII.8b"
+          ],
+          "hasla": [
+            "fale.dzwiek"
+          ]
+        }
+      }
+    },
+    "fiz8.elektromagnes-i-silnik": {
+      "hasla": [
+        "magnetyzm.elektromagnes-i-silnik"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "rozszerzenie",
+          "wymagania": [
+            "F.VII-VIII.VII.5",
+            "F.VII-VIII.VII.6"
+          ],
+          "hasla": [
+            "magnetyzm.elektromagnes-i-silnik"
+          ]
+        }
+      }
+    },
+    "fiz8.elektryzowanie": {
+      "hasla": [
+        "elektrycznosc.elektryzowanie"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.VI.1",
+            "F.VII-VIII.VI.15a"
+          ],
+          "hasla": [
+            "elektrycznosc.elektryzowanie"
+          ]
+        }
+      }
+    },
+    "fiz8.fale-elektromagnetyczne": {
+      "hasla": [
+        "optyka.fale-elektromagnetyczne"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "rozszerzenie",
+          "wymagania": [
+            "F.VII-VIII.IX.11"
+          ],
+          "hasla": [
+            "optyka.fale-elektromagnetyczne"
+          ]
+        }
+      }
+    },
+    "fiz8.fale-mechaniczne": {
+      "hasla": [
+        "fale.fale-mechaniczne"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.VIII.3",
+            "F.VII-VIII.VIII.4"
+          ],
+          "hasla": [
+            "fale.fale-mechaniczne"
+          ]
+        }
+      }
+    },
+    "fiz8.indukcja-i-elektroskop": {
+      "hasla": [
+        "elektrycznosc.indukcja-i-elektroskop"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.VI.4",
+            "F.VII-VIII.VI.5",
+            "F.VII-VIII.VI.15a"
+          ],
+          "hasla": [
+            "elektrycznosc.indukcja-i-elektroskop"
+          ]
+        }
+      }
+    },
+    "fiz8.informacje-i-wykresy": {
+      "hasla": [
+        "pomiary.informacje-i-wykresy"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.I.1",
+            "F.VII-VIII.I.8"
+          ],
+          "hasla": [
+            "pomiary.informacje-i-wykresy"
+          ]
+        }
+      }
+    },
+    "fiz8.infra-i-ultradzwieki": {
+      "hasla": [
+        "fale.infra-i-ultradzwieki"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "rozszerzenie",
+          "wymagania": [
+            "F.VII-VIII.VIII.7"
+          ],
+          "hasla": [
+            "fale.infra-i-ultradzwieki"
+          ]
+        }
+      }
+    },
+    "fiz8.ladunek-elementarny": {
+      "hasla": [
+        "elektrycznosc.ladunek-elementarny"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.VI.6"
+          ],
+          "hasla": [
+            "elektrycznosc.ladunek-elementarny"
+          ]
+        }
+      }
+    },
+    "fiz8.magnesy-i-kompas": {
+      "hasla": [
+        "magnetyzm.magnesy-i-kompas"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.VII.1",
+            "F.VII-VIII.VII.2",
+            "F.VII-VIII.VII.7a"
+          ],
+          "hasla": [
+            "magnetyzm.magnesy-i-kompas"
+          ]
+        }
+      }
+    },
+    "fiz8.materialy-magnetyczne": {
+      "hasla": [
+        "magnetyzm.materialy-magnetyczne"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.VII.3"
+          ],
+          "hasla": [
+            "magnetyzm.materialy-magnetyczne"
+          ]
+        }
+      }
+    },
+    "fiz8.napiecie": {
+      "hasla": [
+        "elektrycznosc.napiecie"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.VI.9"
+          ],
+          "hasla": [
+            "elektrycznosc.napiecie"
+          ]
+        }
+      }
+    },
+    "fiz8.niepewnosc-i-cyfry": {
+      "hasla": [
+        "pomiary.niepewnosc-i-cyfry"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.I.5",
+            "F.VII-VIII.I.6"
+          ],
+          "hasla": [
+            "pomiary.niepewnosc-i-cyfry"
+          ]
+        }
+      }
+    },
+    "fiz8.obwody": {
+      "hasla": [
+        "elektrycznosc.obwody"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.VI.13",
+            "F.VII-VIII.VI.15d"
+          ],
+          "hasla": [
+            "elektrycznosc.obwody"
+          ]
+        }
+      }
+    },
+    "fiz8.odbicie-i-rozproszenie": {
+      "hasla": [
+        "optyka.odbicie-i-rozproszenie"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.IX.2",
+            "F.VII-VIII.IX.3"
+          ],
+          "hasla": [
+            "optyka.odbicie-i-rozproszenie"
+          ]
+        }
+      }
+    },
+    "fiz8.oddzialywanie-ladunkow": {
+      "hasla": [
+        "elektrycznosc.oddzialywanie-ladunkow"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.VI.2",
+            "F.VII-VIII.VI.15b"
+          ],
+          "hasla": [
+            "elektrycznosc.oddzialywanie-ladunkow"
+          ]
+        }
+      }
+    },
+    "fiz8.opor": {
+      "hasla": [
+        "elektrycznosc.opor"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.VI.12",
+            "F.VII-VIII.VI.15e"
+          ],
+          "hasla": [
+            "elektrycznosc.opor"
+          ]
+        }
+      }
+    },
+    "fiz8.praca-i-moc-pradu": {
+      "hasla": [
+        "elektrycznosc.praca-i-moc-pradu"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.VI.10",
+            "F.VII-VIII.VI.11"
+          ],
+          "hasla": [
+            "elektrycznosc.praca-i-moc-pradu"
+          ]
+        }
+      }
+    },
+    "fiz8.prad-i-natezenie": {
+      "hasla": [
+        "elektrycznosc.prad-i-natezenie"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.VI.7",
+            "F.VII-VIII.VI.8"
+          ],
+          "hasla": [
+            "elektrycznosc.prad-i-natezenie"
+          ]
+        }
+      }
+    },
+    "fiz8.przedrostki": {
+      "hasla": [
+        "pomiary.przedrostki"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.I.7"
+          ],
+          "hasla": [
+            "pomiary.przedrostki"
+          ]
+        }
+      }
+    },
+    "fiz8.przewodnik-z-pradem": {
+      "hasla": [
+        "magnetyzm.przewodnik-z-pradem"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.VII.4",
+            "F.VII-VIII.VII.7b"
+          ],
+          "hasla": [
+            "magnetyzm.przewodnik-z-pradem"
+          ]
+        }
+      }
+    },
+    "fiz8.przewodniki-i-izolatory": {
+      "hasla": [
+        "elektrycznosc.przewodniki-i-izolatory"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.VI.3",
+            "F.VII-VIII.VI.15c"
+          ],
+          "hasla": [
+            "elektrycznosc.przewodniki-i-izolatory"
+          ]
+        }
+      }
+    },
+    "fiz8.soczewki": {
+      "hasla": [
+        "optyka.soczewki"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.IX.7",
+            "F.VII-VIII.IX.12a"
+          ],
+          "hasla": [
+            "optyka.soczewki"
+          ]
+        }
+      }
+    },
+    "fiz8.wady-wzroku": {
+      "hasla": [
+        "optyka.wady-wzroku"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "rozszerzenie",
+          "wymagania": [
+            "F.VII-VIII.IX.8"
+          ],
+          "hasla": [
+            "optyka.wady-wzroku"
+          ]
+        }
+      }
+    },
+    "fiz8.wykres-drgan": {
+      "hasla": [
+        "fale.wykres-drgan"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.VIII.2"
+          ],
+          "hasla": [
+            "fale.wykres-drgan"
+          ]
+        }
+      }
+    },
+    "fiz8.zalamanie": {
+      "hasla": [
+        "optyka.zalamanie"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.IX.6",
+            "F.VII-VIII.IX.12a"
+          ],
+          "hasla": [
+            "optyka.zalamanie"
+          ]
+        }
+      }
+    },
+    "fiz8.zjawisko-i-czynniki": {
+      "hasla": [
+        "pomiary.zjawisko-i-czynniki"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.I.2"
+          ],
+          "hasla": [
+            "pomiary.zjawisko-i-czynniki"
+          ]
+        }
+      }
+    },
+    "fiz8.zwierciadla-kuliste": {
+      "hasla": [
+        "optyka.zwierciadla-kuliste"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.IX.2",
+            "F.VII-VIII.IX.4"
+          ],
+          "hasla": [
+            "optyka.zwierciadla-kuliste"
+          ]
+        }
+      }
+    },
+    "fiz8.zwierciadlo-plaskie": {
+      "hasla": [
+        "optyka.zwierciadlo-plaskie"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "F.VII-VIII.IX.4",
+            "F.VII-VIII.IX.5",
+            "F.VII-VIII.IX.12a"
+          ],
+          "hasla": [
+            "optyka.zwierciadlo-plaskie"
+          ]
+        }
+      }
+    }
+  }
+}

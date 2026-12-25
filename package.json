@@ -5,6 +5,9 @@
   "type": "module",
   "scripts": {
     "test": "node --test",
+    "fizyka:waliduj": "node narzedzia/fizyka/narzedzie.js waliduj",
+    "fizyka:buduj": "node narzedzia/fizyka/narzedzie.js buduj",
+    "fizyka:sprawdz": "node narzedzia/fizyka/narzedzie.js sprawdz",
     "encyklopedia:waliduj": "node narzedzia/encyklopedia/narzedzie.js waliduj",
     "encyklopedia:buduj": "node narzedzia/encyklopedia/narzedzie.js buduj",
     "encyklopedia:sprawdz": "node narzedzia/encyklopedia/narzedzie.js sprawdz",

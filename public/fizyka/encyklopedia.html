@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; script-src 'self'; style-src 'self'" />
+  <meta name="theme-color" content="#0B0B0F" />
+  <title>Kompendium fizyczne – Kwizmata</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/encyklopedia-matematyka.css" />
+  <link rel="stylesheet" href="../css/encyklopedia.css" />
+</head>
+<body data-tytul="Kompendium fizyczne – Kwizmata">
+  <main class="quiz-container enc" id="enc">
+    <h1><a id="enc-poczatek" class="enc-poczatek" href="#" title="Wybór klasy">Kompendium fizyczne</a></h1>
+
+    <form id="enc-formularz" class="enc-formularz" role="search" autocomplete="off">
+      <label for="enc-q">Szukaj (tytuł, synonim, temat)</label>
+      <input type="search" id="enc-q" name="q" maxlength="80" enterkeyhint="search" autocapitalize="none" spellcheck="false" />
+      <details id="enc-filtry" class="enc-filtry">
+        <summary id="enc-filtry-opis">Filtry</summary>
+        <div class="enc-pola">
+          <label for="enc-klasa">Klasa</label>
+          <select id="enc-klasa"></select>
+          <label for="enc-dzial">Dział</label>
+          <select id="enc-dzial" disabled></select>
+          <label for="enc-rodzaj">Rodzaj</label>
+          <select id="enc-rodzaj"></select>
+          <label for="enc-temat">Temat</label>
+          <select id="enc-temat"></select>
+          <label class="wybor enc-check" for="enc-tylko"><input type="checkbox" id="enc-tylko" /><span>Tylko zagadnienia z hasłami</span></label>
+        </div>
+      </details>
+      <button type="button" id="enc-czysc" class="enc-przycisk" hidden>Wyczyść szukanie i filtry</button>
+    </form>
+
+    <p id="enc-stan" class="ukryte" role="status" aria-live="polite"></p>
+    <div id="enc-tresc" class="enc-tresc" aria-live="off">
+      <noscript><p class="enc-komunikat">Kompendium wymaga włączonego JavaScriptu.</p></noscript>
+    </div>
+
+    <nav class="enc-dol" aria-label="Nawigacja Kompendium">
+      <button type="button" id="enc-wstecz" class="enc-menu" disabled>← Wróć</button>
+      <a class="do-menu enc-menu" href="../fizyka.html">Menu</a>
+    </nav>
+  </main>
+  <script type="module" src="../js/encyklopedia/encyklopedia.js"></script>
+</body>
+</html>
