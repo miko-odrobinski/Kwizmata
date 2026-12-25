@@ -1,0 +1,899 @@
+{
+  "przedmiot": "chemia",
+  "wersjaPodstawy": "pp2017",
+  "zrodlo": {
+    "publikator": "Dz.U. 2017 poz. 356, zał. nr 2 w brzmieniu nadanym przez Dz.U. 2024 poz. 996 (CHEMIA)",
+    "zmiany": [
+      "Dz.U. 2024 poz. 996 – nowe brzmienie załącznika nr 2 od 1.09.2024",
+      "Dz.U. 2025 poz. 378 i 1052 – bez zmian w chemii (edukacja zdrowotna, technika, wychowanie fizyczne)",
+      "Dz.U. 2026 poz. 378, § 4 ust. 2 – podstawa z 2017 r. obowiązuje w klasach VII–VIII w roku 2026/2027 (klasa VII do 2028/2029, klasa VIII do 2029/2030)",
+      "Dz.U. 2026 poz. 1012 – uchyla rozporządzenie z 2017 r. tylko dla szkół branżowych, specjalnych przysposabiających do pracy i policealnych"
+    ],
+    "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/996/text.pdf",
+    "urlStosowania": "https://api.sejm.gov.pl/eli/acts/DU/2026/378/text.pdf"
+  },
+  "uwagaPodzial": "Podstawa programowa określa wymagania chemii łącznie dla klas VII–VIII. Podział na klasy w Kwizmacie jest dydaktyczny, a nie urzędowy.",
+  "wymagania": {
+    "C.VII-VIII.I.1": {
+      "opis": "właściwości substancji codziennego użytku (sól, cukier, mąka, woda, węgiel, glin, miedź, cynk, żelazo); doświadczenia badające właściwości"
+    },
+    "C.VII-VIII.I.2": {
+      "opis": "piktogramy i zasady bezpiecznej pracy z odczynnikami"
+    },
+    "C.VII-VIII.I.3": {
+      "opis": "stany skupienia materii"
+    },
+    "C.VII-VIII.I.4": {
+      "opis": "dyfuzja, rozpuszczanie, zmiany stanu skupienia"
+    },
+    "C.VII-VIII.I.5": {
+      "opis": "mieszaniny jednorodne i niejednorodne"
+    },
+    "C.VII-VIII.I.6": {
+      "opis": "sporządzanie i rozdzielanie mieszanin: sączenie, krystalizacja, destylacja, rozdzielacz"
+    },
+    "C.VII-VIII.I.7": {
+      "opis": "mieszanina a związek chemiczny i pierwiastek"
+    },
+    "C.VII-VIII.I.8": {
+      "opis": "metale i niemetale"
+    },
+    "C.VII-VIII.I.9": {
+      "opis": "symbole pierwiastków"
+    },
+    "C.VII-VIII.I.10": {
+      "opis": "obliczenia: masa, gęstość, objętość"
+    },
+    "C.VII-VIII.II.1": {
+      "opis": "pierwiastek jako zbiór atomów o liczbie atomowej Z"
+    },
+    "C.VII-VIII.II.2": {
+      "opis": "położenie w układzie okresowym, powłoki i elektrony zewnętrzne"
+    },
+    "C.VII-VIII.II.3": {
+      "opis": "protony, neutrony, elektrony; zapis z liczbą atomową i masową"
+    },
+    "C.VII-VIII.II.4": {
+      "opis": "izotopy i ich zastosowania"
+    },
+    "C.VII-VIII.II.5": {
+      "opis": "informacje z układu okresowego"
+    },
+    "C.VII-VIII.II.6": {
+      "opis": "podobieństwo w grupie i zmiana właściwości w okresie"
+    },
+    "C.VII-VIII.II.7": {
+      "opis": "atom a cząsteczka; zapisy H₂, 2H, 2H₂"
+    },
+    "C.VII-VIII.II.8": {
+      "opis": "elektrony walencyjne, elektroujemność, wiązania kowalencyjne i jonowe"
+    },
+    "C.VII-VIII.II.9": {
+      "opis": "wzory sumaryczne i strukturalne cząsteczek kowalencyjnych"
+    },
+    "C.VII-VIII.II.10": {
+      "opis": "jony, kationy i aniony, związki jonowe"
+    },
+    "C.VII-VIII.II.11": {
+      "opis": "właściwości związków kowalencyjnych i jonowych"
+    },
+    "C.VII-VIII.II.12": {
+      "opis": "wartościowość z układu okresowego"
+    },
+    "C.VII-VIII.II.13": {
+      "opis": "nazwy i wzory tlenków, wartościowość"
+    },
+    "C.VII-VIII.III.1": {
+      "opis": "zjawisko fizyczne a reakcja chemiczna; doświadczenia i obserwacje"
+    },
+    "C.VII-VIII.III.2": {
+      "opis": "równania reakcji cząsteczkowe i jonowe; prawo zachowania masy i ładunku"
+    },
+    "C.VII-VIII.III.3": {
+      "opis": "reakcje egzo- i endotermiczne"
+    },
+    "C.VII-VIII.III.4": {
+      "opis": "wpływ katalizatora"
+    },
+    "C.VII-VIII.IV.1": {
+      "opis": "otrzymywanie i właściwości tlenu; reakcje tlenu z metalami i niemetalami"
+    },
+    "C.VII-VIII.IV.2a": {
+      "opis": "właściwości i zastosowania wybranych tlenków"
+    },
+    "C.VII-VIII.IV.2b": {
+      "opis": "spadek stężenia ozonu i działania naprawcze"
+    },
+    "C.VII-VIII.IV.2c": {
+      "opis": "korozja i ochrona przed rdzewieniem"
+    },
+    "C.VII-VIII.IV.3": {
+      "opis": "tlenek węgla(IV): właściwości, rola, otrzymywanie i wykrywanie"
+    },
+    "C.VII-VIII.IV.4": {
+      "opis": "wodór i wodorki niemetali (amoniak, chlorowodór, siarkowodór)"
+    },
+    "C.VII-VIII.IV.5": {
+      "opis": "powietrze jako mieszanina: skład i właściwości"
+    },
+    "C.VII-VIII.IV.6": {
+      "opis": "gazy szlachetne"
+    },
+    "C.VII-VIII.IV.7": {
+      "opis": "zanieczyszczenia powietrza i ochrona"
+    },
+    "C.VII-VIII.V.1": {
+      "opis": "budowa cząsteczki wody; roztwory właściwe, koloidy, zawiesiny"
+    },
+    "C.VII-VIII.V.2": {
+      "opis": "doświadczenia z rozpuszczalnością; skład mineralny wód"
+    },
+    "C.VII-VIII.V.3": {
+      "opis": "czynniki wpływające na szybkość rozpuszczania"
+    },
+    "C.VII-VIII.V.4": {
+      "opis": "rozpuszczalność, roztwór nasycony i nienasycony"
+    },
+    "C.VII-VIII.V.5": {
+      "opis": "odczyt rozpuszczalności z tabeli i wykresu, obliczenia"
+    },
+    "C.VII-VIII.V.6": {
+      "opis": "obliczenia: rozpuszczalność, stężenie procentowe, masa i gęstość roztworu"
+    },
+    "C.VII-VIII.VI.1": {
+      "opis": "wzory i nazwy wodorotlenków i kwasów"
+    },
+    "C.VII-VIII.VI.2": {
+      "opis": "otrzymywanie wodorotlenków i kwasów"
+    },
+    "C.VII-VIII.VI.3": {
+      "opis": "właściwości i zastosowania wodorotlenków i kwasów"
+    },
+    "C.VII-VIII.VI.4": {
+      "opis": "dysocjacja elektrolityczna zasad i kwasów; elektrolity"
+    },
+    "C.VII-VIII.VI.5": {
+      "opis": "wskaźniki kwasowo-zasadowe"
+    },
+    "C.VII-VIII.VI.6": {
+      "opis": "odczyn roztworu"
+    },
+    "C.VII-VIII.VI.7": {
+      "opis": "skala pH"
+    },
+    "C.VII-VIII.VI.8": {
+      "opis": "kwaśne opady"
+    },
+    "C.VII-VIII.VII.1": {
+      "opis": "zobojętnianie (cząsteczkowo i jonowo)"
+    },
+    "C.VII-VIII.VII.2": {
+      "opis": "wzory i nazwy soli"
+    },
+    "C.VII-VIII.VII.3": {
+      "opis": "metody otrzymywania soli"
+    },
+    "C.VII-VIII.VII.4": {
+      "opis": "dysocjacja soli"
+    },
+    "C.VII-VIII.VII.5": {
+      "opis": "reakcje strąceniowe i tablica rozpuszczalności"
+    },
+    "C.VII-VIII.VII.6": {
+      "opis": "zastosowania soli"
+    },
+    "C.VII-VIII.VIII.1": {
+      "opis": "węglowodory nasycone i nienasycone"
+    },
+    "C.VII-VIII.VIII.2": {
+      "opis": "szereg alkanów: wzory i nazwy"
+    },
+    "C.VII-VIII.VIII.3": {
+      "opis": "właściwości fizyczne alkanów"
+    },
+    "C.VII-VIII.VIII.4": {
+      "opis": "spalanie alkanów i zastosowania"
+    },
+    "C.VII-VIII.VIII.5": {
+      "opis": "alkeny i alkiny: wzory i nazwy"
+    },
+    "C.VII-VIII.VIII.6": {
+      "opis": "eten i etyn: właściwości i zastosowania"
+    },
+    "C.VII-VIII.VIII.7": {
+      "opis": "polimeryzacja etenu, polietylen"
+    },
+    "C.VII-VIII.VIII.8": {
+      "opis": "odróżnianie węglowodorów nasyconych od nienasyconych"
+    },
+    "C.VII-VIII.VIII.9": {
+      "opis": "źródła węglowodorów, ropa naftowa, skutki spalania paliw"
+    },
+    "C.VII-VIII.IX.1": {
+      "opis": "alkohole: wzory i nazwy, mono- i polihydroksylowe"
+    },
+    "C.VII-VIII.IX.2": {
+      "opis": "metanol i etanol: właściwości, spalanie, wpływ na organizm"
+    },
+    "C.VII-VIII.IX.3": {
+      "opis": "glicerol"
+    },
+    "C.VII-VIII.IX.4": {
+      "opis": "kwasy karboksylowe: występowanie, wzory i nazwy"
+    },
+    "C.VII-VIII.IX.5": {
+      "opis": "kwas octowy: właściwości i reakcje"
+    },
+    "C.VII-VIII.IX.6": {
+      "opis": "estry i estryfikacja"
+    },
+    "C.VII-VIII.X.1": {
+      "opis": "długołańcuchowe kwasy tłuszczowe: wzory i nazwy"
+    },
+    "C.VII-VIII.X.2": {
+      "opis": "właściwości kwasów tłuszczowych; odróżnianie nienasyconych"
+    },
+    "C.VII-VIII.X.3": {
+      "opis": "tłuszcze: budowa, podział, właściwości"
+    },
+    "C.VII-VIII.X.4": {
+      "opis": "aminokwasy (glicyna) i kondensacja"
+    },
+    "C.VII-VIII.X.5": {
+      "opis": "białka: skład i znaczenie"
+    },
+    "C.VII-VIII.X.6": {
+      "opis": "denaturacja, koagulacja i wykrywanie białek"
+    },
+    "C.VII-VIII.X.7": {
+      "opis": "cukry: skład, podział, właściwości"
+    },
+    "C.VII-VIII.X.8": {
+      "opis": "wykrywanie skrobi"
+    }
+  },
+  "klasy": [
+    {
+      "klasa": 7,
+      "dzialy": [
+        {
+          "id": "substancje",
+          "nazwa": "Substancje i ich właściwości",
+          "zagadnienia": [
+            {
+              "id": "chem7.wlasciwosci-substancji",
+              "nazwa": "Właściwości substancji",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.I.1"
+              ],
+              "generatory": [
+                "chem7.wlasciwosci-substancji.pojecia"
+              ]
+            },
+            {
+              "id": "chem7.bezpieczenstwo",
+              "nazwa": "Bezpieczeństwo i piktogramy",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.I.2"
+              ],
+              "generatory": [
+                "chem7.bezpieczenstwo.piktogramy",
+                "chem7.bezpieczenstwo.zasady"
+              ]
+            },
+            {
+              "id": "chem7.stany-i-zjawiska",
+              "nazwa": "Stany skupienia, dyfuzja, rozpuszczanie",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.I.3",
+                "C.VII-VIII.I.4"
+              ],
+              "generatory": [
+                "chem7.stany-i-zjawiska.pojecia"
+              ]
+            },
+            {
+              "id": "chem7.mieszaniny",
+              "nazwa": "Mieszaniny i ich rozdzielanie",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.I.5",
+                "C.VII-VIII.I.6",
+                "C.VII-VIII.I.7"
+              ],
+              "generatory": [
+                "chem7.mieszaniny.pojecia"
+              ]
+            },
+            {
+              "id": "chem7.pierwiastki",
+              "nazwa": "Pierwiastki, metale i niemetale, symbole",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.I.8",
+                "C.VII-VIII.I.9"
+              ],
+              "generatory": [
+                "chem7.pierwiastki.metale",
+                "chem7.pierwiastki.symbole"
+              ]
+            },
+            {
+              "id": "chem7.gestosc",
+              "nazwa": "Masa, gęstość i objętość",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.I.10"
+              ],
+              "generatory": [
+                "chem7.gestosc.oblicz"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "budowa",
+          "nazwa": "Budowa materii",
+          "zagadnienia": [
+            {
+              "id": "chem7.atom-i-uklad",
+              "nazwa": "Atom i układ okresowy",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.II.1",
+                "C.VII-VIII.II.2",
+                "C.VII-VIII.II.5"
+              ],
+              "generatory": [
+                "chem7.atom-i-uklad.pojecia",
+                "chem7.atom-i-uklad.oblicz"
+              ]
+            },
+            {
+              "id": "chem7.skladniki-atomu",
+              "nazwa": "Protony, neutrony, elektrony, izotopy",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.II.3",
+                "C.VII-VIII.II.4"
+              ],
+              "generatory": [
+                "chem7.skladniki-atomu.oblicz",
+                "chem7.skladniki-atomu.izotopy"
+              ]
+            },
+            {
+              "id": "chem7.okresowosc",
+              "nazwa": "Grupy i okresy",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.II.6"
+              ],
+              "generatory": [
+                "chem7.okresowosc.pojecia"
+              ]
+            },
+            {
+              "id": "chem7.czasteczki",
+              "nazwa": "Cząsteczki i wiązania",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.II.7",
+                "C.VII-VIII.II.8",
+                "C.VII-VIII.II.9"
+              ],
+              "generatory": [
+                "chem7.czasteczki.zapisy",
+                "chem7.czasteczki.wiazania"
+              ]
+            },
+            {
+              "id": "chem7.jony",
+              "nazwa": "Jony i związki jonowe",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.II.10",
+                "C.VII-VIII.II.11"
+              ],
+              "generatory": [
+                "chem7.jony.oblicz",
+                "chem7.jony.zwiazki"
+              ]
+            },
+            {
+              "id": "chem7.wartosciowosc",
+              "nazwa": "Wartościowość",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.II.12"
+              ],
+              "generatory": [
+                "chem7.wartosciowosc.uklad"
+              ]
+            },
+            {
+              "id": "chem7.tlenki",
+              "nazwa": "Wzory i nazwy tlenków",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.II.13"
+              ],
+              "generatory": [
+                "chem7.tlenki.wzory"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reakcje",
+          "nazwa": "Reakcje chemiczne",
+          "zagadnienia": [
+            {
+              "id": "chem7.zjawiska-i-reakcje",
+              "nazwa": "Zjawiska i reakcje chemiczne",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.III.1"
+              ],
+              "generatory": [
+                "chem7.zjawiska-i-reakcje.pojecia"
+              ]
+            },
+            {
+              "id": "chem7.rownania",
+              "nazwa": "Równania reakcji i zachowanie masy",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.III.2"
+              ],
+              "generatory": [
+                "chem7.rownania.masa",
+                "chem7.rownania.bilans",
+                "chem7.rownania.pojecia"
+              ]
+            },
+            {
+              "id": "chem7.energia-i-katalizator",
+              "nazwa": "Energia reakcji i katalizator",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.III.3",
+                "C.VII-VIII.III.4"
+              ],
+              "generatory": [
+                "chem7.energia-i-katalizator.pojecia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gazy",
+          "nazwa": "Tlen, wodór i powietrze",
+          "zagadnienia": [
+            {
+              "id": "chem7.tlen",
+              "nazwa": "Tlen",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.IV.1"
+              ],
+              "generatory": [
+                "chem7.tlen.pojecia"
+              ]
+            },
+            {
+              "id": "chem7.tlenki-i-korozja",
+              "nazwa": "Tlenki i korozja",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.IV.2a",
+                "C.VII-VIII.IV.2c"
+              ],
+              "generatory": [
+                "chem7.tlenki-i-korozja.pojecia"
+              ]
+            },
+            {
+              "id": "chem7.ozon-i-zanieczyszczenia",
+              "nazwa": "Ozon i zanieczyszczenia powietrza",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.IV.2b",
+                "C.VII-VIII.IV.7"
+              ],
+              "generatory": [
+                "chem7.ozon-i-zanieczyszczenia.pojecia"
+              ]
+            },
+            {
+              "id": "chem7.dwutlenek-wegla",
+              "nazwa": "Tlenek węgla(IV)",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.IV.3"
+              ],
+              "generatory": [
+                "chem7.dwutlenek-wegla.pojecia"
+              ]
+            },
+            {
+              "id": "chem7.wodor-i-wodorki",
+              "nazwa": "Wodór i wodorki niemetali",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.IV.4"
+              ],
+              "generatory": [
+                "chem7.wodor-i-wodorki.pojecia"
+              ]
+            },
+            {
+              "id": "chem7.powietrze-i-gazy",
+              "nazwa": "Powietrze i gazy szlachetne",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.IV.5",
+                "C.VII-VIII.IV.6"
+              ],
+              "generatory": [
+                "chem7.powietrze-i-gazy.pojecia",
+                "chem7.powietrze-i-gazy.oblicz"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "roztwory",
+          "nazwa": "Woda i roztwory wodne",
+          "zagadnienia": [
+            {
+              "id": "chem7.woda-i-rozpuszczanie",
+              "nazwa": "Woda i rozpuszczanie",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.V.1",
+                "C.VII-VIII.V.2",
+                "C.VII-VIII.V.3"
+              ],
+              "generatory": [
+                "chem7.woda-i-rozpuszczanie.pojecia"
+              ]
+            },
+            {
+              "id": "chem7.rozpuszczalnosc",
+              "nazwa": "Rozpuszczalność",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.V.4",
+                "C.VII-VIII.V.5"
+              ],
+              "generatory": [
+                "chem7.rozpuszczalnosc.pojecia",
+                "chem7.rozpuszczalnosc.oblicz",
+                "chem7.rozpuszczalnosc.wykres"
+              ]
+            },
+            {
+              "id": "chem7.stezenie",
+              "nazwa": "Stężenie procentowe",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.V.6"
+              ],
+              "generatory": [
+                "chem7.stezenie.pojecia",
+                "chem7.stezenie.oblicz"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klasa": 8,
+      "dzialy": [
+        {
+          "id": "kwasy-zasady",
+          "nazwa": "Wodorotlenki i kwasy",
+          "zagadnienia": [
+            {
+              "id": "chem8.wzory-kwasow-i-zasad",
+              "nazwa": "Wzory i nazwy kwasów i wodorotlenków",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.VI.1"
+              ],
+              "generatory": [
+                "chem8.wzory-kwasow-i-zasad.wzory",
+                "chem8.wzory-kwasow-i-zasad.budowa"
+              ]
+            },
+            {
+              "id": "chem8.otrzymywanie-wodorotlenkow-i-kwasow",
+              "nazwa": "Otrzymywanie wodorotlenków i kwasów",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.VI.2"
+              ],
+              "generatory": [
+                "chem8.otrzymywanie-wodorotlenkow-i-kwasow.pojecia"
+              ]
+            },
+            {
+              "id": "chem8.wlasciwosci-kwasow-i-zasad",
+              "nazwa": "Właściwości i zastosowania",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.VI.3"
+              ],
+              "generatory": [
+                "chem8.wlasciwosci-kwasow-i-zasad.pojecia"
+              ]
+            },
+            {
+              "id": "chem8.dysocjacja",
+              "nazwa": "Dysocjacja elektrolityczna",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.VI.4"
+              ],
+              "generatory": [
+                "chem8.dysocjacja.rownania",
+                "chem8.dysocjacja.pojecia"
+              ]
+            },
+            {
+              "id": "chem8.wskazniki-i-ph",
+              "nazwa": "Wskaźniki, pH i kwaśne opady",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.VI.5",
+                "C.VII-VIII.VI.6",
+                "C.VII-VIII.VI.7",
+                "C.VII-VIII.VI.8"
+              ],
+              "generatory": [
+                "chem8.wskazniki-i-ph.zadania",
+                "chem8.wskazniki-i-ph.pojecia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sole",
+          "nazwa": "Sole",
+          "zagadnienia": [
+            {
+              "id": "chem8.zobojetnianie",
+              "nazwa": "Zobojętnianie",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.VII.1"
+              ],
+              "generatory": [
+                "chem8.zobojetnianie.pojecia"
+              ]
+            },
+            {
+              "id": "chem8.sole-wzory-i-nazwy",
+              "nazwa": "Wzory i nazwy soli",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.VII.2"
+              ],
+              "generatory": [
+                "chem8.sole-wzory-i-nazwy.zadania"
+              ]
+            },
+            {
+              "id": "chem8.otrzymywanie-soli",
+              "nazwa": "Otrzymywanie soli",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.VII.3"
+              ],
+              "generatory": [
+                "chem8.otrzymywanie-soli.rownania",
+                "chem8.otrzymywanie-soli.pojecia"
+              ]
+            },
+            {
+              "id": "chem8.dysocjacja-soli",
+              "nazwa": "Dysocjacja soli",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.VII.4"
+              ],
+              "generatory": [
+                "chem8.dysocjacja-soli.rownania"
+              ]
+            },
+            {
+              "id": "chem8.stracanie",
+              "nazwa": "Reakcje strąceniowe",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.VII.5"
+              ],
+              "generatory": [
+                "chem8.stracanie.zadania",
+                "chem8.stracanie.tablica"
+              ]
+            },
+            {
+              "id": "chem8.zastosowania-soli",
+              "nazwa": "Zastosowania soli",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.VII.6"
+              ],
+              "generatory": [
+                "chem8.zastosowania-soli.pojecia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "weglowodory",
+          "nazwa": "Węglowodory",
+          "zagadnienia": [
+            {
+              "id": "chem8.alkany",
+              "nazwa": "Alkany",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.VIII.1",
+                "C.VII-VIII.VIII.2",
+                "C.VII-VIII.VIII.3",
+                "C.VII-VIII.VIII.4"
+              ],
+              "generatory": [
+                "chem8.alkany.szereg",
+                "chem8.alkany.pojecia"
+              ]
+            },
+            {
+              "id": "chem8.alkeny-i-alkiny",
+              "nazwa": "Wzory i nazwy alkenów i alkinów",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.VIII.5"
+              ],
+              "generatory": [
+                "chem8.alkeny-i-alkiny.szereg"
+              ]
+            },
+            {
+              "id": "chem8.eten-i-etyn",
+              "nazwa": "Eten, etyn i polietylen",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.VIII.6",
+                "C.VII-VIII.VIII.7",
+                "C.VII-VIII.VIII.8"
+              ],
+              "generatory": [
+                "chem8.eten-i-etyn.pojecia"
+              ]
+            },
+            {
+              "id": "chem8.zrodla-weglowodorow",
+              "nazwa": "Źródła węglowodorów",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.VIII.9"
+              ],
+              "generatory": [
+                "chem8.zrodla-weglowodorow.pojecia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pochodne",
+          "nazwa": "Pochodne węglowodorów",
+          "zagadnienia": [
+            {
+              "id": "chem8.alkohole",
+              "nazwa": "Alkohole",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.IX.1",
+                "C.VII-VIII.IX.2",
+                "C.VII-VIII.IX.3"
+              ],
+              "generatory": [
+                "chem8.alkohole.wzory",
+                "chem8.alkohole.pojecia"
+              ]
+            },
+            {
+              "id": "chem8.kwasy-karboksylowe",
+              "nazwa": "Kwasy karboksylowe",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.IX.4",
+                "C.VII-VIII.IX.5"
+              ],
+              "generatory": [
+                "chem8.kwasy-karboksylowe.wzory",
+                "chem8.kwasy-karboksylowe.pojecia"
+              ]
+            },
+            {
+              "id": "chem8.estry",
+              "nazwa": "Estry",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.IX.6"
+              ],
+              "generatory": [
+                "chem8.estry.zadania",
+                "chem8.estry.pojecia"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "biologiczne",
+          "nazwa": "Substancje o znaczeniu biologicznym",
+          "zagadnienia": [
+            {
+              "id": "chem8.kwasy-tluszczowe",
+              "nazwa": "Kwasy tłuszczowe",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.X.1",
+                "C.VII-VIII.X.2"
+              ],
+              "generatory": [
+                "chem8.kwasy-tluszczowe.wzory"
+              ]
+            },
+            {
+              "id": "chem8.tluszcze",
+              "nazwa": "Tłuszcze",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.X.2",
+                "C.VII-VIII.X.3"
+              ],
+              "generatory": [
+                "chem8.tluszcze.pojecia"
+              ]
+            },
+            {
+              "id": "chem8.aminokwasy-i-bialka",
+              "nazwa": "Aminokwasy i białka",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.X.4",
+                "C.VII-VIII.X.5",
+                "C.VII-VIII.X.6"
+              ],
+              "generatory": [
+                "chem8.aminokwasy-i-bialka.pojecia"
+              ]
+            },
+            {
+              "id": "chem8.cukry",
+              "nazwa": "Cukry i skrobia",
+              "rodzaj": "obowiązkowe",
+              "wymagania": [
+                "C.VII-VIII.X.7",
+                "C.VII-VIII.X.8"
+              ],
+              "generatory": [
+                "chem8.cukry.klasyfikacja",
+                "chem8.cukry.pojecia"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

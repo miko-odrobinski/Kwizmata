@@ -1,0 +1,516 @@
+{
+  "temat": "sole",
+  "hasla": [
+    {
+      "id": "sole.zobojetnianie",
+      "tytul": "Reakcja zobojętniania",
+      "temat": "sole",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.zobojetnianie"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.VII.1"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Zobojętnianie to reakcja kwasu z zasadą, w której jony H⁺ i OH⁻ tworzą wodę, a pozostałe jony – sól."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Do roztworu NaOH z fenoloftaleiną wkrapla się kwas solny, aż barwa zniknie. Obserwacja: malinowa barwa zanika. Po odparowaniu (pod opieką) zostają białe kryształy. Wniosek: zasada uległa zobojętnieniu i powstała sól."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "uwaga",
+          "tekst": "Rozcieńczone roztwory, okulary i nadzór nauczyciela."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Cząsteczkowo",
+          "zapis": "\\text{HCl} + \\text{NaOH} \\rightarrow \\text{NaCl} + \\text{H}_{2}\\text{O}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Jonowo (pełny)",
+          "zapis": "\\text{H}^{\\text{+}} + \\text{Cl}^{\\text{−}} + \\text{Na}^{\\text{+}} + \\text{OH}^{\\text{−}} \\rightarrow \\text{Na}^{\\text{+}} + \\text{Cl}^{\\text{−}} + \\text{H}_{2}\\text{O}"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Jonowo (skrócony)",
+          "zapis": "\\text{H}^{\\text{+}} + \\text{OH}^{\\text{−}} \\rightarrow \\text{H}_{2}\\text{O}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zapisz reakcję HCl z NaOH.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Sól: chlorek sodu."
+            }
+          ],
+          "odpowiedz": "HCl + NaOH → NaCl + H₂O."
+        },
+        {
+          "id": "p2",
+          "tresc": "Zapisz ją jonowo.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Na⁺ i Cl⁻ się nie zmieniają."
+            }
+          ],
+          "odpowiedz": "H⁺ + OH⁻ → H₂O."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Po zobojętnieniu w probówce jest tylko woda.",
+          "poprawnie": "Zostaje też rozpuszczona sól."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "sole/zobojetnianie.svg",
+          "opis": "Zlewki: malinowa zasada, dodany kwas i bezbarwny roztwór soli."
+        }
+      ]
+    },
+    {
+      "id": "sole.wzory",
+      "tytul": "Wzory i nazwy soli",
+      "temat": "sole",
+      "typ": "metoda",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.sole-wzory-i-nazwy"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.VII.2"
+      ],
+      "synonimy": [
+        "chlorki",
+        "siarczany",
+        "azotany",
+        "węglany",
+        "fosforany"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Sól składa się z kationu metalu i anionu reszty kwasowej. Ładunki muszą się znosić."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Reszty: Cl⁻ chlorek, S²⁻ siarczek, NO₃⁻ azotan(V), SO₃²⁻ siarczan(IV), SO₄²⁻ siarczan(VI), CO₃²⁻ węglan, PO₄³⁻ fosforan(V)."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Wzór siarczanu(VI) glinu.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Al³⁺ i SO₄²⁻."
+            },
+            {
+              "id": "k2",
+              "tekst": "Dwa Al (6+) i trzy SO₄ (6−)."
+            }
+          ],
+          "odpowiedz": "Al₂(SO₄)₃."
+        },
+        {
+          "id": "p2",
+          "tresc": "Nazwij Ca₃(PO₄)₂.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "PO₄ to fosforan(V)."
+            }
+          ],
+          "odpowiedz": "Fosforan(V) wapnia."
+        },
+        {
+          "id": "p3",
+          "tresc": "Nazwij FeCl₃.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Cl ma ładunek −1, więc żelazo +3."
+            }
+          ],
+          "odpowiedz": "Chlorek żelaza(III)."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Pomijam nawias: CaNO₃₂.",
+          "poprawnie": "Grupę złożoną bierzemy w nawias: Ca(NO₃)₂."
+        },
+        {
+          "id": "e2",
+          "blad": "Pomijam wartościowość żelaza.",
+          "poprawnie": "Żelazo ma II i III – podajemy ją w nazwie."
+        }
+      ]
+    },
+    {
+      "id": "sole.otrzymywanie",
+      "tytul": "Metody otrzymywania soli",
+      "temat": "sole",
+      "typ": "metoda",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.otrzymywanie-soli"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.VII.3"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Sole można otrzymać w reakcjach: kwas + wodorotlenek, kwas + tlenek metalu, kwas + metal, wodorotlenek + tlenek niemetalu."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "uwaga",
+          "tekst": "Reakcji sodu i potasu z kwasami nie wolno wykonywać – są bardzo gwałtowne. Znamy je tylko jako zapis równania."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Przykłady metody kwas + metal: 2HCl + Mg → MgCl₂ + H₂, H₂SO₄ + Ca → CaSO₄ + H₂. Tylko na papierze: 2HCl + 2Na → 2NaCl + H₂, H₂SO₄ + 2K → K₂SO₄ + H₂."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Kwas + wodorotlenek",
+          "zapis": "\\text{H}_{2}\\text{SO}_{4} + 2\\text{KOH} \\rightarrow \\text{K}_{2}\\text{SO}_{4} + 2\\text{H}_{2}\\text{O}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Kwas + tlenek metalu",
+          "zapis": "\\text{H}_{2}\\text{SO}_{4} + \\text{CuO} \\rightarrow \\text{CuSO}_{4} + \\text{H}_{2}\\text{O}"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Kwas + metal",
+          "zapis": "2\\text{HCl} + \\text{Mg} \\rightarrow \\text{MgCl}_{2} + \\text{H}_{2}",
+          "opis": "metale Na, K, Ca, Mg"
+        },
+        {
+          "id": "w4",
+          "nazwa": "Wodorotlenek + tlenek niemetalu",
+          "zapis": "\\text{Ca(OH)}_{2} + \\text{CO}_{2} \\rightarrow \\text{CaCO}_{3} + \\text{H}_{2}\\text{O}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Otrzymaj MgCl₂ trzema sposobami z HCl.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Z metalu, tlenku i wodorotlenku."
+            }
+          ],
+          "odpowiedz": "Mg + 2HCl, MgO + 2HCl, Mg(OH)₂ + 2HCl."
+        },
+        {
+          "id": "p2",
+          "tresc": "Ile cząsteczek NaOH na jedną H₃PO₄?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Trzy atomy H w kwasie."
+            }
+          ],
+          "odpowiedz": "3."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Każdy metal wypiera wodór z kwasu.",
+          "poprawnie": "Miedź i srebro nie reagują z kwasem solnym."
+        },
+        {
+          "id": "e2",
+          "blad": "W reakcji kwas + tlenek metalu powstaje wodór.",
+          "poprawnie": "Powstaje woda."
+        }
+      ]
+    },
+    {
+      "id": "sole.dysocjacja",
+      "tytul": "Dysocjacja soli",
+      "temat": "sole",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.dysocjacja-soli"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.VII.4"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Sole rozpuszczalne w wodzie dysocjują na kationy metalu i aniony reszty kwasowej."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Chlorek sodu",
+          "zapis": "\\text{NaCl} \\rightarrow \\text{Na}^{\\text{+}} + \\text{Cl}^{\\text{−}}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Siarczan(VI) potasu",
+          "zapis": "\\text{K}_{2}\\text{SO}_{4} \\rightarrow 2\\text{K}^{\\text{+}} + \\text{SO}_{4}^{\\text{2−}}"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Azotan(V) glinu",
+          "zapis": "\\text{Al(NO}_{3}\\text{)}_{3} \\rightarrow \\text{Al}^{\\text{3+}} + 3\\text{NO}_{3}^{\\text{−}}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Dysocjacja K₂SO₄.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Dwa kationy K⁺, jeden anion SO₄²⁻."
+            }
+          ],
+          "odpowiedz": "K₂SO₄ → 2K⁺ + SO₄²⁻."
+        },
+        {
+          "id": "p2",
+          "tresc": "Dysocjacja Al(NO₃)₃.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Jeden Al³⁺, trzy NO₃⁻."
+            }
+          ],
+          "odpowiedz": "Al(NO₃)₃ → Al³⁺ + 3NO₃⁻."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Rozbijam resztę SO₄ na atomy.",
+          "poprawnie": "Reszta złożona pozostaje jednym jonem."
+        },
+        {
+          "id": "e2",
+          "blad": "Zapisuję dysocjację AgCl jak soli rozpuszczalnej.",
+          "poprawnie": "AgCl praktycznie się nie rozpuszcza."
+        }
+      ]
+    },
+    {
+      "id": "sole.stracanie",
+      "tytul": "Reakcje strąceniowe i tablica rozpuszczalności",
+      "temat": "sole",
+      "typ": "metoda",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.stracanie"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.VII.5"
+      ],
+      "synonimy": [
+        "osad",
+        "tablica rozpuszczalności"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Reakcja strąceniowa zachodzi, gdy po zmieszaniu roztworów powstaje substancja trudno rozpuszczalna (osad). Przewiduje się ją z tablicy rozpuszczalności."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Uproszczona tablica: dobrze rozpuszczalne – wszystkie sole sodu i potasu, azotany(V), większość chlorków (bez AgCl; PbCl₂ słabo) i siarczanów(VI) (bez BaSO₄ i PbSO₄; CaSO₄ słabo). Trudno rozpuszczalne – większość węglanów, fosforanów(V), siarczków i wodorotlenków (poza metalami 1. grupy i Ba; Ca(OH)₂ słabo)."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Do roztworu AgNO₃ dodaje się roztwór NaCl. Obserwacja: biały, serowaty osad ciemniejący na świetle. Wniosek: powstał trudno rozpuszczalny AgCl."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "uwaga",
+          "tekst": "AgNO₃ i związki baru są szkodliwe lub toksyczne – pracuje się z małymi ilościami, pod opieką nauczyciela."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "AgCl – cząsteczkowo",
+          "zapis": "\\text{AgNO}_{3} + \\text{NaCl} \\rightarrow \\text{AgCl} + \\text{NaNO}_{3}",
+          "opis": "biały osad"
+        },
+        {
+          "id": "w2",
+          "nazwa": "AgCl – jonowo",
+          "zapis": "\\text{Ag}^{\\text{+}} + \\text{Cl}^{\\text{−}} \\rightarrow \\text{AgCl}"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Cu(OH)₂",
+          "zapis": "\\text{CuSO}_{4} + 2\\text{NaOH} \\rightarrow \\text{Cu(OH)}_{2} + \\text{Na}_{2}\\text{SO}_{4}",
+          "opis": "niebieski osad"
+        },
+        {
+          "id": "w4",
+          "nazwa": "Fe(OH)₃",
+          "zapis": "\\text{FeCl}_{3} + 3\\text{NaOH} \\rightarrow \\text{Fe(OH)}_{3} + 3\\text{NaCl}",
+          "opis": "brunatny osad"
+        },
+        {
+          "id": "w5",
+          "nazwa": "Ca₃(PO₄)₂",
+          "zapis": "3\\text{CaCl}_{2} + 2\\text{Na}_{3}\\text{PO}_{4} \\rightarrow \\text{Ca}_{3}\\text{(PO}_{4}\\text{)}_{2} + 6\\text{NaCl}",
+          "opis": "biały osad"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Czy zmieszanie BaCl₂ i Na₂SO₄ da osad?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "BaSO₄ jest trudno rozpuszczalny."
+            }
+          ],
+          "odpowiedz": "Tak, biały osad BaSO₄."
+        },
+        {
+          "id": "p2",
+          "tresc": "Czy zmieszanie NaCl i KNO₃ da osad?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "KCl i NaNO₃ są rozpuszczalne."
+            }
+          ],
+          "odpowiedz": "Nie."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Jony, które nie tworzą osadu, znikają.",
+          "poprawnie": "Pozostają w roztworze; nie wpisuje się ich w skróconym zapisie jonowym."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "sole/stracanie.svg",
+          "opis": "Zmieszanie roztworów AgNO3 i NaCl daje biały osad."
+        }
+      ]
+    },
+    {
+      "id": "sole.zastosowania",
+      "tytul": "Zastosowania soli",
+      "temat": "sole",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.zastosowania-soli"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.VII.6"
+      ],
+      "synonimy": [
+        "nawozy",
+        "gips",
+        "wapień"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Sole występują w skałach, organizmach i produktach codziennego użytku."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Chlorki: NaCl (żywność, sól drogowa, surowiec), KCl (nawozy). Węglany: CaCO₃ (wapienie, budownictwo), Na₂CO₃ (szkło, środki piorące). Azotany(V): nawozy, konserwanty. Siarczany(VI): CaSO₄ (gips), MgSO₄, BaSO₄ (kontrast RTG). Fosforany(V): nawozy, budulec kości."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Do czego służą azotany(V)?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Zawierają azot potrzebny roślinom."
+            }
+          ],
+          "odpowiedz": "Nawozy."
+        },
+        {
+          "id": "p2",
+          "tresc": "Dlaczego nie należy przesadzać z nawozami?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Spływają do wód."
+            }
+          ],
+          "odpowiedz": "Eutrofizacja."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Wszystkie sole można jeść.",
+          "poprawnie": "Wiele soli, np. rozpuszczalne sole baru czy miedzi, jest trujących."
+        }
+      ]
+    }
+  ]
+}

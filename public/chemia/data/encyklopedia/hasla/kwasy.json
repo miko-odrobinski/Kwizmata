@@ -1,0 +1,524 @@
+{
+  "temat": "kwasy",
+  "hasla": [
+    {
+      "id": "kwasy.wzory",
+      "tytul": "Wzory i nazwy kwasów i wodorotlenków",
+      "temat": "kwasy",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.wzory-kwasow-i-zasad"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.VI.1"
+      ],
+      "synonimy": [
+        "kwas solny",
+        "H2SO4",
+        "NaOH"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Kwas składa się z atomów wodoru i reszty kwasowej. Wodorotlenek składa się z atomu metalu i grup OH; liczba grup OH równa się wartościowości metalu."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Wodorotlenki: NaOH sodu, KOH potasu, Ca(OH)₂ wapnia, Al(OH)₃ glinu, Cu(OH)₂ miedzi(II)."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Kwasy beztlenowe: HCl chlorowodorowy (solny), H₂S siarkowodorowy. Tlenowe: HNO₃ azotowy(V), H₂SO₃ siarkowy(IV), H₂SO₄ siarkowy(VI), H₂CO₃ węglowy, H₃PO₄ fosforowy(V)."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zapisz wzór wodorotlenku glinu.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Al jest trójwartościowy – trzy grupy OH."
+            }
+          ],
+          "odpowiedz": "Al(OH)₃."
+        },
+        {
+          "id": "p2",
+          "tresc": "Ile wynosi wartościowość siarki w H₂SO₃?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "2 · I + x = 3 · II"
+            }
+          ],
+          "odpowiedz": "IV."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Piszę CaOH₂ jako wzór wodorotlenku wapnia.",
+          "poprawnie": "Grupę OH bierzemy w nawias: Ca(OH)₂."
+        },
+        {
+          "id": "e2",
+          "blad": "Mylę H₂SO₃ z H₂SO₄.",
+          "poprawnie": "Siarkowy(IV) ma 3 atomy tlenu, siarkowy(VI) 4."
+        }
+      ]
+    },
+    {
+      "id": "kwasy.otrzymywanie",
+      "tytul": "Otrzymywanie wodorotlenków i kwasów",
+      "temat": "kwasy",
+      "typ": "metoda",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.otrzymywanie-wodorotlenkow-i-kwasow"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.VI.2"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Wodorotlenki rozpuszczalne otrzymuje się z metalu lub tlenku metalu i wody, trudno rozpuszczalne – przez strącanie zasadą z roztworu soli. Kwasy tlenowe – z tlenku niemetalu i wody, beztlenowe – przez rozpuszczenie wodorku niemetalu w wodzie."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Do wody z kilkoma kroplami fenoloftaleiny dodaje się tlenek wapnia; obserwacja: ciecz malinowieje i się ogrzewa; wniosek: powstała zasada. Do roztworu CuSO₄ dodaje się roztwór NaOH; obserwacja: niebieski osad; wniosek: Cu(OH)₂ jest trudno rozpuszczalny. Do wody z oranżem metylowym wprowadza się produkty spalania fosforu; obserwacja: czerwona barwa; wniosek: powstał kwas."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "uwaga",
+          "tekst": "Reakcję sodu z wodą i spalanie fosforu pokazuje wyłącznie nauczyciel; zasady i kwasy są żrące."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Wodorotlenek sodu",
+          "zapis": "2\\text{Na} + 2\\text{H}_{2}\\text{O} \\rightarrow 2\\text{NaOH} + \\text{H}_{2}",
+          "opis": "gwałtowna – pokaz"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Wodorotlenek wapnia",
+          "zapis": "\\text{CaO} + \\text{H}_{2}\\text{O} \\rightarrow \\text{Ca(OH)}_{2}"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Wodorotlenek miedzi(II)",
+          "zapis": "\\text{CuSO}_{4} + 2\\text{NaOH} \\rightarrow \\text{Cu(OH)}_{2} + \\text{Na}_{2}\\text{SO}_{4}"
+        },
+        {
+          "id": "w4",
+          "nazwa": "Kwas chlorowodorowy",
+          "zapis": "\\text{H}_{2} + \\text{Cl}_{2} \\rightarrow 2\\text{HCl}",
+          "opis": "następnie rozpuszczenie w wodzie"
+        },
+        {
+          "id": "w5",
+          "nazwa": "Kwas fosforowy(V)",
+          "zapis": "\\text{P}_{2}\\text{O}_{5} + 3\\text{H}_{2}\\text{O} \\rightarrow 2\\text{H}_{3}\\text{PO}_{4}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Otrzymaj Ca(OH)₂ z tlenku.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "CaO + H₂O → Ca(OH)₂."
+            }
+          ],
+          "odpowiedz": "Gaszenie wapna."
+        },
+        {
+          "id": "p2",
+          "tresc": "Otrzymaj Cu(OH)₂.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Miedź(II) w soli + NaOH."
+            },
+            {
+              "id": "k2",
+              "tekst": "CuSO₄ + 2NaOH → Cu(OH)₂ + Na₂SO₄."
+            }
+          ],
+          "odpowiedz": "Niebieski osad."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "CuO + H₂O da Cu(OH)₂.",
+          "poprawnie": "CuO nie reaguje z wodą – trzeba strącać."
+        },
+        {
+          "id": "e2",
+          "blad": "Kwas solny powstaje z tlenku chloru i wody w szkole.",
+          "poprawnie": "Otrzymuje się go, rozpuszczając HCl w wodzie."
+        }
+      ]
+    },
+    {
+      "id": "kwasy.zastosowania",
+      "tytul": "Właściwości i zastosowania kwasów i wodorotlenków",
+      "temat": "kwasy",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.wlasciwosci-kwasow-i-zasad"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.VI.3"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Stężone kwasy i zasady są żrące. Właściwości decydują o ich zastosowaniach."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "NaOH: białe ciało stałe, pochłania wilgoć; mydła, środki czyszczące. Ca(OH)₂: słabo rozpuszczalny (woda wapienna); budownictwo, odkwaszanie gleby. HCl: oczyszczanie metali; występuje w żołądku. H₂SO₄: oleista, ciężka ciecz, higroskopijna; akumulatory, nawozy."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "uwaga",
+          "tekst": "Stężonego H₂SO₄ używa wyłącznie nauczyciel; kwas wlewa się do wody, nie odwrotnie."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Dlaczego NaOH udrażnia rury?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Jest silnie żrący i rozkłada tłuszcze oraz włosy."
+            }
+          ],
+          "odpowiedz": "Bo je rozpuszcza."
+        },
+        {
+          "id": "p2",
+          "tresc": "Dlaczego zaprawa wapienna twardnieje?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Ca(OH)₂ + CO₂ → CaCO₃ + H₂O."
+            }
+          ],
+          "odpowiedz": "Tworzy się węglan wapnia."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Rozcieńczony kwas nie wymaga okularów.",
+          "poprawnie": "Przy pracy z kwasami i zasadami zawsze chronimy oczy."
+        }
+      ]
+    },
+    {
+      "id": "kwasy.dysocjacja",
+      "tytul": "Dysocjacja elektrolityczna",
+      "temat": "kwasy",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.dysocjacja"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.VI.4"
+      ],
+      "synonimy": [
+        "elektrolit",
+        "jony",
+        "zasada"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Dysocjacja to rozpad substancji pod wpływem wody na swobodne jony. Elektrolit daje roztwór przewodzący prąd, nieelektrolit – nie."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Kwasy zwiększają w roztworze stężenie jonów H⁺, zasady – jonów OH⁻ (zmniejszając stężenie H⁺). Wodorotlenek to nazwa związku; zasada – roztworu o takim działaniu."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Do obwodu z żarówką i elektrodami wstawia się roztwory: cukru, soli, kwasu i zasady (zasilanie z baterii lub zasilacza szkolnego). Obserwacja: dla cukru żarówka nie świeci. Wniosek: cukier to nieelektrolit, pozostałe to elektrolity."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Kwas chlorowodorowy",
+          "zapis": "\\text{HCl} \\rightarrow \\text{H}^{\\text{+}} + \\text{Cl}^{\\text{−}}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Kwas siarkowy(VI)",
+          "zapis": "\\text{H}_{2}\\text{SO}_{4} \\rightarrow 2\\text{H}^{\\text{+}} + \\text{SO}_{4}^{\\text{2−}}",
+          "opis": "zapis sumaryczny"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Kwas fosforowy(V)",
+          "zapis": "\\text{H}_{3}\\text{PO}_{4} \\rightarrow 3\\text{H}^{\\text{+}} + \\text{PO}_{4}^{\\text{3−}}",
+          "opis": "zapis sumaryczny"
+        },
+        {
+          "id": "w4",
+          "nazwa": "Kwas węglowy, I stopień",
+          "zapis": "\\text{H}_{2}\\text{CO}_{3} \\rightarrow \\text{H}^{\\text{+}} + \\text{HCO}_{3}^{\\text{−}}"
+        },
+        {
+          "id": "w5",
+          "nazwa": "Kwas węglowy, II stopień",
+          "zapis": "\\text{HCO}_{3}^{\\text{−}} \\rightarrow \\text{H}^{\\text{+}} + \\text{CO}_{3}^{\\text{2−}}"
+        },
+        {
+          "id": "w6",
+          "nazwa": "Zasada sodowa",
+          "zapis": "\\text{NaOH} \\rightarrow \\text{Na}^{\\text{+}} + \\text{OH}^{\\text{−}}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zapisz dysocjację Ca(OH)₂.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Kation Ca²⁺, dwa aniony OH⁻."
+            }
+          ],
+          "odpowiedz": "Ca(OH)₂ → Ca²⁺ + 2OH⁻."
+        },
+        {
+          "id": "p2",
+          "tresc": "Zapisz dysocjację H₂S stopniowo.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Najpierw jeden H⁺, potem drugi."
+            }
+          ],
+          "odpowiedz": "H₂S → H⁺ + HS⁻; HS⁻ → H⁺ + S²⁻."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Wodorotlenek i zasada to zawsze to samo.",
+          "poprawnie": "Trudno rozpuszczalny Cu(OH)₂ jest wodorotlenkiem, ale praktycznie nie tworzy zasady."
+        },
+        {
+          "id": "e2",
+          "blad": "Ładunki po prawej się nie znoszą.",
+          "poprawnie": "Suma ładunków jonów musi wynosić zero."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "kwasy/dysocjacja.svg",
+          "opis": "Zlewka z ruchliwymi jonami H+ i Cl-."
+        }
+      ]
+    },
+    {
+      "id": "kwasy.wskazniki-ph",
+      "tytul": "Wskaźniki i skala pH",
+      "temat": "kwasy",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.wskazniki-i-ph"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.VI.5",
+        "C.VII-VIII.VI.6",
+        "C.VII-VIII.VI.7"
+      ],
+      "synonimy": [
+        "fenoloftaleina",
+        "oranż metylowy",
+        "odczyn"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Wskaźnik to substancja, której barwa zależy od odczynu. Skala pH od 0 do 14 opisuje odczyn: pH poniżej 7 – kwasowy, 7 – obojętny, powyżej 7 – zasadowy (w temperaturze pokojowej)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Fenoloftaleina: bezbarwna (kwas, obojętny), malinowa (zasada). Oranż metylowy: czerwony (kwas), żółty (obojętny i zasada). Papierek uniwersalny: czerwony (kwas), żółty (obojętny), niebieski (zasada)."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Na paski papierka uniwersalnego nanieś krople soku z cytryny, roztworu mydła i wody (można też badać inne produkty z domu w rozcieńczeniu, pod opieką). Obserwacja: cytryna – czerwony, mydło – niebieskozielony, woda – żółty. Wniosek: odpowiednio odczyn kwasowy, zasadowy, obojętny."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie (wskaźniki). Pod opieką nauczyciela do trzech zestawów probówek – z rozcieńczonym kwasem solnym, wodą destylowaną i rozcieńczonym roztworem NaOH – dodaje się kolejno fenoloftaleinę, oranż metylowy i zanurza papierek uniwersalny. Obserwacja: barwy zgodne z opisem powyżej. Wniosek: fenoloftaleina wyróżnia zasadę, oranż metylowy – kwas, a papierek pozwala rozpoznać wszystkie trzy odczyny."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Roztwór ma pH = 3. Jaki odczyn i barwa oranżu?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "3 to mniej niż 7."
+            },
+            {
+              "id": "k2",
+              "tekst": "Oranż w kwasie jest czerwony."
+            }
+          ],
+          "odpowiedz": "Kwasowy, czerwona."
+        },
+        {
+          "id": "p2",
+          "tresc": "Jak rozróżnić kwas i zasadę fenoloftaleiną?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Malinowieje tylko w zasadzie."
+            }
+          ],
+          "odpowiedz": "Zasada: malinowa barwa."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Im większe pH, tym bardziej kwasowy roztwór.",
+          "poprawnie": "Im mniejsze pH, tym bardziej kwasowy."
+        },
+        {
+          "id": "e2",
+          "blad": "Fenoloftaleina odróżni kwas od wody.",
+          "poprawnie": "W obu jest bezbarwna."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "kwasy/skala-ph.svg",
+          "opis": "Skala pH z barwami i podziałem na odczyny."
+        }
+      ]
+    },
+    {
+      "id": "kwasy.kwasne-opady",
+      "tytul": "Kwaśne opady",
+      "temat": "kwasy",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.wskazniki-i-ph"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.VI.8"
+      ],
+      "synonimy": [
+        "kwaśny deszcz"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Kwaśne opady to deszcz, śnieg lub mgła o obniżonym pH, spowodowane głównie tlenkami siarki i azotu."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Skutki: zakwaszenie gleb i jezior, uszkodzenia lasów, niszczenie budowli i metali. Zapobieganie: odsiarczanie spalin, katalizatory samochodowe, oszczędzanie energii, odnawialne źródła."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Kwas siarkowy(IV)",
+          "zapis": "\\text{SO}_{2} + \\text{H}_{2}\\text{O} \\rightarrow \\text{H}_{2}\\text{SO}_{3}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Kwas siarkowy(VI)",
+          "zapis": "\\text{SO}_{3} + \\text{H}_{2}\\text{O} \\rightarrow \\text{H}_{2}\\text{SO}_{4}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Skąd kwas w kwaśnym deszczu?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "SO₂ reaguje z wodą."
+            },
+            {
+              "id": "k2",
+              "tekst": "SO₂ + H₂O → H₂SO₃."
+            }
+          ],
+          "odpowiedz": "Z tlenków niemetali i wody."
+        },
+        {
+          "id": "p2",
+          "tresc": "Dlaczego niszczeją rzeźby z marmuru?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Marmur to CaCO₃, reaguje z kwasami."
+            }
+          ],
+          "odpowiedz": "Kwas rozkłada węglan."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Kwaśne opady to efekt dziury ozonowej.",
+          "poprawnie": "To skutek emisji tlenków siarki i azotu."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "temat": "biologiczne",
+  "hasla": [
+    {
+      "id": "biologiczne.kwasy-tluszczowe",
+      "tytul": "Kwasy tłuszczowe",
+      "temat": "biologiczne",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.kwasy-tluszczowe",
+        "chem8.tluszcze"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.X.1",
+        "C.VII-VIII.X.2"
+      ],
+      "synonimy": [
+        "palmitynowy",
+        "stearynowy",
+        "oleinowy",
+        "mydło"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Kwasy tłuszczowe to długołańcuchowe kwasy karboksylowe. Nasycone mają tylko pojedyncze wiązania C–C, nienasycone – także podwójne."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Palmitynowy C₁₅H₃₁COOH i stearynowy C₁₇H₃₅COOH (nasycone), oleinowy C₁₇H₃₃COOH (nienasycony). Praktycznie nie rozpuszczają się w wodzie, są palne; z zasadami tworzą mydła."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Wzór półstrukturalny oleinowego: CH₃–(CH₂)₇–CH=CH–(CH₂)₇–COOH; stearynowego: CH₃–(CH₂)₁₆–COOH; palmitynowego: CH₃–(CH₂)₁₄–COOH."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Do roztworów kwasu oleinowego i stearynowego w odpowiednim rozpuszczalniku dodaje się wodę bromową. Obserwacja: odbarwia ją tylko oleinowy. Wniosek: ma wiązanie podwójne."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "uwaga",
+          "tekst": "Woda bromowa – tylko pokaz nauczyciela pod wyciągiem."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Czy kwas stearynowy odbarwi wodę bromową?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Jest nasycony – nie ma C=C."
+            }
+          ],
+          "odpowiedz": "Nie."
+        },
+        {
+          "id": "p2",
+          "tresc": "Podaj wzór kwasu oleinowego.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "18 atomów węgla i jedno wiązanie podwójne."
+            }
+          ],
+          "odpowiedz": "C₁₇H₃₃COOH."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Wszystkie tłuszczowe są cieczami.",
+          "poprawnie": "Palmitynowy i stearynowy to ciała stałe, oleinowy to ciecz."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "biologiczne/kwasy-tluszczowe.svg",
+          "opis": "Uproszczone łańcuchy kwasu nasyconego i nienasyconego."
+        }
+      ]
+    },
+    {
+      "id": "biologiczne.tluszcze",
+      "tytul": "Tłuszcze",
+      "temat": "biologiczne",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.tluszcze"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.X.3"
+      ],
+      "synonimy": [
+        "olej",
+        "smalec",
+        "triglicerydy"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Tłuszcze to estry glicerolu i kwasów tłuszczowych."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Podział: ze względu na pochodzenie (roślinne, zwierzęce), stan skupienia (ciekłe, stałe), charakter (nasycone, nienasycone). Nie rozpuszczają się w wodzie, są od niej mniej gęste, rozpuszczają się w benzynie."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Znaczenie: zapas energii, izolacja, przenoszenie witamin A, D, E, K. Zastosowanie: żywność, mydła, kosmetyki."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Do próbki oleju i próbki tłuszczu nasyconego (rozpuszczonego) dodaje się tę samą ilość wody bromowej i wstrząsa. Obserwacja: olej ją odbarwia. Wniosek: olej zawiera wiązania nienasycone."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "uwaga",
+          "tekst": "Pokaz nauczyciela pod wyciągiem."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zaklasyfikuj oliwę.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Pochodzenie roślinne, ciekła, dużo reszt nienasyconych."
+            }
+          ],
+          "odpowiedz": "Roślinny, ciekły, nienasycony."
+        },
+        {
+          "id": "p2",
+          "tresc": "Jak odróżnić olej od smalcu chemicznie?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Olej odbarwia wodę bromową wyraźnie."
+            }
+          ],
+          "odpowiedz": "Próbą z wodą bromową."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Tłuszcz roślinny zawsze jest ciekły.",
+          "poprawnie": "Np. tłuszcz kokosowy i masło kakaowe są stałe."
+        }
+      ]
+    },
+    {
+      "id": "biologiczne.aminokwasy",
+      "tytul": "Aminokwasy i wiązanie peptydowe",
+      "temat": "biologiczne",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.aminokwasy-i-bialka"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.X.4"
+      ],
+      "synonimy": [
+        "glicyna",
+        "peptyd",
+        "kwas aminooctowy"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Aminokwas ma grupę aminową –NH₂ i karboksylową –COOH. Najprostszy to glicyna (kwas aminooctowy): NH₂CH₂COOH."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Glicyna to białe ciało stałe, dobrze rozpuszczalne w wodzie."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Kondensacja glicyny",
+          "zapis": "2\\text{NH}_{2}\\text{CH}_{2}\\text{COOH} \\rightarrow \\text{NH}_{2}\\text{CH}_{2}\\text{CONHCH}_{2}\\text{COOH} + \\text{H}_{2}\\text{O}",
+          "opis": "wiązanie peptydowe –CO–NH–"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Jakie grupy ma glicyna?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Aminową i karboksylową."
+            }
+          ],
+          "odpowiedz": "–NH₂ i –COOH."
+        },
+        {
+          "id": "p2",
+          "tresc": "Co powstaje z dwóch cząsteczek glicyny?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Odłącza się cząsteczka wody."
+            }
+          ],
+          "odpowiedz": "Dipeptyd i H₂O."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Przy łączeniu aminokwasów nic się nie odłącza.",
+          "poprawnie": "Powstaje woda – to kondensacja."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "biologiczne/peptyd.svg",
+          "opis": "Dwie cząsteczki glicyny tworzące dipeptyd z wiązaniem peptydowym."
+        }
+      ]
+    },
+    {
+      "id": "biologiczne.bialka",
+      "tytul": "Białka, denaturacja i koagulacja",
+      "temat": "biologiczne",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.aminokwasy-i-bialka"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.X.5",
+        "C.VII-VIII.X.6"
+      ],
+      "synonimy": [
+        "reakcja ksantoproteinowa",
+        "wysalanie"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Białka to związki wielkocząsteczkowe zbudowane z reszt aminokwasów; zawierają C, H, O, N, często S."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Denaturacja to nieodwracalna zmiana budowy białka. Koagulacja przez wysalanie (np. NaCl) jest odwracalna: po dodaniu wody białko się rozpuszcza."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Znaczenie: budulec organizmu, enzymy, hormony, transport, odporność. Źródła: mięso, ryby, jaja, nabiał, rośliny strączkowe. Wełna i jedwab to też białka."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Denaturację powodują: wysoka temperatura, etanol, mocne kwasy i zasady, sole metali ciężkich."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Do porcji roztworu białka jaja: ogrzewa się, dodaje etanol, kwas, zasadę, CuSO₄ i NaCl; następnie do każdej dolewa wodę. Obserwacja: tylko osad po NaCl się rozpuszcza. Wniosek: NaCl wysala, pozostałe czynniki denaturują. Białko w produktach wykrywa stężony HNO₃ – pojawia się żółta barwa."
+        },
+        {
+          "id": "b6",
+          "rodzaj": "uwaga",
+          "tekst": "Stężony HNO₃, mocne kwasy i zasady są żrące – wyłącznie pokaz nauczyciela."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Co stanie się z białkiem po dodaniu CuSO₄?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Sól metalu ciężkiego."
+            }
+          ],
+          "odpowiedz": "Denaturacja – nieodwracalne wytrącenie."
+        },
+        {
+          "id": "p2",
+          "tresc": "A po dodaniu nasyconego roztworu NaCl, a potem wody?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Wysalanie jest odwracalne."
+            }
+          ],
+          "odpowiedz": "Osad się rozpuści."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Każde wytrącenie białka to denaturacja.",
+          "poprawnie": "Wysalanie NaCl jest odwracalne."
+        }
+      ]
+    },
+    {
+      "id": "biologiczne.cukry",
+      "tytul": "Cukry (węglowodany)",
+      "temat": "biologiczne",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.cukry"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.X.7"
+      ],
+      "synonimy": [
+        "glukoza",
+        "fruktoza",
+        "sacharoza",
+        "skrobia",
+        "celuloza"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Cukry składają się z węgla, wodoru i tlenu. Proste: glukoza i fruktoza (C₆H₁₂O₆); dwucukier: sacharoza (C₁₂H₂₂O₁₁); wielocukry: skrobia i celuloza (C₆H₁₀O₅)ₙ."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Glukoza, fruktoza i sacharoza: białe, słodkie, dobrze rozpuszczalne w wodzie. Skrobia: biały proszek, w zimnej wodzie nie rozpuszcza się. Celuloza: włóknista, nierozpuszczalna; papier, bawełna."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Znaczenie: źródło i magazyn energii, budulec roślin. Zastosowanie: żywność, papier, tekstylia."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Glukoza",
+          "zapis": "\\text{C}_{6}\\text{H}_{12}\\text{O}_{6}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Sacharoza",
+          "zapis": "\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Który cukier jest zapasem w ziemniaku?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Polisacharyd zapasowy roślin."
+            }
+          ],
+          "odpowiedz": "Skrobia."
+        },
+        {
+          "id": "p2",
+          "tresc": "Czym różnią się glukoza i fruktoza?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Ten sam wzór sumaryczny, inna budowa cząsteczki."
+            }
+          ],
+          "odpowiedz": "Budową – to inne związki."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Celuloza i skrobia mają ten sam wpływ na trawienie.",
+          "poprawnie": "Skrobię trawimy, celulozy nie – jest błonnikiem."
+        }
+      ]
+    },
+    {
+      "id": "biologiczne.skrobia",
+      "tytul": "Wykrywanie skrobi",
+      "temat": "biologiczne",
+      "typ": "metoda",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.cukry"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.X.8"
+      ],
+      "synonimy": [
+        "jodyna",
+        "płyn Lugola"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Skrobia z roztworem jodu (w wodnym roztworze KI) daje granatowe zabarwienie."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Na próbki chleba, ziemniaka, sera i jabłka nanosi się kroplę roztworu jodu. Obserwacja: chleb i ziemniak stają się granatowe. Wniosek: zawierają skrobię; pozostałe porównuje się z próbą kontrolną."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "uwaga",
+          "tekst": "Roztwór jodu plami i jest szkodliwy po połknięciu; badanej żywności nie wolno potem jeść."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Jak sprawdzić, czy w wędlinie jest skrobia?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Nanieś kroplę roztworu jodu."
+            }
+          ],
+          "odpowiedz": "Granatowa barwa – jest skrobia."
+        },
+        {
+          "id": "p2",
+          "tresc": "Po co próba z wodą?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Pokazuje barwę samego odczynnika."
+            }
+          ],
+          "odpowiedz": "Do porównania."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Brązowa plama też oznacza skrobię.",
+          "poprawnie": "Brązowożółta to barwa samego jodu; skrobia daje granat."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "biologiczne/proba-jodowa.svg",
+          "opis": "Dwie probówki: brunatno-żółta próba kontrolna i granatowa próba ze skrobią."
+        }
+      ]
+    }
+  ]
+}

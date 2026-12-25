@@ -1,0 +1,264 @@
+{
+  "temat": "reakcje",
+  "hasla": [
+    {
+      "id": "reakcje.zjawiska",
+      "tytul": "Zjawisko fizyczne i reakcja chemiczna",
+      "temat": "reakcje",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.zjawiska-i-reakcje"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.III.1"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "W zjawisku fizycznym substancja pozostaje ta sama. W reakcji chemicznej z substratów powstają produkty o innych właściwościach."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Ogrzej kawałek lodu, a osobno odrobinę cukru w probówce (pod opieką nauczyciela). Obserwacja: lód topi się w ciecz, która po ochłodzeniu znów może zamarznąć; cukier brązowieje, czernieje i nie wraca do pierwotnej postaci. Wniosek: topnienie to zjawisko fizyczne, zwęglenie to reakcja."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Rozdrobnienie kredy – zjawisko czy reakcja?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Powstał proszek, nadal jest to kreda."
+            }
+          ],
+          "odpowiedz": "Zjawisko fizyczne."
+        },
+        {
+          "id": "p2",
+          "tresc": "Kwaśnienie mleka.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Powstają nowe substancje o innym smaku i zapachu."
+            }
+          ],
+          "odpowiedz": "Reakcja chemiczna."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Każda zmiana barwy lub pęcherzyki to reakcja.",
+          "poprawnie": "Pęcherzyki przy gotowaniu wody to para – zjawisko fizyczne; potrzebny jest wniosek z kilku obserwacji."
+        },
+        {
+          "id": "e2",
+          "blad": "Mylę obserwację z wnioskiem.",
+          "poprawnie": "Obserwacja: „pojawił się osad”. Wniosek: „powstała nowa, nierozpuszczalna substancja”."
+        }
+      ]
+    },
+    {
+      "id": "reakcje.rownania",
+      "tytul": "Równania reakcji i prawo zachowania masy",
+      "temat": "reakcje",
+      "typ": "metoda",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.rownania"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.III.2"
+      ],
+      "synonimy": [
+        "współczynniki stechiometryczne",
+        "substraty",
+        "produkty"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Równanie pokazuje substraty (po lewej) i produkty (po prawej). Masa substratów równa się masie produktów, a liczba atomów każdego pierwiastka jest po obu stronach taka sama."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Synteza wody",
+          "zapis": "2\\text{H}_{2} + \\text{O}_{2} \\rightarrow 2\\text{H}_{2}\\text{O}",
+          "opis": "cząsteczkowo"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Spalanie glinu",
+          "zapis": "4\\text{Al} + 3\\text{O}_{2} \\rightarrow 2\\text{Al}_{2}\\text{O}_{3}"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Magnez i kwas solny",
+          "zapis": "\\text{Mg} + 2\\text{HCl} \\rightarrow \\text{MgCl}_{2} + \\text{H}_{2}"
+        },
+        {
+          "id": "w4",
+          "nazwa": "Spalanie wapnia",
+          "zapis": "2\\text{Ca} + \\text{O}_{2} \\rightarrow 2\\text{CaO}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Dobierz współczynniki: Al + O₂ → Al₂O₃.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Tlen: 2 po lewej, 3 po prawej – bierzemy 3O₂ i 2Al₂O₃."
+            },
+            {
+              "id": "k2",
+              "tekst": "Glin: 4 po prawej – 4Al."
+            }
+          ],
+          "odpowiedz": "4Al + 3O₂ → 2Al₂O₃."
+        },
+        {
+          "id": "p2",
+          "tresc": "Z 12 g magnezu i 8 g tlenu powstał tlenek. Jaka jest jego masa?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "12 g + 8 g"
+            }
+          ],
+          "odpowiedz": "20 g."
+        },
+        {
+          "id": "p3",
+          "tresc": "Dobierz współczynniki: Mg + HCl → MgCl₂ + H₂.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Po prawej są 2 atomy chloru i 2 wodoru, więc potrzeba 2HCl."
+            }
+          ],
+          "odpowiedz": "Mg + 2HCl → MgCl₂ + H₂."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Zmieniam indeksy, żeby zbilansować.",
+          "poprawnie": "Zmieniamy wyłącznie współczynniki."
+        },
+        {
+          "id": "e2",
+          "blad": "Po dobraniu współczynników nie sprawdzam liczby atomów.",
+          "poprawnie": "Policz atomy każdego pierwiastka po obu stronach."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "reakcje/bilans-atomow.svg",
+          "opis": "Modele cząsteczek: dwie cząsteczki wodoru i jedna tlenu tworzą dwie cząsteczki wody."
+        }
+      ]
+    },
+    {
+      "id": "reakcje.energia",
+      "tytul": "Reakcje egzotermiczne, endotermiczne i katalizator",
+      "temat": "reakcje",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.energia-i-katalizator"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.III.3",
+        "C.VII-VIII.III.4"
+      ],
+      "synonimy": [
+        "egzoenergetyczna",
+        "endoenergetyczna",
+        "enzym"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Reakcja egzotermiczna oddaje energię do otoczenia, endotermiczna ją pobiera."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Katalizator przyspiesza reakcję i po niej pozostaje niezużyty."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Do wody utlenionej dodaje się szczyptę MnO₂ (pokaz w pracowni). Obserwacja: gwałtownie wydziela się gaz. Wniosek: MnO₂ przyspiesza rozkład H₂O₂; po reakcji można go odsączyć."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Rozkład nadtlenku wodoru (katalizator MnO₂)",
+          "zapis": "2\\text{H}_{2}\\text{O}_{2} \\rightarrow 2\\text{H}_{2}\\text{O} + \\text{O}_{2}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Spalanie gazu w kuchence.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Oddaje ciepło i światło."
+            }
+          ],
+          "odpowiedz": "Egzotermiczna."
+        },
+        {
+          "id": "p2",
+          "tresc": "Rozkład wapienia w piecu.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Wymaga ciągłego ogrzewania."
+            }
+          ],
+          "odpowiedz": "Endotermiczna."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Skoro trzeba zapalić, reakcja jest endotermiczna.",
+          "poprawnie": "Zapoczątkowanie to nie to samo: spalanie jest egzotermiczne."
+        },
+        {
+          "id": "e2",
+          "blad": "Katalizator to substrat.",
+          "poprawnie": "Katalizator nie zużywa się ostatecznie."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "reakcje/energia.svg",
+          "opis": "Wykresy energii reakcji egzotermicznej i endotermicznej."
+        }
+      ]
+    }
+  ]
+}

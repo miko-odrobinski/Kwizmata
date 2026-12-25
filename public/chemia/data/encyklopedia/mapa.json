@@ -1,0 +1,869 @@
+{
+  "wersja": 1,
+  "zagadnienia": {
+    "chem7.atom-i-uklad": {
+      "hasla": [
+        "budowa.atom",
+        "budowa.uklad-okresowy"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.II.1",
+            "C.VII-VIII.II.2",
+            "C.VII-VIII.II.5"
+          ],
+          "hasla": [
+            "budowa.atom",
+            "budowa.uklad-okresowy"
+          ]
+        }
+      }
+    },
+    "chem7.bezpieczenstwo": {
+      "hasla": [
+        "substancje.bezpieczenstwo"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.I.2"
+          ],
+          "hasla": [
+            "substancje.bezpieczenstwo"
+          ]
+        }
+      }
+    },
+    "chem7.czasteczki": {
+      "hasla": [
+        "budowa.czasteczki",
+        "budowa.wiazania"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.II.7",
+            "C.VII-VIII.II.8",
+            "C.VII-VIII.II.9"
+          ],
+          "hasla": [
+            "budowa.czasteczki",
+            "budowa.wiazania"
+          ]
+        }
+      }
+    },
+    "chem7.dwutlenek-wegla": {
+      "hasla": [
+        "gazy.dwutlenek-wegla"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.IV.3"
+          ],
+          "hasla": [
+            "gazy.dwutlenek-wegla"
+          ]
+        }
+      }
+    },
+    "chem7.energia-i-katalizator": {
+      "hasla": [
+        "reakcje.energia"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.III.3",
+            "C.VII-VIII.III.4"
+          ],
+          "hasla": [
+            "reakcje.energia"
+          ]
+        }
+      }
+    },
+    "chem7.gestosc": {
+      "hasla": [
+        "substancje.gestosc"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.I.10"
+          ],
+          "hasla": [
+            "substancje.gestosc"
+          ]
+        }
+      }
+    },
+    "chem7.jony": {
+      "hasla": [
+        "budowa.jony",
+        "budowa.wlasciwosci-zwiazkow"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.II.10",
+            "C.VII-VIII.II.11"
+          ],
+          "hasla": [
+            "budowa.jony",
+            "budowa.wlasciwosci-zwiazkow"
+          ]
+        }
+      }
+    },
+    "chem7.mieszaniny": {
+      "hasla": [
+        "substancje.mieszaniny",
+        "substancje.rozdzielanie"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.I.5",
+            "C.VII-VIII.I.6",
+            "C.VII-VIII.I.7"
+          ],
+          "hasla": [
+            "substancje.mieszaniny",
+            "substancje.rozdzielanie"
+          ]
+        }
+      }
+    },
+    "chem7.okresowosc": {
+      "hasla": [
+        "budowa.okresowosc"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.II.6"
+          ],
+          "hasla": [
+            "budowa.okresowosc"
+          ]
+        }
+      }
+    },
+    "chem7.ozon-i-zanieczyszczenia": {
+      "hasla": [
+        "gazy.ozon",
+        "gazy.zanieczyszczenia"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.IV.2b",
+            "C.VII-VIII.IV.7"
+          ],
+          "hasla": [
+            "gazy.ozon",
+            "gazy.zanieczyszczenia"
+          ]
+        }
+      }
+    },
+    "chem7.pierwiastki": {
+      "hasla": [
+        "substancje.pierwiastki"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.I.8",
+            "C.VII-VIII.I.9"
+          ],
+          "hasla": [
+            "substancje.pierwiastki"
+          ]
+        }
+      }
+    },
+    "chem7.powietrze-i-gazy": {
+      "hasla": [
+        "gazy.powietrze"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.IV.5",
+            "C.VII-VIII.IV.6"
+          ],
+          "hasla": [
+            "gazy.powietrze"
+          ]
+        }
+      }
+    },
+    "chem7.rownania": {
+      "hasla": [
+        "reakcje.rownania"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.III.2"
+          ],
+          "hasla": [
+            "reakcje.rownania"
+          ]
+        }
+      }
+    },
+    "chem7.rozpuszczalnosc": {
+      "hasla": [
+        "roztwory.rozpuszczalnosc"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.V.4",
+            "C.VII-VIII.V.5"
+          ],
+          "hasla": [
+            "roztwory.rozpuszczalnosc"
+          ]
+        }
+      }
+    },
+    "chem7.skladniki-atomu": {
+      "hasla": [
+        "budowa.atom",
+        "budowa.izotopy"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.II.3",
+            "C.VII-VIII.II.4"
+          ],
+          "hasla": [
+            "budowa.atom",
+            "budowa.izotopy"
+          ]
+        }
+      }
+    },
+    "chem7.stany-i-zjawiska": {
+      "hasla": [
+        "substancje.stany-skupienia"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.I.3",
+            "C.VII-VIII.I.4"
+          ],
+          "hasla": [
+            "substancje.stany-skupienia"
+          ]
+        }
+      }
+    },
+    "chem7.stezenie": {
+      "hasla": [
+        "roztwory.stezenie"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.V.6"
+          ],
+          "hasla": [
+            "roztwory.stezenie"
+          ]
+        }
+      }
+    },
+    "chem7.tlen": {
+      "hasla": [
+        "gazy.tlen"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.IV.1"
+          ],
+          "hasla": [
+            "gazy.tlen"
+          ]
+        }
+      }
+    },
+    "chem7.tlenki": {
+      "hasla": [
+        "budowa.wartosciowosc"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.II.13"
+          ],
+          "hasla": [
+            "budowa.wartosciowosc"
+          ]
+        }
+      }
+    },
+    "chem7.tlenki-i-korozja": {
+      "hasla": [
+        "gazy.korozja",
+        "gazy.tlenki"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.IV.2a",
+            "C.VII-VIII.IV.2c"
+          ],
+          "hasla": [
+            "gazy.korozja",
+            "gazy.tlenki"
+          ]
+        }
+      }
+    },
+    "chem7.wartosciowosc": {
+      "hasla": [
+        "budowa.wartosciowosc"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.II.12"
+          ],
+          "hasla": [
+            "budowa.wartosciowosc"
+          ]
+        }
+      }
+    },
+    "chem7.wlasciwosci-substancji": {
+      "hasla": [
+        "substancje.wlasciwosci"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.I.1"
+          ],
+          "hasla": [
+            "substancje.wlasciwosci"
+          ]
+        }
+      }
+    },
+    "chem7.woda-i-rozpuszczanie": {
+      "hasla": [
+        "roztwory.rozpuszczanie",
+        "roztwory.woda"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.V.1",
+            "C.VII-VIII.V.2",
+            "C.VII-VIII.V.3"
+          ],
+          "hasla": [
+            "roztwory.rozpuszczanie",
+            "roztwory.woda"
+          ]
+        }
+      }
+    },
+    "chem7.wodor-i-wodorki": {
+      "hasla": [
+        "gazy.wodor"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.IV.4"
+          ],
+          "hasla": [
+            "gazy.wodor"
+          ]
+        }
+      }
+    },
+    "chem7.zjawiska-i-reakcje": {
+      "hasla": [
+        "reakcje.zjawiska"
+      ],
+      "klasy": {
+        "7": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.III.1"
+          ],
+          "hasla": [
+            "reakcje.zjawiska"
+          ]
+        }
+      }
+    },
+    "chem8.alkany": {
+      "hasla": [
+        "weglowodory.alkany",
+        "weglowodory.spalanie"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.VIII.1",
+            "C.VII-VIII.VIII.2",
+            "C.VII-VIII.VIII.3",
+            "C.VII-VIII.VIII.4"
+          ],
+          "hasla": [
+            "weglowodory.alkany",
+            "weglowodory.spalanie"
+          ]
+        }
+      }
+    },
+    "chem8.alkeny-i-alkiny": {
+      "hasla": [
+        "weglowodory.alkeny-alkiny"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.VIII.5"
+          ],
+          "hasla": [
+            "weglowodory.alkeny-alkiny"
+          ]
+        }
+      }
+    },
+    "chem8.alkohole": {
+      "hasla": [
+        "pochodne.alkohole",
+        "pochodne.glicerol"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.IX.1",
+            "C.VII-VIII.IX.2",
+            "C.VII-VIII.IX.3"
+          ],
+          "hasla": [
+            "pochodne.alkohole",
+            "pochodne.glicerol"
+          ]
+        }
+      }
+    },
+    "chem8.aminokwasy-i-bialka": {
+      "hasla": [
+        "biologiczne.aminokwasy",
+        "biologiczne.bialka"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.X.4",
+            "C.VII-VIII.X.5",
+            "C.VII-VIII.X.6"
+          ],
+          "hasla": [
+            "biologiczne.aminokwasy",
+            "biologiczne.bialka"
+          ]
+        }
+      }
+    },
+    "chem8.cukry": {
+      "hasla": [
+        "biologiczne.cukry",
+        "biologiczne.skrobia"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.X.7",
+            "C.VII-VIII.X.8"
+          ],
+          "hasla": [
+            "biologiczne.cukry",
+            "biologiczne.skrobia"
+          ]
+        }
+      }
+    },
+    "chem8.dysocjacja": {
+      "hasla": [
+        "kwasy.dysocjacja"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.VI.4"
+          ],
+          "hasla": [
+            "kwasy.dysocjacja"
+          ]
+        }
+      }
+    },
+    "chem8.dysocjacja-soli": {
+      "hasla": [
+        "sole.dysocjacja"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.VII.4"
+          ],
+          "hasla": [
+            "sole.dysocjacja"
+          ]
+        }
+      }
+    },
+    "chem8.estry": {
+      "hasla": [
+        "pochodne.estry"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.IX.6"
+          ],
+          "hasla": [
+            "pochodne.estry"
+          ]
+        }
+      }
+    },
+    "chem8.eten-i-etyn": {
+      "hasla": [
+        "weglowodory.eten-etyn",
+        "weglowodory.polietylen"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.VIII.6",
+            "C.VII-VIII.VIII.7",
+            "C.VII-VIII.VIII.8"
+          ],
+          "hasla": [
+            "weglowodory.eten-etyn",
+            "weglowodory.polietylen"
+          ]
+        }
+      }
+    },
+    "chem8.kwasy-karboksylowe": {
+      "hasla": [
+        "pochodne.kwas-octowy",
+        "pochodne.kwasy-karboksylowe"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.IX.4",
+            "C.VII-VIII.IX.5"
+          ],
+          "hasla": [
+            "pochodne.kwas-octowy",
+            "pochodne.kwasy-karboksylowe"
+          ]
+        }
+      }
+    },
+    "chem8.kwasy-tluszczowe": {
+      "hasla": [
+        "biologiczne.kwasy-tluszczowe"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.X.1",
+            "C.VII-VIII.X.2"
+          ],
+          "hasla": [
+            "biologiczne.kwasy-tluszczowe"
+          ]
+        }
+      }
+    },
+    "chem8.otrzymywanie-soli": {
+      "hasla": [
+        "sole.otrzymywanie"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.VII.3"
+          ],
+          "hasla": [
+            "sole.otrzymywanie"
+          ]
+        }
+      }
+    },
+    "chem8.otrzymywanie-wodorotlenkow-i-kwasow": {
+      "hasla": [
+        "kwasy.otrzymywanie"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.VI.2"
+          ],
+          "hasla": [
+            "kwasy.otrzymywanie"
+          ]
+        }
+      }
+    },
+    "chem8.sole-wzory-i-nazwy": {
+      "hasla": [
+        "sole.wzory"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.VII.2"
+          ],
+          "hasla": [
+            "sole.wzory"
+          ]
+        }
+      }
+    },
+    "chem8.stracanie": {
+      "hasla": [
+        "sole.stracanie"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.VII.5"
+          ],
+          "hasla": [
+            "sole.stracanie"
+          ]
+        }
+      }
+    },
+    "chem8.tluszcze": {
+      "hasla": [
+        "biologiczne.kwasy-tluszczowe",
+        "biologiczne.tluszcze"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.X.2",
+            "C.VII-VIII.X.3"
+          ],
+          "hasla": [
+            "biologiczne.kwasy-tluszczowe",
+            "biologiczne.tluszcze"
+          ]
+        }
+      }
+    },
+    "chem8.wlasciwosci-kwasow-i-zasad": {
+      "hasla": [
+        "kwasy.zastosowania"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.VI.3"
+          ],
+          "hasla": [
+            "kwasy.zastosowania"
+          ]
+        }
+      }
+    },
+    "chem8.wskazniki-i-ph": {
+      "hasla": [
+        "kwasy.kwasne-opady",
+        "kwasy.wskazniki-ph"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.VI.5",
+            "C.VII-VIII.VI.6",
+            "C.VII-VIII.VI.7",
+            "C.VII-VIII.VI.8"
+          ],
+          "hasla": [
+            "kwasy.kwasne-opady",
+            "kwasy.wskazniki-ph"
+          ]
+        }
+      }
+    },
+    "chem8.wzory-kwasow-i-zasad": {
+      "hasla": [
+        "kwasy.wzory"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.VI.1"
+          ],
+          "hasla": [
+            "kwasy.wzory"
+          ]
+        }
+      }
+    },
+    "chem8.zastosowania-soli": {
+      "hasla": [
+        "sole.zastosowania"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.VII.6"
+          ],
+          "hasla": [
+            "sole.zastosowania"
+          ]
+        }
+      }
+    },
+    "chem8.zobojetnianie": {
+      "hasla": [
+        "sole.zobojetnianie"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.VII.1"
+          ],
+          "hasla": [
+            "sole.zobojetnianie"
+          ]
+        }
+      }
+    },
+    "chem8.zrodla-weglowodorow": {
+      "hasla": [
+        "weglowodory.zrodla"
+      ],
+      "klasy": {
+        "8": {
+          "podstawa": "pp2017",
+          "rodzaj": "obowiązkowe",
+          "wymagania": [
+            "C.VII-VIII.VIII.9"
+          ],
+          "hasla": [
+            "weglowodory.zrodla"
+          ]
+        }
+      }
+    }
+  }
+}

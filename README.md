@@ -1,6 +1,6 @@
 # Kwizmata
 
-Quizy i kompendia dla uczniów szkoły podstawowej (matematyka dla klas IV, V, VI, VII i VIII oraz fizyka dla klas VII i VIII; chemia w przygotowaniu), do ćwiczeń na telefonie i komputerze. Strona statyczna: bez serwera aplikacji, kont i zbierania danych.
+Quizy i kompendia dla uczniów szkoły podstawowej (matematyka dla klas IV, V, VI, VII i VIII oraz fizyka i chemia dla klas VII i VIII), do ćwiczeń na telefonie i komputerze. Strona statyczna: bez serwera aplikacji, kont i zbierania danych.
 
 ## Przedmioty
 
@@ -8,7 +8,7 @@ Strona główna (`public/index.html`) to wybór przedmiotu; każdy przedmiot ma 
 
 - **Matematyka** (`public/matematyka.html`): Quiz (`public/quiz.html`) i Kompendium (`public/encyklopedia.html`). Ich kod i dane leżą bezpośrednio w `public/js/` i `public/data/`; adresy się nie zmieniają.
 - **Fizyka** (`public/fizyka.html`): Quiz (`public/fizyka/quiz.html`) i Kompendium (`public/fizyka/encyklopedia.html`) dla klas VII i VIII. Kod quizu i Kompendium jest wspólny z matematyką; w `public/fizyka/` leżą tylko strony, program, generatory, hasła i rysunki.
-- **Chemia** (`public/chemia.html`): w przygotowaniu.
+- **Chemia** (`public/chemia.html`): Quiz (`public/chemia/quiz.html`) i Kompendium (`public/chemia/encyklopedia.html`) dla klas VII i VIII, na tych samych zasadach co fizyka.
 
 Nowy przedmiot dostaje własny katalog `public/<przedmiot>/` na quiz, Kompendium, program i generatory, a linki do nich trafiają na jego stronę wejściową. Plików matematyki nie trzeba w tym celu przenosić.
 
@@ -36,6 +36,18 @@ Poniższy opis dotyczy matematyki.
 - Podstawa określa wymagania łącznie dla klas VII–VIII. **Podział na klasy VII i VIII jest propozycją Kwizmaty, a nie podziałem urzędowym.**
 - `public/fizyka/data/program.json`: 106 wymagań (97 obowiązkowych, 9 fakultatywnych) i ich przypisanie do zagadnień, generatorów i haseł.
 - Kompendium: 63 hasła i lokalne rysunki SVG. Po zmianie haseł: `npm run fizyka:buduj`, kontrola: `npm run fizyka:sprawdz`.
+
+## Chemia (klasy VII–VIII)
+
+- Podstawa programowa 2017 w brzmieniu nadanym rozporządzeniem z 2024 r. (Dz.U. 2024 poz. 996). Zmiany z 2025 r. (Dz.U. 2025 poz. 378 i 1052) nie dotyczą chemii. Klasy VII–VIII uczą się według niej także po 2026 r. na mocy przepisów przejściowych (Dz.U. 2026 poz. 378).
+- **Podział na klasy VII i VIII jest propozycją Kwizmaty, a nie podziałem urzędowym.**
+- `public/chemia/data/program.json`: 79 wymagań szczegółowych i ich przypisanie do zagadnień, generatorów i haseł.
+- Kompendium: 60 haseł i lokalne rysunki SVG. Po zmianie haseł: `npm run chemia:buduj`, kontrola: `npm run chemia:sprawdz`.
+- Quiz ABCD sprawdza wiedzę i rozpoznawanie, w tym interpretację prostych tabel, danych i opisów doświadczeń. Nie zastępuje pracy, której aplikacja nie sprawdza:
+  - **samodzielnego wykonywania doświadczeń** – opisy w Kompendium służą tylko do nauki; doświadczenia wykonuje się w szkolnej pracowni pod opieką nauczyciela, a niebezpieczne wyłącznie jako pokaz;
+  - **wyszukiwania i porządkowania informacji** – Kwizmata podaje gotową wiedzę;
+  - **prezentowania wyników** (tabele, wykresy, modele, projekty, wypowiedzi);
+  - **samodzielnego zapisywania równań reakcji i rysowania wzorów** – w quizie wybiera się jedną z gotowych odpowiedzi.
 
 ## Uruchamianie lokalne
 

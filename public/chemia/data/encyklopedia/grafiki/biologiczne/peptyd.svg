@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 142" width="320" height="142" role="img">
+<title>Kondensacja glicyny</title>
+<desc>Dwie cząsteczki glicyny łączą się w dipeptyd z wydzieleniem wody.</desc>
+<rect x="0" y="0" width="320" height="142" fill="#ffffff"/>
+<text x="160" y="24" font-size="13" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">NH₂–CH₂–COOH  +  NH₂–CH₂–COOH</text><line x1="160" y1="38" x2="160.0" y2="68.0" stroke="#222222" stroke-width="2.5"/><polygon points="160,74 155.7,65.0 164.3,65.0" fill="#222222"/><text x="160" y="100" font-size="13" text-anchor="middle" fill="#222222" font-family="Arial, Helvetica, sans-serif">NH₂–CH₂–<tspan fill="#b3261e" font-weight="bold">CO–NH</tspan>–CH₂–COOH  +  H₂O</text><text x="160" y="130" font-size="13" text-anchor="middle" fill="#b3261e" font-family="Arial, Helvetica, sans-serif">wiązanie peptydowe –CO–NH– (na czerwono)</text>
+</svg>

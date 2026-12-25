@@ -1,0 +1,1987 @@
+{
+  "wersja": 1,
+  "liczbaHasel": 60,
+  "hasla": [
+    {
+      "id": "biologiczne.aminokwasy",
+      "tytul": "Aminokwasy i wiązanie peptydowe",
+      "temat": "biologiczne",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.aminokwasy-i-bialka"
+      ],
+      "synonimy": [
+        "glicyna",
+        "peptyd",
+        "kwas aminooctowy"
+      ],
+      "frazy": [
+        "aminokwasy i wiazanie peptydowe",
+        "glicyna",
+        "kwas aminooctowy",
+        "peptyd"
+      ],
+      "szukaj": [
+        "aminokwasy",
+        "aminooctowy",
+        "bialka",
+        "glicyna",
+        "i",
+        "kwas",
+        "peptyd",
+        "peptydowe",
+        "wiazanie"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "biologiczne.bialka",
+      "tytul": "Białka, denaturacja i koagulacja",
+      "temat": "biologiczne",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.aminokwasy-i-bialka"
+      ],
+      "synonimy": [
+        "reakcja ksantoproteinowa",
+        "wysalanie"
+      ],
+      "frazy": [
+        "bialka, denaturacja i koagulacja",
+        "reakcja ksantoproteinowa",
+        "wysalanie"
+      ],
+      "szukaj": [
+        "aminokwasy",
+        "bialka",
+        "denaturacja",
+        "i",
+        "koagulacja",
+        "ksantoproteinowa",
+        "reakcja",
+        "wysalanie"
+      ]
+    },
+    {
+      "id": "biologiczne.cukry",
+      "tytul": "Cukry (węglowodany)",
+      "temat": "biologiczne",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.cukry"
+      ],
+      "synonimy": [
+        "glukoza",
+        "fruktoza",
+        "sacharoza",
+        "skrobia",
+        "celuloza"
+      ],
+      "frazy": [
+        "celuloza",
+        "cukry (weglowodany)",
+        "fruktoza",
+        "glukoza",
+        "sacharoza",
+        "skrobia"
+      ],
+      "szukaj": [
+        "celuloza",
+        "cukry",
+        "fruktoza",
+        "glukoza",
+        "i",
+        "sacharoza",
+        "skrobia",
+        "weglowodany"
+      ]
+    },
+    {
+      "id": "biologiczne.kwasy-tluszczowe",
+      "tytul": "Kwasy tłuszczowe",
+      "temat": "biologiczne",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.kwasy-tluszczowe",
+        "chem8.tluszcze"
+      ],
+      "synonimy": [
+        "palmitynowy",
+        "stearynowy",
+        "oleinowy",
+        "mydło"
+      ],
+      "frazy": [
+        "kwasy tluszczowe",
+        "mydlo",
+        "oleinowy",
+        "palmitynowy",
+        "stearynowy"
+      ],
+      "szukaj": [
+        "kwasy",
+        "mydlo",
+        "oleinowy",
+        "palmitynowy",
+        "stearynowy",
+        "tluszcze",
+        "tluszczowe"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "biologiczne.skrobia",
+      "tytul": "Wykrywanie skrobi",
+      "temat": "biologiczne",
+      "typ": "metoda",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.cukry"
+      ],
+      "synonimy": [
+        "jodyna",
+        "płyn Lugola"
+      ],
+      "frazy": [
+        "jodyna",
+        "plyn lugola",
+        "wykrywanie skrobi"
+      ],
+      "szukaj": [
+        "cukry",
+        "i",
+        "jodyna",
+        "lugola",
+        "plyn",
+        "skrobi",
+        "skrobia",
+        "wykrywanie"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "biologiczne.tluszcze",
+      "tytul": "Tłuszcze",
+      "temat": "biologiczne",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.tluszcze"
+      ],
+      "synonimy": [
+        "olej",
+        "smalec",
+        "triglicerydy"
+      ],
+      "frazy": [
+        "olej",
+        "smalec",
+        "tluszcze",
+        "triglicerydy"
+      ],
+      "szukaj": [
+        "olej",
+        "smalec",
+        "tluszcze",
+        "triglicerydy"
+      ]
+    },
+    {
+      "id": "budowa.atom",
+      "tytul": "Atom: jądro, powłoki i liczby atomowa oraz masowa",
+      "temat": "budowa",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.atom-i-uklad",
+        "chem7.skladniki-atomu"
+      ],
+      "synonimy": [
+        "proton",
+        "neutron",
+        "elektron",
+        "liczba atomowa",
+        "liczba masowa"
+      ],
+      "frazy": [
+        "atom: jadro, powloki i liczby atomowa oraz masowa",
+        "elektron",
+        "liczba atomowa",
+        "liczba masowa",
+        "neutron",
+        "proton"
+      ],
+      "szukaj": [
+        "atom",
+        "atomowa",
+        "elektron",
+        "elektrony",
+        "i",
+        "izotopy",
+        "jadro",
+        "liczba",
+        "liczby",
+        "masowa",
+        "neutron",
+        "neutrony",
+        "okresowy",
+        "oraz",
+        "powloki",
+        "proton",
+        "protony",
+        "uklad"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "budowa.czasteczki",
+      "tytul": "Cząsteczki i zapisy typu H₂, 2H, 2H₂",
+      "temat": "budowa",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.czasteczki"
+      ],
+      "synonimy": [
+        "indeks",
+        "współczynnik",
+        "H2"
+      ],
+      "frazy": [
+        "czasteczki i zapisy typu h₂, 2h, 2h₂",
+        "h2",
+        "indeks",
+        "wspolczynnik"
+      ],
+      "szukaj": [
+        "2h",
+        "czasteczki",
+        "h",
+        "h2",
+        "i",
+        "indeks",
+        "typu",
+        "wiazania",
+        "wspolczynnik",
+        "zapisy"
+      ]
+    },
+    {
+      "id": "budowa.izotopy",
+      "tytul": "Izotopy i ich zastosowania",
+      "temat": "budowa",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.skladniki-atomu"
+      ],
+      "synonimy": [
+        "deuter",
+        "tryt",
+        "prot"
+      ],
+      "frazy": [
+        "deuter",
+        "izotopy i ich zastosowania",
+        "prot",
+        "tryt"
+      ],
+      "szukaj": [
+        "deuter",
+        "elektrony",
+        "i",
+        "ich",
+        "izotopy",
+        "neutrony",
+        "prot",
+        "protony",
+        "tryt",
+        "zastosowania"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "budowa.jony",
+      "tytul": "Jony i związki jonowe",
+      "temat": "budowa",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.jony"
+      ],
+      "synonimy": [
+        "kation",
+        "anion"
+      ],
+      "frazy": [
+        "anion",
+        "jony i zwiazki jonowe",
+        "kation"
+      ],
+      "szukaj": [
+        "anion",
+        "i",
+        "jonowe",
+        "jony",
+        "kation",
+        "zwiazki"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "budowa.okresowosc",
+      "tytul": "Podobieństwo w grupach i zmiany w okresach",
+      "temat": "budowa",
+      "typ": "zestawienie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.okresowosc"
+      ],
+      "synonimy": [],
+      "frazy": [
+        "podobienstwo w grupach i zmiany w okresach"
+      ],
+      "szukaj": [
+        "grupach",
+        "grupy",
+        "i",
+        "okresach",
+        "okresy",
+        "podobienstwo",
+        "w",
+        "zmiany"
+      ]
+    },
+    {
+      "id": "budowa.uklad-okresowy",
+      "tytul": "Układ okresowy pierwiastków",
+      "temat": "budowa",
+      "typ": "zestawienie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.atom-i-uklad"
+      ],
+      "synonimy": [
+        "tablica Mendelejewa",
+        "okres",
+        "grupa"
+      ],
+      "frazy": [
+        "grupa",
+        "okres",
+        "tablica mendelejewa",
+        "uklad okresowy pierwiastkow"
+      ],
+      "szukaj": [
+        "atom",
+        "grupa",
+        "i",
+        "mendelejewa",
+        "okres",
+        "okresowy",
+        "pierwiastkow",
+        "tablica",
+        "uklad"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "budowa.wartosciowosc",
+      "tytul": "Wartościowość i tlenki",
+      "temat": "budowa",
+      "typ": "metoda",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.tlenki",
+        "chem7.wartosciowosc"
+      ],
+      "synonimy": [
+        "tlenki",
+        "wzór sumaryczny"
+      ],
+      "frazy": [
+        "tlenki",
+        "wartosciowosc i tlenki",
+        "wzor sumaryczny"
+      ],
+      "szukaj": [
+        "i",
+        "nazwy",
+        "sumaryczny",
+        "tlenki",
+        "tlenkow",
+        "wartosciowosc",
+        "wzor",
+        "wzory"
+      ]
+    },
+    {
+      "id": "budowa.wiazania",
+      "tytul": "Wiązania chemiczne i wzory strukturalne",
+      "temat": "budowa",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.czasteczki"
+      ],
+      "synonimy": [
+        "elektroujemność",
+        "wiązanie kowalencyjne",
+        "wiązanie jonowe"
+      ],
+      "frazy": [
+        "elektroujemnosc",
+        "wiazania chemiczne i wzory strukturalne",
+        "wiazanie jonowe",
+        "wiazanie kowalencyjne"
+      ],
+      "szukaj": [
+        "chemiczne",
+        "czasteczki",
+        "elektroujemnosc",
+        "i",
+        "jonowe",
+        "kowalencyjne",
+        "strukturalne",
+        "wiazania",
+        "wiazanie",
+        "wzory"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "budowa.wlasciwosci-zwiazkow",
+      "tytul": "Związki jonowe i kowalencyjne – porównanie",
+      "temat": "budowa",
+      "typ": "zestawienie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.jony"
+      ],
+      "synonimy": [],
+      "frazy": [
+        "zwiazki jonowe i kowalencyjne – porownanie"
+      ],
+      "szukaj": [
+        "i",
+        "jonowe",
+        "jony",
+        "kowalencyjne",
+        "porownanie",
+        "zwiazki"
+      ]
+    },
+    {
+      "id": "gazy.dwutlenek-wegla",
+      "tytul": "Tlenek węgla(IV)",
+      "temat": "gazy",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.dwutlenek-wegla"
+      ],
+      "synonimy": [
+        "dwutlenek węgla",
+        "CO2"
+      ],
+      "frazy": [
+        "co2",
+        "dwutlenek wegla",
+        "tlenek wegla(iv)"
+      ],
+      "szukaj": [
+        "co2",
+        "dwutlenek",
+        "iv",
+        "tlenek",
+        "wegla"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "gazy.korozja",
+      "tytul": "Korozja żelaza i ochrona przed rdzą",
+      "temat": "gazy",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.tlenki-i-korozja"
+      ],
+      "synonimy": [
+        "rdzewienie",
+        "rdza"
+      ],
+      "frazy": [
+        "korozja zelaza i ochrona przed rdza",
+        "rdza",
+        "rdzewienie"
+      ],
+      "szukaj": [
+        "i",
+        "korozja",
+        "ochrona",
+        "przed",
+        "rdza",
+        "rdzewienie",
+        "tlenki",
+        "zelaza"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "gazy.ozon",
+      "tytul": "Warstwa ozonowa",
+      "temat": "gazy",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.ozon-i-zanieczyszczenia"
+      ],
+      "synonimy": [
+        "ozon",
+        "freony",
+        "dziura ozonowa"
+      ],
+      "frazy": [
+        "dziura ozonowa",
+        "freony",
+        "ozon",
+        "warstwa ozonowa"
+      ],
+      "szukaj": [
+        "dziura",
+        "freony",
+        "i",
+        "ozon",
+        "ozonowa",
+        "powietrza",
+        "warstwa",
+        "zanieczyszczenia"
+      ]
+    },
+    {
+      "id": "gazy.powietrze",
+      "tytul": "Powietrze i gazy szlachetne",
+      "temat": "gazy",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.powietrze-i-gazy"
+      ],
+      "synonimy": [
+        "azot",
+        "argon",
+        "hel",
+        "neon"
+      ],
+      "frazy": [
+        "argon",
+        "azot",
+        "hel",
+        "neon",
+        "powietrze i gazy szlachetne"
+      ],
+      "szukaj": [
+        "argon",
+        "azot",
+        "gazy",
+        "hel",
+        "i",
+        "neon",
+        "powietrze",
+        "szlachetne"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "gazy.tlen",
+      "tytul": "Tlen",
+      "temat": "gazy",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.tlen"
+      ],
+      "synonimy": [],
+      "frazy": [
+        "tlen"
+      ],
+      "szukaj": [
+        "tlen"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "gazy.tlenki",
+      "tytul": "Właściwości i zastosowania wybranych tlenków",
+      "temat": "gazy",
+      "typ": "zestawienie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.tlenki-i-korozja"
+      ],
+      "synonimy": [
+        "tlenek wapnia",
+        "czad",
+        "krzemionka"
+      ],
+      "frazy": [
+        "czad",
+        "krzemionka",
+        "tlenek wapnia",
+        "wlasciwosci i zastosowania wybranych tlenkow"
+      ],
+      "szukaj": [
+        "czad",
+        "i",
+        "korozja",
+        "krzemionka",
+        "tlenek",
+        "tlenki",
+        "tlenkow",
+        "wapnia",
+        "wlasciwosci",
+        "wybranych",
+        "zastosowania"
+      ]
+    },
+    {
+      "id": "gazy.wodor",
+      "tytul": "Wodór i wodorki niemetali",
+      "temat": "gazy",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.wodor-i-wodorki"
+      ],
+      "synonimy": [
+        "amoniak",
+        "chlorowodór",
+        "siarkowodór"
+      ],
+      "frazy": [
+        "amoniak",
+        "chlorowodor",
+        "siarkowodor",
+        "wodor i wodorki niemetali"
+      ],
+      "szukaj": [
+        "amoniak",
+        "chlorowodor",
+        "i",
+        "niemetali",
+        "siarkowodor",
+        "wodor",
+        "wodorki"
+      ]
+    },
+    {
+      "id": "gazy.zanieczyszczenia",
+      "tytul": "Zanieczyszczenia powietrza",
+      "temat": "gazy",
+      "typ": "zestawienie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.ozon-i-zanieczyszczenia"
+      ],
+      "synonimy": [
+        "smog",
+        "pyły",
+        "PM10"
+      ],
+      "frazy": [
+        "pm10",
+        "pyly",
+        "smog",
+        "zanieczyszczenia powietrza"
+      ],
+      "szukaj": [
+        "i",
+        "ozon",
+        "pm10",
+        "powietrza",
+        "pyly",
+        "smog",
+        "zanieczyszczenia"
+      ]
+    },
+    {
+      "id": "kwasy.dysocjacja",
+      "tytul": "Dysocjacja elektrolityczna",
+      "temat": "kwasy",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.dysocjacja"
+      ],
+      "synonimy": [
+        "elektrolit",
+        "jony",
+        "zasada"
+      ],
+      "frazy": [
+        "dysocjacja elektrolityczna",
+        "elektrolit",
+        "jony",
+        "zasada"
+      ],
+      "szukaj": [
+        "dysocjacja",
+        "elektrolit",
+        "elektrolityczna",
+        "jony",
+        "zasada"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "kwasy.kwasne-opady",
+      "tytul": "Kwaśne opady",
+      "temat": "kwasy",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.wskazniki-i-ph"
+      ],
+      "synonimy": [
+        "kwaśny deszcz"
+      ],
+      "frazy": [
+        "kwasne opady",
+        "kwasny deszcz"
+      ],
+      "szukaj": [
+        "deszcz",
+        "i",
+        "kwasne",
+        "kwasny",
+        "opady",
+        "ph",
+        "wskazniki"
+      ]
+    },
+    {
+      "id": "kwasy.otrzymywanie",
+      "tytul": "Otrzymywanie wodorotlenków i kwasów",
+      "temat": "kwasy",
+      "typ": "metoda",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.otrzymywanie-wodorotlenkow-i-kwasow"
+      ],
+      "synonimy": [],
+      "frazy": [
+        "otrzymywanie wodorotlenkow i kwasow"
+      ],
+      "szukaj": [
+        "i",
+        "kwasow",
+        "otrzymywanie",
+        "wodorotlenkow"
+      ]
+    },
+    {
+      "id": "kwasy.wskazniki-ph",
+      "tytul": "Wskaźniki i skala pH",
+      "temat": "kwasy",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.wskazniki-i-ph"
+      ],
+      "synonimy": [
+        "fenoloftaleina",
+        "oranż metylowy",
+        "odczyn"
+      ],
+      "frazy": [
+        "fenoloftaleina",
+        "odczyn",
+        "oranz metylowy",
+        "wskazniki i skala ph"
+      ],
+      "szukaj": [
+        "fenoloftaleina",
+        "i",
+        "kwasne",
+        "metylowy",
+        "odczyn",
+        "opady",
+        "oranz",
+        "ph",
+        "skala",
+        "wskazniki"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "kwasy.wzory",
+      "tytul": "Wzory i nazwy kwasów i wodorotlenków",
+      "temat": "kwasy",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.wzory-kwasow-i-zasad"
+      ],
+      "synonimy": [
+        "kwas solny",
+        "H2SO4",
+        "NaOH"
+      ],
+      "frazy": [
+        "h2so4",
+        "kwas solny",
+        "naoh",
+        "wzory i nazwy kwasow i wodorotlenkow"
+      ],
+      "szukaj": [
+        "h2so4",
+        "i",
+        "kwas",
+        "kwasow",
+        "naoh",
+        "nazwy",
+        "solny",
+        "wodorotlenkow",
+        "wzory"
+      ]
+    },
+    {
+      "id": "kwasy.zastosowania",
+      "tytul": "Właściwości i zastosowania kwasów i wodorotlenków",
+      "temat": "kwasy",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.wlasciwosci-kwasow-i-zasad"
+      ],
+      "synonimy": [],
+      "frazy": [
+        "wlasciwosci i zastosowania kwasow i wodorotlenkow"
+      ],
+      "szukaj": [
+        "i",
+        "kwasow",
+        "wlasciwosci",
+        "wodorotlenkow",
+        "zastosowania"
+      ]
+    },
+    {
+      "id": "pochodne.alkohole",
+      "tytul": "Alkohole, metanol i etanol",
+      "temat": "pochodne",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.alkohole"
+      ],
+      "synonimy": [
+        "metanol",
+        "etanol",
+        "grupa hydroksylowa"
+      ],
+      "frazy": [
+        "alkohole, metanol i etanol",
+        "etanol",
+        "grupa hydroksylowa",
+        "metanol"
+      ],
+      "szukaj": [
+        "alkohole",
+        "etanol",
+        "grupa",
+        "hydroksylowa",
+        "i",
+        "metanol"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "pochodne.estry",
+      "tytul": "Estry i estryfikacja",
+      "temat": "pochodne",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.estry"
+      ],
+      "synonimy": [
+        "octan",
+        "mrówczan",
+        "etanian",
+        "metanian"
+      ],
+      "frazy": [
+        "estry i estryfikacja",
+        "etanian",
+        "metanian",
+        "mrowczan",
+        "octan"
+      ],
+      "szukaj": [
+        "estry",
+        "estryfikacja",
+        "etanian",
+        "i",
+        "metanian",
+        "mrowczan",
+        "octan"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "pochodne.glicerol",
+      "tytul": "Glicerol",
+      "temat": "pochodne",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.alkohole"
+      ],
+      "synonimy": [
+        "gliceryna",
+        "propano-1,2,3-triol"
+      ],
+      "frazy": [
+        "glicerol",
+        "gliceryna",
+        "propano-1,2,3-triol"
+      ],
+      "szukaj": [
+        "1,2",
+        "3",
+        "alkohole",
+        "glicerol",
+        "gliceryna",
+        "propano",
+        "triol"
+      ]
+    },
+    {
+      "id": "pochodne.kwas-octowy",
+      "tytul": "Kwas etanowy (octowy)",
+      "temat": "pochodne",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.kwasy-karboksylowe"
+      ],
+      "synonimy": [
+        "ocet",
+        "octan"
+      ],
+      "frazy": [
+        "kwas etanowy (octowy)",
+        "ocet",
+        "octan"
+      ],
+      "szukaj": [
+        "etanowy",
+        "karboksylowe",
+        "kwas",
+        "kwasy",
+        "ocet",
+        "octan",
+        "octowy"
+      ]
+    },
+    {
+      "id": "pochodne.kwasy-karboksylowe",
+      "tytul": "Kwasy karboksylowe",
+      "temat": "pochodne",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.kwasy-karboksylowe"
+      ],
+      "synonimy": [
+        "grupa karboksylowa",
+        "mrówkowy",
+        "szczawiowy",
+        "cytrynowy"
+      ],
+      "frazy": [
+        "cytrynowy",
+        "grupa karboksylowa",
+        "kwasy karboksylowe",
+        "mrowkowy",
+        "szczawiowy"
+      ],
+      "szukaj": [
+        "cytrynowy",
+        "grupa",
+        "karboksylowa",
+        "karboksylowe",
+        "kwasy",
+        "mrowkowy",
+        "szczawiowy"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "reakcje.energia",
+      "tytul": "Reakcje egzotermiczne, endotermiczne i katalizator",
+      "temat": "reakcje",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.energia-i-katalizator"
+      ],
+      "synonimy": [
+        "egzoenergetyczna",
+        "endoenergetyczna",
+        "enzym"
+      ],
+      "frazy": [
+        "egzoenergetyczna",
+        "endoenergetyczna",
+        "enzym",
+        "reakcje egzotermiczne, endotermiczne i katalizator"
+      ],
+      "szukaj": [
+        "egzoenergetyczna",
+        "egzotermiczne",
+        "endoenergetyczna",
+        "endotermiczne",
+        "energia",
+        "enzym",
+        "i",
+        "katalizator",
+        "reakcje",
+        "reakcji"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "reakcje.rownania",
+      "tytul": "Równania reakcji i prawo zachowania masy",
+      "temat": "reakcje",
+      "typ": "metoda",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.rownania"
+      ],
+      "synonimy": [
+        "współczynniki stechiometryczne",
+        "substraty",
+        "produkty"
+      ],
+      "frazy": [
+        "produkty",
+        "rownania reakcji i prawo zachowania masy",
+        "substraty",
+        "wspolczynniki stechiometryczne"
+      ],
+      "szukaj": [
+        "i",
+        "masy",
+        "prawo",
+        "produkty",
+        "reakcji",
+        "rownania",
+        "stechiometryczne",
+        "substraty",
+        "wspolczynniki",
+        "zachowania",
+        "zachowanie"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "reakcje.zjawiska",
+      "tytul": "Zjawisko fizyczne i reakcja chemiczna",
+      "temat": "reakcje",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.zjawiska-i-reakcje"
+      ],
+      "synonimy": [],
+      "frazy": [
+        "zjawisko fizyczne i reakcja chemiczna"
+      ],
+      "szukaj": [
+        "chemiczna",
+        "chemiczne",
+        "fizyczne",
+        "i",
+        "reakcja",
+        "reakcje",
+        "zjawiska",
+        "zjawisko"
+      ]
+    },
+    {
+      "id": "roztwory.rozpuszczalnosc",
+      "tytul": "Rozpuszczalność, roztwory nasycone i wykresy",
+      "temat": "roztwory",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.rozpuszczalnosc"
+      ],
+      "synonimy": [
+        "roztwór nasycony",
+        "roztwór nienasycony",
+        "krzywa rozpuszczalności"
+      ],
+      "frazy": [
+        "krzywa rozpuszczalnosci",
+        "rozpuszczalnosc, roztwory nasycone i wykresy",
+        "roztwor nasycony",
+        "roztwor nienasycony"
+      ],
+      "szukaj": [
+        "i",
+        "krzywa",
+        "nasycone",
+        "nasycony",
+        "nienasycony",
+        "rozpuszczalnosc",
+        "rozpuszczalnosci",
+        "roztwor",
+        "roztwory",
+        "wykresy"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "roztwory.rozpuszczanie",
+      "tytul": "Szybkość rozpuszczania i skład wód",
+      "temat": "roztwory",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.woda-i-rozpuszczanie"
+      ],
+      "synonimy": [],
+      "frazy": [
+        "szybkosc rozpuszczania i sklad wod"
+      ],
+      "szukaj": [
+        "i",
+        "rozpuszczania",
+        "rozpuszczanie",
+        "sklad",
+        "szybkosc",
+        "wod",
+        "woda"
+      ]
+    },
+    {
+      "id": "roztwory.stezenie",
+      "tytul": "Stężenie procentowe",
+      "temat": "roztwory",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.stezenie"
+      ],
+      "synonimy": [
+        "procent",
+        "masa roztworu"
+      ],
+      "frazy": [
+        "masa roztworu",
+        "procent",
+        "stezenie procentowe"
+      ],
+      "szukaj": [
+        "masa",
+        "procent",
+        "procentowe",
+        "roztworu",
+        "stezenie"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "roztwory.woda",
+      "tytul": "Woda, roztwory, koloidy i zawiesiny",
+      "temat": "roztwory",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.woda-i-rozpuszczanie"
+      ],
+      "synonimy": [
+        "koloid",
+        "zawiesina",
+        "efekt Tyndalla",
+        "H2O"
+      ],
+      "frazy": [
+        "efekt tyndalla",
+        "h2o",
+        "koloid",
+        "woda, roztwory, koloidy i zawiesiny",
+        "zawiesina"
+      ],
+      "szukaj": [
+        "efekt",
+        "h2o",
+        "i",
+        "koloid",
+        "koloidy",
+        "rozpuszczanie",
+        "roztwory",
+        "tyndalla",
+        "woda",
+        "zawiesina",
+        "zawiesiny"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "sole.dysocjacja",
+      "tytul": "Dysocjacja soli",
+      "temat": "sole",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.dysocjacja-soli"
+      ],
+      "synonimy": [],
+      "frazy": [
+        "dysocjacja soli"
+      ],
+      "szukaj": [
+        "dysocjacja",
+        "soli"
+      ]
+    },
+    {
+      "id": "sole.otrzymywanie",
+      "tytul": "Metody otrzymywania soli",
+      "temat": "sole",
+      "typ": "metoda",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.otrzymywanie-soli"
+      ],
+      "synonimy": [],
+      "frazy": [
+        "metody otrzymywania soli"
+      ],
+      "szukaj": [
+        "metody",
+        "otrzymywania",
+        "otrzymywanie",
+        "soli"
+      ]
+    },
+    {
+      "id": "sole.stracanie",
+      "tytul": "Reakcje strąceniowe i tablica rozpuszczalności",
+      "temat": "sole",
+      "typ": "metoda",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.stracanie"
+      ],
+      "synonimy": [
+        "osad",
+        "tablica rozpuszczalności"
+      ],
+      "frazy": [
+        "osad",
+        "reakcje straceniowe i tablica rozpuszczalnosci",
+        "tablica rozpuszczalnosci"
+      ],
+      "szukaj": [
+        "i",
+        "osad",
+        "reakcje",
+        "rozpuszczalnosci",
+        "straceniowe",
+        "tablica"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "sole.wzory",
+      "tytul": "Wzory i nazwy soli",
+      "temat": "sole",
+      "typ": "metoda",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.sole-wzory-i-nazwy"
+      ],
+      "synonimy": [
+        "chlorki",
+        "siarczany",
+        "azotany",
+        "węglany",
+        "fosforany"
+      ],
+      "frazy": [
+        "azotany",
+        "chlorki",
+        "fosforany",
+        "siarczany",
+        "weglany",
+        "wzory i nazwy soli"
+      ],
+      "szukaj": [
+        "azotany",
+        "chlorki",
+        "fosforany",
+        "i",
+        "nazwy",
+        "siarczany",
+        "soli",
+        "weglany",
+        "wzory"
+      ]
+    },
+    {
+      "id": "sole.zastosowania",
+      "tytul": "Zastosowania soli",
+      "temat": "sole",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.zastosowania-soli"
+      ],
+      "synonimy": [
+        "nawozy",
+        "gips",
+        "wapień"
+      ],
+      "frazy": [
+        "gips",
+        "nawozy",
+        "wapien",
+        "zastosowania soli"
+      ],
+      "szukaj": [
+        "gips",
+        "nawozy",
+        "soli",
+        "wapien",
+        "zastosowania"
+      ]
+    },
+    {
+      "id": "sole.zobojetnianie",
+      "tytul": "Reakcja zobojętniania",
+      "temat": "sole",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.zobojetnianie"
+      ],
+      "synonimy": [],
+      "frazy": [
+        "reakcja zobojetniania"
+      ],
+      "szukaj": [
+        "reakcja",
+        "zobojetniania",
+        "zobojetnianie"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "substancje.bezpieczenstwo",
+      "tytul": "Bezpieczeństwo w pracowni i piktogramy",
+      "temat": "substancje",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.bezpieczenstwo"
+      ],
+      "synonimy": [
+        "znaki ostrzegawcze",
+        "BHP",
+        "GHS"
+      ],
+      "frazy": [
+        "bezpieczenstwo w pracowni i piktogramy",
+        "bhp",
+        "ghs",
+        "znaki ostrzegawcze"
+      ],
+      "szukaj": [
+        "bezpieczenstwo",
+        "bhp",
+        "ghs",
+        "i",
+        "ostrzegawcze",
+        "piktogramy",
+        "pracowni",
+        "w",
+        "znaki"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "substancje.gestosc",
+      "tytul": "Masa, gęstość i objętość",
+      "temat": "substancje",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.gestosc"
+      ],
+      "synonimy": [],
+      "frazy": [
+        "masa, gestosc i objetosc"
+      ],
+      "szukaj": [
+        "gestosc",
+        "i",
+        "masa",
+        "objetosc"
+      ]
+    },
+    {
+      "id": "substancje.mieszaniny",
+      "tytul": "Mieszaniny i związki chemiczne",
+      "temat": "substancje",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.mieszaniny"
+      ],
+      "synonimy": [
+        "mieszanina jednorodna",
+        "mieszanina niejednorodna",
+        "pierwiastek"
+      ],
+      "frazy": [
+        "mieszanina jednorodna",
+        "mieszanina niejednorodna",
+        "mieszaniny i zwiazki chemiczne",
+        "pierwiastek"
+      ],
+      "szukaj": [
+        "chemiczne",
+        "i",
+        "ich",
+        "jednorodna",
+        "mieszanina",
+        "mieszaniny",
+        "niejednorodna",
+        "pierwiastek",
+        "rozdzielanie",
+        "zwiazki"
+      ]
+    },
+    {
+      "id": "substancje.pierwiastki",
+      "tytul": "Pierwiastki, symbole, metale i niemetale",
+      "temat": "substancje",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.pierwiastki"
+      ],
+      "synonimy": [
+        "symbole chemiczne",
+        "metale",
+        "niemetale"
+      ],
+      "frazy": [
+        "metale",
+        "niemetale",
+        "pierwiastki, symbole, metale i niemetale",
+        "symbole chemiczne"
+      ],
+      "szukaj": [
+        "chemiczne",
+        "i",
+        "metale",
+        "niemetale",
+        "pierwiastki",
+        "symbole"
+      ]
+    },
+    {
+      "id": "substancje.rozdzielanie",
+      "tytul": "Rozdzielanie mieszanin",
+      "temat": "substancje",
+      "typ": "metoda",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.mieszaniny"
+      ],
+      "synonimy": [
+        "sączenie",
+        "destylacja",
+        "krystalizacja",
+        "rozdzielacz"
+      ],
+      "frazy": [
+        "destylacja",
+        "krystalizacja",
+        "rozdzielacz",
+        "rozdzielanie mieszanin",
+        "saczenie"
+      ],
+      "szukaj": [
+        "destylacja",
+        "i",
+        "ich",
+        "krystalizacja",
+        "mieszanin",
+        "mieszaniny",
+        "rozdzielacz",
+        "rozdzielanie",
+        "saczenie"
+      ],
+      "grafikiKlasy": [
+        7
+      ]
+    },
+    {
+      "id": "substancje.stany-skupienia",
+      "tytul": "Stany skupienia, dyfuzja i rozpuszczanie",
+      "temat": "substancje",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.stany-i-zjawiska"
+      ],
+      "synonimy": [
+        "dyfuzja",
+        "sublimacja",
+        "topnienie"
+      ],
+      "frazy": [
+        "dyfuzja",
+        "stany skupienia, dyfuzja i rozpuszczanie",
+        "sublimacja",
+        "topnienie"
+      ],
+      "szukaj": [
+        "dyfuzja",
+        "i",
+        "rozpuszczanie",
+        "skupienia",
+        "stany",
+        "sublimacja",
+        "topnienie"
+      ]
+    },
+    {
+      "id": "substancje.wlasciwosci",
+      "tytul": "Właściwości substancji",
+      "temat": "substancje",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.wlasciwosci-substancji"
+      ],
+      "synonimy": [
+        "sól cukier mąka woda węgiel glin miedź cynk żelazo"
+      ],
+      "frazy": [
+        "sol cukier maka woda wegiel glin miedz cynk zelazo",
+        "wlasciwosci substancji"
+      ],
+      "szukaj": [
+        "cukier",
+        "cynk",
+        "glin",
+        "maka",
+        "miedz",
+        "sol",
+        "substancji",
+        "wegiel",
+        "wlasciwosci",
+        "woda",
+        "zelazo"
+      ]
+    },
+    {
+      "id": "weglowodory.alkany",
+      "tytul": "Alkany",
+      "temat": "weglowodory",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.alkany"
+      ],
+      "synonimy": [
+        "metan",
+        "etan",
+        "propan",
+        "butan",
+        "szereg homologiczny"
+      ],
+      "frazy": [
+        "alkany",
+        "butan",
+        "etan",
+        "metan",
+        "propan",
+        "szereg homologiczny"
+      ],
+      "szukaj": [
+        "alkany",
+        "butan",
+        "etan",
+        "homologiczny",
+        "metan",
+        "propan",
+        "szereg"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "weglowodory.alkeny-alkiny",
+      "tytul": "Alkeny i alkiny – wzory i nazwy",
+      "temat": "weglowodory",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.alkeny-i-alkiny"
+      ],
+      "synonimy": [
+        "eten",
+        "etyn",
+        "buten",
+        "butyn"
+      ],
+      "frazy": [
+        "alkeny i alkiny – wzory i nazwy",
+        "buten",
+        "butyn",
+        "eten",
+        "etyn"
+      ],
+      "szukaj": [
+        "alkenow",
+        "alkeny",
+        "alkinow",
+        "alkiny",
+        "buten",
+        "butyn",
+        "eten",
+        "etyn",
+        "i",
+        "nazwy",
+        "wzory"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "weglowodory.eten-etyn",
+      "tytul": "Eten, etyn i reakcje przyłączania",
+      "temat": "weglowodory",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.eten-i-etyn"
+      ],
+      "synonimy": [
+        "acetylen",
+        "woda bromowa"
+      ],
+      "frazy": [
+        "acetylen",
+        "eten, etyn i reakcje przylaczania",
+        "woda bromowa"
+      ],
+      "szukaj": [
+        "acetylen",
+        "bromowa",
+        "eten",
+        "etyn",
+        "i",
+        "polietylen",
+        "przylaczania",
+        "reakcje",
+        "woda"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    },
+    {
+      "id": "weglowodory.polietylen",
+      "tytul": "Polimeryzacja etenu i polietylen",
+      "temat": "weglowodory",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.eten-i-etyn"
+      ],
+      "synonimy": [
+        "PE",
+        "polimer",
+        "monomer"
+      ],
+      "frazy": [
+        "monomer",
+        "pe",
+        "polimer",
+        "polimeryzacja etenu i polietylen"
+      ],
+      "szukaj": [
+        "eten",
+        "etenu",
+        "etyn",
+        "i",
+        "monomer",
+        "pe",
+        "polietylen",
+        "polimer",
+        "polimeryzacja"
+      ]
+    },
+    {
+      "id": "weglowodory.spalanie",
+      "tytul": "Spalanie alkanów i ich zastosowania",
+      "temat": "weglowodory",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.alkany"
+      ],
+      "synonimy": [],
+      "frazy": [
+        "spalanie alkanow i ich zastosowania"
+      ],
+      "szukaj": [
+        "alkanow",
+        "alkany",
+        "i",
+        "ich",
+        "spalanie",
+        "zastosowania"
+      ]
+    },
+    {
+      "id": "weglowodory.zrodla",
+      "tytul": "Źródła węglowodorów i ropa naftowa",
+      "temat": "weglowodory",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.zrodla-weglowodorow"
+      ],
+      "synonimy": [
+        "gaz ziemny",
+        "benzyna",
+        "destylacja frakcyjna"
+      ],
+      "frazy": [
+        "benzyna",
+        "destylacja frakcyjna",
+        "gaz ziemny",
+        "zrodla weglowodorow i ropa naftowa"
+      ],
+      "szukaj": [
+        "benzyna",
+        "destylacja",
+        "frakcyjna",
+        "gaz",
+        "i",
+        "naftowa",
+        "ropa",
+        "weglowodorow",
+        "ziemny",
+        "zrodla"
+      ],
+      "grafikiKlasy": [
+        8
+      ]
+    }
+  ],
+  "tematy": {
+    "substancje": "Substancje",
+    "budowa": "Budowa materii",
+    "reakcje": "Reakcje chemiczne",
+    "gazy": "Gazy i powietrze",
+    "roztwory": "Woda i roztwory",
+    "kwasy": "Wodorotlenki i kwasy",
+    "sole": "Sole",
+    "weglowodory": "Węglowodory",
+    "pochodne": "Pochodne węglowodorów",
+    "biologiczne": "Związki biologiczne"
+  },
+  "rodzaje": {
+    "obowiazkowe": "Obowiązkowe"
+  }
+}

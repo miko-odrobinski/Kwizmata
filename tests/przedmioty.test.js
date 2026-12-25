@@ -7,22 +7,22 @@ const plik = (n) => readFileSync(adres(n), 'utf8');
 const linki = (n) => [...plik(n).matchAll(/<a href="([^"]+)"/g)].map((m) => m[1]);
 const STRONY = ['index.html', 'matematyka.html', 'fizyka.html', 'chemia.html'];
 
-test('strona główna: trzy przedmioty, chemia oznaczona „W przygotowaniu”', () => {
+test('strona główna: trzy przedmioty, każdy z Quizem i Kompendium', () => {
   assert.deepEqual(linki('index.html'), ['matematyka.html', 'fizyka.html', 'chemia.html']);
   const menu = plik('index.html');
   assert.match(menu, /<strong>Fizyka<\/strong><small>Quiz i Kompendium<\/small>/);
-  assert.match(menu, /<strong>Chemia<\/strong><small>W przygotowaniu<\/small>/);
-  assert.equal(menu.match(/W przygotowaniu/g).length, 1);
+  assert.match(menu, /<strong>Chemia<\/strong><small>Quiz i Kompendium<\/small>/);
+  assert.doesNotMatch(menu, /W przygotowaniu/);
 });
 
 test('matematyka: Quiz i Kompendium pod dotychczasowymi adresami oraz powrót do przedmiotów', () => {
   assert.deepEqual(linki('matematyka.html'), ['quiz.html', 'encyklopedia.html', 'index.html']);
 });
 
-test('chemia: informacja i powrót, bez quizu, formularzy i skryptów', () => {
-  assert.deepEqual(linki('chemia.html'), ['index.html']);
-  assert.match(plik('chemia.html'), /W przygotowaniu/);
-  assert.doesNotMatch(plik('chemia.html'), /<(script|form|input|button)\b/);
+test('chemia: Quiz i Kompendium z powrotem do przedmiotów', () => {
+  assert.deepEqual(linki('chemia.html'), ['chemia/quiz.html', 'chemia/encyklopedia.html', 'index.html']);
+  assert.match(plik('chemia/quiz.html'), /<body data-przedmiot="chemia" data-menu="\.\.\/chemia\.html">/);
+  assert.match(plik('chemia/encyklopedia.html'), /<a class="do-menu enc-menu" href="\.\.\/chemia\.html">Menu<\/a>/);
 });
 
 test('fizyka: Quiz i Kompendium z powrotem do przedmiotów', () => {

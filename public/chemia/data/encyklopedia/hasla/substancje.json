@@ -1,0 +1,620 @@
+{
+  "temat": "substancje",
+  "hasla": [
+    {
+      "id": "substancje.wlasciwosci",
+      "tytul": "Właściwości substancji",
+      "temat": "substancje",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.wlasciwosci-substancji"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.I.1"
+      ],
+      "synonimy": [
+        "sól cukier mąka woda węgiel glin miedź cynk żelazo"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Substancję rozpoznajemy po właściwościach fizycznych (stan skupienia, barwa, połysk, gęstość, rozpuszczalność, przewodnictwo, przyciąganie przez magnes, temperatury topnienia i wrzenia) i chemicznych (np. palność, rozkład po ogrzaniu)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Sól kuchenna (NaCl) i cukier są białe i rozpuszczalne; mąka tworzy z zimną wodą zawiesinę; węgiel jest czarny i palny."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Glin jest lekki i odporny na korozję; miedź czerwonobrązowa, bardzo dobrze przewodzi prąd; cynk chroni stal przed rdzą; żelazo jest przyciągane przez magnes."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Do jednakowych porcji wody (ta sama temperatura) dodaj po łyżeczce soli, cukru, mąki i węgla i zamieszaj tak samo. Obserwacja: sól i cukier znikają, mąka mętni wodę, węgiel pozostaje czarny. Wniosek: substancje różnią się rozpuszczalnością."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Jak odróżnić opiłki żelaza od opiłków glinu?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Porównaj barwę: obie próbki są srebrzystoszare."
+            },
+            {
+              "id": "k2",
+              "tekst": "Zbliż magnes: przyciąga tylko żelazo."
+            }
+          ],
+          "odpowiedz": "Magnesem."
+        },
+        {
+          "id": "p2",
+          "tresc": "Jak odróżnić sól od cukru bez próbowania?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Obie substancje są białe i rozpuszczalne."
+            },
+            {
+              "id": "k2",
+              "tekst": "Ogrzej próbki pod opieką nauczyciela."
+            },
+            {
+              "id": "k3",
+              "tekst": "Cukier brązowieje i zwęgla się, sól nie."
+            }
+          ],
+          "odpowiedz": "Przez ostrożne ogrzanie."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Sprawdzam smak lub zapach prosto z naczynia, żeby rozpoznać substancję.",
+          "poprawnie": "W pracowni niczego nie próbujemy; zapach sprawdzamy tylko za zgodą nauczyciela, wachlując dłonią."
+        },
+        {
+          "id": "e2",
+          "blad": "Biały proszek to na pewno sól.",
+          "poprawnie": "Sama barwa nie wystarcza – potrzeba kilku właściwości."
+        }
+      ]
+    },
+    {
+      "id": "substancje.bezpieczenstwo",
+      "tytul": "Bezpieczeństwo w pracowni i piktogramy",
+      "temat": "substancje",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.bezpieczenstwo"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.I.2"
+      ],
+      "synonimy": [
+        "znaki ostrzegawcze",
+        "BHP",
+        "GHS"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Piktogram to znak w czerwonym rombie informujący o zagrożeniu, które niesie substancja."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Wybuchająca bomba – wybuchowe; płomień – łatwopalne; płomień nad okręgiem – utleniające; butla – gaz pod ciśnieniem; probówki niszczące dłoń i płytkę – żrące; czaszka – toksyczne; wykrzyknik – drażniące lub szkodliwe; popiersie z gwiazdą na piersi – poważne zagrożenie dla zdrowia (np. metanol uszkadza narządy); drzewo i ryba – niebezpieczne dla środowiska."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Zasady: fartuch, okulary, spięte włosy; nie jemy i nie pijemy; czytamy etykiety; wylot probówki kierujemy od ludzi; wypadki zgłaszamy od razu."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "uwaga",
+          "tekst": "Opisy doświadczeń w Kompendium służą do nauki. Doświadczenia chemiczne wykonuje się tylko w szkolnej pracowni za zgodą i pod opieką nauczyciela, a niebezpieczne wyłącznie jako pokaz nauczyciela."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Na butelce jest piktogram czaszki. Co to oznacza?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Czaszka i piszczele to znak toksyczności ostrej."
+            },
+            {
+              "id": "k2",
+              "tekst": "Substancja może zatruć lub zabić nawet w małej ilości."
+            }
+          ],
+          "odpowiedz": "Substancja toksyczna; używa jej wyłącznie nauczyciel."
+        },
+        {
+          "id": "p2",
+          "tresc": "Jak rozcieńcza się stężony kwas siarkowy(VI)?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Robi to nauczyciel."
+            },
+            {
+              "id": "k2",
+              "tekst": "Kwas wlewa się powoli do wody, nigdy odwrotnie."
+            }
+          ],
+          "odpowiedz": "Kwas do wody, powoli, mieszając."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Wlewam wodę do stężonego kwasu.",
+          "poprawnie": "Zawsze kwas do wody – inaczej ciecz może gwałtownie prysnąć."
+        },
+        {
+          "id": "e2",
+          "blad": "Resztki odczynnika wlewam z powrotem do butelki.",
+          "poprawnie": "Resztki oddaje się do wskazanego pojemnika."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "substancje/piktogramy.svg",
+          "opis": "Dziewięć piktogramów z podpisami: od substancji wybuchowych po niebezpieczne dla środowiska."
+        }
+      ]
+    },
+    {
+      "id": "substancje.stany-skupienia",
+      "tytul": "Stany skupienia, dyfuzja i rozpuszczanie",
+      "temat": "substancje",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.stany-i-zjawiska"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.I.3",
+        "C.VII-VIII.I.4"
+      ],
+      "synonimy": [
+        "dyfuzja",
+        "sublimacja",
+        "topnienie"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Materia składa się z drobin w ciągłym ruchu. W ciele stałym drobiny drgają wokół stałych miejsc, w cieczy przemieszczają się blisko siebie, w gazie poruszają się swobodnie i daleko od siebie."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Dyfuzja to samorzutne mieszanie się substancji wskutek ruchu drobin."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Przemiany: topnienie (stały → ciekły), krzepnięcie (ciekły → stały), parowanie i wrzenie (ciekły → gaz), skraplanie (gaz → ciekły), sublimacja (stały → gaz), resublimacja (gaz → stały)."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Nalej do jednej zlewki zimną, a do drugiej ciepłą wodę. Do każdej przy ściance dodaj kroplę atramentu i nie mieszaj. Obserwacja: w ciepłej wodzie barwa rozchodzi się szybciej. Wniosek: w wyższej temperaturze drobiny poruszają się szybciej."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Dlaczego gaz można ścisnąć, a cieczy prawie nie?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "W gazie między drobinami są duże odstępy."
+            },
+            {
+              "id": "k2",
+              "tekst": "W cieczy drobiny są blisko siebie."
+            }
+          ],
+          "odpowiedz": "Bo odstępy w gazie są duże."
+        },
+        {
+          "id": "p2",
+          "tresc": "Kryształek barwnika wrzucono do wody. Co zobaczysz po godzinie?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Drobiny barwnika i wody są w ruchu."
+            },
+            {
+              "id": "k2",
+              "tekst": "Barwnik rozchodzi się bez mieszania."
+            }
+          ],
+          "odpowiedz": "Cała woda zabarwi się – to dyfuzja."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Rozpuszczony cukier znika z masą.",
+          "poprawnie": "Cukier nadal jest w roztworze: masa roztworu to suma mas wody i cukru."
+        },
+        {
+          "id": "e2",
+          "blad": "Parowanie to reakcja chemiczna.",
+          "poprawnie": "To zjawisko fizyczne – substancja pozostaje ta sama."
+        }
+      ]
+    },
+    {
+      "id": "substancje.mieszaniny",
+      "tytul": "Mieszaniny i związki chemiczne",
+      "temat": "substancje",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.mieszaniny"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.I.5",
+        "C.VII-VIII.I.7"
+      ],
+      "synonimy": [
+        "mieszanina jednorodna",
+        "mieszanina niejednorodna",
+        "pierwiastek"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Mieszanina to połączenie co najmniej dwóch substancji, które zachowują swoje właściwości; skład może być dowolny."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Związek chemiczny ma stały skład i nowe właściwości; pierwiastek to substancja z atomów o tej samej liczbie atomowej."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Jednorodna (roztwór soli, powietrze, stop): w całej objętości taki sam wygląd. Niejednorodna (piasek z wodą, olej z wodą): składniki widać."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Czy woda z solą to mieszanina jednorodna?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Nie widać w niej osobnych składników."
+            },
+            {
+              "id": "k2",
+              "tekst": "Skład można zmieniać, dosypując sól."
+            }
+          ],
+          "odpowiedz": "Tak, to mieszanina jednorodna."
+        },
+        {
+          "id": "p2",
+          "tresc": "Czym różni się mieszanina żelaza i siarki od siarczku żelaza?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "W mieszaninie magnes wyciąga żelazo."
+            },
+            {
+              "id": "k2",
+              "tekst": "W związku atomy są połączone i magnes nie rozdziela ich."
+            }
+          ],
+          "odpowiedz": "Mieszaninę rozdzielimy metodą fizyczną, związku nie."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Powietrze to związek chemiczny.",
+          "poprawnie": "Powietrze to mieszanina gazów."
+        },
+        {
+          "id": "e2",
+          "blad": "Każda przezroczysta ciecz to czysta substancja.",
+          "poprawnie": "Roztwór soli też jest przezroczysty, a to mieszanina."
+        }
+      ]
+    },
+    {
+      "id": "substancje.rozdzielanie",
+      "tytul": "Rozdzielanie mieszanin",
+      "temat": "substancje",
+      "typ": "metoda",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.mieszaniny"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.I.6"
+      ],
+      "synonimy": [
+        "sączenie",
+        "destylacja",
+        "krystalizacja",
+        "rozdzielacz"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Metodę rozdzielania dobiera się do różnicy właściwości fizycznych składników."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Sączenie – ciało stałe nierozpuszczalne od cieczy; krystalizacja – substancja z roztworu; destylacja – różne temperatury wrzenia; rozdzielacz – niemieszające się ciecze o różnej gęstości; magnes – żelazo."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Sporządź mieszaninę piasku, soli i wody, przesącz ją i odparuj przesącz (ogrzewanie pod opieką nauczyciela). Obserwacja: piasek na sączku, po odparowaniu białe kryształy. Wniosek: składniki zachowały swoje właściwości."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Jak rozdzielić piasek i sól?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Dodaj wodę – rozpuści się tylko sól."
+            },
+            {
+              "id": "k2",
+              "tekst": "Przesącz: piasek zostaje na sączku."
+            },
+            {
+              "id": "k3",
+              "tekst": "Odparuj wodę z przesączu."
+            }
+          ],
+          "odpowiedz": "Rozpuszczanie, sączenie, krystalizacja."
+        },
+        {
+          "id": "p2",
+          "tresc": "Jak rozdzielić olej i wodę?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Ciecze tworzą warstwy, bo mają różne gęstości."
+            },
+            {
+              "id": "k2",
+              "tekst": "Spuść dolną warstwę przez kranik rozdzielacza."
+            }
+          ],
+          "odpowiedz": "W rozdzielaczu."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Sączeniem oddzielę sól od wody.",
+          "poprawnie": "Rozpuszczona sól przechodzi przez sączek; potrzebne jest odparowanie lub destylacja."
+        },
+        {
+          "id": "e2",
+          "blad": "Destylacja i odparowanie dają to samo.",
+          "poprawnie": "Destylacja pozwala też odzyskać skroploną wodę."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "substancje/saczenie.svg",
+          "opis": "Zestaw do sączenia: lejek z sączkiem nad zlewką."
+        },
+        {
+          "id": "g2",
+          "plik": "substancje/destylacja.svg",
+          "opis": "Zestaw do destylacji: kolba, chłodnica i odbieralnik."
+        },
+        {
+          "id": "g3",
+          "plik": "substancje/rozdzielacz.svg",
+          "opis": "Rozdzielacz z olejem nad wodą."
+        }
+      ]
+    },
+    {
+      "id": "substancje.pierwiastki",
+      "tytul": "Pierwiastki, symbole, metale i niemetale",
+      "temat": "substancje",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.pierwiastki"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.I.8",
+        "C.VII-VIII.I.9"
+      ],
+      "synonimy": [
+        "symbole chemiczne",
+        "metale",
+        "niemetale"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Symbol pierwiastka to jedna wielka litera albo wielka i mała litera. Metale mają połysk, przewodzą ciepło i prąd, są kowalne; niemetale są zwykle kruche (w stanie stałym) i źle przewodzą."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Symbole: H wodór, C węgiel, N azot, O tlen, Na sód, Mg magnez, Al glin, Si krzem, P fosfor, S siarka, Cl chlor, K potas, Ca wapń, Fe żelazo, Cu miedź, Zn cynk, Br brom, Ag srebro, I jod, Ba bar, Pb ołów."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Wyjątek: grafit (węgiel) przewodzi prąd, choć węgiel jest niemetalem."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Jaki symbol ma srebro, a jaki krzem?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Srebro – Ag (łac. argentum)."
+            },
+            {
+              "id": "k2",
+              "tekst": "Krzem – Si."
+            }
+          ],
+          "odpowiedz": "Ag i Si."
+        },
+        {
+          "id": "p2",
+          "tresc": "Bryłka jest żółta, krucha i nie przewodzi prądu. Metal czy niemetal?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Kruchość i brak przewodnictwa to cechy niemetali."
+            }
+          ],
+          "odpowiedz": "Niemetal (np. siarka)."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Piszę „NA” jako symbol sodu.",
+          "poprawnie": "Druga litera jest mała: Na."
+        },
+        {
+          "id": "e2",
+          "blad": "Wszystkie metale są ciałami stałymi.",
+          "poprawnie": "Rtęć jest cieczą w temperaturze pokojowej."
+        }
+      ]
+    },
+    {
+      "id": "substancje.gestosc",
+      "tytul": "Masa, gęstość i objętość",
+      "temat": "substancje",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.gestosc"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.I.10"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Gęstość to masa przypadająca na jednostkę objętości. Jest cechą substancji."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Gęstość",
+          "zapis": "d=\\frac{m}{V}",
+          "opis": "masa $m$ w gramach, objętość $V$ w cm³"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Masa",
+          "zapis": "m=d\\cdot V"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Objętość",
+          "zapis": "V=\\frac{m}{d}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Oblicz masę 20 cm³ glinu (d = 2,7 g/cm³).",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "m = d · V"
+            },
+            {
+              "id": "k2",
+              "tekst": "m = 2,7 · 20 = 54"
+            }
+          ],
+          "odpowiedz": "54 g."
+        },
+        {
+          "id": "p2",
+          "tresc": "Jaką objętość ma 89 g miedzi (d = 8,9 g/cm³)?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "V = m : d"
+            },
+            {
+              "id": "k2",
+              "tekst": "V = 89 : 8,9 = 10"
+            }
+          ],
+          "odpowiedz": "10 cm³."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Liczę m = V : d.",
+          "poprawnie": "Masa to d · V; sprawdź jednostki: g/cm³ · cm³ = g."
+        },
+        {
+          "id": "e2",
+          "blad": "Mylę cm³ z dm³.",
+          "poprawnie": "1 dm³ = 1000 cm³."
+        }
+      ]
+    }
+  ]
+}

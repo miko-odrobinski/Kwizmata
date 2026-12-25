@@ -1,0 +1,368 @@
+{
+  "temat": "roztwory",
+  "hasla": [
+    {
+      "id": "roztwory.woda",
+      "tytul": "Woda, roztwory, koloidy i zawiesiny",
+      "temat": "roztwory",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.woda-i-rozpuszczanie"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.V.1"
+      ],
+      "synonimy": [
+        "koloid",
+        "zawiesina",
+        "efekt Tyndalla",
+        "H2O"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Cząsteczka wody H₂O jest kątowa i polarna, dlatego woda dobrze rozpuszcza wiele substancji jonowych i polarnych."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Roztwór właściwy jest jednorodny, a rozpuszczonych cząstek nie widać. Koloid wygląda jednorodnie, ale rozprasza światło. W zawiesinie duże cząstki opadają."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zaklasyfikuj: woda z solą, mleko, woda z kredą.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Sól tworzy roztwór właściwy."
+            },
+            {
+              "id": "k2",
+              "tekst": "Mleko rozprasza światło."
+            },
+            {
+              "id": "k3",
+              "tekst": "Kreda opada."
+            }
+          ],
+          "odpowiedz": "Roztwór, koloid, zawiesina."
+        },
+        {
+          "id": "p2",
+          "tresc": "Podaj substancję nierozpuszczalną w wodzie.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Olej tworzy osobną warstwę."
+            }
+          ],
+          "odpowiedz": "Np. olej lub piasek."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Każda przezroczysta ciecz to czysta woda.",
+          "poprawnie": "Roztwory właściwe też są przezroczyste."
+        },
+        {
+          "id": "e2",
+          "blad": "Koloid to to samo co zawiesina.",
+          "poprawnie": "Cząstki koloidu są mniejsze i nie opadają szybko."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "roztwory/czasteczka-wody.svg",
+          "opis": "Kątowa cząsteczka wody z ładunkami cząstkowymi."
+        }
+      ]
+    },
+    {
+      "id": "roztwory.rozpuszczanie",
+      "tytul": "Szybkość rozpuszczania i skład wód",
+      "temat": "roztwory",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.woda-i-rozpuszczanie"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.V.2",
+        "C.VII-VIII.V.3"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Substancja stała rozpuszcza się szybciej po rozdrobnieniu, przy mieszaniu i w wyższej temperaturze."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Wody różnią się składem mineralnym: woda morska ma dużo soli (ok. 35 g w 1 kg wody oceanicznej), mineralna – różne ilości jonów wapnia, magnezu, sodu i innych, destylowana praktycznie żadnych. Skład wód butelkowanych podaje etykieta, wodociągowej – dostawca."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Cztery zlewki: cukier w kostce i puder, w wodzie zimnej i ciepłej, ewentualnie z mieszaniem. Mierz czas rozpuszczania, zmieniając za każdym razem jeden czynnik. Obserwacja: puder znika szybciej niż kostka, w ciepłej wodzie szybciej niż w zimnej, a z mieszaniem szybciej niż bez. Wniosek: rozdrobnienie, temperatura i mieszanie przyspieszają rozpuszczanie."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Wody powierzchniowe to m.in. rzeki, jeziora i morza, a podziemne czerpie się ze studni i źródeł. Wodę powierzchniową przed piciem trzeba uzdatnić, bo może zawierać zawiesiny, drobnoustroje i zanieczyszczenia. Za wysokozmineralizowaną uznaje się wodę butelkowaną z ponad 1500 mg/dm³ składników mineralnych."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Która porcja cukru rozpuści się szybciej: kostka czy puder?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Puder ma większą powierzchnię kontaktu z wodą."
+            }
+          ],
+          "odpowiedz": "Puder."
+        },
+        {
+          "id": "p2",
+          "tresc": "Jak porównać rozpuszczalność soli i skrobi?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Te same masy, ta sama objętość i temperatura wody."
+            },
+            {
+              "id": "k2",
+              "tekst": "Zmienia się tylko substancja."
+            }
+          ],
+          "odpowiedz": "W doświadczeniu kontrolowanym."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Mieszanie zwiększa rozpuszczalność.",
+          "poprawnie": "Mieszanie przyspiesza rozpuszczanie, ale nie zmienia rozpuszczalności."
+        },
+        {
+          "id": "e2",
+          "blad": "Zmieniam kilka czynników naraz.",
+          "poprawnie": "W jednym doświadczeniu zmienia się tylko badany czynnik."
+        }
+      ]
+    },
+    {
+      "id": "roztwory.rozpuszczalnosc",
+      "tytul": "Rozpuszczalność, roztwory nasycone i wykresy",
+      "temat": "roztwory",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.rozpuszczalnosc"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.V.4",
+        "C.VII-VIII.V.5"
+      ],
+      "synonimy": [
+        "roztwór nasycony",
+        "roztwór nienasycony",
+        "krzywa rozpuszczalności"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Rozpuszczalność to największa masa substancji, jaką można w danej temperaturze rozpuścić w 100 g wody."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Roztwór nasycony nie przyjmie w tej temperaturze więcej substancji; nienasycony przyjmie."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Rozpuszczalność większości ciał stałych rośnie z temperaturą (bardzo wyraźnie dla KNO₃, słabo dla NaCl); gazów – maleje. Wartości w g na 100 g wody (przybliżone, tablicowe): KNO₃ 13, 32, 64, 110, 169; NaNO₃ 73, 88, 104, 125, 148; KCl 28, 34, 40, 46, 51; NaCl 36, 36, 36, 37, 38 – dla 0, 20, 40, 60, 80 °C."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Rozpuszczalność KNO₃ w 20 °C to 32 g. Ile soli rozpuści się w 300 g wody?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "300 g to 3 razy 100 g."
+            },
+            {
+              "id": "k2",
+              "tekst": "3 · 32 = 96"
+            }
+          ],
+          "odpowiedz": "96 g."
+        },
+        {
+          "id": "p2",
+          "tresc": "Nasycony w 60 °C roztwór KNO₃ (100 g wody, 110 g soli) oziębiono do 20 °C. Ile soli wykrystalizuje?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "W 20 °C zostaje 32 g."
+            },
+            {
+              "id": "k2",
+              "tekst": "110 − 32 = 78"
+            }
+          ],
+          "odpowiedz": "78 g."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Rozpuszczalność liczę na 100 g roztworu.",
+          "poprawnie": "Podaje się ją na 100 g wody."
+        },
+        {
+          "id": "e2",
+          "blad": "Roztwór nasycony jest zawsze stężony.",
+          "poprawnie": "Dla substancji słabo rozpuszczalnych jest rozcieńczony."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "roztwory/wykres-rozpuszczalnosci.svg",
+          "opis": "Wykres rozpuszczalności czterech soli w zależności od temperatury."
+        }
+      ]
+    },
+    {
+      "id": "roztwory.stezenie",
+      "tytul": "Stężenie procentowe",
+      "temat": "roztwory",
+      "typ": "wzor",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.stezenie"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.V.6"
+      ],
+      "synonimy": [
+        "procent",
+        "masa roztworu"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Stężenie procentowe to liczba gramów substancji w 100 g roztworu."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Stężenie procentowe",
+          "zapis": "c_{p}=\\frac{m_{s}}{m_{r}}\\cdot 100\\%"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Masa roztworu",
+          "zapis": "m_{r}=m_{s}+m_{w}"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Z gęstością",
+          "zapis": "m_{r}=d\\cdot V",
+          "opis": "gęstość roztworu $d$, objętość $V$"
+        },
+        {
+          "id": "w4",
+          "nazwa": "Z rozpuszczalnością (roztwór nasycony)",
+          "zapis": "c_{p}=\\frac{R}{100+R}\\cdot 100\\%",
+          "opis": "$R$ – rozpuszczalność w g na 100 g wody"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Rozpuszczono 15 g soli w 135 g wody. Oblicz stężenie.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "mᵣ = 15 + 135 = 150 g"
+            },
+            {
+              "id": "k2",
+              "tekst": "cₚ = 15 : 150 · 100% = 10%"
+            }
+          ],
+          "odpowiedz": "10%."
+        },
+        {
+          "id": "p2",
+          "tresc": "Ile soli w 250 g roztworu 4%?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "0,04 · 250 = 10"
+            }
+          ],
+          "odpowiedz": "10 g."
+        },
+        {
+          "id": "p3",
+          "tresc": "200 cm³ roztworu o d = 1,1 g/cm³ i cₚ = 10%.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "mᵣ = 1,1 · 200 = 220 g"
+            },
+            {
+              "id": "k2",
+              "tekst": "mₛ = 0,1 · 220 = 22 g"
+            }
+          ],
+          "odpowiedz": "22 g soli."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Dzielę masę soli przez masę wody.",
+          "poprawnie": "Dzielimy przez masę całego roztworu."
+        },
+        {
+          "id": "e2",
+          "blad": "Po dolaniu wody masa soli maleje.",
+          "poprawnie": "Masa soli jest ta sama, maleje stężenie."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "roztwory/stezenie.svg",
+          "opis": "Zlewka: 5 g soli i 95 g wody tworzą 100 g roztworu."
+        }
+      ]
+    }
+  ]
+}

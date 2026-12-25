@@ -1,0 +1,749 @@
+{
+  "temat": "budowa",
+  "hasla": [
+    {
+      "id": "budowa.atom",
+      "tytul": "Atom: jądro, powłoki i liczby atomowa oraz masowa",
+      "temat": "budowa",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.skladniki-atomu",
+        "chem7.atom-i-uklad"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.II.1",
+        "C.VII-VIII.II.3"
+      ],
+      "synonimy": [
+        "proton",
+        "neutron",
+        "elektron",
+        "liczba atomowa",
+        "liczba masowa"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Atom ma jądro (protony i neutrony) oraz elektrony. Liczba atomowa Z to liczba protonów; liczba masowa A to suma protonów i neutronów. Atom obojętny ma tyle elektronów co protonów."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Pierwiastek chemiczny to zbiór atomów o tej samej liczbie atomowej."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Zapis pierwiastka E z liczbami: liczbę masową A piszemy u góry, a liczbę atomową Z u dołu przed symbolem."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Neutrony",
+          "zapis": "N=A-Z"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Zapis z liczbą masową A i atomową Z",
+          "zapis": "{}^{A}_{Z}\\text{E}",
+          "opis": "E – symbol pierwiastka"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Przykład: atom sodu",
+          "zapis": "{}^{23}_{11}\\text{Na}",
+          "opis": "11 protonów, 12 neutronów, 11 elektronów"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Atom sodu: Z = 11, A = 23. Ile ma protonów, neutronów i elektronów?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Protony: 11."
+            },
+            {
+              "id": "k2",
+              "tekst": "Neutrony: 23 − 11 = 12."
+            },
+            {
+              "id": "k3",
+              "tekst": "Elektrony: 11."
+            }
+          ],
+          "odpowiedz": "11 p, 12 n, 11 e."
+        },
+        {
+          "id": "p2",
+          "tresc": "Atom ma 6 protonów i 8 neutronów. Zapisz A.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "A = 6 + 8 = 14."
+            }
+          ],
+          "odpowiedz": "A = 14, to węgiel-14."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Liczba masowa to liczba neutronów.",
+          "poprawnie": "A = protony + neutrony."
+        },
+        {
+          "id": "e2",
+          "blad": "O pierwiastku decyduje liczba neutronów.",
+          "poprawnie": "Decyduje liczba protonów Z."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "budowa/model-atomu-sodu.svg",
+          "opis": "Model atomu sodu z powłokami 2, 8, 1."
+        }
+      ]
+    },
+    {
+      "id": "budowa.uklad-okresowy",
+      "tytul": "Układ okresowy pierwiastków",
+      "temat": "budowa",
+      "typ": "zestawienie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.atom-i-uklad"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.II.2",
+        "C.VII-VIII.II.5"
+      ],
+      "synonimy": [
+        "tablica Mendelejewa",
+        "okres",
+        "grupa"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Pierwiastki ułożone są według rosnącej liczby atomowej w okresach (wiersze) i grupach (kolumny)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Z układu odczytasz: symbol, nazwę, liczbę atomową, masę atomową i rodzaj pierwiastka. Numer okresu = liczba powłok; grupy 1–2: elektrony zewnętrzne = numer grupy, grupy 13–18: numer grupy − 10 (hel ma 2)."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Gdzie leży chlor (Z = 17)?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Powłoki: 2, 8, 7."
+            },
+            {
+              "id": "k2",
+              "tekst": "Trzy powłoki – okres 3; 7 elektronów zewnętrznych – grupa 17."
+            }
+          ],
+          "odpowiedz": "Okres 3, grupa 17."
+        },
+        {
+          "id": "p2",
+          "tresc": "Ile elektronów walencyjnych ma wapń z grupy 2?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Grupy 1–2: liczba walencyjnych = numer grupy."
+            }
+          ],
+          "odpowiedz": "2."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Numer grupy 16 oznacza 16 elektronów walencyjnych.",
+          "poprawnie": "Dla grup 13–18 odejmij 10: grupa 16 to 6 elektronów."
+        },
+        {
+          "id": "e2",
+          "blad": "Okres mówi o liczbie elektronów walencyjnych.",
+          "poprawnie": "Okres to liczba powłok."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "budowa/fragment-ukladu.svg",
+          "opis": "Fragment układu okresowego: okresy 1–4, grupy 1, 2, 13–18."
+        }
+      ]
+    },
+    {
+      "id": "budowa.izotopy",
+      "tytul": "Izotopy i ich zastosowania",
+      "temat": "budowa",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.skladniki-atomu"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.II.4"
+      ],
+      "synonimy": [
+        "deuter",
+        "tryt",
+        "prot"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Izotopy to atomy tego samego pierwiastka (to samo Z) o różnej liczbie neutronów (różne A)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Wodór: prot (0 neutronów), deuter (1), tryt (2, promieniotwórczy). Zastosowania: węgiel-14 – datowanie, uran-235 – energetyka jądrowa, izotopy jodu – diagnostyka i leczenie tarczycy."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Czym różnią się ³⁵Cl i ³⁷Cl?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Oba mają 17 protonów."
+            },
+            {
+              "id": "k2",
+              "tekst": "Neutrony: 18 i 20."
+            }
+          ],
+          "odpowiedz": "Liczbą neutronów."
+        },
+        {
+          "id": "p2",
+          "tresc": "Ile neutronów ma deuter?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "A = 2, Z = 1."
+            },
+            {
+              "id": "k2",
+              "tekst": "2 − 1 = 1."
+            }
+          ],
+          "odpowiedz": "1."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Izotopy to różne pierwiastki.",
+          "poprawnie": "To ten sam pierwiastek – to samo Z."
+        },
+        {
+          "id": "e2",
+          "blad": "Każdy izotop jest promieniotwórczy.",
+          "poprawnie": "Wiele izotopów jest trwałych, np. prot i deuter."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "budowa/izotopy-wodoru.svg",
+          "opis": "Trzy izotopy wodoru różniące się liczbą neutronów."
+        }
+      ]
+    },
+    {
+      "id": "budowa.okresowosc",
+      "tytul": "Podobieństwo w grupach i zmiany w okresach",
+      "temat": "budowa",
+      "typ": "zestawienie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.okresowosc"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.II.6"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Pierwiastki jednej grupy mają tyle samo elektronów walencyjnych, dlatego zachowują się podobnie. W okresie od lewej do prawej właściwości zmieniają się od metali do niemetali."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Gazy szlachetne (grupa 18) mają zapełnioną powłokę zewnętrzną i są bardzo mało reaktywne."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Który pierwiastek zachowuje się podobnie do potasu?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Potas leży w grupie 1."
+            },
+            {
+              "id": "k2",
+              "tekst": "W grupie 1 jest też sód."
+            }
+          ],
+          "odpowiedz": "Sód."
+        },
+        {
+          "id": "p2",
+          "tresc": "Co dzieje się w 3. okresie od sodu do chloru?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Rośnie liczba elektronów walencyjnych."
+            },
+            {
+              "id": "k2",
+              "tekst": "Metale ustępują niemetalom."
+            }
+          ],
+          "odpowiedz": "Maleje charakter metaliczny."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Pierwiastki jednego okresu są do siebie najbardziej podobne.",
+          "poprawnie": "Najbardziej podobne są pierwiastki jednej grupy."
+        }
+      ]
+    },
+    {
+      "id": "budowa.czasteczki",
+      "tytul": "Cząsteczki i zapisy typu H₂, 2H, 2H₂",
+      "temat": "budowa",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.czasteczki"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.II.7"
+      ],
+      "synonimy": [
+        "indeks",
+        "współczynnik",
+        "H2"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Cząsteczka to drobina z co najmniej dwóch połączonych atomów. Indeks dolny liczy atomy w cząsteczce, współczynnik przed wzorem – liczbę drobin."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Co oznacza 3CO₂?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Współczynnik 3: trzy cząsteczki."
+            },
+            {
+              "id": "k2",
+              "tekst": "Każda: 1 atom C i 2 atomy O."
+            }
+          ],
+          "odpowiedz": "Trzy cząsteczki, razem 9 atomów."
+        },
+        {
+          "id": "p2",
+          "tresc": "Czym różnią się 2H i H₂?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "2H – dwa osobne atomy."
+            },
+            {
+              "id": "k2",
+              "tekst": "H₂ – jedna cząsteczka."
+            }
+          ],
+          "odpowiedz": "Sposobem połączenia atomów."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "2H₂ to 2 atomy.",
+          "poprawnie": "To 2 cząsteczki po 2 atomy, razem 4 atomy."
+        }
+      ]
+    },
+    {
+      "id": "budowa.wiazania",
+      "tytul": "Wiązania chemiczne i wzory strukturalne",
+      "temat": "budowa",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.czasteczki"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.II.8",
+        "C.VII-VIII.II.9"
+      ],
+      "synonimy": [
+        "elektroujemność",
+        "wiązanie kowalencyjne",
+        "wiązanie jonowe"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Wiązania tworzą elektrony zewnętrznej powłoki (walencyjne). Wiązanie kowalencyjne to wspólne pary elektronów; wiązanie jonowe to przyciąganie jonów."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Elektroujemność opisuje zdolność atomu do przyciągania elektronów wiązania; duża różnica elektroujemności sprzyja wiązaniu jonowemu."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Przykłady: H₂ (H–H), Cl₂ (Cl–Cl), N₂ (N≡N), H₂O, HCl, NH₃, CH₄, CO₂ (O=C=O). Atomy dążą do trwałego układu elektronów gazu szlachetnego."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Jakie wiązanie występuje w HCl, a jakie w KCl?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "H i Cl to niemetale – wspólna para elektronów."
+            },
+            {
+              "id": "k2",
+              "tekst": "K to metal o małej elektroujemności – oddaje elektron."
+            }
+          ],
+          "odpowiedz": "HCl kowalencyjne, KCl jonowe."
+        },
+        {
+          "id": "p2",
+          "tresc": "Narysuj wzór N₂.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Azot potrzebuje 3 elektronów."
+            },
+            {
+              "id": "k2",
+              "tekst": "Atomy tworzą 3 wspólne pary."
+            }
+          ],
+          "odpowiedz": "N≡N."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Kreska we wzorze to jeden elektron.",
+          "poprawnie": "Kreska to para elektronów."
+        },
+        {
+          "id": "e2",
+          "blad": "W NaCl są cząsteczki NaCl.",
+          "poprawnie": "NaCl zbudowany jest z jonów w sieci krystalicznej."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "budowa/wzory-strukturalne.svg",
+          "opis": "Wzory strukturalne H2, N2, Cl2, H2O, CO2, NH3 i CH4."
+        }
+      ]
+    },
+    {
+      "id": "budowa.jony",
+      "tytul": "Jony i związki jonowe",
+      "temat": "budowa",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.jony"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.II.10"
+      ],
+      "synonimy": [
+        "kation",
+        "anion"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Jon to atom lub grupa atomów z ładunkiem. Kation ma ładunek dodatni (brak elektronów), anion ujemny (nadmiar elektronów)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Typowe jony: Na⁺, K⁺, Mg²⁺, Ca²⁺, Al³⁺, Cl⁻, O²⁻, S²⁻, OH⁻."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Ile elektronów ma Mg²⁺ (Z = 12)?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Magnez oddał 2 elektrony."
+            },
+            {
+              "id": "k2",
+              "tekst": "12 − 2 = 10."
+            }
+          ],
+          "odpowiedz": "10."
+        },
+        {
+          "id": "p2",
+          "tresc": "Jakie jony tworzą Na₂O?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Sód: Na⁺, tlen: O²⁻."
+            },
+            {
+              "id": "k2",
+              "tekst": "Dwa kationy równoważą jeden anion."
+            }
+          ],
+          "odpowiedz": "2Na⁺ i O²⁻."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Kation powstaje przez przyłączenie elektronów.",
+          "poprawnie": "Kation powstaje po oddaniu elektronów."
+        },
+        {
+          "id": "e2",
+          "blad": "Jon ma inną liczbę protonów niż atom.",
+          "poprawnie": "Zmienia się tylko liczba elektronów."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "budowa/wiazanie-jonowe.svg",
+          "opis": "Przekazanie elektronu z atomu sodu do atomu chloru."
+        }
+      ]
+    },
+    {
+      "id": "budowa.wlasciwosci-zwiazkow",
+      "tytul": "Związki jonowe i kowalencyjne – porównanie",
+      "temat": "budowa",
+      "typ": "zestawienie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.jony"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.II.11"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Właściwości związku zależą od rodzaju wiązań."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Związki jonowe (NaCl, MgO): ciała stałe, wysokie temperatury topnienia i wrzenia, często rozpuszczalne w wodzie, przewodzą po stopieniu lub rozpuszczeniu. Związki kowalencyjne (CO₂, CH₄, H₂O): często gazy lub ciecze, niskie temperatury topnienia i wrzenia, w czystej postaci przewodzą bardzo słabo."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Ciała jonowe w postaci kryształu są kruche i słabo przewodzą ciepło w porównaniu z metalami."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Substancja przewodzi prąd po rozpuszczeniu i topi się w 801 °C. Jaka ma budowę?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Wysoka temperatura topnienia i jony w roztworze."
+            }
+          ],
+          "odpowiedz": "Jonową."
+        },
+        {
+          "id": "p2",
+          "tresc": "Dlaczego cukier w wodzie nie przewodzi prądu?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Cukier rozpuszcza się w cząsteczkach."
+            },
+            {
+              "id": "k2",
+              "tekst": "Brak jonów."
+            }
+          ],
+          "odpowiedz": "Nie tworzy jonów."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Każda substancja rozpuszczalna przewodzi prąd.",
+          "poprawnie": "Przewodzą tylko te, które dają jony."
+        }
+      ]
+    },
+    {
+      "id": "budowa.wartosciowosc",
+      "tytul": "Wartościowość i tlenki",
+      "temat": "budowa",
+      "typ": "metoda",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.wartosciowosc",
+        "chem7.tlenki"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.II.12",
+        "C.VII-VIII.II.13"
+      ],
+      "synonimy": [
+        "tlenki",
+        "wzór sumaryczny"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Wartościowość to liczba wiązań, jakie tworzy atom. Tlen w tlenkach jest dwuwartościowy."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Z układu okresowego – względem wodoru i maksymalnie względem tlenu: grupa 1: I i I; 2: II i II; 13: III i III; 14: IV i IV; 15: III i V; 16: II i VI; 17: I i VII. Są wyjątki, np. tlen i fluor nie osiągają wartościowości maksymalnej."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Warunek dla tlenku ExOy",
+          "zapis": "x\\cdot w(\\text{E})=y\\cdot 2",
+          "opis": "w(E) to wartościowość pierwiastka E."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Jaki wzór ma tlenek glinu?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Al III, O II."
+            },
+            {
+              "id": "k2",
+              "tekst": "Najmniejsza wspólna wielokrotność 3 i 2 to 6."
+            },
+            {
+              "id": "k3",
+              "tekst": "2 atomy Al i 3 atomy O."
+            }
+          ],
+          "odpowiedz": "Al₂O₃."
+        },
+        {
+          "id": "p2",
+          "tresc": "Nazwij Fe₂O₃.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "O: 3 · II = 6."
+            },
+            {
+              "id": "k2",
+              "tekst": "Fe: 6 : 2 = III."
+            }
+          ],
+          "odpowiedz": "Tlenek żelaza(III)."
+        },
+        {
+          "id": "p3",
+          "tresc": "Jaką wartościowość ma siarka w SO₃?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "3 · II = 6."
+            }
+          ],
+          "odpowiedz": "VI."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Piszę Al₃O₂ dla tlenku glinu.",
+          "poprawnie": "Indeksy to „skrzyżowane” wartościowości: Al₂O₃."
+        },
+        {
+          "id": "e2",
+          "blad": "Nie piszę wartościowości w nazwie tlenku miedzi.",
+          "poprawnie": "Miedź ma I i II: tlenek miedzi(I) Cu₂O, tlenek miedzi(II) CuO."
+        }
+      ]
+    }
+  ]
+}

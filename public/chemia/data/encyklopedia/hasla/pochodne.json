@@ -1,0 +1,459 @@
+{
+  "temat": "pochodne",
+  "hasla": [
+    {
+      "id": "pochodne.alkohole",
+      "tytul": "Alkohole, metanol i etanol",
+      "temat": "pochodne",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.alkohole"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.IX.1",
+        "C.VII-VIII.IX.2"
+      ],
+      "synonimy": [
+        "metanol",
+        "etanol",
+        "grupa hydroksylowa"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Alkohole mają grupę hydroksylową –OH. Monohydroksylowe – jedną grupę, polihydroksylowe – więcej."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Metanol CH₃OH, etanol C₂H₅OH, propan-1-ol C₃H₇OH, butan-1-ol C₄H₉OH. Etanol: bezbarwna, palna ciecz o charakterystycznym zapachu, miesza się z wodą, ścina białko; rozpuszczalnik, dezynfekcja, dodatek do paliw."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Alkohol działa na układ nerwowy, niszczy wątrobę i uzależnia; szczególnie groźny dla młodych organizmów."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Bada się zapach (wachlując), mieszanie z wodą i odczyn etanolu papierkiem. Obserwacja: miesza się w każdym stosunku, papierek nie zmienia barwy. Wniosek: etanol dobrze rozpuszcza się w wodzie i ma odczyn obojętny."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "uwaga",
+          "tekst": "Alkohole są łatwopalne – z dala od ognia; spalanie pokazuje nauczyciel. Metanolu uczniowie nie używają."
+        },
+        {
+          "id": "b6",
+          "rodzaj": "tekst",
+          "tekst": "Wzory półstrukturalne: metanol CH₃–OH, etanol CH₃–CH₂–OH, propan-1-ol CH₃–CH₂–CH₂–OH, butan-1-ol CH₃–CH₂–CH₂–CH₂–OH."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Spalanie metanolu",
+          "zapis": "2\\text{CH}_{3}\\text{OH} + 3\\text{O}_{2} \\rightarrow 2\\text{CO}_{2} + 4\\text{H}_{2}\\text{O}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Spalanie etanolu",
+          "zapis": "\\text{C}_{2}\\text{H}_{5}\\text{OH} + 3\\text{O}_{2} \\rightarrow 2\\text{CO}_{2} + 3\\text{H}_{2}\\text{O}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Wzór i nazwa alkoholu od propanu.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Jeden H zastępuje grupa OH na końcu."
+            }
+          ],
+          "odpowiedz": "C₃H₇OH, propan-1-ol."
+        },
+        {
+          "id": "p2",
+          "tresc": "Spalanie etanolu.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "2 C, 6 H, razem 7 O."
+            }
+          ],
+          "odpowiedz": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Metanol można pić jak etanol.",
+          "poprawnie": "Metanol jest silnie trujący – nawet mała dawka może oślepić lub zabić."
+        },
+        {
+          "id": "e2",
+          "blad": "Alkohol ma odczyn zasadowy, bo ma OH.",
+          "poprawnie": "Grupa –OH alkoholu nie dysocjuje – odczyn obojętny."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "pochodne/grupy-funkcyjne.svg",
+          "opis": "Wzory etanolu, kwasu octowego, octanu etylu i glicerolu."
+        },
+        {
+          "id": "g2",
+          "plik": "pochodne/alkohole-wzory.svg",
+          "opis": "Wzory strukturalne alkoholi o jednym do czterech atomów węgla."
+        }
+      ]
+    },
+    {
+      "id": "pochodne.glicerol",
+      "tytul": "Glicerol",
+      "temat": "pochodne",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.alkohole"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.IX.3"
+      ],
+      "synonimy": [
+        "gliceryna",
+        "propano-1,2,3-triol"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Glicerol (propano-1,2,3-triol) to alkohol z trzema grupami –OH: C₃H₅(OH)₃."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Gęsta, bezbarwna, słodkawa ciecz, miesza się z wodą, higroskopijna, cięższa od wody. Zastosowania: kosmetyki, leki, żywność, płyny chłodnicze."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Do probówki z wodą dodaje się kilka kropli glicerolu i wstrząsa, a małą zlewkę z glicerolem waży się i zostawia otwartą na kilka dni. Obserwacja: glicerol i woda tworzą jednorodną ciecz bez warstw, a masa zlewki rośnie. Wniosek: glicerol dobrze miesza się z wodą i jest higroskopijny."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zapisz wzór półstrukturalny glicerolu.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Trzy atomy C, przy każdym grupa OH."
+            }
+          ],
+          "odpowiedz": "CH₂OH–CHOH–CH₂OH."
+        },
+        {
+          "id": "p2",
+          "tresc": "Czy glicerol jest mono-, czy polihydroksylowy?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Ma trzy grupy OH."
+            }
+          ],
+          "odpowiedz": "Polihydroksylowy."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Glicerol to tłuszcz.",
+          "poprawnie": "To alkohol; tłuszcze są jego estrami z kwasami tłuszczowymi."
+        }
+      ]
+    },
+    {
+      "id": "pochodne.kwasy-karboksylowe",
+      "tytul": "Kwasy karboksylowe",
+      "temat": "pochodne",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.kwasy-karboksylowe"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.IX.4"
+      ],
+      "synonimy": [
+        "grupa karboksylowa",
+        "mrówkowy",
+        "szczawiowy",
+        "cytrynowy"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Kwasy karboksylowe mają grupę –COOH."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Metanowy (mrówkowy) HCOOH; etanowy (octowy) CH₃COOH; propanowy (propionowy) C₂H₅COOH; butanowy (masłowy) C₃H₇COOH."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Inne z przyrody: szczawiowy (szczaw, rabarbar), cytrynowy (cytrusy). Zastosowania: konserwacja żywności, garbarstwo, przemysł spożywczy."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Wzory półstrukturalne: metanowy HCOOH, etanowy CH₃–COOH, propanowy CH₃–CH₂–COOH, butanowy CH₃–CH₂–CH₂–COOH."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Wzór kwasu etanowego.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "2 atomy węgla: CH₃ i COOH."
+            }
+          ],
+          "odpowiedz": "CH₃COOH (kwas octowy)."
+        },
+        {
+          "id": "p2",
+          "tresc": "Gdzie występuje kwas mrówkowy?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "U mrówek i w pokrzywie."
+            }
+          ],
+          "odpowiedz": "W jadzie mrówek i włoskach pokrzywy."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Liczbę atomów węgla w nazwie liczę bez grupy COOH.",
+          "poprawnie": "Atom węgla z grupy –COOH też się liczy: C₂H₅COOH to kwas propanowy."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "pochodne/kwasy-wzory.svg",
+          "opis": "Wzory strukturalne kwasów karboksylowych o jednym do czterech atomów węgla."
+        }
+      ]
+    },
+    {
+      "id": "pochodne.kwas-octowy",
+      "tytul": "Kwas etanowy (octowy)",
+      "temat": "pochodne",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.kwasy-karboksylowe"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.IX.5"
+      ],
+      "synonimy": [
+        "ocet",
+        "octan"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Kwas octowy to bezbarwna ciecz o ostrym zapachu, mieszająca się z wodą; jego roztwór ma odczyn kwasowy. Ocet to jego kilkuprocentowy roztwór."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Do octu dodaje się papierek uniwersalny (czerwienieje) i wstążkę magnezu (wydzielają się pęcherzyki gazu). Wniosek: roztwór ma odczyn kwasowy, a z aktywnym metalem powstaje wodór i sól."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "uwaga",
+          "tekst": "Stężony kwas octowy jest żrący – w pracowni używa się rozcieńczonego; wydzielanego wodoru nie zbliża się do ognia bez nauczyciela."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Dysocjacja",
+          "zapis": "\\text{CH}_{3}\\text{COOH} \\rightarrow \\text{CH}_{3}\\text{COO}^{\\text{−}} + \\text{H}^{\\text{+}}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Z wodorotlenkiem",
+          "zapis": "\\text{CH}_{3}\\text{COOH} + \\text{NaOH} \\rightarrow \\text{CH}_{3}\\text{COONa} + \\text{H}_{2}\\text{O}"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Z tlenkiem metalu",
+          "zapis": "2\\text{CH}_{3}\\text{COOH} + \\text{CuO} \\rightarrow \\text{(CH}_{3}\\text{COO)}_{2}\\text{Cu} + \\text{H}_{2}\\text{O}"
+        },
+        {
+          "id": "w4",
+          "nazwa": "Z metalem",
+          "zapis": "2\\text{CH}_{3}\\text{COOH} + \\text{Mg} \\rightarrow \\text{(CH}_{3}\\text{COO)}_{2}\\text{Mg} + \\text{H}_{2}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Reakcja z KOH.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Zobojętnianie."
+            }
+          ],
+          "odpowiedz": "CH₃COOH + KOH → CH₃COOK + H₂O."
+        },
+        {
+          "id": "p2",
+          "tresc": "Reakcja z magnezem.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Mg²⁺ i dwa jony octanowe."
+            }
+          ],
+          "odpowiedz": "2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Kwas octowy dysocjuje całkowicie jak solny.",
+          "poprawnie": "Jest słabym kwasem – dysocjuje tylko częściowo."
+        }
+      ]
+    },
+    {
+      "id": "pochodne.estry",
+      "tytul": "Estry i estryfikacja",
+      "temat": "pochodne",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.estry"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.IX.6"
+      ],
+      "synonimy": [
+        "octan",
+        "mrówczan",
+        "etanian",
+        "metanian"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Ester powstaje z kwasu i alkoholu z wydzieleniem wody (estryfikacja). Nazwa: od kwasu i od alkoholu, np. etanian metylu (octan metylu)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Wiele estrów ma przyjemny, owocowy zapach i słabo rozpuszcza się w wodzie; stosuje się je jako aromaty i rozpuszczalniki."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Alkohol, kwas i kilka kropli stężonego H₂SO₄ ogrzewa się w łaźni wodnej, a potem wlewa do wody. Obserwacja: na powierzchni warstwa o owocowym zapachu. Wniosek: powstał ester."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "uwaga",
+          "tekst": "Pokaz nauczyciela pod wyciągiem: stężony kwas i łatwopalne ciecze, bez otwartego płomienia."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Octan etylu",
+          "zapis": "\\text{CH}_{3}\\text{COOH} + \\text{C}_{2}\\text{H}_{5}\\text{OH} \\rightarrow \\text{CH}_{3}\\text{COOC}_{2}\\text{H}_{5} + \\text{H}_{2}\\text{O}",
+          "opis": "katalizator stężony H₂SO₄, ogrzewanie"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Mrówczan metylu",
+          "zapis": "\\text{HCOOH} + \\text{CH}_{3}\\text{OH} \\rightarrow \\text{HCOOCH}_{3} + \\text{H}_{2}\\text{O}"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Mrówczan etylu",
+          "zapis": "\\text{HCOOH} + \\text{C}_{2}\\text{H}_{5}\\text{OH} \\rightarrow \\text{HCOOC}_{2}\\text{H}_{5} + \\text{H}_{2}\\text{O}"
+        },
+        {
+          "id": "w4",
+          "nazwa": "Octan metylu",
+          "zapis": "\\text{CH}_{3}\\text{COOH} + \\text{CH}_{3}\\text{OH} \\rightarrow \\text{CH}_{3}\\text{COOCH}_{3} + \\text{H}_{2}\\text{O}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Jaki ester powstaje z kwasu mrówkowego i etanolu?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Reszta kwasu: metanian; z etanolu: etylu."
+            }
+          ],
+          "odpowiedz": "Metanian etylu HCOOC₂H₅."
+        },
+        {
+          "id": "p2",
+          "tresc": "Z czego otrzymać octan metylu?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Octan – kwas octowy; metylu – metanol."
+            }
+          ],
+          "odpowiedz": "Z CH₃COOH i CH₃OH."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "W nazwie mylę część od kwasu i od alkoholu.",
+          "poprawnie": "Pierwsza część od kwasu (metanian), druga od alkoholu (metylu)."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "pochodne/estryfikacja.svg",
+          "opis": "Probówka w łaźni wodnej z rurką chłodzącą."
+        }
+      ]
+    }
+  ]
+}

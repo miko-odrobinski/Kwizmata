@@ -84,6 +84,7 @@ function odswiezWszystkie() {
 }
 
 function pokazDzialy() {
+  if (!program) return; // poziom można wybrać, zanim program się wczyta
   const poprzednie = new Map(polaDzialow().map((p) => [p.value, p.checked]));
   $('dzialy').replaceChildren(
     ...dzialyDoWyboru(program, wybranyPoziom(), wybranaKlasa(), przedmiot).map((d) => {
@@ -361,9 +362,10 @@ async function uruchom() {
   $('MathJax-script')?.addEventListener('load', () => window.MathJax.startup.promise.then(skladajWzory));
 
   try {
-    if (document.body.dataset.przedmiot === 'fizyka') {
-      const modul = await import('../fizyka/js/przedmiot.js');
-      przedmiot = modul.FIZYKA;
+    const nazwa = document.body.dataset.przedmiot;
+    if (nazwa === 'fizyka' || nazwa === 'chemia') {
+      const modul = await import(`../${nazwa}/js/przedmiot.js`);
+      przedmiot = modul[nazwa.toUpperCase()];
       rysunkiPytania = modul.czesciRysunku;
     }
     const odpowiedz = await fetch('data/program.json');

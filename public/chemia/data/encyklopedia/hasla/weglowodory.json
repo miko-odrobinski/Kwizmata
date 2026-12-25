@@ -1,0 +1,531 @@
+{
+  "temat": "weglowodory",
+  "hasla": [
+    {
+      "id": "weglowodory.alkany",
+      "tytul": "Alkany",
+      "temat": "weglowodory",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.alkany"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.VIII.1",
+        "C.VII-VIII.VIII.2",
+        "C.VII-VIII.VIII.3"
+      ],
+      "synonimy": [
+        "metan",
+        "etan",
+        "propan",
+        "butan",
+        "szereg homologiczny"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Węglowodory to związki węgla i wodoru. Nasycone (alkany) mają tylko wiązania pojedyncze; nienasycone (alkeny, alkiny) – wiązanie podwójne lub potrójne."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "definicja",
+          "tekst": "Kolejne alkany różnią się o grupę CH₂ i tworzą szereg homologiczny."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Metan CH₄, etan C₂H₆, propan C₃H₈, butan C₄H₁₀, pentan C₅H₁₂, heksan C₆H₁₄, heptan C₇H₁₆, oktan C₈H₁₈, nonan C₉H₂₀, dekan C₁₀H₂₂."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Wzory półstrukturalne: CH₃–CH₃, CH₃–CH₂–CH₃, CH₃–CH₂–CH₂–CH₃."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "tekst",
+          "tekst": "Do butanu to gazy, dłuższe – ciecze i ciała stałe. Są mniej gęste od wody i nie rozpuszczają się w niej; im dłuższy łańcuch, tym wyższe temperatury topnienia i wrzenia oraz większa gęstość."
+        },
+        {
+          "id": "b6",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie (pokaz nauczyciela pod wyciągiem, bez ognia). Do probówki z wodą i do probówki z olejem dodaje się trochę ciekłego heksanu i ostrożnie wstrząsa. Obserwacja: na wodzie heksan tworzy osobną górną warstwę, a z olejem miesza się w jednorodną ciecz. Wniosek: alkany nie rozpuszczają się w wodzie, mają mniejszą gęstość od niej i rozpuszczają tłuszcze."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Wzór ogólny alkanów",
+          "zapis": "\\text{C}_{n}\\text{H}_{2n+2}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Wzór alkanu o 7 atomach węgla.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "CₙH₂ₙ₊₂ dla n = 7."
+            }
+          ],
+          "odpowiedz": "C₇H₁₆ (heptan)."
+        },
+        {
+          "id": "p2",
+          "tresc": "Który wrze wyżej: propan czy heksan?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Heksan ma dłuższy łańcuch."
+            }
+          ],
+          "odpowiedz": "Heksan."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Liczę wodory jako 2n.",
+          "poprawnie": "Alkany: 2n + 2."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "weglowodory/alkany.svg",
+          "opis": "Wzory strukturalne metanu, etanu, propanu i butanu."
+        }
+      ]
+    },
+    {
+      "id": "weglowodory.spalanie",
+      "tytul": "Spalanie alkanów i ich zastosowania",
+      "temat": "weglowodory",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.alkany"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.VIII.4"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Alkany palą się. Produkty zależą od dostępu tlenu: przy dużym powstają CO₂ i H₂O, przy małym – CO lub węgiel (sadza) i H₂O."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Zastosowania: paliwa (gaz ziemny, LPG, benzyna), rozpuszczalniki, parafina, asfalt."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "uwaga",
+          "tekst": "Czad jest bezwonny; w domach z urządzeniami gazowymi montuje się czujniki i dba o wentylację."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie (tylko pokaz nauczyciela). Nad płomieniem gazu trzyma się zimną, suchą zlewkę, a potem wlewa do niej wodę wapienną i porusza. Obserwacja: na ściankach pojawiają się krople, a woda wapienna mętnieje. Gdy dopływ powietrza do palnika jest mały, płomień żółknie i osadza sadzę na zimnej porcelanie. Wniosek: przy całkowitym spalaniu powstają H₂O i CO₂, a przy niedoborze tlenu także węgiel (sadza)."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Spalanie całkowite",
+          "zapis": "\\text{CH}_{4} + 2\\text{O}_{2} \\rightarrow \\text{CO}_{2} + 2\\text{H}_{2}\\text{O}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Do tlenku węgla(II)",
+          "zapis": "2\\text{CH}_{4} + 3\\text{O}_{2} \\rightarrow 2\\text{CO} + 4\\text{H}_{2}\\text{O}"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Do sadzy",
+          "zapis": "\\text{CH}_{4} + \\text{O}_{2} \\rightarrow \\text{C} + 2\\text{H}_{2}\\text{O}"
+        },
+        {
+          "id": "w4",
+          "nazwa": "Etan",
+          "zapis": "2\\text{C}_{2}\\text{H}_{6} + 7\\text{O}_{2} \\rightarrow 4\\text{CO}_{2} + 6\\text{H}_{2}\\text{O}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zbilansuj spalanie propanu (całkowite).",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "3 atomy C dają 3CO₂, a 8 atomów H daje 4H₂O."
+            },
+            {
+              "id": "k2",
+              "tekst": "Tlenu: 10 atomów, czyli 5O₂."
+            }
+          ],
+          "odpowiedz": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O."
+        },
+        {
+          "id": "p2",
+          "tresc": "Dlaczego piecyk gazowy potrzebuje wentylacji?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Przy braku tlenu powstaje czad."
+            }
+          ],
+          "odpowiedz": "By uniknąć zatrucia CO."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Spalanie zawsze daje CO₂.",
+          "poprawnie": "Przy małym dostępie tlenu powstaje CO lub sadza."
+        }
+      ]
+    },
+    {
+      "id": "weglowodory.alkeny-alkiny",
+      "tytul": "Alkeny i alkiny – wzory i nazwy",
+      "temat": "weglowodory",
+      "typ": "zestawienie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.alkeny-i-alkiny"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.VIII.5"
+      ],
+      "synonimy": [
+        "eten",
+        "etyn",
+        "buten",
+        "butyn"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Alkeny mają wiązanie podwójne C=C (CₙH₂ₙ), alkiny potrójne C≡C (CₙH₂ₙ₋₂). Nazwy tworzy się od alkanów, zmieniając końcówkę -an na -en lub -yn."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Alkeny: eten CH₂=CH₂, propen CH₂=CH–CH₃, but-1-en CH₂=CH–CH₂–CH₃. Alkiny: etyn HC≡CH, propyn HC≡C–CH₃, but-1-yn HC≡C–CH₂–CH₃."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Alkeny",
+          "zapis": "\\text{C}_{n}\\text{H}_{2n}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Alkiny",
+          "zapis": "\\text{C}_{n}\\text{H}_{2n-2}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Wzór alkenu o 5 atomach węgla.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "CₙH₂ₙ, n = 5."
+            }
+          ],
+          "odpowiedz": "C₅H₁₀ (penten)."
+        },
+        {
+          "id": "p2",
+          "tresc": "Nazwa C₃H₄.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "CₙH₂ₙ₋₂, n = 3 – alkin."
+            }
+          ],
+          "odpowiedz": "Propyn."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Istnieje alken z jednym atomem węgla.",
+          "poprawnie": "Wiązanie C=C wymaga co najmniej dwóch atomów węgla."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "weglowodory/alkeny-alkiny.svg",
+          "opis": "Wzory strukturalne propenu, but-1-enu, propynu i but-1-ynu."
+        }
+      ]
+    },
+    {
+      "id": "weglowodory.eten-etyn",
+      "tytul": "Eten, etyn i reakcje przyłączania",
+      "temat": "weglowodory",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.eten-i-etyn"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.VIII.6",
+        "C.VII-VIII.VIII.8"
+      ],
+      "synonimy": [
+        "acetylen",
+        "woda bromowa"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Eten i etyn to gazy; palą się, a dzięki wiązaniom wielokrotnym przyłączają m.in. brom."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Zastosowania: eten – produkcja polietylenu i innych związków; etyn – spawanie i cięcie metali."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Gaz badany przepuszcza się przez wodę bromową. Obserwacja: alken i alkin ją odbarwiają, alkan w tych warunkach nie. Wniosek: odbarwienie świadczy o węglowodorze nienasyconym."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "uwaga",
+          "tekst": "Woda bromowa jest trująca i drażniąca, a etyn z powietrzem wybucha – wyłącznie pokaz nauczyciela pod wyciągiem."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie (tylko pokaz nauczyciela pod wyciągiem). Porównuje się płomienie etenu i etynu. Obserwacja: oba gazy są bezbarwne i palne; eten pali się jasnym płomieniem, a etyn silnie świecącym i kopcącym. Wniosek: etyn ma większy udział węgla, więc w powietrzu łatwiej powstaje sadza; wysoka temperatura płomienia etynu z czystym tlenem pozwala spawać i ciąć metale."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Spalanie etenu",
+          "zapis": "\\text{C}_{2}\\text{H}_{4} + 3\\text{O}_{2} \\rightarrow 2\\text{CO}_{2} + 2\\text{H}_{2}\\text{O}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Spalanie etynu",
+          "zapis": "2\\text{C}_{2}\\text{H}_{2} + 5\\text{O}_{2} \\rightarrow 4\\text{CO}_{2} + 2\\text{H}_{2}\\text{O}"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Eten z bromem",
+          "zapis": "\\text{C}_{2}\\text{H}_{4} + \\text{Br}_{2} \\rightarrow \\text{C}_{2}\\text{H}_{4}\\text{Br}_{2}"
+        },
+        {
+          "id": "w4",
+          "nazwa": "Etyn z bromem (całkowicie)",
+          "zapis": "\\text{C}_{2}\\text{H}_{2} + 2\\text{Br}_{2} \\rightarrow \\text{C}_{2}\\text{H}_{2}\\text{Br}_{4}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zapisz przyłączenie bromu do etenu.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Jedna cząsteczka Br₂."
+            }
+          ],
+          "odpowiedz": "C₂H₄ + Br₂ → C₂H₄Br₂."
+        },
+        {
+          "id": "p2",
+          "tresc": "Jak odróżnić etan od etenu?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Przepuść przez wodę bromową."
+            }
+          ],
+          "odpowiedz": "Tylko eten ją odbarwia."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Odbarwienie oznacza, że brom wyparował.",
+          "poprawnie": "Brom przyłączył się do wiązania wielokrotnego."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "weglowodory/eten-etyn.svg",
+          "opis": "Wzory strukturalne etenu i etynu."
+        }
+      ]
+    },
+    {
+      "id": "weglowodory.polietylen",
+      "tytul": "Polimeryzacja etenu i polietylen",
+      "temat": "weglowodory",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.eten-i-etyn"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.VIII.7"
+      ],
+      "synonimy": [
+        "PE",
+        "polimer",
+        "monomer"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Polimeryzacja to łączenie wielu małych cząsteczek (monomerów) w długi łańcuch (polimer)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Polietylen jest lekki, elastyczny, odporny chemicznie i nie przewodzi prądu; służy do folii, butelek, rur i opakowań."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Polimeryzacja etenu",
+          "zapis": "n\\,\\text{CH}_{2}\\text{=CH}_{2}\\rightarrow \\left(\\text{–CH}_{2}\\text{–CH}_{2}\\text{–}\\right)_{n}",
+          "opis": "warunki: katalizator, podwyższone ciśnienie lub temperatura"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Jaki monomer daje polietylen?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Nazwa polimeru wskazuje eten (etylen)."
+            }
+          ],
+          "odpowiedz": "Eten."
+        },
+        {
+          "id": "p2",
+          "tresc": "Dlaczego segregujemy folię?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Rozkłada się bardzo długo."
+            }
+          ],
+          "odpowiedz": "Aby ją przetworzyć i nie zaśmiecać środowiska."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Polimeryzacja wydziela wodę.",
+          "poprawnie": "Przy polimeryzacji etenu nie powstaje produkt uboczny."
+        }
+      ]
+    },
+    {
+      "id": "weglowodory.zrodla",
+      "tytul": "Źródła węglowodorów i ropa naftowa",
+      "temat": "weglowodory",
+      "typ": "pojecie",
+      "klasy": [
+        8
+      ],
+      "zagadnienia": [
+        "chem8.zrodla-weglowodorow"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.VIII.9"
+      ],
+      "synonimy": [
+        "gaz ziemny",
+        "benzyna",
+        "destylacja frakcyjna"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Naturalnymi źródłami węglowodorów są gaz ziemny (głównie metan) i ropa naftowa. Ropę rozdziela się przez destylację frakcyjną."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Frakcje (przybliżone temperatury): gazy, benzyna, nafta, olej napędowy, a pozostałość to mazut, z którego otrzymuje się smary, parafinę i asfalt. Paliwa kopalne są nieodnawialne."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Który produkt ropy napędza samoloty?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Frakcja naftowa."
+            }
+          ],
+          "odpowiedz": "Nafta (kerozyna)."
+        },
+        {
+          "id": "p2",
+          "tresc": "Jaki skutek ma spalanie paliw kopalnych?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Powstaje CO₂ i inne zanieczyszczenia."
+            }
+          ],
+          "odpowiedz": "Ocieplenie klimatu, smog, kwaśne opady."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Ropa to jeden związek chemiczny.",
+          "poprawnie": "To mieszanina wielu węglowodorów."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "weglowodory/destylacja-ropy.svg",
+          "opis": "Kolumna destylacyjna z frakcjami ropy naftowej."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,708 @@
+{
+  "temat": "gazy",
+  "hasla": [
+    {
+      "id": "gazy.tlen",
+      "tytul": "Tlen",
+      "temat": "gazy",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.tlen"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.IV.1"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Tlen (O₂) to bezbarwny, bezwonny gaz, słabo rozpuszczalny w wodzie, który podtrzymuje spalanie i oddychanie."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Zastosowania: medycyna, spawanie i cięcie metali, hutnictwo, oczyszczanie ścieków."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Ogrzewa się KMnO₄ w probówce z watą u wylotu i zbiera gaz nad wodą. Obserwacja: pojawiają się pęcherzyki, a tlące łuczywo w zebranym gazie rozpala się. Wniosek: otrzymano tlen."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "uwaga",
+          "tekst": "Doświadczenie z ogrzewaniem i zapalonym łuczywem wykonuje nauczyciel."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Otrzymywanie z KMnO₄",
+          "zapis": "2\\text{KMnO}_{4} \\rightarrow \\text{K}_{2}\\text{MnO}_{4} + \\text{MnO}_{2} + \\text{O}_{2}",
+          "opis": "ogrzewanie"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Otrzymywanie z H₂O₂",
+          "zapis": "2\\text{H}_{2}\\text{O}_{2} \\rightarrow 2\\text{H}_{2}\\text{O} + \\text{O}_{2}",
+          "opis": "katalizator MnO₂"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Spalanie węgla",
+          "zapis": "\\text{C} + \\text{O}_{2} \\rightarrow \\text{CO}_{2}"
+        },
+        {
+          "id": "w4",
+          "nazwa": "Spalanie siarki",
+          "zapis": "\\text{S} + \\text{O}_{2} \\rightarrow \\text{SO}_{2}"
+        },
+        {
+          "id": "w5",
+          "nazwa": "Spalanie magnezu",
+          "zapis": "2\\text{Mg} + \\text{O}_{2} \\rightarrow 2\\text{MgO}"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Napisz równanie spalania magnezu.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Mg II, O II – powstaje MgO."
+            },
+            {
+              "id": "k2",
+              "tekst": "Bilans: 2Mg + O₂ → 2MgO."
+            }
+          ],
+          "odpowiedz": "2Mg + O₂ → 2MgO."
+        },
+        {
+          "id": "p2",
+          "tresc": "Jak sprawdzić, że w naczyniu jest tlen?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Włóż tlące się łuczywo."
+            }
+          ],
+          "odpowiedz": "Łuczywo się rozpala."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Tlen się pali.",
+          "poprawnie": "Tlen podtrzymuje spalanie, sam nie jest paliwem."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "gazy/otrzymywanie-tlenu.svg",
+          "opis": "Zestaw do otrzymywania tlenu i zbierania go nad wodą."
+        }
+      ]
+    },
+    {
+      "id": "gazy.tlenki",
+      "tytul": "Właściwości i zastosowania wybranych tlenków",
+      "temat": "gazy",
+      "typ": "zestawienie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.tlenki-i-korozja"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.IV.2a"
+      ],
+      "synonimy": [
+        "tlenek wapnia",
+        "czad",
+        "krzemionka"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Tlenek to związek pierwiastka z tlenem. Tlenki metali to zwykle ciała stałe, tlenki niemetali często gazy."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "CaO (wapno palone): biały, z wodą daje Ca(OH)₂; budownictwo. Al₂O₃ (korund): bardzo twardy; materiały ścierne, produkcja glinu. Fe₂O₃ i Fe₃O₄: rudy żelaza, pigmenty, magnetyt jest przyciągany przez magnes."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "CO: bezbarwny, bezwonny, trujący, palny. CO₂: gaz do napojów i gaśnic. SiO₂: twardy, trudno topliwy; szkło. SO₂: gaz o duszącym zapachu; produkcja kwasu siarkowego, konserwacja. SO₃: łączy się z wodą w H₂SO₄."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Który tlenek jest głównym składnikiem piasku?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Piasek kwarcowy to krzemionka."
+            }
+          ],
+          "odpowiedz": "SiO₂."
+        },
+        {
+          "id": "p2",
+          "tresc": "Dlaczego czad jest groźny?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "CO jest bezwonny."
+            },
+            {
+              "id": "k2",
+              "tekst": "Wiąże się z hemoglobiną."
+            }
+          ],
+          "odpowiedz": "Blokuje transport tlenu."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "CO i CO₂ to to samo.",
+          "poprawnie": "CO to silnie trujący czad, CO₂ – produkt oddychania i całkowitego spalania."
+        }
+      ]
+    },
+    {
+      "id": "gazy.korozja",
+      "tytul": "Korozja żelaza i ochrona przed rdzą",
+      "temat": "gazy",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.tlenki-i-korozja"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.IV.2c"
+      ],
+      "synonimy": [
+        "rdzewienie",
+        "rdza"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Korozja to niszczenie metalu w reakcji z otoczeniem. Żelazo rdzewieje, gdy działają na nie jednocześnie tlen i woda."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Gwóźdź umieszcza się w trzech probówkach: z suchym powietrzem (z osuszaczem), w przegotowanej wodzie pod olejem i w wodzie z dostępem powietrza. Po tygodniu rdza jest tylko w trzeciej. Wniosek: do rdzewienia potrzebne są i woda, i tlen."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Jak chroni się puszki i płoty?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Odcięcie dostępu tlenu i wody."
+            }
+          ],
+          "odpowiedz": "Farba, lakier, smar, powłoka cynkowa lub cynowa, stal nierdzewna."
+        },
+        {
+          "id": "p2",
+          "tresc": "Dlaczego auta rdzewieją szybciej zimą?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Sól na drogach przyspiesza korozję."
+            }
+          ],
+          "odpowiedz": "Przez sól i wilgoć."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Wystarczy sama woda, by żelazo rdzewiało.",
+          "poprawnie": "Potrzebny jest też tlen."
+        },
+        {
+          "id": "e2",
+          "blad": "Rdza chroni żelazo jak tlenek glinu chroni glin.",
+          "poprawnie": "Rdza jest porowata i krucha – korozja postępuje."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "gazy/korozja.svg",
+          "opis": "Trzy probówki z gwoździami; rdza tylko przy wodzie i tlenie."
+        }
+      ]
+    },
+    {
+      "id": "gazy.ozon",
+      "tytul": "Warstwa ozonowa",
+      "temat": "gazy",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.ozon-i-zanieczyszczenia"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.IV.2b"
+      ],
+      "synonimy": [
+        "ozon",
+        "freony",
+        "dziura ozonowa"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Ozon (O₃) w stratosferze pochłania znaczną część szkodliwego promieniowania UV."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Przyczyna: freony i inne związki zawierające chlor i brom. Warstwa ozonowa powoli się odbudowuje."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Jaki skutek ma ubytek ozonu?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Więcej UV przy powierzchni Ziemi."
+            }
+          ],
+          "odpowiedz": "Więcej nowotworów skóry i chorób oczu, szkody dla roślin."
+        },
+        {
+          "id": "p2",
+          "tresc": "Co pomogło rozwiązać problem?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Freony rozkładały ozon."
+            },
+            {
+              "id": "k2",
+              "tekst": "Państwa zakazały ich stosowania."
+            }
+          ],
+          "odpowiedz": "Protokół montrealski i zastąpienie freonów."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Dziura ozonowa to to samo co efekt cieplarniany.",
+          "poprawnie": "To dwa różne problemy: ubytek ozonu dotyczy UV, efekt cieplarniany – zatrzymywania ciepła."
+        }
+      ]
+    },
+    {
+      "id": "gazy.zanieczyszczenia",
+      "tytul": "Zanieczyszczenia powietrza",
+      "temat": "gazy",
+      "typ": "zestawienie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.ozon-i-zanieczyszczenia"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.IV.7"
+      ],
+      "synonimy": [
+        "smog",
+        "pyły",
+        "PM10"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Zanieczyszczenia to gazy i pyły szkodzące zdrowiu i środowisku."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Źródła naturalne: wulkany, pożary, pyły pustynne. Sztuczne: przemysł, energetyka, transport, ogrzewanie domów. Rodzaje: pyły (PM10, PM2,5), CO, SO₂, tlenki azotu, węglowodory. Skutki: choroby układu oddechowego, kwaśne opady, niszczenie budowli."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Skąd zimowy smog w polskich miastach?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Spalanie paliw stałych w piecach i ruch samochodów."
+            },
+            {
+              "id": "k2",
+              "tekst": "Bezwietrzna pogoda zatrzymuje pył."
+            }
+          ],
+          "odpowiedz": "Głównie z niskiej emisji."
+        },
+        {
+          "id": "p2",
+          "tresc": "Wskaż dwa sposoby ochrony powietrza.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Mniej spalania i czystsze spalanie."
+            }
+          ],
+          "odpowiedz": "Transport publiczny, filtry, wymiana starych pieców."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Zanieczyszczenia powstają tylko w fabrykach.",
+          "poprawnie": "Także w domach i samochodach oraz naturalnie (wulkany, pożary)."
+        }
+      ]
+    },
+    {
+      "id": "gazy.dwutlenek-wegla",
+      "tytul": "Tlenek węgla(IV)",
+      "temat": "gazy",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.dwutlenek-wegla"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.IV.3"
+      ],
+      "synonimy": [
+        "dwutlenek węgla",
+        "CO2"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "CO₂ to bezbarwny i bezwonny gaz cięższy od powietrza; nie podtrzymuje spalania; słabo rozpuszcza się w wodzie."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "W przyrodzie CO₂ jest substratem fotosyntezy i produktem oddychania. Nadmierna emisja nasila efekt cieplarniany i zmiany klimatu. Zastosowania: gaśnice, napoje gazowane, suchy lód."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Do wody wapiennej w probówce wdmuchuje się ostrożnie powietrze przez słomkę (w okularach, bez zasysania). Obserwacja: ciecz mętnieje. Wniosek: wydychane powietrze zawiera CO₂."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "uwaga",
+          "tekst": "Woda wapienna jest żrąca dla oczu – potrzebne są okulary i nadzór nauczyciela."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie (otrzymywanie). W szkolnej pracowni, w okularach, do probówki z kawałkami kredy dodaje się rozcieńczony kwas solny, a gaz odprowadza rurką do wody wapiennej. Obserwacja: kreda się burzy, a woda wapienna mętnieje. Wniosek: powstał tlenek węgla(IV)."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Spalanie węgla w tlenie",
+          "zapis": "\\text{C} + \\text{O}_{2} \\rightarrow \\text{CO}_{2}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Spalanie metanu",
+          "zapis": "\\text{CH}_{4} + 2\\text{O}_{2} \\rightarrow \\text{CO}_{2} + 2\\text{H}_{2}\\text{O}"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Rozkład węglanu",
+          "zapis": "\\text{CaCO}_{3} \\rightarrow \\text{CaO} + \\text{CO}_{2}",
+          "opis": "silne ogrzewanie"
+        },
+        {
+          "id": "w4",
+          "nazwa": "Wapień i kwas solny",
+          "zapis": "\\text{CaCO}_{3} + 2\\text{HCl} \\rightarrow \\text{CaCl}_{2} + \\text{H}_{2}\\text{O} + \\text{CO}_{2}"
+        },
+        {
+          "id": "w5",
+          "nazwa": "Wykrywanie",
+          "zapis": "\\text{Ca(OH)}_{2} + \\text{CO}_{2} \\rightarrow \\text{CaCO}_{3} + \\text{H}_{2}\\text{O}",
+          "opis": "woda wapienna mętnieje"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Jak wykryć CO₂?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Przepuść gaz przez wodę wapienną."
+            }
+          ],
+          "odpowiedz": "Woda wapienna mętnieje."
+        },
+        {
+          "id": "p2",
+          "tresc": "Zapisz rozkład węglanu wapnia.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Produkty: tlenek wapnia i CO₂."
+            }
+          ],
+          "odpowiedz": "CaCO₃ → CaO + CO₂."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "CO₂ jest trujący jak czad.",
+          "poprawnie": "CO₂ w dużym stężeniu dusi, ale toksycznym czadem jest CO."
+        },
+        {
+          "id": "e2",
+          "blad": "CO₂ rozpoznam po zgaszeniu łuczywa.",
+          "poprawnie": "Łuczywo gasi też azot; potrzebna jest woda wapienna."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "gazy/woda-wapienna.svg",
+          "opis": "Gaz przepuszczany przez wodę wapienną powoduje zmętnienie."
+        }
+      ]
+    },
+    {
+      "id": "gazy.wodor",
+      "tytul": "Wodór i wodorki niemetali",
+      "temat": "gazy",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.wodor-i-wodorki"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.IV.4"
+      ],
+      "synonimy": [
+        "amoniak",
+        "chlorowodór",
+        "siarkowodór"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Wodór (H₂) to najlżejszy, bezbarwny, bezwonny gaz; jest palny, a z powietrzem tworzy mieszaninę wybuchową. Wodorek to związek pierwiastka z wodorem."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Amoniak NH₃: ostry zapach, bardzo dobrze rozpuszczalny w wodzie, nawozy. Chlorowodór HCl: duszący gaz, w wodzie tworzy kwas solny. Siarkowodór H₂S: trujący, zapach zgniłych jaj."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Zastosowania wodoru: synteza amoniaku, paliwo, przemysł chemiczny."
+        },
+        {
+          "id": "b4",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Do probówki z cynkiem dodaje się rozcieńczony kwas solny; gaz zbiera się w odwróconej probówce, a jej wylot zbliża do płomienia. Obserwacja: pęcherzyki, potem charakterystyczne „szczeknięcie”. Wniosek: powstał palny wodór."
+        },
+        {
+          "id": "b5",
+          "rodzaj": "uwaga",
+          "tekst": "Doświadczenie z wodorem to wyłącznie pokaz nauczyciela z małymi ilościami. H₂S i HCl są trujące – pracuje się z nimi pod wyciągiem."
+        }
+      ],
+      "wzory": [
+        {
+          "id": "w1",
+          "nazwa": "Otrzymywanie z cynku",
+          "zapis": "\\text{Zn} + 2\\text{HCl} \\rightarrow \\text{ZnCl}_{2} + \\text{H}_{2}"
+        },
+        {
+          "id": "w2",
+          "nazwa": "Spalanie",
+          "zapis": "2\\text{H}_{2} + \\text{O}_{2} \\rightarrow 2\\text{H}_{2}\\text{O}"
+        },
+        {
+          "id": "w3",
+          "nazwa": "Z chlorem",
+          "zapis": "\\text{H}_{2} + \\text{Cl}_{2} \\rightarrow 2\\text{HCl}"
+        },
+        {
+          "id": "w4",
+          "nazwa": "Z siarką",
+          "zapis": "\\text{H}_{2} + \\text{S} \\rightarrow \\text{H}_{2}\\text{S}",
+          "opis": "ogrzewanie"
+        },
+        {
+          "id": "w5",
+          "nazwa": "Z azotem",
+          "zapis": "\\text{N}_{2} + 3\\text{H}_{2} \\rightarrow 2\\text{NH}_{3}",
+          "opis": "katalizator, wysokie ciśnienie i temperatura"
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Zapisz syntezę amoniaku.",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "N₂ i H₂ to cząsteczki dwuatomowe."
+            },
+            {
+              "id": "k2",
+              "tekst": "Bilans 2 N i 6 H."
+            }
+          ],
+          "odpowiedz": "N₂ + 3H₂ → 2NH₃."
+        },
+        {
+          "id": "p2",
+          "tresc": "Co powstaje po spaleniu wodoru?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "2H₂ + O₂ → 2H₂O."
+            }
+          ],
+          "odpowiedz": "Woda."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Wodór gasi płomień, więc jest bezpieczny.",
+          "poprawnie": "Wodór się pali i może wybuchnąć."
+        }
+      ]
+    },
+    {
+      "id": "gazy.powietrze",
+      "tytul": "Powietrze i gazy szlachetne",
+      "temat": "gazy",
+      "typ": "pojecie",
+      "klasy": [
+        7
+      ],
+      "zagadnienia": [
+        "chem7.powietrze-i-gazy"
+      ],
+      "wymaganiaPodstawy": [
+        "C.VII-VIII.IV.5",
+        "C.VII-VIII.IV.6"
+      ],
+      "synonimy": [
+        "azot",
+        "argon",
+        "hel",
+        "neon"
+      ],
+      "bloki": [
+        {
+          "id": "b1",
+          "rodzaj": "definicja",
+          "tekst": "Powietrze to mieszanina gazów. Suche powietrze zawiera objętościowo około 78% azotu, 21% tlenu i 1% innych gazów (głównie argonu; także CO₂)."
+        },
+        {
+          "id": "b2",
+          "rodzaj": "tekst",
+          "tekst": "Gazy szlachetne (He, Ne, Ar, Kr, Xe, Rn): bezbarwne, bezwonne, słabo rozpuszczalne, bardzo mało reaktywne. Zastosowania: hel – balony, chłodzenie; neon – reklamy świetlne; argon – żarówki, spawanie."
+        },
+        {
+          "id": "b3",
+          "rodzaj": "tekst",
+          "tekst": "Doświadczenie. Świecę pod kloszem stojącym w wodzie zapala się (nauczyciel). Obserwacja: po chwili gaśnie, a woda w kloszu się podnosi. Wniosek: tylko część powietrza podtrzymuje spalanie; na poziom wody wpływa też stygnięcie gazu, więc doświadczenie nie mierzy dokładnie zawartości tlenu."
+        }
+      ],
+      "przyklady": [
+        {
+          "id": "p1",
+          "tresc": "Ile tlenu jest w 200 dm³ powietrza?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "21% z 200 dm³"
+            },
+            {
+              "id": "k2",
+              "tekst": "0,21 · 200 = 42"
+            }
+          ],
+          "odpowiedz": "42 dm³."
+        },
+        {
+          "id": "p2",
+          "tresc": "Dlaczego balony napełnia się helem?",
+          "kroki": [
+            {
+              "id": "k1",
+              "tekst": "Hel jest lekki i niepalny."
+            }
+          ],
+          "odpowiedz": "Unosi się i jest bezpieczny."
+        }
+      ],
+      "typoweBledy": [
+        {
+          "id": "e1",
+          "blad": "Powietrze ma wzór chemiczny.",
+          "poprawnie": "To mieszanina, nie związek."
+        },
+        {
+          "id": "e2",
+          "blad": "W powietrzu najwięcej jest tlenu.",
+          "poprawnie": "Najwięcej jest azotu."
+        }
+      ],
+      "grafiki": [
+        {
+          "id": "g1",
+          "plik": "gazy/sklad-powietrza.svg",
+          "opis": "Diagram składu powietrza."
+        }
+      ]
+    }
+  ]
+}
