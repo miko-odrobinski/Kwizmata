@@ -61,7 +61,7 @@ test('W1: 11 nowych SVG – poprawne, z opisem alternatywnym i podpisem, używan
 test('W1: nowe rysunki są dopasowane do klas (klasa IV bez treści spoza programu)', () => {
   const g = (id, plik) => poId.get(id).grafiki.find((x) => x.plik === plik);
   assert.deepEqual(g('bryly.rozpoznawanie-bryl', 'bryly/prostopadloscian-elementy.svg').klasy, [4]);
-  assert.deepEqual(g('bryly.rozpoznawanie-bryl', 'bryly/bryly-rozne.svg').klasy, [5, 6, 8]);
+  assert.deepEqual(g('bryly.rozpoznawanie-bryl', 'bryly/bryly-rozne.svg').klasy, [4]); // Q17: klasa IV ma ten sam rysunek z prostszym podpisem (klasy 5, 6, 8 – osobny wpis)
   assert.deepEqual(g('geometria.katy', 'geometria/rodzaje-katow.svg').klasy, [4, 5]);
   assert.deepEqual(g('geometria.okrag-kolo', 'geometria/okrag-promien-srednica.svg').klasy, [4, 5]);
   assert.deepEqual(g('geometria.proste-odcinki', 'geometria/rownolegle-prostopadle.svg').klasy, [4, 5]);

@@ -1,6 +1,7 @@
 // Klasa IV – figury płaskie i prostopadłościany (bez rysowania i konstrukcji).
 
 import { generator, lb, formy, trzy, trzyZPuli, zJednostka, rosnaco } from './pomoc.js';
+import { BRYLY_DO_ROZPOZNANIA, wierzcholki } from './rysunki.js';
 
 const g = (nazwa, generuj) => generator(`kl4.figury.${nazwa}`, 'figury', `kl4.${nazwa}`, generuj);
 
@@ -732,4 +733,235 @@ const prostopadloscian = g('prostopadloscian', (los, poziom) => {
   };
 });
 
-export default [katy, proste, okrag, wielokaty, obwod, pole, prostopadloscian];
+// Graniastosłupy proste i ostrosłupy (wymagania 4.18 i 4.19, klasa IV): rozpoznawanie, wierzchołki, krawędzie,
+// ściany boczne i podstawy, także na rysunkach; walec, stożek i kula tylko do rozpoznawania. Bez siatek, pól i objętości. n = 4 (prostopadłościan) liczy generator „prostopadloscian”.
+const PODSTAWY = { 3: 'trój', 4: 'czworo', 5: 'pięcio', 6: 'sześcio', 7: 'siedmio', 8: 'ośmio' };
+const wielokat = (n) => `${PODSTAWY[n]}kąt`;
+const graniastoslup = (n) => `graniastosłup ${PODSTAWY[n]}kątny`;
+const graniastoslupa = (n) => `graniastosłupa ${PODSTAWY[n]}kątnego`;
+const scianyBoczne = (n) => `${n} ${formy(n, 'ściana boczna', 'ściany boczne', 'ścian bocznych')}`;
+const boki = (n) => `${n} ${formy(n, 'bok', 'boki', 'boków')}`;
+const CZESCI = {
+  wierzchołków: { ile: (n) => 2 * n, opis: (n) => `Dwie podstawy mają po ${n} ${formy(n, 'wierzchołku', 'wierzchołki', 'wierzchołków')}: 2 · ${n} = ${2 * n}.` },
+  krawędzi: { ile: (n) => 3 * n, opis: (n) => `Są trzy grupy po ${n} ${formy(n, 'krawędź', 'krawędzie', 'krawędzi')}: w dolnej podstawie, w górnej i między podstawami. 3 · ${n} = ${3 * n}.` },
+  ścian: { ile: (n) => n + 2, opis: (n) => `Ściany boczne (${n}) i 2 podstawy to ${n} + 2 = ${n + 2}.` },
+};
+
+const oElementach = (los, klucz, tresc, w, bledne, opis) => ({
+  klucz: `kl4.prostopadloscian:graniastoslup:${klucz}`,
+  tresc,
+  poprawna: w,
+  dystraktory: trzy(los, w, bledne),
+  omowienie: `${opis} Odpowiedź: ${w}.`,
+});
+const oNazwie = (klucz, tresc, poprawna, dystraktory, opis) => ({
+  klucz: `kl4.prostopadloscian:graniastoslup:${klucz}`,
+  tresc,
+  poprawna,
+  dystraktory,
+  omowienie: `${opis} Odpowiedź: ${poprawna}.`,
+});
+const inneNazwy = (los, n, forma) => trzyZPuli(los, forma(n), [3, 4, 5, 6, 7, 8].map(forma));
+
+const FORMY_GRANIASTOSLUPOW = {
+  liczba(los, n) {
+    const czesc = los.wybierz(Object.keys(CZESCI));
+    const { ile, opis } = CZESCI[czesc];
+    return oElementach(los, `liczba:${czesc}:${n}`, `Ile ${czesc} ma ${graniastoslup(n)}?`, ile(n),
+      [2 * n, 3 * n, n + 2, n, 4 * n], opis(n));
+  },
+  boczne(los, n) {
+    return oElementach(los, `boczne:${n}`, `Ile ścian bocznych ma ${graniastoslup(n)}?`, n, [n + 2, 2 * n, 2, 3 * n],
+      `Każdemu bokowi podstawy odpowiada jedna ściana boczna, a podstawa ma ${boki(n)}.`);
+  },
+  podstawy(los, n) {
+    return oElementach(los, `podstawy:${n}`, `Ile podstaw ma ${graniastoslup(n)}?`, 2, [1, n, n + 2, 3],
+      'Każdy graniastosłup ma 2 jednakowe podstawy: dolną i górną.');
+  },
+  nazwa(los, n) {
+    return oNazwie(`nazwa:${n}`, `Podstawą graniastosłupa jest ${wielokat(n)}. Jak nazywa się ten graniastosłup?`,
+      graniastoslup(n), inneNazwy(los, n, graniastoslup), `Nazwa graniastosłupa pochodzi od wielokąta w podstawie: ${wielokat(n)}.`);
+  },
+  sciany() {
+    return oNazwie('sciany-boczne', 'Jaki kształt mają ściany boczne graniastosłupa prostego?', 'prostokąty',
+      ['trójkąty', 'koła', 'pięciokąty'], 'Ściany boczne graniastosłupa prostego łączą obie podstawy i są prostokątami.');
+  },
+  ktora() {
+    return oNazwie('ktora', 'Która z tych brył jest graniastosłupem?', 'prostopadłościan', ['walec', 'stożek', 'kula'],
+      'Prostopadłościan ma dwie jednakowe podstawy będące prostokątami. Walec, stożek i kula są zaokrąglone.');
+  },
+  odwrotnie(los, n) {
+    const czesc = los.wybierz(Object.keys(CZESCI));
+    const ile = CZESCI[czesc].ile(n);
+    return oNazwie(`odwrotnie:${czesc}:${n}`, `Graniastosłup ma ${ile} ${czesc}. Jaki wielokąt jest jego podstawą?`,
+      wielokat(n), inneNazwy(los, n, wielokat), `${CZESCI[czesc].opis(n)} Podstawa ma więc ${boki(n)}.`);
+  },
+  zBocznych(los, n) {
+    const czesc = los.wybierz(['wierzchołków', 'krawędzi']);
+    const { ile, opis } = CZESCI[czesc];
+    return oElementach(los, `liczba:${czesc}:${n}`, `Graniastosłup ma ${scianyBoczne(n).replace('ściana boczna', 'ścianę boczną')}. Ile ma ${czesc}?`, ile(n),
+      [2 * n, 3 * n, n + 2, 4 * n], `Podstawa ma tyle boków, ile jest ścian bocznych. ${opis(n)}`);
+  },
+  roznica(los, n) {
+    return oElementach(los, `roznica:${n}`, `O ile więcej krawędzi niż wierzchołków ma ${graniastoslup(n)}?`, n,
+      [2 * n, 3 * n, 2, n + 2], `Krawędzi jest ${3 * n}, wierzchołków ${2 * n}, a ${3 * n} − ${2 * n} = ${n}.`);
+  },
+};
+
+const ostroslup = (n) => `ostrosłup ${PODSTAWY[n]}kątny`;
+const CZESCI_OSTROSLUPA = {
+  wierzchołków: { ile: (n) => n + 1, opis: (n) => `Wierzchołki podstawy (${n}) i 1 wierzchołek, w którym schodzą się ściany boczne: ${n} + 1 = ${n + 1}.` },
+  krawędzi: { ile: (n) => 2 * n, opis: (n) => `Krawędzie podstawy (${n}) i tyle samo krawędzi bocznych: 2 · ${n} = ${2 * n}.` },
+  ścian: { ile: (n) => n + 1, opis: (n) => `Ściany boczne (${n}) i 1 podstawa to ${n} + 1 = ${n + 1}.` },
+};
+const MIANOWNIKI = {
+  wierzchołków: ['wierzchołek', 'wierzchołki', 'wierzchołków'],
+  krawędzi: ['krawędź', 'krawędzie', 'krawędzi'],
+  ścian: ['ścianę', 'ściany', 'ścian'],
+};
+const jakoOstroslup = (pytanie) => ({ ...pytanie, klucz: pytanie.klucz.replace(':graniastoslup:', ':ostroslup:') });
+
+const FORMY_OSTROSLUPOW = {
+  liczba(los, n) {
+    const czesc = los.wybierz(Object.keys(CZESCI_OSTROSLUPA));
+    const { ile, opis } = CZESCI_OSTROSLUPA[czesc];
+    return jakoOstroslup(oElementach(los, `liczba:${czesc}:${n}`, `Ile ${czesc} ma ${ostroslup(n)}?`, ile(n),
+      [n, n + 2, 2 * n, 3 * n, n + 1], opis(n)));
+  },
+  boczne(los, n) {
+    return jakoOstroslup(oElementach(los, `boczne:${n}`, `Ile ścian bocznych ma ${ostroslup(n)}?`, n, [n + 1, 2 * n, 1, n + 2],
+      `Każdemu bokowi podstawy odpowiada jedna trójkątna ściana boczna, a podstawa ma ${boki(n)}.`));
+  },
+  krawedzieBoczne(los, n) {
+    return jakoOstroslup(oElementach(los, `krawedzie-boczne:${n}`, `Ile krawędzi bocznych ma ${ostroslup(n)}?`, n, [2 * n, n + 1, 3 * n, 1],
+      `Krawędzie boczne łączą wierzchołki podstawy ze wspólnym wierzchołkiem ścian bocznych, a podstawa ma ${n} ${formy(n, 'wierzchołek', 'wierzchołki', 'wierzchołków')}.`));
+  },
+  podstawy(los, n) {
+    // Czworościan (n = 3) można postawić na każdej ścianie, więc o liczbę podstaw pytamy od czworokąta.
+    const m = Math.max(n, 4);
+    return jakoOstroslup(oElementach(los, `podstawy:${m}`, `Ile podstaw ma ${ostroslup(m)}?`, 1, [2, m, m + 1, 3],
+      'Ostrosłup ma 1 podstawę. Pozostałe ściany to trójkąty schodzące się w jednym wierzchołku.'));
+  },
+  sciany(los) {
+    return jakoOstroslup(oNazwie('sciany-boczne', 'Jaki kształt mają ściany boczne ostrosłupa?', 'trójkąty',
+      ['prostokąty', 'koła', 'pięciokąty'], 'Ściany boczne ostrosłupa łączą boki podstawy z jednym wierzchołkiem, więc są trójkątami.'));
+  },
+  nazwa(los, n) {
+    return jakoOstroslup(oNazwie(`nazwa:${n}`,
+      `Bryła ma jedną podstawę, którą jest ${wielokat(n)}, a jej ściany boczne są trójkątami o wspólnym wierzchołku. Jak nazywa się ta bryła?`,
+      ostroslup(n), [graniastoslup(n), ...trzyZPuli(los, ostroslup(n), [3, 4, 5, 6, 7, 8].map(ostroslup)).slice(0, 2)],
+      'Jedna podstawa i trójkątne ściany boczne to ostrosłup. Jego nazwa pochodzi od wielokąta w podstawie.'));
+  },
+  odwrotnie(los, n) {
+    const czesc = los.wybierz(Object.keys(CZESCI_OSTROSLUPA));
+    const ile = CZESCI_OSTROSLUPA[czesc].ile(n);
+    return jakoOstroslup(oNazwie(`odwrotnie:${czesc}:${n}`, `Ostrosłup ma ${ile} ${formy(ile, ...MIANOWNIKI[czesc])}. Jaki wielokąt jest jego podstawą?`,
+      wielokat(n), inneNazwy(los, n, wielokat), `${CZESCI_OSTROSLUPA[czesc].opis(n)} Podstawa ma więc ${boki(n)}.`));
+  },
+};
+
+// Pytania na rysunkach (public/js/generatory/rysunki.js): rozpoznawanie brył i wskazywanie ich elementów.
+const NAZWY_BRYL = {
+  prostopadloscian: 'prostopadłościan', szescian: 'sześcian', walec: 'walec', stozek: 'stożek', kula: 'kula',
+  g3: graniastoslup(3), g5: graniastoslup(5), g6: graniastoslup(6),
+  o3: ostroslup(3), o4: ostroslup(4), o5: ostroslup(5), o6: ostroslup(6),
+};
+const OPISY_BRYL = {
+  prostopadloscian: 'Wszystkie 6 ścian to prostokąty, a krawędzie mają różne długości.',
+  szescian: 'Wszystkie 6 ścian to jednakowe kwadraty.',
+  walec: 'Walec ma dwie podstawy w kształcie koła i zakrzywioną powierzchnię boczną.',
+  stozek: 'Stożek ma jedną podstawę w kształcie koła i jeden wierzchołek.',
+  kula: 'Kula jest okrągła z każdej strony: nie ma podstaw, krawędzi ani wierzchołków.',
+  g: 'Graniastosłup ma dwie jednakowe podstawy, a jego ściany boczne są prostokątami.',
+  o: 'Ostrosłup ma jedną podstawę, a jego ściany boczne to trójkąty o wspólnym wierzchołku.',
+};
+// Klucz „…:rysunek:<kod>:<tryb>:…” wskazuje quizowi, który rysunek pokazać.
+const naRysunku = (pytanie) => ({ ...pytanie, klucz: pytanie.klucz.replace(':graniastoslup:', ':') });
+const rozpoznawanie = (los, kod) => {
+  const poprawna = NAZWY_BRYL[kod];
+  // Dla sześcianu i prostopadłościanu nie ma wśród odpowiedzi innych prawdziwych nazw (np. „graniastosłup”).
+  const pula = ['walec', 'stozek', 'kula', 'o4', 'o3'];
+  const wielokatna = /^[go]\d$/.test(kod);
+  const para = wielokatna ? NAZWY_BRYL[`${kod[0] === 'g' ? 'o' : 'g'}${kod.slice(1)}`] ?? 'prostopadłościan' : null;
+  const inne = wielokatna ? ['walec', 'stozek', 'kula', 'g3', 'g5', 'g6', 'o3', 'o4', 'o5', 'o6'] : ['prostopadloscian', 'walec', 'stozek', 'kula', 'o4', 'o3'];
+  const nazwy = (kod === 'szescian' || kod === 'prostopadloscian' ? pula : inne).map((k) => NAZWY_BRYL[k]);
+  const dystraktory = para
+    ? [para, ...trzyZPuli(los, poprawna, nazwy.filter((x) => x !== para)).slice(0, 2)]
+    : trzyZPuli(los, poprawna, nazwy);
+  return naRysunku(oNazwie(`rysunek:${kod}:bryla:nazwa`, `Jaką bryłę przedstawia rysunek oznaczony literą ${BRYLY_DO_ROZPOZNANIA[kod]}?`,
+    poprawna, dystraktory, OPISY_BRYL[kod] ?? OPISY_BRYL[kod[0]]));
+};
+
+const PYTANIA_O_ELEMENTY = ['krawedzBoczna', 'krawedzPodstawy', 'scianaBoczna', 'podstawa', 'wierzcholek'];
+const elementy = (los, kod, rodzaj) => {
+  const { n, dol, gora, szczyt } = wierzcholki(kod);
+  const pryzma = Boolean(gora);
+  const nazwa = pryzma ? `graniastosłupa ${[...dol, ...gora].join('')}` : `ostrosłupa ${dol.join('')}${szczyt}`;
+  const i = los.calkowita(0, n - 1);
+  const j = (i + 1) % n;
+  const h = (i + n - 1) % n;
+  const odcinek = (a, b) => [a, b].sort().join('');
+  const drugi = (x) => (pryzma ? gora[x] : szczyt);
+  const boczna = (x) => odcinek(dol[x], drugi(x));
+  const krawedz = (x) => odcinek(dol[x], dol[(x + 1) % n]);
+  const sciana = (x) => `${dol[x]}${dol[(x + 1) % n]}${pryzma ? `${gora[(x + 1) % n]}${gora[x]}` : szczyt}`;
+  const inneNiz = (x, lista) => trzyZPuli(los, x, lista);
+  const pytanie = (tresc, poprawna, dystraktory, opis) =>
+    naRysunku(oNazwie(`rysunek:${kod}:opis:${rodzaj}:${poprawna}`, tresc, poprawna, dystraktory, opis));
+  const boczneSciany = dol.map((_, x) => sciana(x));
+
+  if (rodzaj === 'krawedzBoczna') {
+    return pytanie(`Która krawędź boczna ${nazwa} wychodzi z wierzchołka ${dol[i]}?`, boczna(i),
+      [krawedz(i), krawedz(h), boczna(j)],
+      `Krawędź boczna łączy wierzchołek podstawy z ${pryzma ? 'wierzchołkiem drugiej podstawy' : 'wierzchołkiem S'}.`);
+  }
+  if (rodzaj === 'krawedzPodstawy') {
+    return pytanie(`Która krawędź ${pryzma ? 'dolnej podstawy' : 'podstawy'} ${nazwa} należy do ściany bocznej ${sciana(i)}?`, krawedz(i),
+      [boczna(i), boczna(j), pryzma ? odcinek(gora[i], gora[j]) : krawedz((i + 2) % n)],
+      `Ściana boczna ${sciana(i)} styka się z ${pryzma ? 'dolną ' : ''}podstawą wzdłuż krawędzi ${krawedz(i)}.`);
+  }
+  if (rodzaj === 'scianaBoczna') {
+    return pytanie(`Która ściana boczna ${nazwa} zawiera krawędź ${krawedz(i)}?`, sciana(i),
+      [dol.join(''), ...inneNiz(sciana(i), boczneSciany).slice(0, 2)],
+      `Ściana boczna z krawędzią ${krawedz(i)} to ${sciana(i)}; wielokąt ${dol.join('')} jest podstawą.`);
+  }
+  if (rodzaj === 'podstawa') {
+    const gorna = pryzma && los.wybierz([false, true]);
+    const poprawna = (gorna ? gora : dol).join('');
+    return pytanie(`Który wielokąt jest ${pryzma ? (gorna ? 'górną podstawą' : 'dolną podstawą') : 'podstawą'} ${nazwa}?`, poprawna,
+      inneNiz(poprawna, boczneSciany),
+      `${pryzma ? 'Podstawy graniastosłupa leżą na dole i na górze' : 'Podstawa ostrosłupa leży naprzeciw wierzchołka S'}; to wielokąt ${poprawna}.`);
+  }
+  if (pryzma) {
+    return pytanie(`Który wierzchołek górnej podstawy ${nazwa} łączy krawędź boczna z wierzchołkiem ${dol[i]}?`, gora[i],
+      [gora[j], gora[h], dol[j]], `Krawędź boczna ${boczna(i)} łączy dolną podstawę z górną.`);
+  }
+  return pytanie(`W którym punkcie schodzą się wszystkie ściany boczne ${nazwa}?`, szczyt, inneNiz(szczyt, dol),
+    'Wszystkie trójkątne ściany boczne ostrosłupa mają wspólny wierzchołek S.');
+};
+
+const GRANIASTOSLUPY_NA_POZIOMIE = [
+  { boki: [3, 5, 6], formy: ['liczba', 'liczba', 'liczba', 'boczne', 'podstawy', 'nazwa', 'sciany', 'ktora'],
+    ostroslupy: ['liczba', 'liczba', 'liczba', 'boczne', 'krawedzieBoczne', 'podstawy', 'nazwa', 'sciany'],
+    rysunki: ['g3', 'g5', 'o4'] },
+  { boki: [3, 5, 6, 7, 8], formy: ['liczba', 'odwrotnie', 'odwrotnie', 'zBocznych', 'roznica', 'nazwa'],
+    ostroslupy: ['liczba', 'odwrotnie', 'odwrotnie', 'krawedzieBoczne', 'nazwa'],
+    rysunki: ['g3', 'g5', 'g6', 'o4', 'o5', 'o6'] },
+];
+
+const graniastoslupy = generator('kl4.figury.graniastoslupy', 'figury', 'kl4.prostopadloscian', (los, poziom) => {
+  const { boki, formy: rodzaje, ostroslupy, rysunki } = GRANIASTOSLUPY_NA_POZIOMIE[poziom === 1 ? 0 : 1];
+  if (los.wybierz([false, true])) {
+    return los.wybierz([false, true])
+      ? rozpoznawanie(los, los.wybierz(Object.keys(NAZWY_BRYL)))
+      // Bez czworościanu i graniastosłupa czworokątnego: ich podstawę można wskazać na kilka sposobów.
+      : elementy(los, los.wybierz(rysunki), los.wybierz(PYTANIA_O_ELEMENTY));
+  }
+  if (los.wybierz([false, true])) {
+    // Ostrosłup czworokątny (w przeciwieństwie do graniastosłupa) nie ma odpowiednika w „prostopadloscian”.
+    return FORMY_OSTROSLUPOW[los.wybierz(ostroslupy)](los, los.wybierz([...boki, 4]));
+  }
+  return FORMY_GRANIASTOSLUPOW[los.wybierz(rodzaje)](los, los.wybierz(boki));
+});
+
+export default [katy, proste, okrag, wielokaty, obwod, pole, prostopadloscian, graniastoslupy];

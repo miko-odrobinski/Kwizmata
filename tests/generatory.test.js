@@ -217,6 +217,7 @@ const SPRAWDZ = {
     return jest(n[0] * n[0] * n[1], 'cm²');
   },
   'figury.prostopadloscian': bryly,
+  'figury.graniastoslupy': graniastoslupy,
   'dane.tabela': tabelaDanych,
   'dane.cennik': cennikDanych,
 };
@@ -372,6 +373,103 @@ function bryly(t) {
   if (t.includes('z jednego wierzchołka')) return jest(zW0.reduce((s, k) => s + n[k.wymiar], 0), 'cm');
   if (/(?:Krawędź|krawędzi) sześcianu|sześcianu o krawędzi/.test(t)) return jest(sumaKrawedzi([n[0], n[0], n[0]]), 'cm');
   return jest(sumaKrawedzi(n), 'cm');
+}
+
+// Niezależny weryfikator pytań na rysunkach: litery rysunków i nazwy wierzchołków zapisane osobno od generatora.
+function pytaniaNaRysunkach(t) {
+  const LITERY_BRYL = {
+    G: 'graniastosłup trójkątny', H: 'ostrosłup czworokątny', K: 'walec', L: 'prostopadłościan', M: 'ostrosłup trójkątny', N: 'graniastosłup pięciokątny',
+    P: 'stożek', R: 'ostrosłup pięciokątny', T: 'sześcian', U: 'graniastosłup sześciokątny', W: 'kula', Z: 'ostrosłup sześciokątny',
+  };
+  const rysunek = /rysunek oznaczony literą (\p{Lu})\?/u.exec(t);
+  if (rysunek) return napis(LITERY_BRYL[rysunek[1]]);
+
+  const [, rodzaj, nazwa] = /(graniastosłupa|ostrosłupa) ([A-Z]+)/.exec(t);
+  const pryzma = rodzaj === 'graniastosłupa';
+  const n = pryzma ? nazwa.length / 2 : nazwa.length - 1;
+  const dol = [...nazwa.slice(0, n)];
+  const gora = [...nazwa.slice(n)];
+  const nad = (x) => (pryzma ? gora[dol.indexOf(x)] : 'S');
+  const zbior = (napisy) => [...napisy].sort().join('');
+  const boczne = dol.map((x) => zbior(x + nad(x)));
+  const podstawowe = dol.map((x, i) => zbior(x + dol[(i + 1) % n]));
+  const sciany = dol.map((x, i) => {
+    const y = dol[(i + 1) % n];
+    return pryzma ? x + y + nad(y) + nad(x) : `${x}${y}S`;
+  });
+  // Odpowiedź jest poprawna, gdy ma właściwy zbiór wierzchołków i należy do właściwego rodzaju elementów.
+  const jako = (lista) => (o) => lista.some((e) => zbior(e) === zbior(o));
+  let m;
+  if ((m = /^Która krawędź boczna .* z wierzchołka (\p{Lu})\?/u.exec(t))) return jako([m[1] + nad(m[1])]);
+  if ((m = /^Która krawędź (?:dolnej )?podstawy .* należy do ściany bocznej ([A-Z]+)\?/.exec(t))) {
+    return jako(podstawowe.filter((k) => [...k].every((x) => m[1].includes(x))));
+  }
+  if ((m = /^Która ściana boczna .* zawiera krawędź ([A-Z]+)\?/.exec(t))) return jako(sciany.filter((s) => [...m[1]].every((x) => s.includes(x))));
+  if (t.startsWith('Który wielokąt jest górną podstawą')) return jako([gora.join('')]);
+  if (t.startsWith('Który wielokąt jest')) return jako([dol.join('')]);
+  if ((m = /^Który wierzchołek górnej podstawy .* z wierzchołkiem (\p{Lu})\?/u.exec(t))) return napis(nad(m[1]));
+  assert.ok(t.startsWith('W którym punkcie') && !pryzma && boczne.length === n, t);
+  return napis('S');
+}
+
+// Niezależny weryfikator ostrosłupów: model to n-kątna podstawa i jeden wierzchołek połączony z każdym jej wierzchołkiem.
+function ostroslupy(t) {
+  const RDZENIE = ['trój', 'czworo', 'pięcio', 'sześcio', 'siedmio', 'ośmio'];
+  const model = (n) => ({
+    wierzchołków: [...Array(n).keys(), 'szczyt'].length,
+    krawędzi: [...Array(n).keys()].flatMap((i) => [`p${i}`, `b${i}`]).length,
+    ścian: [...Array(n).keys(), 'podstawa'].length,
+  });
+  const nazwany = /ostrosłup (\S+?)kątny/.exec(t);
+  const n = nazwany && RDZENIE.indexOf(nazwany[1]) + 3;
+  let m;
+  if ((m = /^Ile (wierzchołków|krawędzi|ścian) ma ostrosłup/.exec(t))) return jest(model(n)[m[1]]);
+  if (t.startsWith('Ile ścian bocznych') || t.startsWith('Ile krawędzi bocznych')) return jest(n);
+  if (t.startsWith('Ile podstaw')) {
+    assert.ok(n > 3, `czworościan ma niejednoznaczną podstawę: ${t}`);
+    return jest(1);
+  }
+  if (t.startsWith('Jaki kształt')) return napis('trójkąty');
+  if (t.startsWith('Bryła ma jedną podstawę')) {
+    return napis(`ostrosłup ${/którą jest (\S+?)kąt,/.exec(t)[1]}kątny`);
+  }
+  m = /^Ostrosłup ma (\d+) (wierzchołk|krawęd|ści)\S*\. Jaki wielokąt/.exec(t);
+  assert.ok(m, t);
+  const czesc = { wierzchołk: 'wierzchołków', krawęd: 'krawędzi', ści: 'ścian' }[m[2]];
+  const pasujace = [3, 4, 5, 6, 7, 8].filter((x) => model(x)[czesc] === Number(m[1]));
+  assert.equal(pasujace.length, 1, t);
+  return napis(`${RDZENIE[pasujace[0] - 3]}kąt`);
+}
+
+// Niezależny weryfikator: elementy liczone z modelu (dwie podstawy n-kątne i krawędzie łączące je).
+function graniastoslupy(t) {
+  if (/rysunek oznaczony|krawędź|wierzchołek górnej|Który wielokąt jest|Która ściana|W którym punkcie/i.test(t) && !/^(Ile|O ile|Graniastosłup ma|Ostrosłup ma|Bryła ma)/.test(t)) return pytaniaNaRysunkach(t);
+  if (/ostrosłup|^Bryła ma jedną podstawę/i.test(t)) return ostroslupy(t);
+  const RDZENIE = ['trój', 'czworo', 'pięcio', 'sześcio', 'siedmio', 'ośmio'];
+  const model = (n) => ({
+    wierzchołków: [...Array(n).keys()].flatMap((i) => [`g${i}`, `d${i}`]).length,
+    krawędzi: [...Array(n).keys()].flatMap((i) => [`g${i}`, `d${i}`, `b${i}`]).length,
+    ścian: [...Array(n).keys(), 'góra', 'dół'].length,
+  });
+  const nazwany = /graniastosłupa? (\S+?)kątn/.exec(t);
+  const n = nazwany && RDZENIE.indexOf(nazwany[1]) + 3;
+  let m;
+  if ((m = /^Ile (wierzchołków|krawędzi|ścian) ma graniastosłup/.exec(t))) return jest(model(n)[m[1]]);
+  if (t.startsWith('Ile ścian bocznych')) return jest(n);
+  if (t.startsWith('Ile podstaw')) return jest(2);
+  if (t.startsWith('Podstawą')) {
+    const k = RDZENIE.indexOf(/jest (\S+?)kąt\./.exec(t)[1]) + 3;
+    return napis(`graniastosłup ${RDZENIE[k - 3]}kątny`);
+  }
+  if (t.startsWith('Jaki kształt')) return napis('prostokąty');
+  if (t.startsWith('Która z tych brył')) return (o) => ['prostopadłościan', 'sześcian'].includes(o);
+  if ((m = /^Graniastosłup ma (\d+) (?:ściany boczne|ścian bocznych)\. Ile ma (wierzchołków|krawędzi)/.exec(t))) return jest(model(Number(m[1]))[m[2]]);
+  if ((m = /^Graniastosłup ma (\d+) (wierzchołków|krawędzi|ścian)\. Jaki wielokąt/.exec(t))) {
+    const k = [3, 4, 5, 6, 7, 8].find((x) => model(x)[m[2]] === Number(m[1]));
+    return napis(`${RDZENIE[k - 3]}kąt`);
+  }
+  assert.ok(t.startsWith('O ile więcej krawędzi niż wierzchołków'), t);
+  return jest(model(n).krawędzi - model(n).wierzchołków);
 }
 
 // --- Weryfikatory działu Dane ---
@@ -795,7 +893,7 @@ const dostepne = (klasa, poziom) =>
 test('poziomy według klasy: przeniesione zagadnienia mają 1–2 w IV i 3 w V', () => {
   for (const poziom of [1, 2, 3]) {
     const iv = dostepne(4, poziom).map((x) => nazwaId(x.id));
-    assert.equal(iv.length, poziom === 3 ? 32 : 36);
+    assert.equal(iv.length, poziom === 3 ? 32 : 37);
     assert.deepEqual(iv.filter((n) => PRZENIESIONE.includes(n)).sort(), poziom === 3 ? [] : PRZENIESIONE);
     const v = dostepne(5, poziom).map((x) => nazwaId(x.id));
     assert.deepEqual(v.filter((n) => PRZENIESIONE.includes(n)).sort(), poziom === 3 ? PRZENIESIONE : []);

@@ -123,7 +123,8 @@ test('G5: klasa IV w rozszerzonych hasłach pozostała bez zmian (elementy bez f
 test('grafiki G4–G5: pliki istnieją, przechodzą kontrolę SVG, mają opis alternatywny, tytuł i opis w pliku, szerokość ≤ 320 px', () => {
   const uzyte = [];
   for (const id of G4_G5) {
-    for (const g of bezQ12k(haslo(id).grafiki)) {
+    // Ilustrację elementów (Q17) sprawdza encyklopedia-q17.test.js.
+    for (const g of bezQ12k(haslo(id).grafiki).filter((x) => !['elementy-bryl', 'bryly-iv'].includes(x.id))) {
       if (!g.klasy && ROZSZERZONE.includes(id)) assert.fail(`${id}/${g.id}: grafika rozszerzenia bez filtra klas`);
       const sciezka = new URL(`../public/data/encyklopedia/grafiki/${g.plik}`, import.meta.url);
       assert.ok(existsSync(sciezka), g.plik);
@@ -313,7 +314,7 @@ test('synonimy klasowe: frazy wyłącznie klasy V nie znajdują haseł w IV, ale
   const ids = (q, klasa) => [...new Set(L.wiersze(model, { ...L.pustyStan(), q, ...(klasa ? { klasa } : {}) }).flatMap((r) => r.hasla.map((h) => h.id)))];
   const BRYLY = 'bryly.rozpoznawanie-bryl', DANE = 'dane.odczytywanie-danych';
   for (const q of ['ostroslup', 'walec', 'stozek', 'kula', 'bryly obrotowe']) {
-    assert.ok(!ids(q, 4).includes(BRYLY), `IV nie znajduje: ${q}`);
+    assert.equal(ids(q, 4).includes(BRYLY), q !== 'bryly obrotowe', `IV (od Q17 także ostrosłupy, walec, stożek i kula): ${q}`);
     assert.ok(ids(q, 5).includes(BRYLY), `V znajduje: ${q}`);
     assert.ok(ids(q).includes(BRYLY), `bez klasy znajduje: ${q}`);
   }
@@ -331,7 +332,7 @@ test('synonimy klasowe: frazy wyłącznie klasy V nie znajdują haseł w IV, ale
   assert.ok(!h.synonimy.includes('walec') && h.synonimy.includes('graniastosłup'));
   const wpis = wynik.indeks.hasla.find((x) => x.id === BRYLY);
   assert.deepEqual(Object.keys(wpis.szukajKlasowe), ['4', '5', '6', '8']);
-  assert.ok(!wpis.frazyKlasowe[4].includes('walec') && wpis.frazyKlasowe[5].includes('walec'));
+  assert.ok(!wpis.frazyKlasowe[4].includes('bryly obrotowe') && wpis.frazyKlasowe[5].includes('bryly obrotowe'));
 });
 
 test('synonimy klasowe: walidator – klasa musi należeć do hasła, synonim bez duplikatu i znaczników', () => {

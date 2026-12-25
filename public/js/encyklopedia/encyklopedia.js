@@ -4,6 +4,7 @@ import { wczytajPodstawy, utworzLadowarkeHasel } from './dane.js';
 import { zbudujModel, odczytajStan, doHasha, znajdzKlase, znajdzDzial, filtryAktywne, TEMATY, RODZAJE, KLASY } from './logika.js';
 import { utworzWidok, nazwaKlasy, el } from './widok.js';
 import { utworzRenderer } from './matematyka.js';
+import { utworzNawigacje } from '../aplikacja/nawigacja-kompendium.js';
 
 const doc = document;
 const $ = (id) => doc.getElementById(id);
@@ -43,6 +44,8 @@ async function start() {
   let stan;
   let uwagi = [];
   let zKontrolki = false;
+  const nawigacja = utworzNawigacje(window);
+  const wstecz = $('enc-wstecz');
 
   function synchronizuj() {
     if (doc.activeElement !== pole.q) pole.q.value = stan.q;
@@ -63,6 +66,7 @@ async function start() {
   function odswiez(fokus) {
     ({ stan, uwagi } = odczytajStan(location.hash, model));
     synchronizuj();
+    wstecz.disabled = !nawigacja.moznaWrocic();
     doc.title = 'Kompendium matematyczne – Kwizmata';
     return widok.pokaz(stan, uwagi, { fokus, odswiez: () => odswiez(false) });
   }
@@ -82,17 +86,36 @@ async function start() {
   pole.tylko.addEventListener('change', () => ustaw({ tylko: pole.tylko.checked, ...bezWidoku }));
   $('enc-czysc').addEventListener('click', () => ustaw({ q: '', rodzaj: null, temat: null, tylko: false, klasa: null, dzial: null, ...bezWidoku }));
 
-  // Szukanie na bieżąco nie zaśmieca historii: zamiana wpisu (replaceState) i własne odświeżenie widoku.
+  // Szukanie na bieżąco nie zaśmieca historii (jeden wpis na całe szukanie) i nie zabiera fokusu z pola.
   let czas = 0;
   const szukaj = () => {
-    const nowy = doHasha(stan, { q: pole.q.value, ...bezWidoku });
-    history.replaceState(null, '', nowy === '#' ? location.pathname + location.search : nowy);
-    odswiez(false);
+    const wynik = nawigacja.szukanie(doHasha(stan, { q: pole.q.value, ...bezWidoku }));
+    if (wynik === 'cofnij') zKontrolki = true;
+    else if (wynik === 'pokaz') odswiez(false);
   };
   pole.q.addEventListener('input', () => { clearTimeout(czas); czas = setTimeout(szukaj, 200); });
   $('enc-formularz').addEventListener('submit', (e) => { e.preventDefault(); clearTimeout(czas); szukaj(); });
 
-  window.addEventListener('hashchange', () => { const f = !zKontrolki; zKontrolki = false; odswiez(f); });
+  // popstate przychodzi przy linkach, filtrach oraz Wstecz/Dalej.
+  window.addEventListener('popstate', () => {
+    clearTimeout(czas);
+    nawigacja.zapisz();
+    const f = !zKontrolki;
+    zKontrolki = false;
+    if (f) pole.q.blur(); // po cofnięciu pole pokazuje szukanie z tamtego widoku, także gdy miało fokus
+    odswiez(f);
+  });
+  wstecz.addEventListener('click', () => {
+    clearTimeout(czas);
+    if (nawigacja.wroc() === 'pokaz') odswiez(true);
+  });
+  // Nagłówek: początkowy widok wyboru klasy (bez filtrów i szukania).
+  $('enc-poczatek').addEventListener('click', (e) => {
+    clearTimeout(czas);
+    pole.q.value = '';
+    $('enc-filtry').open = false;
+    if (nawigacja.naPoczatku()) e.preventDefault();
+  });
   await odswiez(false);
   if (location.hash.includes('haslo=')) $('enc-tytul')?.focus();
 }

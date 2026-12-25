@@ -8,7 +8,7 @@ import {
 
 const program = JSON.parse(readFileSync(new URL('../public/data/program.json', import.meta.url), 'utf8'));
 const WSZYSTKIE = ['liczby', 'ulamki', 'miary', 'figury', 'dane'];
-const PRZENIESIONE = ['Zapis dziesiętny', 'Porównywanie ułamków dziesiętnych', 'Wyrażenia dwumianowane', 'Prostopadłościan'];
+const PRZENIESIONE = ['Zapis dziesiętny', 'Porównywanie ułamków dziesiętnych', 'Wyrażenia dwumianowane', 'Prostopadłościan, graniastosłupy i ostrosłupy'];
 const nazwy = (poziom) => dzialyDoWyboru(program, poziom).flatMap((d) => d.zagadnienia);
 
 test('działy i zagadnienia: poziom 3 pomija cztery przeniesione do klasy V', () => {

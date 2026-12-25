@@ -581,6 +581,7 @@
         "bryla",
         "bryly",
         "graniastoslup",
+        "graniastoslupy",
         "i",
         "krawedzi",
         "krawedzie",
@@ -588,6 +589,7 @@
         "liczba",
         "obrotowe",
         "ostroslup",
+        "ostroslupy",
         "pole",
         "powierzchni",
         "prawidlowa",
@@ -611,16 +613,20 @@
         8
       ],
       "tytulyKlasowe": {
-        "4": "Prostopadłościan i graniastosłupy",
+        "4": "Prostopadłościan, graniastosłupy i ostrosłupy",
         "8": "Graniastosłupy i ostrosłupy: rodzaje i rozpoznawanie"
       },
       "frazyKlasowe": {
         "4": [
           "graniastoslup",
+          "kula",
+          "ostroslup",
           "prostopadloscian",
-          "prostopadloscian i graniastoslupy",
+          "prostopadloscian, graniastoslupy i ostroslupy",
           "sciany, krawedzie, wierzcholki",
-          "szescian"
+          "stozek",
+          "szescian",
+          "walec"
         ],
         "5": [
           "bryly obrotowe",
@@ -661,20 +667,27 @@
           "graniastoslupy",
           "i",
           "krawedzie",
+          "kula",
+          "ostroslup",
+          "ostroslupy",
           "prostopadloscian",
           "sciany",
+          "stozek",
           "szescian",
+          "walec",
           "wierzcholki"
         ],
         "5": [
           "bryl",
           "bryly",
           "graniastoslup",
+          "graniastoslupy",
           "i",
           "krawedzie",
           "kula",
           "obrotowe",
           "ostroslup",
+          "ostroslupy",
           "prostopadloscian",
           "rozpoznawanie",
           "sciany",
@@ -686,8 +699,10 @@
         "6": [
           "bryl",
           "graniastoslup",
+          "graniastoslupy",
           "i",
           "krawedzie",
+          "ostroslupy",
           "prostopadloscian",
           "rozpoznawanie",
           "sciany",
@@ -1174,8 +1189,7 @@
       ],
       "tytulyKlasowe": {
         "4": "Odczytywanie danych z tekstu i tabel",
-        "5": "Odczytywanie danych z tabel i diagramów obrazkowych",
-        "6": "Odczytywanie danych z tabel, diagramów słupkowych i wykresów"
+        "5": "Odczytywanie danych z tabel i diagramów obrazkowych"
       },
       "frazyKlasowe": {
         "4": [
@@ -1195,11 +1209,13 @@
         ],
         "6": [
           "diagram kolowy",
+          "diagram obrazkowy",
           "diagram slupkowy",
           "interpretacja danych",
-          "odczytywanie danych z tabel, diagramow slupkowych i wykresow",
+          "odczytywanie danych z tabel, diagramow i wykresow",
           "odczytywanie tabel",
           "odczytywanie wykresu",
+          "piktogram",
           "podzialka osi",
           "tabela danych",
           "wykres liniowy",
@@ -1207,21 +1223,25 @@
         ],
         "7": [
           "diagram kolowy",
+          "diagram obrazkowy",
           "interpretacja danych",
           "interpretacja wykresu",
           "odczytywanie danych z tabel, diagramow i wykresow",
           "odczytywanie diagramu kolowego",
           "odczytywanie procentow z diagramu",
           "odczytywanie tabel",
+          "piktogram",
           "tabela danych",
           "wnioski z danych",
           "wykres liniowy",
           "wykres w ukladzie wspolrzednych"
         ],
         "8": [
+          "diagram obrazkowy",
           "interpretacja danych",
           "odczytywanie danych z tabel, diagramow i wykresow",
           "odczytywanie tabel",
+          "piktogram",
           "tabela danych"
         ]
       },
@@ -1265,11 +1285,12 @@
           "kolowy",
           "liniowy",
           "obrazkowe",
+          "obrazkowy",
           "odczytywanie",
           "osi",
+          "piktogram",
           "podzialka",
           "slupkowy",
-          "slupkowych",
           "tabel",
           "tabela",
           "w",
@@ -1292,7 +1313,9 @@
           "kolowy",
           "liniowy",
           "obrazkowe",
+          "obrazkowy",
           "odczytywanie",
+          "piktogram",
           "procentow",
           "tabel",
           "tabela",
@@ -1308,12 +1331,15 @@
         ],
         "8": [
           "danych",
+          "diagram",
           "diagramow",
           "diagramy",
           "i",
           "interpretacja",
           "obrazkowe",
+          "obrazkowy",
           "odczytywanie",
+          "piktogram",
           "tabel",
           "tabela",
           "wykresow",
@@ -2110,7 +2136,7 @@
       ],
       "tytulyKlasowe": {
         "4": "Rodzaje kątów",
-        "6": "Kąty: mierzenie, rysowanie i porównywanie"
+        "6": "Kąty: rodzaje, mierzenie, rysowanie i porównywanie"
       },
       "frazyKlasowe": {
         "4": [
@@ -2136,7 +2162,7 @@
           "kat prosty",
           "kat rozwarty",
           "katomierz",
-          "katy: mierzenie, rysowanie i porownywanie",
+          "katy: rodzaje, mierzenie, rysowanie i porownywanie",
           "miara kata w stopniach",
           "mierzenie katow",
           "porownywanie katow",
@@ -4094,8 +4120,7 @@
         "zwyklych"
       ],
       "tytulyKlasowe": {
-        "4": "Kolejność działań",
-        "6": "Wyrażenia arytmetyczne z ułamkami i liczbami całkowitymi"
+        "4": "Kolejność działań"
       },
       "frazyKlasowe": {
         "4": [
@@ -4111,9 +4136,9 @@
         "6": [
           "dzialania na ulamkach zwyklych i dziesietnych",
           "dzielenie przez ulamek",
+          "kolejnosc dzialan i wyrazenia arytmetyczne",
           "kolejnosc wykonywania dzialan",
           "nawiasy w dzialaniach",
-          "wyrazenia arytmetyczne z ulamkami i liczbami calkowitymi",
           "wyrazenia z liczbami ujemnymi",
           "wyrazenia z nawiasami",
           "wyrazenia z ulamkami"
@@ -4158,7 +4183,6 @@
         ],
         "6": [
           "arytmetyczne",
-          "calkowitymi",
           "dzialan",
           "dzialania",
           "dzialaniach",
@@ -4742,9 +4766,6 @@
         "wielocyfrowych",
         "zapis"
       ],
-      "tytulyKlasowe": {
-        "6": "Zapis i odczytywanie liczb wielocyfrowych"
-      },
       "frazyKlasowe": {
         "4": [
           "cyfry rzymskie",
@@ -4767,7 +4788,7 @@
           "rzedy i klasy liczb",
           "system dziesiatkowy",
           "wartosc cyfry w liczbie",
-          "zapis i odczytywanie liczb wielocyfrowych",
+          "zapis liczb: dziesietny i rzymski",
           "zapis slowny liczby"
         ],
         "8": [
@@ -4805,6 +4826,7 @@
         "6": [
           "cyfry",
           "dziesiatkowy",
+          "dziesietny",
           "i",
           "klasy",
           "liczb",
@@ -4814,6 +4836,7 @@
           "miliony",
           "odczytywanie",
           "rzedy",
+          "rzymski",
           "rzymskie",
           "slowny",
           "system",
@@ -6153,7 +6176,7 @@
         8
       ],
       "tytulyKlasowe": {
-        "6": "Kwadraty i sześciany ułamków i liczb mieszanych"
+        "6": "Kwadraty i sześciany liczb naturalnych i ułamków"
       },
       "frazyKlasowe": {
         "4": [
@@ -6172,7 +6195,7 @@
           "kwadrat liczby",
           "kwadrat liczby mieszanej",
           "kwadrat ulamka",
-          "kwadraty i szesciany ulamkow i liczb mieszanych",
+          "kwadraty i szesciany liczb naturalnych i ulamkow",
           "objetosc szescianu o krawedzi ulamkowej",
           "pole kwadratu o boku ulamkowym",
           "potega liczby naturalnej",
@@ -6237,8 +6260,8 @@
           "liczb",
           "liczby",
           "mieszanej",
-          "mieszanych",
           "naturalnej",
+          "naturalnych",
           "o",
           "objetosc",
           "pole",
@@ -8600,7 +8623,8 @@
       ],
       "tytulyKlasowe": {
         "5": "Ułamek danej liczby",
-        "6": "Liczba na podstawie jej części i zmiana o część"
+        "6": "Ułamek liczby, liczba na podstawie jej części i zmiana o część",
+        "8": "Ułamek liczby, liczba na podstawie jej części i zmiana o część"
       },
       "frazyKlasowe": {
         "5": [
@@ -8612,20 +8636,20 @@
         "6": [
           "czesc liczby",
           "liczba na podstawie czesci",
-          "liczba na podstawie jej czesci i zmiana o czesc",
           "obliczanie calosci z czesci",
           "obliczanie ulamka liczby",
           "obnizka o ulamek ceny",
           "pomniejszanie o ulamek liczby",
           "powiekszanie o ulamek liczby",
           "ulamek danej liczby",
+          "ulamek liczby, liczba na podstawie jej czesci i zmiana o czesc",
           "ulamek z liczby"
         ],
         "8": [
           "czesc liczby",
           "obliczanie ulamka liczby",
           "ulamek danej liczby",
-          "ulamek liczby i liczba na podstawie jej czesci",
+          "ulamek liczby, liczba na podstawie jej czesci i zmiana o czesc",
           "ulamek z liczby"
         ]
       },
@@ -8677,7 +8701,8 @@
           "powiekszanie",
           "ulamek",
           "ulamka",
-          "z"
+          "z",
+          "zmiana"
         ]
       }
     },

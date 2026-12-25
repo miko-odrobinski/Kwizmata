@@ -106,13 +106,17 @@ test('Q12h: nowe hasła – zgodne z katalogiem, klasa VI, wszystkie elementy z 
   }
 });
 
+// Q17: opis diagramów obrazkowych (dotąd tylko klasa V) obejmuje też VI–VIII – te elementy są wspólne, nie kopiowane.
+const PIKTOGRAMY_Q17 = ['b3', 'b4', 'b5', 'k5', 'k6', 'p3', 'p4', 'e3', 'e4', 'e5', 'piktogram'];
+const zQ17 = (h, e) => h.id === 'dane.odczytywanie-danych' && PIKTOGRAMY_Q17.includes(e.id);
+
 test('Q12h: hasła rozszerzone o nową treść – klasa VI dodana, nowe elementy tylko z klasą [6], pełna treść', () => {
   for (const id of ROZSZERZONE_Z_TRESCIA) {
     const h = poId.get(id);
     assert.ok(h.klasy.includes(6) && h.klasy.length > 1, id);
     const nowe = [...h.bloki, ...(h.wzory ?? []), ...(h.kroki ?? []), ...h.przyklady, ...(h.typoweBledy ?? [])].filter((e) => e.klasy?.includes(6));
     assert.ok(nowe.length >= 8, `${id}: treść klasy VI`);
-    for (const e of nowe) assert.deepEqual(e.klasy, [6], `${id}/${e.id}: element klasy VI nie może należeć też do IV–V`);
+    for (const e of nowe.filter((x) => !zQ17(h, x))) assert.deepEqual(e.klasy, [6], `${id}/${e.id}: element klasy VI nie może należeć też do IV–V`);
     assert.ok(h.przyklady.filter((e) => e.klasy?.includes(6)).length >= 3, `${id}: ≥3 przykłady VI`);
     assert.ok((h.typoweBledy ?? []).filter((e) => e.klasy?.includes(6)).length >= 3, `${id}: ≥3 błędy VI`);
     assert.ok(h.bloki.filter((b) => b.klasy?.includes(6)).length >= 2, `${id}: wyjaśnienie VI`);
@@ -207,7 +211,7 @@ test('Q12h: wyszukiwanie w interfejsie – frazy klasy VI znajdują hasła w VI,
 // ---------- grafiki ----------
 
 test('Q12h: grafiki klasy VI – pliki istnieją, są poprawne, mają opis, podpis w pliku i mieszczą się w 320 px', () => {
-  const grafiki = wynik.hasla.flatMap((h) => bezQ12kVI(h.grafiki).filter((g) => g.klasy?.includes(6)).map((g) => ({ h, g }))); // Q12k-FIX W1: rysunki wspólne dla klas IV–VI liczy tests/encyklopedia-q12k.test.js
+  const grafiki = wynik.hasla.flatMap((h) => bezQ12kVI(h.grafiki).filter((g) => g.klasy?.includes(6) && !zQ17(h, g)).map((g) => ({ h, g }))); // Q12k-FIX W1: rysunki wspólne dla klas IV–VI liczy tests/encyklopedia-q12k.test.js
   assert.equal(grafiki.length, 20, 'liczba grafik klasy VI');
   const pliki = new Set();
   for (const { h, g } of grafiki) {

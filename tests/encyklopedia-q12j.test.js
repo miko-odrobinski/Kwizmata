@@ -173,7 +173,7 @@ test('Q12j: nazwy klasowe tytułów, synonimów i streszczeń dotyczą tylko kla
     for (const k of Object.keys(h.streszczenie ?? {})) assert.ok(h.klasy.includes(Number(k)), `${h.id}: streszczenie ${k}`);
   }
   assert.equal(poId.get('bryly.rozpoznawanie-bryl').tytulyKlasowe[8], 'Graniastosłupy i ostrosłupy: rodzaje i rozpoznawanie');
-  assert.equal(poId.get('bryly.rozpoznawanie-bryl').tytulyKlasowe[4], 'Prostopadłościan i graniastosłupy');
+  assert.equal(poId.get('bryly.rozpoznawanie-bryl').tytulyKlasowe[4], 'Prostopadłościan, graniastosłupy i ostrosłupy');
 });
 
 // ---------- izolacja klas IV–VII ----------

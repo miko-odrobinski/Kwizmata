@@ -405,7 +405,7 @@
       "id": "bryly.rozpoznawanie-bryl",
       "tytul": "Prostopadłościan i rozpoznawanie brył",
       "tytulyKlasowe": {
-        "4": "Prostopadłościan i graniastosłupy",
+        "4": "Prostopadłościan, graniastosłupy i ostrosłupy",
         "8": "Graniastosłupy i ostrosłupy: rodzaje i rozpoznawanie"
       },
       "temat": "bryly",
@@ -421,6 +421,7 @@
         "kl5.rozpoznawanie-bryl"
       ],
       "wymaganiaPodstawy": [
+        "M.IV-VI.4.18",
         "M.IV-VI.4.19",
         "M.IV-VI.X.1",
         "M.IV-VI.X.2",
@@ -436,6 +437,12 @@
         "ściany, krawędzie, wierzchołki"
       ],
       "synonimyKlasowe": {
+        "4": [
+          "ostrosłup",
+          "walec",
+          "stożek",
+          "kula"
+        ],
         "5": [
           "ostrosłup",
           "walec",
@@ -477,6 +484,7 @@
           "rodzaj": "definicja",
           "tekst": "Ostrosłup ma jedną podstawę (wielokąt) i ściany boczne będące trójkątami, które schodzą się w jednym wierzchołku. Ostrosłup, którego podstawa ma $n$ boków, ma $n+1$ ścian, $2n$ krawędzi i $n+1$ wierzchołków.",
           "klasy": [
+            4,
             5
           ]
         },
@@ -493,6 +501,7 @@
           "rodzaj": "tekst",
           "tekst": "Prostopadłościan to graniastosłup prosty, którego podstawą jest prostokąt. Sześcian to prostopadłościan, którego wszystkie krawędzie są równe, więc sześcian jest też graniastosłupem.",
           "klasy": [
+            4,
             5
           ]
         },
@@ -501,7 +510,24 @@
           "rodzaj": "wskazowka",
           "tekst": "Rozpoznając bryłę, sprawdź: czy ściany są płaskie, ile jest podstaw i jaki kształt mają ściany boczne (prostokąty – graniastosłup, trójkąty – ostrosłup).",
           "klasy": [
+            4,
             5
+          ]
+        },
+        {
+          "id": "b8",
+          "rodzaj": "definicja",
+          "tekst": "Walec ma dwie podstawy w kształcie koła i zakrzywioną powierzchnię boczną. Stożek ma jedną podstawę w kształcie koła i jeden wierzchołek. Kula jest okrągła z każdej strony i nie ma podstaw, krawędzi ani wierzchołków.",
+          "klasy": [
+            4
+          ]
+        },
+        {
+          "id": "b9",
+          "rodzaj": "tekst",
+          "tekst": "Na rysunku wierzchołki oznaczamy literami. Krawędź nazywamy dwiema literami jej końców (np. AB), a ścianę – literami jej wierzchołków (np. ABS). Krawędzie podstawy leżą w podstawie, a krawędzie boczne łączą dwie podstawy graniastosłupa albo podstawę z wierzchołkiem ostrosłupa. Linią przerywaną rysujemy krawędzie niewidoczne.",
+          "klasy": [
+            4
           ]
         },
         {
@@ -602,6 +628,7 @@
           ],
           "odpowiedz": "$7$ wierzchołków, $12$ krawędzi i $7$ ścian.",
           "klasy": [
+            4,
             5
           ]
         },
@@ -768,6 +795,7 @@
           "blad": "Przyjęcie, że ściany boczne ostrosłupa są prostokątami.",
           "poprawnie": "Ściany boczne ostrosłupa są trójkątami. Prostokątne ściany boczne ma graniastosłup prosty.",
           "klasy": [
+            4,
             5
           ]
         },
@@ -831,6 +859,15 @@
           ]
         },
         {
+          "id": "bryly-iv",
+          "plik": "bryly/bryly-rozne.svg",
+          "opis": "Sześć brył: prostopadłościan, graniastosłup trójkątny, ostrosłup czworokątny, walec, stożek i kula. Prostopadłościan, graniastosłup i ostrosłup mają płaskie ściany, a walec, stożek i kula mają powierzchnie zakrzywione.",
+          "podpis": "Wybrane bryły i ich nazwy.",
+          "klasy": [
+            4
+          ]
+        },
+        {
           "id": "bryly",
           "plik": "bryly/bryly-rozne.svg",
           "opis": "Sześć brył: prostopadłościan, graniastosłup trójkątny, ostrosłup czworokątny, walec, stożek i kula. Prostopadłościan, graniastosłup i ostrosłup mają płaskie ściany, a walec, stożek i kula mają powierzchnie zakrzywione.",
@@ -839,6 +876,15 @@
             5,
             6,
             8
+          ]
+        },
+        {
+          "id": "elementy-bryl",
+          "plik": "bryly/elementy-graniastoslupa-ostroslupa.svg",
+          "opis": "Po lewej graniastosłup trójkątny ABCDEF o podstawach ABC i DEF. Po prawej ostrosłup czworokątny ABCDS o podstawie ABCD i wierzchołku S. Krawędzie niewidoczne są przerywane.",
+          "podpis": "Wierzchołki oznaczone literami: wskaż podstawy, ściany boczne i krawędzie.",
+          "klasy": [
+            4
           ]
         }
       ],

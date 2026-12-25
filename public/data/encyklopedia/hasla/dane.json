@@ -6,8 +6,7 @@
       "tytul": "Odczytywanie danych z tabel, diagramów i wykresów",
       "tytulyKlasowe": {
         "4": "Odczytywanie danych z tekstu i tabel",
-        "5": "Odczytywanie danych z tabel i diagramów obrazkowych",
-        "6": "Odczytywanie danych z tabel, diagramów słupkowych i wykresów"
+        "5": "Odczytywanie danych z tabel i diagramów obrazkowych"
       },
       "temat": "dane",
       "typ": "metoda",
@@ -35,12 +34,15 @@
         "interpretacja danych"
       ],
       "synonimyKlasowe": {
+        "8": ["diagram obrazkowy", "piktogram"],
         "5": [
           "diagram obrazkowy",
           "piktogram",
           "legenda diagramu"
         ],
         "6": [
+          "diagram obrazkowy",
+          "piktogram",
           "diagram słupkowy",
           "wykres liniowy",
           "odczytywanie wykresu",
@@ -49,6 +51,8 @@
           "zmiany w czasie"
         ],
         "7": [
+          "diagram obrazkowy",
+          "piktogram",
           "diagram kołowy",
           "odczytywanie diagramu kołowego",
           "wykres w układzie współrzędnych",
@@ -77,7 +81,10 @@
           "rodzaj": "definicja",
           "tekst": "Diagram obrazkowy (piktogram) przedstawia dane za pomocą obrazków lub symboli. Legenda mówi, ile oznacza jeden symbol, np. jeden krążek to $10$ książek. Połowa symbolu oznacza połowę tej liczby.",
           "klasy": [
-            5
+            5,
+            6,
+            7,
+            8
           ]
         },
         {
@@ -85,7 +92,10 @@
           "rodzaj": "tekst",
           "tekst": "Aby odczytać wartość, policz symbole i pomnóż przez liczbę z legendy. Połówkę symbolu dodaj osobno. Np. $4$ krążki i pół krążka to $4\\cdot 10+5=45$ książek.",
           "klasy": [
-            5
+            5,
+            6,
+            7,
+            8
           ]
         },
         {
@@ -93,7 +103,10 @@
           "rodzaj": "wskazowka",
           "tekst": "Zawsze zacznij od legendy: ten sam rysunek znaczy co innego, gdy jeden symbol oznacza $10$ elementów, a co innego, gdy oznacza $2$.",
           "klasy": [
-            5
+            5,
+            6,
+            7,
+            8
           ]
         },
         {
@@ -192,7 +205,10 @@
           "id": "k5",
           "tekst": "Przy diagramie obrazkowym przeczytaj legendę: ile oznacza jeden symbol i jego połowa.",
           "klasy": [
-            5
+            5,
+            6,
+            7,
+            8
           ]
         },
         {
@@ -203,7 +219,10 @@
           "id": "k6",
           "tekst": "Policz symbole w wierszu, pomnóż przez wartość jednego symbolu i dodaj połówki.",
           "klasy": [
-            5
+            5,
+            6,
+            7,
+            8
           ]
         },
         {
@@ -301,7 +320,10 @@
           ],
           "odpowiedz": "We wtorek wypożyczono $45$ książek.",
           "klasy": [
-            5
+            5,
+            6,
+            7,
+            8
           ]
         },
         {
@@ -320,7 +342,10 @@
           ],
           "odpowiedz": "W piątek wypożyczono o $20$ książek więcej.",
           "klasy": [
-            5
+            5,
+            6,
+            7,
+            8
           ]
         },
         {
@@ -568,7 +593,10 @@
           "blad": "Odczytanie liczby symboli jako liczby elementów, bez uwzględnienia legendy.",
           "poprawnie": "Pomnóż liczbę symboli przez wartość jednego symbolu: $4{,}5$ krążka to $45$ książek, a nie $4{,}5$ książki.",
           "klasy": [
-            5
+            5,
+            6,
+            7,
+            8
           ]
         },
         {
@@ -576,7 +604,10 @@
           "blad": "Pominięcie połówki symbolu albo policzenie jej jak pełnego symbolu.",
           "poprawnie": "Połowa symbolu oznacza połowę wartości jednego symbolu.",
           "klasy": [
-            5
+            5,
+            6,
+            7,
+            8
           ]
         },
         {
@@ -584,7 +615,10 @@
           "blad": "Porównywanie dwóch diagramów tylko po liczbie symboli, gdy mają różne legendy.",
           "poprawnie": "Najpierw zamień liczbę symboli na liczbę elementów według legendy każdego diagramu.",
           "klasy": [
-            5
+            5,
+            6,
+            7,
+            8
           ]
         },
         {
@@ -672,7 +706,10 @@
           "opis": "Diagram obrazkowy. Jeden pełny krążek oznacza 10 książek, a pół krążka 5 książek. W poniedziałek 3 krążki, czyli 30 książek, we wtorek 4 i pół krążka, czyli 45 książek, w środę 2 krążki, czyli 20 książek, w czwartek 3 i pół krążka, czyli 35 książek, w piątek 5 krążków, czyli 50 książek.",
           "podpis": "Diagram obrazkowy: $1$ krążek to $10$ książek, pół krążka to $5$ książek.",
           "klasy": [
-            5
+            5,
+            6,
+            7,
+            8
           ]
         },
         {

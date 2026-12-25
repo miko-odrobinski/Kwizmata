@@ -24,7 +24,12 @@
   text-decoration: none;
   overflow-wrap: anywhere;
 }
-.enc-menu { border-color: var(--obrys); color: var(--tekst-pomocniczy); margin: 0 0 8px; }
+.enc-menu { border-color: var(--obrys); color: var(--tekst-pomocniczy); margin: 0; }
+/* Q17: nagłówek prowadzi do wyboru klas; na dole „← Wróć” i „Menu” obok siebie */
+.enc-poczatek { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; color: inherit; text-decoration: none; }
+.enc-dol { display: flex; gap: 8px; margin: 20px 0 8px; }
+.enc-dol .enc-menu { flex: 1 1 0; width: auto; min-height: 48px; margin: 0; justify-content: center; text-align: center; cursor: pointer; }
+.enc-dol .enc-menu:disabled { opacity: 0.45; cursor: default; }
 .enc-przycisk { justify-content: center; width: 100%; margin: 10px 0 0; cursor: pointer; }
 .enc-karta, .enc-wiersz { flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; }
 .enc-karta small, .enc-wiersz small { flex-basis: 100%; color: var(--tekst-pomocniczy); font-weight: 400; }
@@ -103,7 +108,6 @@
 .enc-przyklad, .enc-blad { margin: 10px 0; padding: 10px 14px; border: 1px solid var(--linia); border-radius: 6px; background: var(--panel); }
 .enc-przyklad h4 { margin: 0 0 6px; }
 .enc-przyklad p, .enc-blad p { margin: 6px 0; }
-.enc-wroc { margin-top: 20px; }
 
 @media (min-width: 480px) {
   .enc-lista.enc-karty { grid-template-columns: 1fr 1fr; }

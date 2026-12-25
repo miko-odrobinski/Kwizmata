@@ -7,6 +7,7 @@ import {
 } from './aplikacja/logika.js';
 import { utworzWyjscie, utworzStraznika } from './aplikacja/wyjscie.js';
 import { pozycjeZagadnien } from './encyklopedia/powiazania.js';
+import { czesciRysunku, odpowiedzLiterowa } from './generatory/rysunki.js';
 
 const LITERY = ['A', 'B', 'C', 'D'];
 const $ = (id) => document.getElementById(id);
@@ -164,6 +165,7 @@ function kartaPytania(pytanie, i) {
   const karta = element('fieldset', 'question');
   karta.id = `pytanie-${i}`;
   karta.append(element('legend', '', `Pytanie ${i + 1} z ${pytania.length}`), wzor('p', 'tresc', pytanie.tresc));
+  karta.append(...czesciRysunku(pytanie, element));
   pytanie.odpowiedzi.forEach((odpowiedz, j) => {
     const etykieta = element('label', 'wybor option-line');
     const input = element('input');
@@ -171,7 +173,8 @@ function kartaPytania(pytanie, i) {
     input.name = `odp-${i}`;
     input.value = String(j);
     input.autocomplete = 'off';
-    etykieta.append(input, element('strong', 'litera', LITERY[j]), wzor('span', '', odpowiedz));
+    etykieta.append(input, element('strong', 'litera', LITERY[j]),
+      odpowiedzLiterowa(pytanie.klucz, odpowiedz, element) ?? wzor('span', '', odpowiedz));
     karta.append(etykieta);
   });
   return karta;

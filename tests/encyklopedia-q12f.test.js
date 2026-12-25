@@ -110,7 +110,7 @@ test('haslaKlasy: tylko hasła przypisane do klasy, bez duplikatów, z tytułem 
   assert.equal(L.haslaKlasy(model, stan(7)).length, 42, 'klasa VII: hasła Q12i (pełne pokrycie klasy VII)');
   assert.equal(L.haslaKlasy(model, stan(8)).length, 63, 'klasa VIII: hasła Q12j (pełne pokrycie klasy VIII)');
   const bryly = L.haslaKlasy(model, stan(4)).find((x) => x.haslo.id === 'bryly.rozpoznawanie-bryl');
-  assert.equal(bryly.tytul, 'Prostopadłościan i graniastosłupy');
+  assert.equal(bryly.tytul, 'Prostopadłościan, graniastosłupy i ostrosłupy');
   assert.notEqual(bryly.tytul, bryly.haslo.tytul);
 });
 
@@ -139,7 +139,7 @@ test('widok klasy IV → Hasła: tytuły klasowe, linki tylko do istniejących h
   await v.pokaz('#klasa=4&widok=hasla');
   const t = v.korzen.textContent;
   assert.match(t, /Klasa IV – hasła/);
-  assert.match(t, /Prostopadłościan i graniastosłupy/);
+  assert.match(t, /Prostopadłościan, graniastosłupy i ostrosłupy/);
   assert.doesNotMatch(t, /Prostopadłościan i rozpoznawanie brył/);
   assert.doesNotMatch(t, /Grafika w przygotowaniu/); // Q12k-FIX W1: wszystkie hasła klasy IV z wymaganą grafiką mają rysunek
   const idy = hrefy(v.korzen).map(idZHrefu).filter(Boolean);
@@ -199,7 +199,7 @@ test('strona hasła: grafika i planowane wymagania są opisane, hasło bez oznac
 test('linkiZagadnienia: tylko z mapy, tylko gotowe hasła, globalne id w #haslo, tytuł klasowy', () => {
   const l = linkiZagadnienia(mapa, indeks, 4, 'kl4.prostopadloscian');
   assert.deepEqual(l.map((x) => x.id), ['bryly.rozpoznawanie-bryl']);
-  assert.equal(l[0].tytul, 'Prostopadłościan i graniastosłupy');
+  assert.equal(l[0].tytul, 'Prostopadłościan, graniastosłupy i ostrosłupy');
   assert.equal(l[0].href, 'encyklopedia.html#haslo=bryly.rozpoznawanie-bryl&klasa=4&zag=kl4.prostopadloscian');
   assert.equal(adresHasla('a.b', 5), 'encyklopedia.html#haslo=a.b&klasa=5');
   assert.deepEqual(linkiZagadnienia(mapa, indeks, 5, 'kl4.prostopadloscian').map((x) => x.id), ['bryly.rozpoznawanie-bryl'], 'klasa V ma to hasło od G5');

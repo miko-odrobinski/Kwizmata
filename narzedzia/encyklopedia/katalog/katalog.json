@@ -314,6 +314,7 @@
       },
       "wymagania": {
         "pp2026": [
+          "M.IV-VI.4.18",
           "M.IV-VI.4.19"
         ],
         "pp2017": [
@@ -330,6 +331,7 @@
         "pp2017": []
       },
       "wymaganiaPodstawy": [
+        "M.IV-VI.4.18",
         "M.IV-VI.4.19",
         "M.IV-VI.X.1",
         "M.IV-VI.X.2",

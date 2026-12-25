@@ -1753,7 +1753,8 @@
       "tytul": "Ułamek liczby i liczba na podstawie jej części",
       "tytulyKlasowe": {
         "5": "Ułamek danej liczby",
-        "6": "Liczba na podstawie jej części i zmiana o część"
+        "6": "Ułamek liczby, liczba na podstawie jej części i zmiana o część",
+        "8": "Ułamek liczby, liczba na podstawie jej części i zmiana o część"
       },
       "temat": "ulamki",
       "typ": "metoda",

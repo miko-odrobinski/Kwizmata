@@ -13,7 +13,7 @@
 </head>
 <body>
   <main class="quiz-container enc" id="enc">
-    <h1>Kompendium matematyczne</h1>
+    <h1><a id="enc-poczatek" class="enc-poczatek" href="#" title="Wybór klasy">Kompendium matematyczne</a></h1>
 
     <form id="enc-formularz" class="enc-formularz" role="search" autocomplete="off">
       <label for="enc-q">Szukaj (tytuł, synonim, temat)</label>
@@ -40,7 +40,10 @@
       <noscript><p class="enc-komunikat">Kompendium wymaga włączonego JavaScriptu.</p></noscript>
     </div>
 
-    <a class="do-menu enc-menu" href="index.html">‹ Wróć do menu</a>
+    <nav class="enc-dol" aria-label="Nawigacja Kompendium">
+      <button type="button" id="enc-wstecz" class="enc-menu" disabled>← Wróć</button>
+      <a class="do-menu enc-menu" href="index.html">Menu</a>
+    </nav>
   </main>
   <script type="module" src="js/encyklopedia/encyklopedia.js"></script>
 </body>

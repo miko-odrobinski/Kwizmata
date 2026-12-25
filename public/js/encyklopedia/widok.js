@@ -375,7 +375,6 @@ export function utworzWidok({ doc, model, renderer, ladowarka, korzen, stanEl })
     const miejsce = el(doc, 'div', { atr: { 'aria-busy': 'true' } });
     miejsce.appendChild(komunikat('Ładowanie hasła…', { rola: 'status' }));
     wrap.appendChild(miejsce);
-    wrap.appendChild(link(stan, { haslo: null }, '‹ Wróć do listy', { klasa: 'enc-przycisk enc-wroc' }));
     // Treść ładuje się na żądanie; wynik trafia do `miejsce`, jeśli widok jest wciąż aktualny.
     ladowarka.haslo(stan.haslo).then((h) => {
       if (moj !== numer) return;

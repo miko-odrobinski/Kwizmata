@@ -517,6 +517,38 @@ html:has(#ekran-quiz:not([hidden])) { scroll-padding-top: 84px; }
   white-space: pre-line;
 }
 
+.question .rysunek {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  margin: 0 auto 14px;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.wersja-tekstowa {
+  margin: 0 0 6px;
+}
+
+.wersja-tekstowa summary {
+  min-height: 48px;
+  color: var(--jasne-zloto);
+}
+
+.wersja-tekstowa p {
+  color: var(--tekst);
+}
+
+.tylko-dla-czytnika {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 .option-line {
   margin-top: 10px;
 }

@@ -158,10 +158,13 @@
       "opis": "obwód wielokąta",
       "pokrycie": "pełne"
     },
+    "M.IV-VI.4.18": {
+      "opis": "rozpoznawanie ostrosłupa, graniastosłupa (w tym prostopadłościanu i sześcianu), walca, stożka i kuli",
+      "pokrycie": "pełne"
+    },
     "M.IV-VI.4.19": {
-      "opis": "wierzchołki, krawędzie i ściany graniastosłupów",
-      "pokrycie": "częściowe",
-      "pomija": "ostrosłupy i inne graniastosłupy, ściany boczne i podstawy"
+      "opis": "wierzchołki, krawędzie, ściany boczne i podstawy graniastosłupów i ostrosłupów",
+      "pokrycie": "pełne"
     },
     "M.IV-VI.4.21": {
       "opis": "pole powierzchni prostopadłościanu",
@@ -422,7 +425,7 @@
         },
         {
           "id": "miary",
-          "nazwa": "Miary",
+          "nazwa": "Miary i oszczędzanie",
           "zagadnienia": [
             {
               "id": "kl4.dlugosc",
@@ -568,7 +571,7 @@
             },
             {
               "id": "kl4.pole-prostokata",
-              "nazwa": "Pole prostokąta",
+              "nazwa": "Pole prostokąta i kwadratu",
               "rodzaj": "obowiązkowe",
               "generatory": [
                 "kl4.figury.pole-prostokata"
@@ -579,12 +582,14 @@
             },
             {
               "id": "kl4.prostopadloscian",
-              "nazwa": "Prostopadłościan",
+              "nazwa": "Prostopadłościan, graniastosłupy i ostrosłupy",
               "rodzaj": "obowiązkowe",
               "generatory": [
-                "kl4.figury.prostopadloscian"
+                "kl4.figury.prostopadloscian",
+                "kl4.figury.graniastoslupy"
               ],
               "wymagania": [
+                "M.IV-VI.4.18",
                 "M.IV-VI.4.19"
               ],
               "poziomy": [
