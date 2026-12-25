@@ -1,4 +1,4 @@
-name: Deploy Kwizmata to GitHub Pages
+name: Deploy Kwizmanta to GitHub Pages
 
 on:
   push:

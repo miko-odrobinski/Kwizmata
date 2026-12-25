@@ -49,3 +49,11 @@ test('menu w Quizie i Kompendium prowadzi do menu matematyki', () => {
   assert.doesNotMatch(quiz, /index\.html/);
   assert.match(plik('encyklopedia.html'), /<a class="do-menu enc-menu" href="matematyka\.html">Menu<\/a>/);
 });
+
+test('strona główna: trzy przedmioty mają ten sam złoty styl ze wspólnych klas', () => {
+  const klasy = [...plik('index.html').matchAll(/<a href="[^"]+" class="([^"]*)"/g)].map((m) => m[1]);
+  assert.deepEqual(klasy, Array(3).fill('menu-button glowny'));
+  const css = plik('css/style.css');
+  assert.match(css, /\.menu-button\.glowny\s*\{[^}]*background-color:\s*var\(--zloto\)/);
+  assert.match(css, /\.glowny:hover:not\(:disabled\)\s*\{[^}]*background-color:\s*var\(--jasne-zloto\)/);
+});

@@ -6,28 +6,28 @@ import { join } from 'node:path';
 const korzen = new URL('../', import.meta.url);
 const plik = (n) => readFileSync(new URL(n, korzen), 'utf8');
 
-test('marka: wszystkie strony i nagłówek mówią „Kwizmata”, z podpisem autora', () => {
-  assert.match(plik('index.html'), /<title>Kwizmata – matematyka, fizyka, chemia<\/title>/);
-  assert.match(plik('public/index.html'), /<title>Kwizmata – matematyka, fizyka, chemia<\/title>/);
-  assert.match(plik('public/index.html'), /<h1>Kwizmata<\/h1>/);
+test('marka: wszystkie strony i nagłówek mówią „Kwizmanta”, z podpisem autora', () => {
+  assert.match(plik('index.html'), /<title>Kwizmanta – matematyka, fizyka, chemia<\/title>/);
+  assert.match(plik('public/index.html'), /<title>Kwizmanta – matematyka, fizyka, chemia<\/title>/);
+  assert.match(plik('public/index.html'), /<h1>Kwizmanta<\/h1>/);
   assert.match(plik('public/index.html'), /by Miko Odrobiński/);
-  assert.match(plik('public/quiz.html'), /<title>Kwizmata – quiz<\/title>/);
-  assert.match(plik('public/encyklopedia.html'), /<title>Kompendium matematyczne – Kwizmata<\/title>/);
-  assert.match(plik('public/js/encyklopedia/encyklopedia.js'), /'Kompendium matematyczne – Kwizmata'/);
-  assert.match(plik('README.md'), /^# Kwizmata/);
-  assert.equal(JSON.parse(plik('package.json')).name, 'kwizmata');
+  assert.match(plik('public/quiz.html'), /<title>Kwizmanta – quiz<\/title>/);
+  assert.match(plik('public/encyklopedia.html'), /<title>Kompendium matematyczne – Kwizmanta<\/title>/);
+  assert.match(plik('public/js/encyklopedia/encyklopedia.js'), /'Kompendium matematyczne – Kwizmanta'/);
+  assert.match(plik('README.md'), /^# Kwizmanta/);
+  assert.match(plik('README.md'), /github\.io\/Kwizmanta\//);
+  assert.equal(JSON.parse(plik('package.json')).name, 'kwizmanta');
 });
 
-test('marka: w kodzie i dokumentacji nie został stary tytuł „Quizwanie” (poza adresem repozytorium)', () => {
+test('marka: w plikach projektu nie zostały poprzednie nazwy ani stare repozytorium', () => {
   const trafienia = [];
   const przejdz = (dir) => {
     for (const n of readdirSync(new URL(dir, korzen))) {
       if (['node_modules', '.git', 'tests'].includes(n)) continue;
       const sciezka = join(dir, n);
       if (statSync(new URL(sciezka, korzen)).isDirectory()) { przejdz(`${sciezka}/`); continue; }
-      if (!/\.(html|js|css|json|md|svg)$/.test(n)) continue;
-      const linie = plik(sciezka).split('\n').filter((l) => /quizwani/i.test(l) && !l.includes('github.io/quizwanie/'));
-      if (linie.length) trafienia.push(sciezka);
+      if (!/\.(html|js|css|json|md|svg|yml)$/.test(n)) continue;
+      if (/kwizma(?!n)|quizwani|quiz-matematyka/i.test(plik(sciezka))) trafienia.push(sciezka);
     }
   };
   przejdz('./');

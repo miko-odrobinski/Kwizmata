@@ -11,7 +11,7 @@
     "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/996/text.pdf",
     "urlStosowania": "https://api.sejm.gov.pl/eli/acts/DU/2026/378/text.pdf"
   },
-  "uwagaPodzial": "Podstawa programowa określa wymagania fizyki łącznie dla klas VII–VIII. Podział na klasy w Kwizmacie jest dydaktyczny, a nie urzędowy.",
+  "uwagaPodzial": "Podstawa programowa określa wymagania fizyki łącznie dla klas VII–VIII. Podział na klasy w Kwizmancie jest dydaktyczny, a nie urzędowy.",
   "wymagania": {
     "F.VII-VIII.I.1": {
       "opis": "wyodrębnianie informacji z tekstów, tabel, diagramów, wykresów i schematów"

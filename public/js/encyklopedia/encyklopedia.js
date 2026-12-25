@@ -68,7 +68,7 @@ async function start() {
     ({ stan, uwagi } = odczytajStan(location.hash, model));
     synchronizuj();
     wstecz.disabled = !nawigacja.moznaWrocic();
-    doc.title = doc.body.dataset.tytul ?? 'Kompendium matematyczne – Kwizmata';
+    doc.title = doc.body.dataset.tytul ?? 'Kompendium matematyczne – Kwizmanta';
     return widok.pokaz(stan, uwagi, { fokus, odswiez: () => odswiez(false) });
   }
 

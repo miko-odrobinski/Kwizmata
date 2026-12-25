@@ -1,4 +1,4 @@
-# Kwizmata
+# Kwizmanta
 
 Quizy i kompendia dla uczniów szkoły podstawowej (matematyka dla klas IV, V, VI, VII i VIII oraz fizyka i chemia dla klas VII i VIII), do ćwiczeń na telefonie i komputerze. Strona statyczna: bez serwera aplikacji, kont i zbierania danych.
 
@@ -33,19 +33,19 @@ Poniższy opis dotyczy matematyki.
 ## Fizyka (klasy VII–VIII)
 
 - Podstawa programowa 2017 w brzmieniu nadanym rozporządzeniem z 2024 r. (Dz.U. 2024 poz. 996). Klasy VII–VIII uczą się według niej także po 2026 r. na mocy przepisów przejściowych (Dz.U. 2026 poz. 378).
-- Podstawa określa wymagania łącznie dla klas VII–VIII. **Podział na klasy VII i VIII jest propozycją Kwizmaty, a nie podziałem urzędowym.**
+- Podstawa określa wymagania łącznie dla klas VII–VIII. **Podział na klasy VII i VIII jest propozycją Kwizmanty, a nie podziałem urzędowym.**
 - `public/fizyka/data/program.json`: 106 wymagań (97 obowiązkowych, 9 fakultatywnych) i ich przypisanie do zagadnień, generatorów i haseł.
 - Kompendium: 63 hasła i lokalne rysunki SVG. Po zmianie haseł: `npm run fizyka:buduj`, kontrola: `npm run fizyka:sprawdz`.
 
 ## Chemia (klasy VII–VIII)
 
 - Podstawa programowa 2017 w brzmieniu nadanym rozporządzeniem z 2024 r. (Dz.U. 2024 poz. 996). Zmiany z 2025 r. (Dz.U. 2025 poz. 378 i 1052) nie dotyczą chemii. Klasy VII–VIII uczą się według niej także po 2026 r. na mocy przepisów przejściowych (Dz.U. 2026 poz. 378).
-- **Podział na klasy VII i VIII jest propozycją Kwizmaty, a nie podziałem urzędowym.**
+- **Podział na klasy VII i VIII jest propozycją Kwizmanty, a nie podziałem urzędowym.**
 - `public/chemia/data/program.json`: 79 wymagań szczegółowych i ich przypisanie do zagadnień, generatorów i haseł.
 - Kompendium: 60 haseł i lokalne rysunki SVG. Po zmianie haseł: `npm run chemia:buduj`, kontrola: `npm run chemia:sprawdz`.
 - Quiz ABCD sprawdza wiedzę i rozpoznawanie, w tym interpretację prostych tabel, danych i opisów doświadczeń. Nie zastępuje pracy, której aplikacja nie sprawdza:
   - **samodzielnego wykonywania doświadczeń** – opisy w Kompendium służą tylko do nauki; doświadczenia wykonuje się w szkolnej pracowni pod opieką nauczyciela, a niebezpieczne wyłącznie jako pokaz;
-  - **wyszukiwania i porządkowania informacji** – Kwizmata podaje gotową wiedzę;
+  - **wyszukiwania i porządkowania informacji** – Kwizmanta podaje gotową wiedzę;
   - **prezentowania wyników** (tabele, wykresy, modele, projekty, wypowiedzi);
   - **samodzielnego zapisywania równań reakcji i rysowania wzorów** – w quizie wybiera się jedną z gotowych odpowiedzi.
 
@@ -67,7 +67,7 @@ npm test
 
 ## GitHub Pages
 
-Publikacja z gałęzi `main`, katalog `/ (root)`: https://miko-odrobinski.github.io/Kwizmata/
+Publikacja z gałęzi `main`, katalog `/ (root)`: https://miko-odrobinski.github.io/Kwizmanta/
 
 Plik `index.html` w katalogu głównym przekierowuje do `public/`.
 

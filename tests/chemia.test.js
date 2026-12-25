@@ -292,4 +292,3 @@ test('klasa VII: równania reakcji bez zapisów jonowych', () => {
   const rownania = hasla.find((h) => h.id === 'reakcje.rownania');
   assert.doesNotMatch(JSON.stringify([rownania, generator.get('chem7.rownania.pojecia').pozycje]), /[⁺⁻]|\^\{/);
 });
-
