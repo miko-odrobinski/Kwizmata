@@ -170,7 +170,7 @@ test('W2: izolacja wyszukiwania – klasa IV nie widzi słownictwa klas wyższyc
 // ---------- W4, W5, W6 ----------
 
 test('W4: menu główne ma przyciski „Quiz” i „Kompendium matematyczne”, a linki nie są martwe', () => {
-  const menu = odczyt('../public/index.html');
+  const menu = odczyt('../public/matematyka.html');
   const linki = [...menu.matchAll(/<a href="([^"]+)" class="menu-button/g)].map((m) => m[1]);
   assert.deepEqual(linki, ['quiz.html', 'encyklopedia.html']);
   for (const l of linki) assert.ok(existsSync(new URL(`../public/${l}`, import.meta.url)), l);

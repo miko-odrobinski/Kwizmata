@@ -7,8 +7,8 @@ const korzen = new URL('../', import.meta.url);
 const plik = (n) => readFileSync(new URL(n, korzen), 'utf8');
 
 test('marka: wszystkie strony i nagłówek mówią „Kwizmata”, z podpisem autora', () => {
-  assert.match(plik('index.html'), /<title>Kwizmata – quiz matematyczny<\/title>/);
-  assert.match(plik('public/index.html'), /<title>Kwizmata – quiz matematyczny<\/title>/);
+  assert.match(plik('index.html'), /<title>Kwizmata – matematyka, fizyka, chemia<\/title>/);
+  assert.match(plik('public/index.html'), /<title>Kwizmata – matematyka, fizyka, chemia<\/title>/);
   assert.match(plik('public/index.html'), /<h1>Kwizmata<\/h1>/);
   assert.match(plik('public/index.html'), /by Miko Odrobiński/);
   assert.match(plik('public/quiz.html'), /<title>Kwizmata – quiz<\/title>/);

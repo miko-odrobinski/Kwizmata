@@ -309,8 +309,8 @@ function opuscQuiz() {
   window.removeEventListener('beforeunload', ostrzezPrzedWyjsciem);
   nowyQuiz();
   // Menu zastępuje wpis-strażnika, więc nie zostaje on w historii.
-  if (history.state?.straz) location.replace('index.html');
-  else location.href = 'index.html';
+  if (history.state?.straz) location.replace('matematyka.html');
+  else location.href = 'matematyka.html';
 }
 
 // --- Start ---

@@ -311,6 +311,20 @@ button:disabled {
   transform: scale(0.98);
 }
 
+/* Powrót z menu przedmiotu do wyboru przedmiotu */
+.powrot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin-top: 24px;
+  border: 1px solid var(--obrys);
+  border-radius: 6px;
+  color: var(--tekst-pomocniczy);
+  font-weight: 700;
+  text-decoration: none;
+}
+
 /* --- Kafle wyboru (radio / checkbox) --- */
 
 /* Pole formularza jest tłem całego kafla: zostaje prawdziwym radio/checkbox,

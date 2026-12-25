@@ -442,7 +442,7 @@ test('rdzeń quizu pozostaje bez zmian, a index.html nadal przekierowuje do publ
 });
 
 test('menu główne: przyciski „Quiz” i „Kompendium matematyczne” w tym samym stylu (Q12k-FIX W4)', () => {
-  const menu = tekst('../public/index.html');
+  const menu = tekst('../public/matematyka.html');
   assert.doesNotMatch(menu, /definicje/i);
   assert.match(menu, /<a href="encyklopedia\.html" class="menu-button"><strong>Kompendium matematyczne<\/strong>/);
   assert.match(menu, /<a href="quiz\.html" class="menu-button glowny">/);

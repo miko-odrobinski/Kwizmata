@@ -1,8 +1,20 @@
 # Kwizmata
 
-Quiz matematyczny dla uczniów klas IV, V, VI, VII i VIII szkoły podstawowej, do ćwiczeń na telefonie i komputerze. Strona statyczna: bez serwera aplikacji, kont i zbierania danych.
+Quizy i kompendia dla uczniów szkoły podstawowej (na razie matematyka, dla klas IV, V, VI, VII i VIII; fizyka i chemia w przygotowaniu), do ćwiczeń na telefonie i komputerze. Strona statyczna: bez serwera aplikacji, kont i zbierania danych.
+
+## Przedmioty
+
+Strona główna (`public/index.html`) to wybór przedmiotu; każdy przedmiot ma własną stronę wejściową `public/<przedmiot>.html`.
+
+- **Matematyka** (`public/matematyka.html`): Quiz (`public/quiz.html`) i Kompendium (`public/encyklopedia.html`). Ich kod i dane leżą bezpośrednio w `public/js/` i `public/data/`; adresy się nie zmieniają.
+- **Fizyka** i **Chemia** (`public/fizyka.html`, `public/chemia.html`): w przygotowaniu.
+
+Nowy przedmiot dostaje własny katalog `public/<przedmiot>/` na quiz, Kompendium, program i generatory, a linki do nich trafiają na jego stronę wejściową. Plików matematyki nie trzeba w tym celu przenosić.
 
 ## Funkcjonalności
+
+Poniższy opis dotyczy matematyki.
+
 
 - Quiz ABCD z pytaniami generowanymi w przeglądarce, z omówieniem każdej odpowiedzi.
 - Wybór klasy. IV (podstawa 2026): liczby naturalne, ułamki zwykłe i dziesiętne, miary, figury i bryły, dane.
@@ -14,7 +26,7 @@ Quiz matematyczny dla uczniów klas IV, V, VI, VII i VIII szkoły podstawowej, d
 - Limit czasu: 2 minuty na pytanie; po jego upływie quiz kończy się sam.
 - Wynik w punktach i procentach oraz ocena: 100% – 6, od 95% – 5, od 85% – 4, od 70% – 3, od 50% – 2, poniżej – 1.
 - Potwierdzenie przed zakończeniem i wyjściem z quizu (także po systemowym „Wstecz”).
-- Encyklopedia matematyczna (w menu głównym osobny przycisk „Kompendium matematyczne”, strona `public/encyklopedia.html`): 72 hasła dla klas IV–VIII, z widokiem dla wybranej klasy, wyszukiwarką i filtrami (klasa, dział, rodzaj, temat), definicjami, wzorami, przykładami krok po kroku, typowymi błędami, powiązaniami między hasłami i rysunkami SVG. Hasło wspólne dla kilku klas pokazuje w każdej klasie tylko jej zakres; w quizie, w wyborze działów (lista „Zagadnienia”), są linki do właściwych haseł.
+- Encyklopedia matematyczna (w menu matematyki osobny przycisk „Kompendium matematyczne”, strona `public/encyklopedia.html`): 72 hasła dla klas IV–VIII, z widokiem dla wybranej klasy, wyszukiwarką i filtrami (klasa, dział, rodzaj, temat), definicjami, wzorami, przykładami krok po kroku, typowymi błędami, powiązaniami między hasłami i rysunkami SVG. Hasło wspólne dla kilku klas pokazuje w każdej klasie tylko jej zakres; w quizie, w wyborze działów (lista „Zagadnienia”), są linki do właściwych haseł.
 - Wzory w Encyklopedii są renderowane lokalnie, własnym rendererem ograniczonego TeX-a (bez MathJax, bez CDN i bez zależności), a rysunki to lokalne pliki SVG wyświetlane jako obrazy.
 
 ## Uruchamianie lokalne

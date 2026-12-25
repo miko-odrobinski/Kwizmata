@@ -142,7 +142,7 @@ test('Q17 szukanie: wyczyszczone pole usuwa wpis szukania z drogi powrotnej', ()
 test('Q17 strona: nagłówek prowadzi do wyboru klas, na dole „← Wróć” i „Menu”', () => {
   const html = tekst('../public/encyklopedia.html');
   assert.match(html, /<h1><a id="enc-poczatek"[^>]*href="#"[^>]*>Kompendium matematyczne<\/a><\/h1>/);
-  assert.match(html, /<nav class="enc-dol"[\s\S]*<button type="button" id="enc-wstecz"[^>]*>← Wróć<\/button>\s*<a class="do-menu enc-menu" href="index\.html">Menu<\/a>\s*<\/nav>/);
+  assert.match(html, /<nav class="enc-dol"[\s\S]*<button type="button" id="enc-wstecz"[^>]*>← Wróć<\/button>\s*<a class="do-menu enc-menu" href="matematyka\.html">Menu<\/a>\s*<\/nav>/);
   assert.match(tekst('../public/css/encyklopedia.css'), /\.enc-dol \{[^}]*display:\s*flex/);
 });
 
