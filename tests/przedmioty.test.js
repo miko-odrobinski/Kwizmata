@@ -22,13 +22,13 @@ test('matematyka: Quiz i Kompendium pod dotychczasowymi adresami oraz powrót do
 test('chemia: Quiz i Kompendium z powrotem do przedmiotów', () => {
   assert.deepEqual(linki('chemia.html'), ['chemia/quiz.html', 'chemia/encyklopedia.html', 'index.html']);
   assert.match(plik('chemia/quiz.html'), /<body data-przedmiot="chemia" data-menu="\.\.\/chemia\.html">/);
-  assert.match(plik('chemia/encyklopedia.html'), /<a class="do-menu enc-menu" href="\.\.\/chemia\.html">Menu<\/a>/);
+  assert.match(plik('chemia/encyklopedia.html'), /<a class="do-menu enc-menu" href="\.\.\/index\.html">Wróć do menu<\/a>/);
 });
 
 test('fizyka: Quiz i Kompendium z powrotem do przedmiotów', () => {
   assert.deepEqual(linki('fizyka.html'), ['fizyka/quiz.html', 'fizyka/encyklopedia.html', 'index.html']);
   assert.match(plik('fizyka/quiz.html'), /<body data-przedmiot="fizyka" data-menu="\.\.\/fizyka\.html">/);
-  assert.match(plik('fizyka/encyklopedia.html'), /<a class="do-menu enc-menu" href="\.\.\/fizyka\.html">Menu<\/a>/);
+  assert.match(plik('fizyka/encyklopedia.html'), /<a class="do-menu enc-menu" href="\.\.\/index\.html">Wróć do menu<\/a>/);
 });
 
 test('strony menu: polski język, viewport, CSP i działające linki', () => {
@@ -41,13 +41,17 @@ test('strony menu: polski język, viewport, CSP i działające linki', () => {
   }
 });
 
-test('menu w Quizie i Kompendium prowadzi do menu matematyki', () => {
+test('„Wróć do menu” prowadzi do wyboru przedmiotów, a powrót awaryjny do menu przedmiotu', () => {
   const quiz = plik('js/quiz.js');
   assert.match(quiz, /dataset\.menu \?\? 'matematyka\.html'/);
-  assert.match(quiz, /location\.replace\(MENU\)/);
+  assert.match(quiz, /function opuscQuiz\(cel = MENU\)/);
+  assert.match(quiz, /location\.replace\(cel\)/);
+  assert.match(quiz, /wyjscie\.popros\(MENU_GLOWNE\)/);
   assert.doesNotMatch(plik('quiz.html'), /data-menu|data-przedmiot/);
-  assert.doesNotMatch(quiz, /index\.html/);
-  assert.match(plik('encyklopedia.html'), /<a class="do-menu enc-menu" href="matematyka\.html">Menu<\/a>/);
+  assert.match(plik('encyklopedia.html'), /<a class="do-menu enc-menu" href="index\.html">Wróć do menu<\/a>/);
+  for (const [n, menu] of [['encyklopedia.html', 'matematyka.html'], ['fizyka/encyklopedia.html', '../fizyka.html'], ['chemia/encyklopedia.html', '../chemia.html']]) {
+    assert.ok(plik(n).includes(`data-menu="${menu}"`), n);
+  }
 });
 
 test('strona główna: trzy przedmioty mają ten sam złoty styl ze wspólnych klas', () => {

@@ -1,4 +1,4 @@
-// Q17: zgodność nazw w hierarchii dział → zagadnienie → hasło oraz nawigacja Kompendium („← Wróć”, „Menu”, nagłówek).
+// Q17: zgodność nazw w hierarchii dział → zagadnienie → hasło oraz nawigacja Kompendium („← Wróć”, „Wróć do menu”, nagłówek).
 
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -48,13 +48,14 @@ test('Q17 hierarchia: tytuł hasła nie przeczy zagadnieniu, pod którym stoi', 
 // ---------- historia widoków ----------
 
 // Model historii przeglądarki: popstate (tu: wywołanie zapisz) po linku i po cofnięciu.
-function przegladarka(start = '') {
+function przegladarka(start = '', { przed = false } = {}) {
   const baza = 'https://x.test/public/encyklopedia.html';
   const wpisy = [{ stan: null, url: baza + start }];
   let i = 0;
   let nawigacja = null;
   const location = {
     pathname: '/public/encyklopedia.html',
+    replace(u) { przejscie = u; },
     search: '',
     get href() { return wpisy[i].url; },
     get hash() { const n = wpisy[i].url.indexOf('#'); const h = n < 0 ? '' : wpisy[i].url.slice(n); return h === '#' ? '' : h; },
@@ -62,17 +63,21 @@ function przegladarka(start = '') {
   const url = (u) => (u.startsWith('#') ? baza + u : baza);
   const history = {
     get state() { return wpisy[i].stan; },
+    get length() { return wpisy.length + (przed ? 1 : 0); },
     replaceState(stan, _t, u) { wpisy[i] = { stan, url: u === undefined ? wpisy[i].url : url(u) }; },
     pushState(stan, _t, u) { wpisy.splice(i + 1); wpisy.push({ stan, url: url(u) }); i += 1; },
     back() { if (i === 0) { wyszla = true; return; } i -= 1; nawigacja.zapisz(); },
   };
   let wyszla = false;
-  nawigacja = utworzNawigacje({ history, location });
+  let przejscie = null;
+  nawigacja = utworzNawigacje({ history, location }, 'matematyka.html');
   return {
     nawigacja,
     get hash() { return location.hash; },
     get dlugosc() { return wpisy.length; },
     get wyszla() { return wyszla; },
+    get przejscie() { return przejscie; },
+    przeladuj() { nawigacja = utworzNawigacje({ history, location }, 'matematyka.html'); this.nawigacja = nawigacja; },
     link(h) { // kliknięcie linku: nowy wpis, a ten sam adres – zastąpienie
       if (url(h) === wpisy[i].url) wpisy[i] = { stan: null, url: url(h) };
       else { wpisy.splice(i + 1); wpisy.push({ stan: null, url: url(h) }); i += 1; }
@@ -83,26 +88,41 @@ function przegladarka(start = '') {
   };
 }
 
-test('Q17 „Wróć”: cofa kolejne widoki, a na początku nie opuszcza Kompendium', () => {
+test('Q20 „Wróć”: cofa kolejne widoki, a na początku bez historii prowadzi do menu przedmiotu', () => {
   const p = przegladarka();
-  assert.equal(p.nawigacja.moznaWrocic(), false);
   p.link('#klasa=4');
   p.link('#klasa=4&dzial=miary');
   assert.equal(p.nawigacja.wroc(), 'cofnij');
   assert.equal(p.hash, '#klasa=4');
   assert.equal(p.nawigacja.wroc(), 'cofnij');
   assert.equal(p.hash, '');
-  assert.equal(p.nawigacja.wroc(), null);
+  assert.equal(p.przejscie, null);
+  assert.equal(p.nawigacja.wroc(), 'menu');
+  assert.equal(p.przejscie, 'matematyka.html');
   assert.equal(p.wyszla, false);
 });
 
-test('Q17 „Wróć”: wejście prosto z quizu prowadzi do wyboru klas, bez wyjścia do quizu', () => {
+test('Q20 „Wróć”: przy pierwszym wejściu z innej strony cofa do niej', () => {
+  for (const start of ['', '#haslo=geometria.obwod&klasa=4&zag=kl4.obwod']) {
+    const p = przegladarka(start, { przed: true });
+    assert.equal(p.nawigacja.wroc(), 'cofnij', start);
+    assert.equal(p.wyszla, true, start);
+    assert.equal(p.przejscie, null, start);
+  }
+});
+
+test('Q20 „Wróć”: bezpośredni link w nowej karcie prowadzi do menu przedmiotu', () => {
   const p = przegladarka('#haslo=geometria.obwod&klasa=4&zag=kl4.obwod');
-  assert.equal(p.nawigacja.moznaWrocic(), true);
-  assert.equal(p.nawigacja.wroc(), 'pokaz');
-  assert.equal(p.hash, '');
-  assert.equal(p.dlugosc, 1);
-  assert.equal(p.nawigacja.moznaWrocic(), false);
+  assert.equal(p.nawigacja.wroc(), 'menu');
+  assert.equal(p.przejscie, 'matematyka.html');
+});
+
+test('Q20 „Wróć”: wpisy „w przód” i przeładowanie nie udają poprzedniej strony', () => {
+  const p = przegladarka();
+  p.link('#klasa=4');
+  p.wstecz(); // historia ma 2 wpisy, ale przed bieżącym nie ma nic
+  p.przeladuj();
+  assert.equal(p.nawigacja.wroc(), 'menu');
   assert.equal(p.wyszla, false);
 });
 
@@ -111,7 +131,7 @@ test('Q17 historia: ponowny klik bieżącego linku i przeglądarkowe Wstecz/Dale
   p.link('#klasa=5');
   p.link('#klasa=5');
   p.wstecz();
-  assert.equal(p.nawigacja.moznaWrocic(), false);
+  assert.equal(p.hash, '');
   p.dalej();
   assert.equal(p.nawigacja.wroc(), 'cofnij');
   assert.equal(p.hash, '');
@@ -139,10 +159,10 @@ test('Q17 szukanie: wyczyszczone pole usuwa wpis szukania z drogi powrotnej', ()
   assert.equal(p.wyszla, false);
 });
 
-test('Q17 strona: nagłówek prowadzi do wyboru klas, na dole „← Wróć” i „Menu”', () => {
+test('Q17 strona: nagłówek prowadzi do wyboru klas, na dole „← Wróć” i „Wróć do menu”', () => {
   const html = tekst('../public/encyklopedia.html');
   assert.match(html, /<h1><a id="enc-poczatek"[^>]*href="#"[^>]*>Kompendium matematyczne<\/a><\/h1>/);
-  assert.match(html, /<nav class="enc-dol"[\s\S]*<button type="button" id="enc-wstecz"[^>]*>← Wróć<\/button>\s*<a class="do-menu enc-menu" href="matematyka\.html">Menu<\/a>\s*<\/nav>/);
+  assert.match(html, /<nav class="enc-dol"[\s\S]*<button type="button" id="enc-wstecz"[^>]*>← Wróć<\/button>\s*<a class="do-menu enc-menu" href="index\.html">Wróć do menu<\/a>\s*<\/nav>/);
   assert.match(tekst('../public/css/encyklopedia.css'), /\.enc-dol \{[^}]*display:\s*flex/);
 });
 

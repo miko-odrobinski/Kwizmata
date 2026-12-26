@@ -14,6 +14,8 @@ const $ = (id) => document.getElementById(id);
 
 // Strona innego przedmiotu (body data-przedmiot, data-menu) korzysta z tego samego quizu; bez atrybutów to matematyka.
 const MENU = document.body.dataset.menu ?? 'matematyka.html';
+// Wybór przedmiotów leży obok menu przedmiotu.
+const MENU_GLOWNE = MENU.replace(/[^/]*$/, 'index.html');
 let przedmiot; // undefined = matematyka (domyślne argumenty logiki)
 let rysunkiPytania; // inny przedmiot podaje własne rysunki
 let program = null;
@@ -306,7 +308,7 @@ function nowyQuiz() {
 
 // --- Wyjście do menu ---
 
-function opuscQuiz() {
+function opuscQuiz(cel = MENU) {
   // Sesja kończy się bez oceniania; stan jest czyszczony także na wypadek
   // powrotu przyciskiem "wstecz" (strona może wrócić z pamięci przeglądarki).
   sesja?.zakoncz(Date.now());
@@ -314,8 +316,8 @@ function opuscQuiz() {
   window.removeEventListener('beforeunload', ostrzezPrzedWyjsciem);
   nowyQuiz();
   // Menu zastępuje wpis-strażnika, więc nie zostaje on w historii.
-  if (history.state?.straz) location.replace(MENU);
-  else location.href = MENU;
+  if (history.state?.straz) location.replace(cel);
+  else location.href = cel;
 }
 
 // --- Start ---
@@ -328,7 +330,7 @@ async function uruchom() {
     opusc: opuscQuiz,
     zakonczPoCzasie: zakoncz,
   });
-  document.querySelectorAll('.do-menu').forEach((p) => p.addEventListener('click', wyjscie.popros));
+  document.querySelectorAll('.do-menu').forEach((p) => p.addEventListener('click', () => wyjscie.popros(MENU_GLOWNE)));
   $('zostan').addEventListener('click', wyjscie.zostan);
   $('opusc').addEventListener('click', wyjscie.potwierdz);
   window.addEventListener('popstate', straznik.popstate);

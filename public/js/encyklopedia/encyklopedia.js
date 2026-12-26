@@ -18,6 +18,8 @@ function opcje(select, pozycje, pierwsza) {
 }
 
 async function start() {
+  // Przed wczytaniem danych, żeby wpis od razu pamiętał, czy było dokąd wrócić.
+  const nawigacja = utworzNawigacje(window, doc.body.dataset.menu);
   korzen.textContent = '';
   korzen.appendChild(el(doc, 'p', { klasa: 'enc-komunikat', tekst: 'Wczytywanie Kompendium…', atr: { role: 'status' } }));
   let dane;
@@ -45,7 +47,6 @@ async function start() {
   let stan;
   let uwagi = [];
   let zKontrolki = false;
-  const nawigacja = utworzNawigacje(window);
   const wstecz = $('enc-wstecz');
 
   function synchronizuj() {
@@ -67,7 +68,7 @@ async function start() {
   function odswiez(fokus) {
     ({ stan, uwagi } = odczytajStan(location.hash, model));
     synchronizuj();
-    wstecz.disabled = !nawigacja.moznaWrocic();
+    wstecz.disabled = false;
     doc.title = doc.body.dataset.tytul ?? 'Kompendium matematyczne – Kwizmanta';
     return widok.pokaz(stan, uwagi, { fokus, odswiez: () => odswiez(false) });
   }
@@ -108,7 +109,7 @@ async function start() {
   });
   wstecz.addEventListener('click', () => {
     clearTimeout(czas);
-    if (nawigacja.wroc() === 'pokaz') odswiez(true);
+    nawigacja.wroc();
   });
   // Nagłówek: początkowy widok wyboru klasy (bez filtrów i szukania).
   $('enc-poczatek').addEventListener('click', (e) => {

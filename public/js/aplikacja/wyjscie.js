@@ -11,10 +11,15 @@ export function utworzWyjscie({ sesja, teraz, okno, opusc, zakonczPoCzasie }) {
     return true;
   }
 
+  let cel; // dokąd wyjść po potwierdzeniu; bez wartości – menu przedmiotu
+
   return Object.freeze({
-    popros() {
-      if (!trwa()) opusc();
-      else if (!uplynalCzas() && !okno.open) okno.showModal();
+    popros(dokad) {
+      if (!trwa()) opusc(dokad);
+      else if (!uplynalCzas() && !okno.open) {
+        cel = dokad;
+        okno.showModal();
+      }
     },
     zostan() {
       okno.close();
@@ -23,7 +28,7 @@ export function utworzWyjscie({ sesja, teraz, okno, opusc, zakonczPoCzasie }) {
       // Zamknięte okno (np. po upływie czasu) niczego już nie potwierdza.
       if (!okno.open || uplynalCzas()) return;
       okno.close();
-      opusc();
+      opusc(cel);
     },
   });
 }

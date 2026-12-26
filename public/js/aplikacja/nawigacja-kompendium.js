@@ -1,13 +1,16 @@
 // Historia widoków Kompendium (przycisk „← Wróć”). Każdy wpis przeglądarki dostaje w history.state numer `enc`:
-// ile widoków Kompendium jest przed nim. „Wróć” cofa tylko przy numerze > 0, więc nie wyprowadza ze strony
-// (np. po wejściu prosto z quizu) – wtedy pokazuje wybór klasy.
+// ile widoków Kompendium jest przed nim. Wpis numer 0 pamięta też, czy przed Kompendium była inna strona
+// (`poprzednia`): jeśli tak, „Wróć” cofa do niej, a jeśli nie (np. link otwarty w nowej karcie) – idzie do menu przedmiotu.
 
-export function utworzNawigacje(okno) {
+export function utworzNawigacje(okno, menu) {
   const { history, location } = okno;
   let glebokosc = 0;
   let adres = location.href;
+  // Przy pierwszym wejściu nie ma wpisów „w przód”, więc długość > 1 oznacza, że jest dokąd wrócić.
+  let poprzednia = history.state?.poprzednia ?? history.length > 1;
 
   const numer = () => (typeof history.state?.enc === 'number' ? history.state.enc : null);
+  const stanWpisu = () => (glebokosc === 0 ? { enc: 0, poprzednia } : { enc: glebokosc });
   const naPoczatku = () => location.hash === '' || location.hash === '#';
   const bezHasha = () => location.pathname + location.search;
 
@@ -15,10 +18,12 @@ export function utworzNawigacje(okno) {
   // wpisu (ponowne kliknięcie bieżącego linku), więc historia się nie wydłuża.
   function zapisz() {
     const n = numer();
-    if (n !== null) glebokosc = n;
-    else {
+    if (n !== null) {
+      glebokosc = n;
+      poprzednia = history.state.poprzednia ?? poprzednia;
+    } else {
       if (location.href !== adres) glebokosc += 1;
-      history.replaceState({ enc: glebokosc }, '');
+      history.replaceState(stanWpisu(), '');
     }
     adres = location.href;
   }
@@ -42,15 +47,13 @@ export function utworzNawigacje(okno) {
     return 'pokaz';
   }
 
-  // „← Wróć”: poprzedni widok Kompendium, a bez historii – wybór klasy.
+  // „← Wróć”: poprzedni widok lub poprzednia strona, a bez historii – menu przedmiotu.
   function wroc() {
-    if (glebokosc > 0) { history.back(); return 'cofnij'; }
-    if (naPoczatku()) return null;
-    history.replaceState({ enc: 0 }, '', bezHasha());
-    adres = location.href;
-    return 'pokaz';
+    if (glebokosc > 0 || poprzednia) { history.back(); return 'cofnij'; }
+    location.replace(menu);
+    return 'menu';
   }
 
   zapisz();
-  return { zapisz, szukanie, wroc, naPoczatku, moznaWrocic: () => glebokosc > 0 || !naPoczatku() };
+  return { zapisz, szukanie, wroc, naPoczatku };
 }

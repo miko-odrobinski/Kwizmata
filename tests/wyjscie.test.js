@@ -5,7 +5,7 @@ import { utworzSesje } from '../public/js/aplikacja/logika.js';
 import { utworzWyjscie, utworzStraznika } from '../public/js/aplikacja/wyjscie.js';
 
 function scena({ bezSesji = false } = {}) {
-  const stan = { teraz: 0, wyjscia: 0, poCzasie: 0, sesja: bezSesji ? null : utworzSesje(1, 0) };
+  const stan = { teraz: 0, cele: [], wyjscia: 0, poCzasie: 0, sesja: bezSesji ? null : utworzSesje(1, 0) };
   const okno = {
     open: false,
     showModal() { this.open = true; },
@@ -15,7 +15,7 @@ function scena({ bezSesji = false } = {}) {
     sesja: () => stan.sesja,
     teraz: () => stan.teraz,
     okno,
-    opusc: () => { stan.wyjscia++; },
+    opusc: (cel) => { stan.wyjscia++; stan.cele.push(cel); },
     zakonczPoCzasie: () => {
       stan.poCzasie++;
       stan.sesja.zakoncz(stan.teraz);
@@ -51,6 +51,20 @@ test('„Opuść quiz” wychodzi dokładnie raz', () => {
   wyjscie.potwierdz();
   assert.equal(okno.open, false);
   assert.equal(stan.wyjscia, 1);
+});
+
+test('Q20 cel wyjścia: przycisk menu przekazuje swój adres, systemowe Wstecz zostawia domyślny', () => {
+  const { stan, wyjscie } = scena();
+  wyjscie.popros('../index.html');
+  wyjscie.popros(); // Wstecz przy otwartym oknie nie zmienia celu
+  wyjscie.potwierdz();
+  assert.deepEqual(stan.cele, ['../index.html']);
+  const drugi = scena();
+  drugi.wyjscie.popros('index.html');
+  drugi.wyjscie.zostan();
+  drugi.wyjscie.popros();
+  drugi.wyjscie.potwierdz();
+  assert.deepEqual(drugi.stan.cele, [undefined]);
 });
 
 test('czas upływa przy otwartym oknie: quiz się kończy, bez wyjścia', () => {
