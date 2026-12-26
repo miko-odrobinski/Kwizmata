@@ -32,6 +32,7 @@ for (const [nazwa, katalog] of [['matematyka', 'data'], ['fizyka', 'fizyka/data'
     };
     globalThis.window = { addEventListener() {}, removeEventListener() {}, scrollTo() {} };
     globalThis.history = { state: null, pushState() {}, replaceState() {}, back() {} };
+    globalThis.location = { replace() {} };
     let wydajProgram;
     const czeka = new Promise((r) => { wydajProgram = r; });
     globalThis.fetch = async (url) => {

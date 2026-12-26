@@ -6,6 +6,7 @@ import {
   LICZBY_PYTAN, dzialyDoWyboru, przygotujQuiz, utworzSesje, formatCzasu, formatProcentu, naTex, zlaczJednostki, podzielTex,
 } from './aplikacja/logika.js';
 import { utworzWyjscie, utworzStraznika } from './aplikacja/wyjscie.js';
+import { utworzPowrot } from './aplikacja/powrot.js';
 import { pozycjeZagadnien } from './encyklopedia/powiazania.js';
 import { czesciRysunku, odpowiedzLiterowa } from './generatory/rysunki.js';
 
@@ -16,6 +17,7 @@ const $ = (id) => document.getElementById(id);
 const MENU = document.body.dataset.menu ?? 'matematyka.html';
 // Wybór przedmiotów leży obok menu przedmiotu.
 const MENU_GLOWNE = MENU.replace(/[^/]*$/, 'index.html');
+const WSTECZ = 'wstecz'; // cel wyjścia „← Wróć”: poprzednia strona zamiast adresu
 let przedmiot; // undefined = matematyka (domyślne argumenty logiki)
 let rysunkiPytania; // inny przedmiot podaje własne rysunki
 let program = null;
@@ -24,6 +26,7 @@ let pytania = [];
 let sesja = null;
 let zegar = null;
 let wyjscie = null;
+let powrot = null;
 
 const quizTrwa = () => sesja !== null && !sesja.czyZakonczona();
 
@@ -315,9 +318,20 @@ function opuscQuiz(cel = MENU) {
   clearInterval(zegar);
   window.removeEventListener('beforeunload', ostrzezPrzedWyjsciem);
   nowyQuiz();
+  if (cel === WSTECZ) {
+    powrot.wroc();
+    return;
+  }
   // Menu zastępuje wpis-strażnika, więc nie zostaje on w historii.
   if (history.state?.straz) location.replace(cel);
   else location.href = cel;
+}
+
+// „← Wróć”: w trakcie quizu po potwierdzeniu, z ekranu braków do konfiguracji, poza tym jak systemowe Wstecz.
+function wstecz() {
+  if (quizTrwa()) wyjscie.popros(WSTECZ);
+  else if (sesja === null && !$('ekran-braki').hidden) pokazEkran('konfiguracja');
+  else powrot.wroc();
 }
 
 // --- Start ---
@@ -331,9 +345,14 @@ async function uruchom() {
     zakonczPoCzasie: zakoncz,
   });
   document.querySelectorAll('.do-menu').forEach((p) => p.addEventListener('click', () => wyjscie.popros(MENU_GLOWNE)));
+  powrot = utworzPowrot({ historia: history, miejsce: location, menu: MENU });
+  $('quiz-wstecz').addEventListener('click', wstecz);
   $('zostan').addEventListener('click', wyjscie.zostan);
   $('opusc').addEventListener('click', wyjscie.potwierdz);
-  window.addEventListener('popstate', straznik.popstate);
+  window.addEventListener('popstate', () => {
+    powrot.zapamietaj();
+    straznik.popstate();
+  });
   straznik.zwolnij(); // strażnik osierocony po przeładowaniu strony
   $('konfiguracja').addEventListener('submit', generuj);
   $('wszystkie').addEventListener('change', (e) => {
